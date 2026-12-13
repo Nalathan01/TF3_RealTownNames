@@ -1,9 +1,12 @@
 local react = ug_require "::/gui/main/react.lua"
 local builtin = ug_require "::/gui/main/builtin.lua"
 local engine_react_util = ug_require "::/gui/main/engine_react_util.tl"
-local game_bar_widgets = ug_require "::/gui/game_bar/game_bar_widgets.tl"
+local game_react_globals = ug_require "::/gui/main/game_react_globals.tl"
+local main_mod_button_area = ug_require "::/gui/main/main_mod_button_area.tl"
 
 local SCRIPT_NAMES = { "nalathan_staedtenamen::/staedtenamen/staedtenamen.gs", "::/staedtenamen/staedtenamen.gs" }
+
+local shownFor = nil
 
 local function sendAnswer(choice)
 	api.cmd.sendCommand(api.cmd.makeScriptingSendEventCmd("", "Staedtenamen", "Antwort", { choice = choice }))
@@ -23,36 +26,101 @@ local function readQuestion()
 	return { question = nil }
 end
 
-local StaedtenamenPlugin = react.RegisterPluginRecipe(game_bar_widgets.GameBarInfoDisplayExtension, "NalathanStaedtenamenPlugin", function()
+local QuestionWindow
+
+local function closeWindow()
+	local windowApi = game_react_globals.getDefaultWindowApi()
+	if windowApi then
+		windowApi.removeAllWindows(QuestionWindow)
+	end
+end
+
+local function answer(choice)
+	sendAnswer(choice)
+	closeWindow()
+end
+
+QuestionWindow = react.RegisterWrapperRecipe("NalathanStaedtenamenWindow", builtin.Window, function(_params)
+	local status = engine_react_util.useStepState(readQuestion)
+	local q = status:old().question
+
+	local rows = {}
+	if q ~= nil and q.options ~= nil then
+		rows[#rows + 1] = builtin.TextView{
+			meta = { class = "font-scale-body" },
+			text = string.format(_("STAEDTE_FRAGE"), tostring(q.name)),
+		}
+		local buttons = {}
+		for index, option in ipairs(q.options) do
+			buttons[#buttons + 1] = builtin.Button{
+				meta = { class = "primary" },
+				content = builtin.TextView{ meta = { class = "font-scale-body" }, text = tostring(option.label) },
+				onClick = function()
+					answer(index)
+				end,
+			}
+		end
+		buttons[#buttons + 1] = builtin.Button{
+			meta = { class = "secondary" },
+			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_NEIN") },
+			onClick = function()
+				answer(0)
+			end,
+		}
+		rows[#rows + 1] = builtin.BoxLayout{
+			orientation = builtin.type.Orientation.Horizontal,
+			children = buttons,
+		}
+	end
+
+	return builtin.Window{
+		title = _("STAEDTE_TITEL"),
+		closable = true,
+		movable = true,
+		initialX = 0.5,
+		initialY = 0.2,
+		alwaysOnTop = true,
+		id = "nalathanStaedtenamenWindow",
+		onClose = closeWindow,
+		content = builtin.BoxLayout{
+			orientation = builtin.type.Orientation.Vertical,
+			children = rows,
+		},
+	}
+end)
+
+local function openWindow()
+	local windowApi = game_react_globals.getDefaultWindowApi()
+	if windowApi then
+		windowApi.removeAllWindows(QuestionWindow)
+		windowApi.addSingletonWindow(QuestionWindow, {})
+	end
+end
+
+local StaedtenamenPlugin = react.RegisterPluginRecipe(main_mod_button_area.MainModButtonAreaExtension, "NalathanStaedtenamenPlugin", function()
 	local status = engine_react_util.useStepState(readQuestion)
 	local q = status:old().question
 
 	local children = {}
 	if q ~= nil and q.options ~= nil then
-		children[#children + 1] = builtin.TextView{
-			meta = { class = "font-scale-body" },
-			text = string.format(_("STAEDTE_FRAGE"), tostring(q.name)),
-		}
-		for index, option in ipairs(q.options) do
-			children[#children + 1] = builtin.Button{
-				meta = { class = "primary" },
-				content = builtin.TextView{ meta = { class = "font-scale-body" }, text = tostring(option.label) },
-				onClick = function()
-					sendAnswer(index)
-				end,
-			}
+		local token = tostring(q.key) .. ":" .. tostring(q.name)
+		if shownFor ~= token then
+			shownFor = token
+			pcall(openWindow)
 		end
 		children[#children + 1] = builtin.Button{
-			meta = { class = "secondary" },
-			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_NEIN") },
+			meta = { tooltip = _("STAEDTE_TITEL") },
+			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_TITEL") },
 			onClick = function()
-				sendAnswer(0)
+				pcall(openWindow)
 			end,
 		}
+	else
+		shownFor = nil
 	end
 
 	return builtin.BoxLayout{
-		orientation = builtin.type.Orientation.Horizontal,
+		orientation = builtin.type.Orientation.Vertical,
 		children = children,
 	}
 end)

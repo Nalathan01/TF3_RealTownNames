@@ -1,9 +1,9 @@
 function data()
 	return {
-		type = "react-plugin ::GameBarInfoDisplayExtension",
+		type = "react-plugin ::MainModButtonAreaExtension",
 		data = {
 			filePath = "nalathan_staedtenamen::/staedtenamen/staedtenamen_gui.script@StaedtenamenPlugin",
-			priority = -2,
+			order = 0,
 		}
 	}
 end

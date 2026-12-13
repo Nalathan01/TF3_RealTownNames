@@ -1,9 +1,11 @@
 {
     "en": {
+        "STAEDTE_TITEL": "Town names",
         "STAEDTE_FRAGE": "Rename the whole map after %s?",
         "STAEDTE_NEIN": "No"
     },
     "de": {
+        "STAEDTE_TITEL": "Städtenamen",
         "STAEDTE_FRAGE": "Ganze Karte nach %s umbenennen?",
         "STAEDTE_NEIN": "Nein"
     }

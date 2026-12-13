@@ -5,18 +5,25 @@ function data()
 
 	local a = ssu.makeAdder(result)
 
-	a("R::NalathanStaedtenamenPlugin", {
-		gravity = { 0.5, 0.5 },
+	a("Window#nalathanStaedtenamenWindow", {
+		minSize = { 460, -1 },
 	})
 
-	a("R::NalathanStaedtenamenPlugin Button", {
-		gravity = { 0, 0.5 },
-		padding = { 1, 10, 1, 10 },
+	a("Window#nalathanStaedtenamenWindow Window::Content", {
+		padding = { 12, 14, 16, 14 },
 	})
 
-	a("R::NalathanStaedtenamenPlugin TextView", {
-		gravity = { 0, 0.5 },
-		padding = { 0, 8, 0, 8 },
+	a("Window#nalathanStaedtenamenWindow TextView", {
+		maxSize = { 430, -1 },
+		textAutoWrap = true,
+	})
+
+	a("Window#nalathanStaedtenamenWindow BoxLayout", {
+		innerSpacing = { 10, 10 },
+	})
+
+	a("Window#nalathanStaedtenamenWindow Button", {
+		padding = { 6, 12, 6, 12 },
 	})
 
 	return result
