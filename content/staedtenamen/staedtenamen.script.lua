@@ -20,7 +20,7 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "1.0.2"
+local VERSION = "1.0.3"
 local announced = false
 local firstScanDone = false
 
@@ -115,8 +115,13 @@ local function renameFollowers(town, oldName, newName)
 		end
 	end
 
-	for _, line in ipairs(api.engine.getEntitiesWithComponent(ct().LINE)) do
-		add(line)
+	local okLn, lines = pcall(api.engine.system.lineSystem.getLines)
+	if okLn and lines ~= nil then
+		for _, line in ipairs(lines) do
+			add(line)
+		end
+	else
+		say("Linien nicht lesbar: " .. tostring(lines))
 	end
 
 	for entity in pairs(targets) do
