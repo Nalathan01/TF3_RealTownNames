@@ -1,6 +1,9 @@
 {
   "archives": null,
   "files": [
+    "staedtenamen/namen.lua",
+    "staedtenamen/namen_ersatz.lua",
+    "staedtenamen/regionen.lua",
     "staedtenamen/staedtenamen.gs.lua",
     "staedtenamen/staedtenamen.script.lua"
   ]

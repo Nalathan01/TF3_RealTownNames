@@ -1,6 +1,20 @@
 {
     "cosmetic": true,
-    "dependencies": null,
+    "dependencies": [
+        {
+            "loadBefore": true,
+            "mod": {
+                "modId": "revyn112_towns_de",
+                "revisionMin": 1,
+                "revisionMax": -1
+            },
+            "modInfo": {
+                "displayName": "Revyn112 German Town Names",
+                "url": ""
+            },
+            "optional": false
+        }
+    ],
     "incompatibilities": null,
     "modId": "nalathan_staedtenamen",
     "options": null,
@@ -11,7 +25,7 @@
     "preRunScript": {
         "fileName": ""
     },
-    "revision": 1,
+    "revision": 2,
     "runScript": {
         "fileName": ""
     },
