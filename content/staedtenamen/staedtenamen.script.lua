@@ -13,12 +13,14 @@ local RULES = {
 
 local SCAN_TICKS = 60
 local MAX_TRIES = 30
+local MAX_ERRORS = 2
 
 local seen = {}
 local tries = {}
+local errors = {}
 local lastTick = nil
 
-local VERSION = "1.0.1"
+local VERSION = "1.0.2"
 local announced = false
 local firstScanDone = false
 
@@ -51,13 +53,26 @@ local function nameOf(entity)
 	return nil
 end
 
-local function rename(entity, name, after)
-	api.cmd.sendCommand(api.cmd.makeEntitySetNameCmd(entity, name), function(_, success)
-		say("Umbenennen " .. tostring(entity) .. " -> " .. name .. ": " .. tostring(success))
-		if after ~= nil then
-			after(success)
+local pending = {}
+
+local function rename(entity, name)
+	api.cmd.sendCommand(api.cmd.makeEntitySetNameCmd(entity, name))
+	pending[#pending + 1] = { entity = entity, name = name, checks = 0 }
+	say("Umbenennen gesendet " .. tostring(entity) .. " -> " .. name)
+end
+
+local function verifyPending()
+	local keep = {}
+	for _, p in ipairs(pending) do
+		p.checks = p.checks + 1
+		if p.checks >= 2 then
+			local now = nameOf(p.entity)
+			say("geprueft " .. tostring(p.entity) .. ": soll " .. p.name .. ", ist " .. tostring(now) .. " -> " .. tostring(now == p.name))
+		else
+			keep[#keep + 1] = p
 		end
-	end)
+	end
+	pending = keep
 end
 
 local function replaceName(text, old, new)
@@ -150,22 +165,15 @@ local function apply(s, construction, rule)
 		return true
 	end
 
-	s.towns[townKey] = rule.name
-
-	local function finish()
-		renameFollowers(town, oldName, rule.name)
-	end
-
 	if other ~= nil then
-		local temp = rule.name .. " (alt)"
-		rename(other, temp, function()
-			rename(town, rule.name, function()
-				rename(other, oldName, finish)
-			end)
-		end)
+		rename(other, rule.name .. " (alt)")
+		rename(town, rule.name)
+		rename(other, oldName)
 	else
-		rename(town, rule.name, finish)
+		rename(town, rule.name)
 	end
+	s.towns[townKey] = rule.name
+	renameFollowers(town, oldName, rule.name)
 	return true
 end
 
@@ -174,6 +182,7 @@ local function scan(state)
 		announced = true
 		say("version " .. VERSION .. " running")
 	end
+	verifyPending()
 	local s = state:get() or {}
 	s.towns = s.towns or {}
 	s.handled = s.handled or {}
@@ -196,12 +205,16 @@ local function scan(state)
 				end
 			else
 				local ok, done = pcall(apply, s, entity, rule)
+				tries[entity] = (tries[entity] or 0) + 1
 				if not ok then
 					say("Fehler: " .. tostring(done))
 					done = false
+					errors[entity] = (errors[entity] or 0) + 1
 				end
-				tries[entity] = (tries[entity] or 0) + 1
-				if done or tries[entity] >= MAX_TRIES then
+				if done or tries[entity] >= MAX_TRIES or (errors[entity] or 0) >= MAX_ERRORS then
+					if not done then
+						say("Bauwerk " .. key .. " aufgegeben nach " .. tostring(tries[entity]) .. " Versuchen, davon " .. tostring(errors[entity] or 0) .. " Fehler")
+					end
 					seen[entity] = true
 					s.handled[key] = true
 					changed = true
