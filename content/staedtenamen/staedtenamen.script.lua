@@ -20,7 +20,7 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "2.0.0"
+local VERSION = "3.0.0"
 local announced = false
 local firstScanDone = false
 
@@ -230,6 +230,7 @@ end
 local regionen = nil
 local namen = nil
 local REGION_BATCH = 4
+local knownNames = {}
 
 local function loadModules()
 	if regionen ~= nil and namen ~= nil then
@@ -281,11 +282,22 @@ local function mapExtent(towns)
 	return fromTowns, "staedte"
 end
 
-local function planRegions(s)
-	if not loadModules() then
-		s.regional = { failed = true }
-		return
+local poolCache = nil
+
+local function loadPools()
+	if poolCache == nil then
+		local pools, sources, raws = namen.load(say)
+		local counts = {}
+		for _, land in ipairs(regionen.LANDS) do
+			counts[#counts + 1] = land .. "=" .. tostring(#pools[land]) .. "/" .. tostring(sources[land])
+		end
+		say("Namenslisten: " .. table.concat(counts, " "))
+		poolCache = { pools = pools, raws = raws }
 	end
+	return poolCache
+end
+
+local function gatherTowns()
 	local towns = {}
 	for _, town in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
 		local x, y = townPosition(town)
@@ -295,14 +307,95 @@ local function planRegions(s)
 			say("Stadt " .. tostring(town) .. " ohne Position, uebersprungen")
 		end
 	end
-	if #towns == 0 then
-		say("Keine Staedte mit Position, Regionsnamen warten")
+	return towns
+end
+
+local function buildQuestion(s, town, key, newName)
+	if not loadModules() then
 		return
 	end
+	local cache = loadPools()
+	local found = regionen.candidates(newName, cache.raws)
+	local options = {}
+	local origin = "name"
+	if #found == 0 then
+		origin = "ort"
+		local towns = gatherTowns()
+		local extent = mapExtent(towns)
+		local project = regionen.projector(extent)
+		for _, t in ipairs(towns) do
+			if t.key == key then
+				local lon, lat = project(t.x, t.y)
+				found = { regionen.landAt(lon, lat) }
+			end
+		end
+	end
+	if #found == 1 then
+		options[1] = { land = found[1], mode = "karte", label = regionen.LAND_NAMES[found[1]] }
+		options[2] = { land = found[1], mode = "nur", label = "Nur " .. regionen.LAND_NAMES[found[1]] }
+	else
+		for i, land in ipairs(found) do
+			if i <= 4 then
+				options[#options + 1] = { land = land, mode = "karte", label = regionen.LAND_NAMES[land] }
+			end
+		end
+	end
+	if #options == 0 then
+		say("Keine Region fuer " .. newName .. " ableitbar, keine Frage")
+		return
+	end
+	local labels = {}
+	for _, o in ipairs(options) do
+		labels[#labels + 1] = o.mode .. ":" .. o.land
+	end
+	say("Frage fuer Stadt " .. key .. " (" .. newName .. "), Herkunft " .. origin .. ", Optionen " .. table.concat(labels, ", "))
+	s.question = { key = key, id = town, name = newName, options = options }
+end
 
+local function onUserRename(s, town, key, oldName, newName)
+	say("Spieler benennt Stadt " .. key .. " um: " .. tostring(oldName) .. " -> " .. newName)
+	s.fixed[key] = true
+	renameFollowers(town, oldName, newName)
+	if s.declined or s.regionStarted then
+		say("Keine neue Frage (declined " .. tostring(s.declined == true) .. ", gestartet " .. tostring(s.regionStarted == true) .. ")")
+		return
+	end
+	buildQuestion(s, town, key, newName)
+end
+
+local function detectRenames(s)
+	local dirty = false
+	for _, town in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
+		local key = tostring(town)
+		local now = nameOf(town)
+		if now ~= nil then
+			local prev = knownNames[key]
+			if prev == nil then
+				knownNames[key] = now
+			elseif prev ~= now then
+				knownNames[key] = now
+				if lastExpected[town] == now then
+					say("Stadt " .. key .. ": eigene Umbenennung bestaetigt " .. now)
+				else
+					onUserRename(s, town, key, prev, now)
+					dirty = true
+				end
+			end
+		end
+	end
+	return dirty
+end
+
+local function startRegions(s, q, option)
+	local towns = gatherTowns()
+	if #towns == 0 then
+		say("Keine Staedte mit Position, Regionsnamen abgebrochen")
+		return
+	end
 	local extent, extentSource = mapExtent(towns)
 	say("Karte " .. extentSource .. " Mitte " .. string.format("%.0f/%.0f", extent.cx, extent.cy) .. " Groesse " .. string.format("%.0f x %.0f", extent.w, extent.h) .. ", " .. tostring(#towns) .. " Staedte")
 
+	local cache = loadPools()
 	local excluded = {}
 	for _, rule in ipairs(RULES) do
 		excluded[rule.name] = true
@@ -314,21 +407,46 @@ local function planRegions(s)
 		end
 	end
 
-	local pools, sources = namen.load(say)
-	local counts = {}
-	for _, land in ipairs(regionen.LANDS) do
-		counts[#counts + 1] = land .. "=" .. tostring(#pools[land]) .. "/" .. tostring(sources[land])
-	end
-	say("Namenslisten: " .. table.concat(counts, " "))
+	local lon, lat, geoSource = regionen.anchorGeo(q.name, option.land)
+	say(string.format("Anker Stadt %s (%s) liegt bei lon %.2f lat %.2f (%s), Modus %s, Region %s", q.key, q.name, lon, lat, geoSource, option.mode, option.land))
 
-	local plan, info = regionen.plan(towns, extent, pools, excluded, 1926)
+	local opts = { anchorKey = q.key, anchorLon = lon, anchorLat = lat, fixed = s.fixed }
+	if option.mode == "nur" then
+		opts.single = option.land
+	end
+	local plan, info = regionen.plan(towns, extent, cache.pools, excluded, 1926, opts)
 	local perLand = {}
 	for _, land in ipairs(regionen.LANDS) do
 		perLand[#perLand + 1] = land .. "=" .. tostring(info.perLand[land] or 0)
 	end
-	say("Plan: " .. tostring(#plan) .. " Namen, je Land " .. table.concat(perLand, " ") .. ", Reserve " .. tostring(info.shortages) .. ", Anker Stadt " .. tostring(info.anchorKey))
-
+	say("Plan: " .. tostring(#plan) .. " Namen, je Land " .. table.concat(perLand, " ") .. ", Reserve " .. tostring(info.shortages))
 	s.regional = { plan = plan, nextIndex = 1 }
+	s.regionStarted = true
+end
+
+local function processAnswer(s)
+	if s.answer == nil then
+		return false
+	end
+	local choice = tonumber(s.answer.choice) or 0
+	s.answer = nil
+	local q = s.question
+	if q == nil then
+		say("Antwort ohne offene Frage ignoriert")
+		return true
+	end
+	s.question = nil
+	if choice < 1 or q.options[choice] == nil then
+		s.declined = true
+		say("Antwort Nein, keine weitere Frage")
+		return true
+	end
+	say("Antwort Ja: Option " .. tostring(choice) .. " " .. q.options[choice].mode .. ":" .. q.options[choice].land)
+	local ok, err = pcall(startRegions, s, q, q.options[choice])
+	if not ok then
+		say("Fehler Regionsplan: " .. tostring(err))
+	end
+	return true
 end
 
 local function applyRegions(s)
@@ -342,6 +460,8 @@ local function applyRegions(s)
 		local town = entry.id
 		if api.engine.getComponent(town, ct().TOWN) == nil then
 			say("Region " .. entry.key .. ": Stadt nicht mehr vorhanden")
+		elseif s.fixed[entry.key] then
+			say("Region " .. entry.key .. ": vom Spieler benannt, uebersprungen")
 		elseif s.towns[entry.key] ~= nil then
 			say("Region " .. entry.key .. ": durch Regel belegt (" .. s.towns[entry.key] .. "), uebersprungen")
 		else
@@ -371,6 +491,7 @@ local function scan(state)
 	local s = state:get() or {}
 	s.towns = s.towns or {}
 	s.handled = s.handled or {}
+	s.fixed = s.fixed or {}
 	local changed = false
 	local count = 0
 
@@ -414,12 +535,13 @@ local function scan(state)
 	end
 
 	if firstScanDone then
-		if s.regional == nil then
-			local okP, errP = pcall(planRegions, s)
-			if not okP then
-				say("Fehler Regionsplan: " .. tostring(errP))
-				s.regional = { failed = true }
-			end
+		local okD, resD = pcall(detectRenames, s)
+		if not okD then
+			say("Fehler Namenserkennung: " .. tostring(resD))
+		elseif resD then
+			changed = true
+		end
+		if processAnswer(s) then
 			changed = true
 		end
 		local okA, resA = pcall(applyRegions, s)
@@ -440,6 +562,7 @@ local function scan(state)
 end
 
 local function update(_userParams, state, _dt)
+	state:subscribeToEvent("StaedtenamenAntwort")
 	local time = api.engine.getComponent(api.engine.util.getWorld(), ct().GAME_TIME)
 	if time == nil then
 		return
@@ -454,7 +577,18 @@ local function update(_userParams, state, _dt)
 	end
 end
 
-local function handleEvent()
+local function handleEvent(_userParams, state, _src, id, name, param)
+	if id ~= "Staedtenamen" or name ~= "Antwort" then
+		return
+	end
+	local s = state:get() or {}
+	local choice = 0
+	if param ~= nil and param.choice ~= nil then
+		choice = param.choice
+	end
+	s.answer = { choice = choice }
+	state:set(s)
+	say("Ereignis Antwort " .. tostring(choice))
 end
 
 function data()

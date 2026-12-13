@@ -1,4 +1,10 @@
 {
-    "en": {},
-    "de": {}
+    "en": {
+        "STAEDTE_FRAGE": "Rename the whole map after %s?",
+        "STAEDTE_NEIN": "No"
+    },
+    "de": {
+        "STAEDTE_FRAGE": "Ganze Karte nach %s umbenennen?",
+        "STAEDTE_NEIN": "Nein"
+    }
 }

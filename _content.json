@@ -4,7 +4,10 @@
     "staedtenamen/namen.lua",
     "staedtenamen/namen_ersatz.lua",
     "staedtenamen/regionen.lua",
+    "staedtenamen/staedtenamen.css.lua",
     "staedtenamen/staedtenamen.gs.lua",
-    "staedtenamen/staedtenamen.script.lua"
+    "staedtenamen/staedtenamen.script.lua",
+    "staedtenamen/staedtenamen_gui.script.lua",
+    "staedtenamen/staedtenamen_plugin.res.lua"
   ]
 }

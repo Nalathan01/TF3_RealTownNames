@@ -8,7 +8,27 @@ local GERMANY_W_KM = 640
 local GERMANY_H_KM = 861
 local MARGIN = 0.96
 
-M.ANCHOR = { name = "Mühlhausen/Thüringen", lon = 10.46, lat = 51.21, land = "th" }
+M.LAND_NAMES = {
+	sh = "Schleswig-Holstein", hh = "Hamburg", hb = "Bremen", mv = "Mecklenburg-Vorpommern", ni = "Niedersachsen", be = "Berlin",
+	bb = "Brandenburg", st = "Sachsen-Anhalt", nw = "Nordrhein-Westfalen", he = "Hessen", rp = "Rheinland-Pfalz", sl = "Saarland",
+	bw = "Baden-Württemberg", by = "Bayern", sn = "Sachsen", th = "Thüringen",
+}
+
+M.GAZ = {
+	{ "Mühlhausen", 10.46, 51.21 }, { "Erfurt", 11.03, 50.98 }, { "Weimar", 11.33, 50.98 }, { "Jena", 11.59, 50.93 }, { "Gera", 12.08, 50.88 },
+	{ "Gotha", 10.71, 50.95 }, { "Eisenach", 10.32, 50.98 }, { "Nordhausen", 10.79, 51.5 }, { "Berlin", 13.4, 52.52 }, { "Hamburg", 10.0, 53.55 },
+	{ "Bremen", 8.8, 53.08 }, { "München", 11.58, 48.14 }, { "Köln", 6.96, 50.94 }, { "Düsseldorf", 6.78, 51.23 }, { "Dortmund", 7.47, 51.51 },
+	{ "Essen", 7.01, 51.46 }, { "Frankfurt", 8.68, 50.11 }, { "Stuttgart", 9.18, 48.78 }, { "Nürnberg", 11.08, 49.45 }, { "Dresden", 13.74, 51.05 },
+	{ "Leipzig", 12.37, 51.34 }, { "Hannover", 9.73, 52.37 }, { "Kassel", 9.5, 51.32 }, { "Mainz", 8.27, 49.99 }, { "Wiesbaden", 8.24, 50.08 },
+	{ "Saarbrücken", 6.99, 49.24 }, { "Kiel", 10.14, 54.32 }, { "Rostock", 12.14, 54.09 }, { "Schwerin", 11.41, 53.63 }, { "Magdeburg", 11.63, 52.13 },
+	{ "Halle", 11.97, 51.48 }, { "Potsdam", 13.06, 52.4 }, { "Cottbus", 14.33, 51.76 }, { "Chemnitz", 12.92, 50.83 }, { "Augsburg", 10.9, 48.37 },
+	{ "Regensburg", 12.1, 49.01 }, { "Würzburg", 9.93, 49.79 }, { "Freiburg", 7.85, 47.99 }, { "Karlsruhe", 8.4, 49.01 }, { "Mannheim", 8.47, 49.49 },
+	{ "Heidelberg", 8.69, 49.4 }, { "Ulm", 9.99, 48.4 }, { "Konstanz", 9.17, 47.66 }, { "Bonn", 7.1, 50.73 }, { "Aachen", 6.08, 50.78 },
+	{ "Münster", 7.63, 51.96 }, { "Bielefeld", 8.53, 52.02 }, { "Osnabrück", 8.05, 52.28 }, { "Oldenburg", 8.21, 53.14 }, { "Braunschweig", 10.52, 52.27 },
+	{ "Göttingen", 9.93, 51.53 }, { "Koblenz", 7.59, 50.36 }, { "Trier", 6.64, 49.75 }, { "Flensburg", 9.44, 54.78 }, { "Lübeck", 10.69, 53.87 },
+	{ "Greifswald", 13.38, 54.09 }, { "Stralsund", 13.09, 54.31 }, { "Bamberg", 10.89, 49.89 }, { "Bayreuth", 11.58, 49.94 }, { "Passau", 13.46, 48.57 },
+	{ "Hamm", 7.82, 51.68 }, { "Altenburg", 12.44, 50.99 }, { "Suhl", 10.69, 50.61 }, { "Meiningen", 10.42, 50.57 },
+}
 
 M.LANDS = { "sh", "hh", "hb", "mv", "ni", "be", "bb", "st", "nw", "he", "rp", "sl", "bw", "by", "sn", "th" }
 
@@ -52,13 +72,72 @@ function M.landAt(lon, lat)
 	return best
 end
 
+local function fitScale(extent)
+	return math.min(extent.w / GERMANY_W_KM, extent.h / GERMANY_H_KM) * MARGIN
+end
+
 function M.projector(extent)
-	local scale = math.min(extent.w / GERMANY_W_KM, extent.h / GERMANY_H_KM) * MARGIN
+	local scale = fitScale(extent)
 	return function(x, y)
 		local lon = LON0 + ((x - extent.cx) / scale) / KM_PER_LON
 		local lat = LAT0 + ((y - extent.cy) / scale) / KM_PER_LAT
 		return lon, lat
 	end, scale
+end
+
+function M.anchoredProjector(extent, ax, ay, lon0, lat0)
+	local scale = fitScale(extent)
+	return function(x, y)
+		local lon = lon0 + ((x - ax) / scale) / KM_PER_LON
+		local lat = lat0 + ((y - ay) / scale) / KM_PER_LAT
+		return lon, lat
+	end, scale
+end
+
+function M.normalize(name)
+	local n = tostring(name or "")
+	n = n:gsub("/.*$", ""):gsub("%s*%b()", ""):gsub("^%s+", ""):gsub("%s+$", "")
+	return n
+end
+
+function M.candidates(name, raws)
+	local key = M.normalize(name)
+	local found = {}
+	for _, land in ipairs(M.LANDS) do
+		for _, entry in ipairs(raws[land] or {}) do
+			if type(entry) == "string" and (entry == name or M.normalize(entry) == key) then
+				found[#found + 1] = land
+				break
+			end
+		end
+	end
+	return found
+end
+
+function M.centroid(land)
+	local sx, sy, n = 0, 0, 0
+	for _, p in ipairs(M.POINTS) do
+		if p[1] == land then
+			sx = sx + p[2]
+			sy = sy + p[3]
+			n = n + 1
+		end
+	end
+	if n == 0 then
+		return LON0, LAT0
+	end
+	return sx / n, sy / n
+end
+
+function M.anchorGeo(name, land)
+	local key = M.normalize(name)
+	for _, g in ipairs(M.GAZ) do
+		if g[1] == key and M.landAt(g[2], g[3]) == land then
+			return g[2], g[3], "ort"
+		end
+	end
+	local lon, lat = M.centroid(land)
+	return lon, lat, "land"
 end
 
 local function lcg(seed)
@@ -101,32 +180,30 @@ function M.cleanNames(list)
 	return out
 end
 
-function M.plan(towns, extent, pools, excluded, seed)
-	local project = M.projector(extent)
-	local items = {}
+function M.plan(towns, extent, pools, excluded, seed, opts)
+	local ax, ay = nil, nil
 	for _, t in ipairs(towns) do
-		local lon, lat = project(t.x, t.y)
-		items[#items + 1] = { key = t.key, id = t.id, x = t.x, y = t.y, lon = lon, lat = lat, land = M.landAt(lon, lat) }
-	end
-	table.sort(items, function(a, b) return a.id < b.id end)
-
-	local anchor = nil
-	local anchorD = nil
-	for _, it in ipairs(items) do
-		local dx = (it.lon - M.ANCHOR.lon) * KM_PER_LON
-		local dy = (it.lat - M.ANCHOR.lat) * KM_PER_LAT
-		local d = dx * dx + dy * dy
-		if anchorD == nil or d < anchorD then
-			anchorD = d
-			anchor = it
+		if t.key == opts.anchorKey then
+			ax, ay = t.x, t.y
 		end
 	end
+	local project = M.anchoredProjector(extent, ax or extent.cx, ay or extent.cy, opts.anchorLon, opts.anchorLat)
+	local fixed = opts.fixed or {}
+
+	local items = {}
+	for _, t in ipairs(towns) do
+		if not fixed[t.key] and t.key ~= opts.anchorKey then
+			local lon, lat = project(t.x, t.y)
+			local land = opts.single or M.landAt(lon, lat)
+			items[#items + 1] = { key = t.key, id = t.id, x = t.x, y = t.y, lon = lon, lat = lat, land = land }
+		end
+	end
+	table.sort(items, function(a, b) return a.id < b.id end)
 
 	local used = {}
 	for name in pairs(excluded) do
 		used[name] = true
 	end
-	used[M.ANCHOR.name] = true
 
 	local order = {}
 	local cursor = {}
@@ -149,29 +226,24 @@ function M.plan(towns, extent, pools, excluded, seed)
 	for _, it in ipairs(items) do
 		local name = nil
 		local source = it.land
-		if it == anchor then
-			name = M.ANCHOR.name
-			source = "anker"
+		local list = order[it.land]
+		local c = cursor[it.land]
+		while c <= #list and used[list[c]] do
+			c = c + 1
+		end
+		if c <= #list then
+			name = list[c]
+			cursor[it.land] = c + 1
 		else
-			local list = order[it.land]
-			local c = cursor[it.land]
-			while c <= #list and used[list[c]] do
-				c = c + 1
+			cursor[it.land] = c
+			while restCursor <= #rest and used[rest[restCursor]] do
+				restCursor = restCursor + 1
 			end
-			if c <= #list then
-				name = list[c]
-				cursor[it.land] = c + 1
-			else
-				cursor[it.land] = c
-				while restCursor <= #rest and used[rest[restCursor]] do
-					restCursor = restCursor + 1
-				end
-				if restCursor <= #rest then
-					name = rest[restCursor]
-					restCursor = restCursor + 1
-					source = "reserve"
-					shortages = shortages + 1
-				end
+			if restCursor <= #rest then
+				name = rest[restCursor]
+				restCursor = restCursor + 1
+				source = "reserve"
+				shortages = shortages + 1
 			end
 		end
 		if name ~= nil then
@@ -180,7 +252,7 @@ function M.plan(towns, extent, pools, excluded, seed)
 			result[#result + 1] = { key = it.key, id = it.id, name = name, land = it.land, source = source, lon = it.lon, lat = it.lat, x = it.x, y = it.y }
 		end
 	end
-	return result, { perLand = perLand, shortages = shortages, anchorKey = anchor and anchor.key or nil }
+	return result, { perLand = perLand, shortages = shortages, anchorKey = opts.anchorKey }
 end
 
 return M

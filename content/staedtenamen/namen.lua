@@ -26,6 +26,7 @@ function M.load(say)
 	end
 	local pools = {}
 	local sources = {}
+	local raws = {}
 	for _, land in ipairs(regionen.LANDS) do
 		local merged = {}
 		local list, err = readList(FILES[land])
@@ -49,9 +50,10 @@ function M.load(say)
 			sources[land] = "ersatz"
 			say("Namensliste " .. land .. " nicht lesbar (" .. tostring(err) .. "), Ersatz mit " .. tostring(#merged))
 		end
+		raws[land] = merged
 		pools[land] = regionen.cleanNames(merged)
 	end
-	return pools, sources
+	return pools, sources, raws
 end
 
 return M
