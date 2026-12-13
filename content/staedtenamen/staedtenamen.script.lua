@@ -20,7 +20,7 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "1.0.3"
+local VERSION = "1.0.4"
 local announced = false
 local firstScanDone = false
 
@@ -55,9 +55,11 @@ end
 
 local pending = {}
 
-local function rename(entity, name)
+local SUFFIX = " Station"
+
+local function rename(entity, name, retried)
 	api.cmd.sendCommand(api.cmd.makeEntitySetNameCmd(entity, name))
-	pending[#pending + 1] = { entity = entity, name = name, checks = 0 }
+	pending[#pending + 1] = { entity = entity, name = name, checks = 0, retried = retried }
 	say("Umbenennen gesendet " .. tostring(entity) .. " -> " .. name)
 end
 
@@ -68,6 +70,15 @@ local function verifyPending()
 		if p.checks >= 2 then
 			local now = nameOf(p.entity)
 			say("geprueft " .. tostring(p.entity) .. ": soll " .. p.name .. ", ist " .. tostring(now) .. " -> " .. tostring(now == p.name))
+			if now ~= p.name and not p.retried then
+				local okSt, stem = pcall(api.engine.util.getEntityNameStem, p.entity)
+				say("Stamm " .. tostring(p.entity) .. ": " .. tostring(okSt and stem or nil))
+				if now == p.name .. SUFFIX and string.sub(p.name, -string.len(SUFFIX)) == SUFFIX then
+					local short = string.sub(p.name, 1, string.len(p.name) - string.len(SUFFIX))
+					say("Suffix doppelt, neuer Versuch mit " .. short)
+					rename(p.entity, short, true)
+				end
+			end
 		else
 			keep[#keep + 1] = p
 		end
