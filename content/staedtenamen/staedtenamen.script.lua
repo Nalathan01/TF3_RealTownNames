@@ -26,8 +26,12 @@ local currentTick = 0
 local announced = false
 local firstScanDone = false
 
+local DEBUG = false
 local function say(text)
-	pcall(function() log.warning("[Staedtenamen] " .. text) end)
+	if DEBUG then pcall(function() log.warning("[Staedtenamen] " .. text) end) end
+end
+local function sayErr(text)
+	pcall(function() (log.error or log.warning)("[Staedtenamen] " .. text) end)
 end
 
 local function ct()
@@ -259,7 +263,7 @@ local function renameBulk(changes)
 			for i = 1, #valid do add(line, i) end
 		end
 	else
-		say("Linien nicht lesbar: " .. tostring(lines))
+		sayErr("Linien nicht lesbar: " .. tostring(lines))
 	end
 
 	local sent = 0
@@ -370,7 +374,7 @@ local function loadModules()
 		namen = n
 		return true
 	end
-	say("Regionsmodule nicht ladbar: " .. tostring(r) .. " / " .. tostring(n))
+	sayErr("Regionsmodule nicht ladbar: " .. tostring(r) .. " / " .. tostring(n))
 	return false
 end
 
@@ -716,7 +720,7 @@ local function watchNames(s)
 					s.manual[key] = true
 					say("Spieler benennt " .. key .. " selbst um: " .. prev .. " -> " .. now .. ", Name bleibt geschuetzt")
 					local okP, errP = pcall(prefixRename, s, key, prev, now)
-					if not okP then say("Fehler Namensteil: " .. tostring(errP)) end
+					if not okP then sayErr("Fehler Namensteil: " .. tostring(errP)) end
 					s.watch[key] = now
 					dirty = true
 				end
@@ -794,7 +798,7 @@ local function processAnswer(s)
 	say("Antwort Ja: Staedtenamen an Hauptstadt " .. q.name .. " anpassen")
 	local ok, err = pcall(startRegions, s, q)
 	if not ok then
-		say("Fehler Regionsplan: " .. tostring(err))
+		sayErr("Fehler Regionsplan: " .. tostring(err))
 	end
 	return true
 end
@@ -828,7 +832,7 @@ local function applyRegions(s)
 	end
 	r.nextIndex = #r.plan + 1
 	local ok, err = pcall(renameBulk, changes)
-	if not ok then say("Fehler Folgenamen: " .. tostring(err)) end
+	if not ok then sayErr("Fehler Folgenamen: " .. tostring(err)) end
 	say("Regionsnamen fertig: " .. tostring(#r.plan) .. " Staedte")
 	return true
 end
@@ -1041,13 +1045,13 @@ local function scan(state)
 				local ok, done = pcall(apply, s, entity, rule)
 				tries[entity] = (tries[entity] or 0) + 1
 				if not ok then
-					say("Fehler: " .. tostring(done))
+					sayErr("Fehler: " .. tostring(done))
 					done = false
 					errors[entity] = (errors[entity] or 0) + 1
 				end
 				if done or tries[entity] >= MAX_TRIES or (errors[entity] or 0) >= MAX_ERRORS then
 					if not done then
-						say("Bauwerk " .. key .. " aufgegeben nach " .. tostring(tries[entity]) .. " Versuchen, davon " .. tostring(errors[entity] or 0) .. " Fehler")
+						sayErr("Bauwerk " .. key .. " aufgegeben nach " .. tostring(tries[entity]) .. " Versuchen, davon " .. tostring(errors[entity] or 0) .. " Fehler")
 					end
 					seen[entity] = true
 					s.handled[key] = true
@@ -1065,13 +1069,13 @@ local function scan(state)
 	if firstScanDone then
 		local okD, resD = pcall(detectRenames, s)
 		if not okD then
-			say("Fehler Namenserkennung: " .. tostring(resD))
+			sayErr("Fehler Namenserkennung: " .. tostring(resD))
 		elseif resD then
 			changed = true
 		end
 		local okW, resW = pcall(watchNames, s)
 		if not okW then
-			say("Fehler Namensschutz: " .. tostring(resW))
+			sayErr("Fehler Namensschutz: " .. tostring(resW))
 		elseif resW then
 			changed = true
 		end
@@ -1080,25 +1084,25 @@ local function scan(state)
 		end
 		local okO, resO = pcall(offerCapital, s)
 		if not okO then
-			say("Fehler Hauptstadt: " .. tostring(resO))
+			sayErr("Fehler Hauptstadt: " .. tostring(resO))
 		elseif resO then
 			changed = true
 		end
 		local okL, resL = pcall(syncLines, s)
 		if not okL then
-			say("Fehler Linien: " .. tostring(resL))
+			sayErr("Fehler Linien: " .. tostring(resL))
 		elseif resL then
 			changed = true
 		end
 		local okH, resH = pcall(syncHeadquarters, s)
 		if not okH then
-			say("Fehler Hauptquartier: " .. tostring(resH))
+			sayErr("Fehler Hauptquartier: " .. tostring(resH))
 		elseif resH then
 			changed = true
 		end
 		local okA, resA = pcall(applyRegions, s)
 		if not okA then
-			say("Fehler Regionsnamen: " .. tostring(resA))
+			sayErr("Fehler Regionsnamen: " .. tostring(resA))
 			if s.regional ~= nil then
 				s.regional.nextIndex = (s.regional.nextIndex or 1) + 1
 			end
@@ -1126,7 +1130,7 @@ local function update(_userParams, state, _dt)
 	currentTick = time.tickCount
 	local ok, err = pcall(scan, state)
 	if not ok then
-		say("Fehler im Scan: " .. tostring(err))
+		sayErr("Fehler im Scan: " .. tostring(err))
 	end
 end
 

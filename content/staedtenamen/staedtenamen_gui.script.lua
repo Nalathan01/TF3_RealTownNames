@@ -9,8 +9,12 @@ local SCRIPT_NAMES = { "nalathan_staedtenamen::/staedtenamen/staedtenamen.gs", "
 local shownLogged = false
 local neverChecked = false
 
+local DEBUG = false
 local function guiLog(text)
-	pcall(function() log.warning("[Staedtenamen] " .. text) end)
+	if DEBUG then pcall(function() log.warning("[Staedtenamen] " .. text) end) end
+end
+local function guiErr(text)
+	pcall(function() (log.error or log.warning)("[Staedtenamen] " .. text) end)
 end
 
 local function sendAnswer(choice)
@@ -47,7 +51,7 @@ end
 
 local function answer(choice)
 	local ok, err = pcall(sendAnswer, choice)
-	if not ok then guiLog("Senden fehlgeschlagen: " .. tostring(err)) end
+	if not ok then guiErr("Senden fehlgeschlagen: " .. tostring(err)) end
 	closeWindow()
 end
 
@@ -142,7 +146,7 @@ local function stepQuestion(old)
 				result.shown = token
 				guiLog("Hinweis geoeffnet")
 			else
-				guiLog("Fenster oeffnen fehlgeschlagen: " .. tostring(err))
+				guiErr("Fenster oeffnen fehlgeschlagen: " .. tostring(err))
 			end
 		end
 	else
