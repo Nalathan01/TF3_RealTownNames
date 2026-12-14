@@ -20,7 +20,7 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "4.0.0"
+local VERSION = "4.1.0"
 local GRACE_TICKS = 300
 local currentTick = 0
 local announced = false
@@ -525,6 +525,123 @@ local function followedAlias(s, prev, now)
 	return false
 end
 
+local function splitSegments(name)
+	local segs, seps = {}, {}
+	local start = 1
+	while true do
+		local f1, t1 = string.find(name, " - ", start, true)
+		local f2, t2 = string.find(name, " <-> ", start, true)
+		local from, to, sep = nil, nil, nil
+		if f1 ~= nil and (f2 == nil or f1 < f2) then
+			from, to, sep = f1, t1, " - "
+		elseif f2 ~= nil then
+			from, to, sep = f2, t2, " <-> "
+		end
+		if from == nil then
+			break
+		end
+		segs[#segs + 1] = string.sub(name, start, from - 1)
+		seps[#seps + 1] = sep
+		start = to + 1
+	end
+	segs[#segs + 1] = string.sub(name, start)
+	return segs, seps
+end
+
+local function stripStation(text)
+	local cut = string.len(SUFFIX)
+	if string.len(text) > cut and string.sub(text, -cut) == SUFFIX then
+		return string.sub(text, 1, string.len(text) - cut)
+	end
+	return text
+end
+
+local function changedPair(prev, now)
+	if string.find(prev, " - ", 1, true) ~= nil or string.find(prev, " <-> ", 1, true) ~= nil then
+		local ps, pseps = splitSegments(prev)
+		local ns, nseps = splitSegments(now)
+		if #ps == #ns and #ps > 1 then
+			local diff = nil
+			for i = 1, #ps do
+				if ps[i] ~= ns[i] then
+					if diff ~= nil then
+						return nil, nil
+					end
+					diff = i
+				end
+			end
+			if diff ~= nil then
+				return ps[diff], ns[diff]
+			end
+		end
+	end
+	return stripStation(prev), stripStation(now)
+end
+
+local function newTownName(prev, now, oldName)
+	if prev == oldName then
+		return now
+	end
+	if string.sub(now, 1, string.len(oldName)) == oldName and isBoundary(string.sub(now, string.len(oldName) + 1, string.len(oldName) + 1)) then
+		return nil
+	end
+	local rest = string.sub(prev, string.len(oldName) + 1)
+	if string.len(rest) > 0 and string.len(now) > string.len(rest) and string.sub(now, -string.len(rest)) == rest then
+		return string.sub(now, 1, string.len(now) - string.len(rest))
+	end
+	return nil
+end
+
+local function prefixRename(s, key, prev, now)
+	local segPrev, segNow = changedPair(prev, now)
+	if segPrev == nil or segNow == nil or segPrev == segNow then
+		say("Namensteil " .. key .. ": kein einzelner Stadtteil erkennbar, nur der Einzelname bleibt")
+		return false
+	end
+	local owner, ownerName = nil, nil
+	local names = {}
+	for _, t in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
+		local n = nameOf(t)
+		if n ~= nil then
+			names[n] = t
+			if string.len(n) >= 3 and (segPrev == n or (string.sub(segPrev, 1, string.len(n)) == n and isBoundary(string.sub(segPrev, string.len(n) + 1, string.len(n) + 1)))) then
+				if ownerName == nil or string.len(n) > string.len(ownerName) then
+					owner, ownerName = t, n
+				end
+			end
+		end
+	end
+	if owner == nil then
+		say("Namensteil " .. key .. ": " .. segPrev .. " beginnt mit keiner Stadt, nur der Einzelname bleibt")
+		return false
+	end
+	local ownerKey = tostring(owner)
+	local newName = newTownName(segPrev, segNow, ownerName)
+	if newName ~= nil then
+		newName = string.gsub(string.gsub(newName, "^%s+", ""), "[%s%-]+$", "")
+	end
+	if newName == nil or string.len(newName) < 3 or string.len(newName) > 40 or newName == ownerName then
+		say("Namensteil " .. key .. ": kein neuer Stadtname erkennbar in " .. segNow .. ", nur der Einzelname bleibt")
+		return false
+	end
+	if names[newName] ~= nil then
+		say("Namensteil " .. key .. ": " .. newName .. " ist schon eine Stadt, Stadt " .. ownerName .. " bleibt, nur der Einzelname bleibt")
+		return false
+	end
+	if s.fixed[ownerKey] then
+		say("Namensteil " .. key .. ": Stadt " .. ownerName .. " wurde schon vom Spieler benannt, nur der Einzelname bleibt")
+		return false
+	end
+	say("Namensteil " .. key .. ": Stadt " .. ownerKey .. " " .. ownerName .. " -> " .. newName .. " wie vom Spieler benannt")
+	rename(owner, newName)
+	s.fixed[ownerKey] = true
+	s.known = s.known or {}
+	s.known[ownerKey] = newName
+	addAlias(ownerName, newName)
+	renameFollowers(owner, ownerName, newName)
+	return true
+end
+
 local function watchNames(s)
 	s.watch = s.watch or {}
 	s.manual = s.manual or {}
@@ -557,6 +674,8 @@ local function watchNames(s)
 				if prev ~= nil and not mine and not recent and not followedAlias(s, prev, now) then
 					s.manual[key] = true
 					say("Spieler benennt " .. key .. " selbst um: " .. prev .. " -> " .. now .. ", Name bleibt geschuetzt")
+					local okP, errP = pcall(prefixRename, s, key, prev, now)
+					if not okP then say("Fehler Namensteil: " .. tostring(errP)) end
 				end
 				s.watch[key] = now
 				dirty = true
