@@ -100,26 +100,29 @@ local function openWindow()
 	end
 end
 
-local StaedtenamenPlugin = react.RegisterPluginRecipe(main_mod_button_area.MainModButtonAreaExtension, "NalathanStaedtenamenPlugin", function()
-	local status = engine_react_util.useStepState(readQuestion)
-	local q = status:old().question
-
-	local children = {}
+local function stepQuestion()
+	local result = readQuestion()
+	local q = result.question
 	if q ~= nil then
 		local token = tostring(q.token)
 		if shownFor ~= token then
 			shownFor = token
 			if not q.dismissed then
-				pcall(openWindow)
+				local ok, err = pcall(openWindow)
+				if not ok then guiLog("Fenster oeffnen fehlgeschlagen: " .. tostring(err)) end
 			end
 		end
 	else
 		shownFor = nil
 	end
+	return result
+end
 
+local StaedtenamenPlugin = react.RegisterPluginRecipe(main_mod_button_area.MainModButtonAreaExtension, "NalathanStaedtenamenPlugin", function()
+	engine_react_util.useStepState(stepQuestion)
 	return builtin.BoxLayout{
 		orientation = builtin.type.Orientation.Vertical,
-		children = children,
+		children = {},
 	}
 end)
 
