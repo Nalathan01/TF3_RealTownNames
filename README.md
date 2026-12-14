@@ -1,4 +1,4 @@
-# Regional Town Names (nalathan_staedtenamen)
+# European Town Names (nalathan_staedtenamen)
 
 Transport Fever 3 script mod. When the headquarters town of your map has a European name, a notice offers to rename the other towns after the same region. Stations, industries, depots, the headquarters and lines follow along. Names you set yourself are never overwritten.
 
