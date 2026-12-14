@@ -151,12 +151,27 @@ local function renameFollowers(town, oldName, newName)
 		for _, con in ipairs(constructions) do
 			local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
 			if comp ~= nil then
+				local conName = nameOf(con)
+				if conName ~= nil and string.find(conName, oldName, 1, true) ~= nil then
+					say("Bauwerk im Umfeld " .. tostring(con) .. " " .. tostring(comp.fileName) .. " heisst " .. conName)
+					add(con)
+				end
 				for _, list in ipairs({ comp.industries or {}, comp.depots or {}, comp.stations or {} }) do
 					for _, entity in ipairs(list) do
 						add(entity)
 					end
 				end
 			end
+		end
+	end
+
+	for _, con in ipairs(api.engine.getEntitiesWithComponent(ct().CONSTRUCTION)) do
+		local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
+		if comp ~= nil and string.find(string.lower(tostring(comp.fileName)), "landmarks/hq/", 1, true) ~= nil then
+			local okT, closest = pcall(api.engine.system.streetConnectorSystem.getConstructionClosestTown, con)
+			local conName = nameOf(con)
+			say("Hauptquartier " .. tostring(con) .. " naechste Stadt " .. tostring(okT and closest or nil) .. " Name " .. tostring(conName))
+			if okT and closest == town then add(con) end
 		end
 	end
 
@@ -562,7 +577,7 @@ local function scan(state)
 end
 
 local function update(_userParams, state, _dt)
-	state:subscribeToEvent("StaedtenamenAntwort")
+	pcall(function() state:subscribeToEvent("Antwort") end)
 	local time = api.engine.getComponent(api.engine.util.getWorld(), ct().GAME_TIME)
 	if time == nil then
 		return
@@ -578,6 +593,7 @@ local function update(_userParams, state, _dt)
 end
 
 local function handleEvent(_userParams, state, _src, id, name, param)
+	if id == "Staedtenamen" then say("Ereignis empfangen " .. tostring(id) .. "/" .. tostring(name)) end
 	if id ~= "Staedtenamen" or name ~= "Antwort" then
 		return
 	end
