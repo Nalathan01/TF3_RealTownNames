@@ -208,7 +208,7 @@ function M.plan(towns, extent, pools, excluded, seed, opts)
 	local order = {}
 	local cursor = {}
 	for i, land in ipairs(M.LANDS) do
-		order[land] = M.shuffled(pools[land] or {}, seed + i * 7919)
+		if opts.ordered then order[land] = pools[land] or {} else order[land] = M.shuffled(pools[land] or {}, seed + i * 7919) end
 		cursor[land] = 1
 	end
 	local rest = {}

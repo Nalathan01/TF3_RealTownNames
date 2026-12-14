@@ -27,6 +27,10 @@ function M.load(say)
 	local pools = {}
 	local sources = {}
 	local raws = {}
+	local big = {}
+	for _, land in ipairs(regionen.LANDS) do
+		big[land] = regionen.cleanNames(ersatz[land] or {})
+	end
 	for _, land in ipairs(regionen.LANDS) do
 		local merged = {}
 		local list, err = readList(FILES[land])
@@ -53,7 +57,7 @@ function M.load(say)
 		raws[land] = merged
 		pools[land] = regionen.cleanNames(merged)
 	end
-	return pools, sources, raws
+	return pools, sources, raws, big
 end
 
 return M

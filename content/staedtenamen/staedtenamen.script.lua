@@ -307,13 +307,13 @@ local poolCache = nil
 
 local function loadPools()
 	if poolCache == nil then
-		local pools, sources, raws = namen.load(say)
+		local pools, sources, raws, big = namen.load(say)
 		local counts = {}
 		for _, land in ipairs(regionen.LANDS) do
 			counts[#counts + 1] = land .. "=" .. tostring(#pools[land]) .. "/" .. tostring(sources[land])
 		end
 		say("Namenslisten: " .. table.concat(counts, " "))
-		poolCache = { pools = pools, raws = raws }
+		poolCache = { pools = pools, raws = raws, big = big }
 	end
 	return poolCache
 end
@@ -354,6 +354,7 @@ local function buildQuestion(s, town, key, newName)
 	if #found == 1 then
 		options[1] = { land = found[1], mode = "karte", label = regionen.LAND_NAMES[found[1]] }
 		options[2] = { land = found[1], mode = "nur", label = "Nur " .. regionen.LAND_NAMES[found[1]] }
+		options[3] = { land = found[1], mode = "karte", big = true, label = "Nur Kreisstädte" }
 	else
 		for i, land in ipairs(found) do
 			if i <= 4 then
@@ -407,6 +408,21 @@ local function detectRenames(s)
 	return dirty
 end
 
+local function capitalKey()
+	local ok, key = pcall(function()
+		local pl = api.engine.getComponent(api.engine.util.getPlayer(), ct().PLAYER)
+		if pl ~= nil and pl.headquarters ~= nil and pl.headquarters >= 0 then
+			local town = api.engine.system.streetConnectorSystem.getConstructionClosestTown(pl.headquarters)
+			if town ~= nil and town >= 0 and api.engine.getComponent(town, ct().TOWN) ~= nil then
+				return tostring(town)
+			end
+		end
+		return nil
+	end)
+	if ok then return key end
+	return nil
+end
+
 local function startRegions(s, q, option)
 	if not loadModules() then
 		error("Regionsmodule nicht ladbar")
@@ -434,11 +450,33 @@ local function startRegions(s, q, option)
 	local lon, lat, geoSource = regionen.anchorGeo(q.name, option.land)
 	say(string.format("Anker Stadt %s (%s) liegt bei lon %.2f lat %.2f (%s), Modus %s, Region %s", q.key, q.name, lon, lat, geoSource, option.mode, option.land))
 
-	local opts = { anchorKey = q.key, anchorLon = lon, anchorLat = lat, fixed = s.fixed }
+	local capKey = capitalKey()
+	local anchorKey = capKey or q.key
+	say("Anker Hauptstadt " .. tostring(capKey) .. ", Frage kam von Stadt " .. q.key .. ", genommen " .. anchorKey)
+	if anchorKey ~= q.key then
+		s.fixed[q.key] = true
+	end
+	local pools = cache.pools
+	local opts = { anchorKey = anchorKey, anchorLon = lon, anchorLat = lat, fixed = s.fixed }
+	if option.big then
+		pools = {}
+		for _, land in ipairs(regionen.LANDS) do
+			local merged = {}
+			local inBig = {}
+			local bigList = regionen.shuffled(cache.big[land] or {}, 11)
+			for _, n in ipairs(bigList) do merged[#merged + 1] = n inBig[n] = true end
+			local fill = {}
+			for _, n in ipairs(cache.pools[land] or {}) do if not inBig[n] then fill[#fill + 1] = n end end
+			for _, n in ipairs(regionen.shuffled(fill, 12)) do merged[#merged + 1] = n end
+			pools[land] = merged
+		end
+		opts.ordered = true
+		say("Modus Kreisstaedte: je Land zuerst die Staedteliste, danach Auffuellen aus der Namensliste")
+	end
 	if option.mode == "nur" then
 		opts.single = option.land
 	end
-	local plan, info = regionen.plan(towns, extent, cache.pools, excluded, 1926, opts)
+	local plan, info = regionen.plan(towns, extent, pools, excluded, 1926, opts)
 	local perLand = {}
 	for _, land in ipairs(regionen.LANDS) do
 		perLand[#perLand + 1] = land .. "=" .. tostring(info.perLand[land] or 0)
