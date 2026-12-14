@@ -100,16 +100,22 @@ local function openWindow()
 	end
 end
 
-local function stepQuestion()
+local function stepQuestion(old)
 	local result = readQuestion()
+	if old == nil then return result end
 	local q = result.question
 	if q ~= nil then
 		local token = tostring(q.token)
 		if shownFor ~= token then
-			shownFor = token
-			if not q.dismissed then
+			if q.dismissed then
+				shownFor = token
+			else
 				local ok, err = pcall(openWindow)
-				if not ok then guiLog("Fenster oeffnen fehlgeschlagen: " .. tostring(err)) end
+				if ok then
+					shownFor = token
+				else
+					guiLog("Fenster oeffnen fehlgeschlagen: " .. tostring(err))
+				end
 			end
 		end
 	else
