@@ -18,7 +18,6 @@ Gjirokastër|20.14|40.08|23437|Gjirokaster
 Librazhd|20.32|41.18|23312
 Patos Fshat|19.65|40.64|22679
 Sarandë|20.00|39.88|22613|Sarande
-Rrashbull|19.51|41.32|20099
 Lezhë|19.64|41.78|18695|Lezhe
 Fushë-Krujë|19.72|41.48|17877|Fushe-Kruje
 Peqin|19.75|41.05|16580
@@ -39,7 +38,6 @@ Nikël|19.75|41.44|9518|Nikel
 Zall-Herr|19.83|41.39|9389
 Otllak|19.94|40.74|9218
 Perondi|19.92|40.78|9005
-Shushicë|20.15|41.10|8731|Shushice
 Velabisht|19.93|40.70|8453
 Rajcë|20.58|41.09|8421|Rajce
 Mamurras|19.69|41.58|8282
@@ -53,7 +51,6 @@ Bilisht|20.99|40.63|7287
 Ura Vajgurore|19.88|40.77|7232
 Manzë|19.59|41.43|7185|Manze
 Rrogozhinë|19.67|41.08|7049|Rrogozhine
-Golem|19.69|40.97|6994
 Shëngjin|19.59|41.81|6963|Shengjin
 Selenicë|19.64|40.53|6912|Selenice
 Rrëshen|19.88|41.77|6773|Rreshen
@@ -88,7 +85,6 @@ Koplik|19.44|42.21|4078
 Përrenjas-Fshat|20.54|41.07|4015|Perrenjas-Fshat
 Lumas|19.99|40.82|3981
 Çorovodë|20.23|40.50|3918|Corovode
-Mborje|20.80|40.60|3850
 Maliq|20.70|40.71|3735
 Libohovë|20.26|40.03|3651|Libohove
 Zall-Bastar|19.93|41.43|3380
@@ -101,7 +97,6 @@ Ksamil|20.00|39.77|2994
 Brataj|19.67|40.27|2849
 Mesopotam|20.09|39.91|2786
 Orikum|19.47|40.33|2604
-Uznovë|19.98|40.70|2569|Uznove
 Bujan|20.08|42.33|2550
 Qendër Skrapar|20.23|40.51|2545|Qender Skrapar
 Roshnik Qender|20.04|40.73|2513
@@ -113,36 +108,22 @@ Gjadër, Dajc|19.59|41.88|2000|Gjader, Dajc
 Drenovicë|19.77|40.79|1907|Drenovice
 Markat|20.20|39.73|1859
 Dhërmi|19.64|40.15|1800|Dhermi
-Tapi|19.88|40.79|1780
-Lapardha Një|19.95|40.75|1724|Lapardha Nje
-Goraj|19.95|40.81|1714
-Magjatë|19.93|40.79|1637|Magjate
-Lapardha Dy|19.96|40.76|1628
-Gegë|19.93|40.84|1571|Gege
 Kodër-Vorë|19.66|41.38|1568|Koder-Vore
 Qafëmal|20.09|42.09|1548|Qafemal
 Krastë|20.20|41.42|1540|Kraste
 Pobrat|19.79|40.77|1518
 Hot|19.44|42.36|1473
-Moravë|19.90|40.76|1459|Morave
 Kurbnesh|20.08|41.78|1429
 Konispol|20.18|39.66|1349
-Finiq|20.06|39.91|1333
-Dushnik|19.95|40.73|1282
-Duhanas|19.99|40.72|1274
 Kopliku i Siperm|19.47|42.23|1259
 Samaticë|19.75|40.81|1249|Samatice
 Ulëz|19.89|41.68|1229|Ulez
-Havaleas|19.90|40.82|1214
 Krrabë|19.97|41.22|1177|Krrabe
 Ujmisht|20.35|41.91|1136
 Iballë|20.00|42.19|1129|Iballe
-Vukatanë|19.55|42.03|1113|Vukatane
 Qereshnik|20.01|40.76|1105
 Bogovë|20.15|40.57|1098|Bogove
-Çlirim|19.78|40.81|1097|Clirim
 Allambres|19.80|40.70|1079
 Zall-Dardhë|20.34|41.81|1051|Zall-Dardhe
-Starovë|19.92|40.72|1043|Starove
 Aliaj|19.43|42.26|1033
 ]==]

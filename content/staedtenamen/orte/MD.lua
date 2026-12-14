@@ -15,7 +15,6 @@ Edineț|27.30|48.17|22872|Edinet|Edineţ
 Чадыр-Лунга|28.83|46.06|22700|Ceadir-Lunga|Ceadîr-Lunga
 Căușeni|29.41|46.64|21690|Causeni|Căuşeni
 Strășeni|28.61|47.14|19225|Straseni
-Codru|28.82|46.98|18310
 Hînceşti|28.59|46.83|16900|Hincesti
 Floreşti|28.29|47.89|16759|Floresti
 Drochia|27.81|48.04|16080
@@ -54,7 +53,6 @@ Anenii Noi|29.24|46.88|8250
 Ştefan Vodă|29.66|46.51|7700|Stefan Voda
 Truşeni|28.68|47.07|7667|Truseni
 Pervomaisc|29.96|46.73|7300
-Blijnii Hutor|29.65|46.89|7292
 Criuleni|29.16|47.21|6932
 Teleneşti|28.36|47.50|6633|Telenesti
 Copceac|28.69|45.85|6434
@@ -73,7 +71,6 @@ Cazaclia|28.66|46.01|4468
 Budeşti|29.00|47.07|4425|Budesti
 Crasnoe|29.82|46.64|4200
 Cocieri|29.12|47.30|4151
-Varniţa|29.47|46.87|4000|Varnita
 Coloniţa|28.96|47.04|3956|Colonita
 Baurci|28.68|46.10|3942
 Vadul lui Vodă|29.08|47.09|3864|Vadul lui Voda
@@ -83,7 +80,6 @@ Selemet|28.93|46.58|3449
 Gura Bîcului|29.46|46.93|3401|Gura Bicului
 Vatra|28.74|47.07|3391
 Ustia|29.12|47.26|3295
-Dumbrava|28.74|47.04|3270
 Lunga|29.19|47.24|3217
 Butor|29.41|47.04|3102
 Giurgiuleşti|28.20|45.48|3074|Giurgiulesti
@@ -102,12 +98,10 @@ Mărculeşti|28.24|47.87|2400|Marculesti
 Saharna|28.97|47.69|2365
 Bîc|28.94|46.97|2341|Bic
 Cioc-Maidan|28.82|46.37|2202
-Tiraspolul Nou|29.56|46.83|2200
 Ghindești|28.38|47.85|2100|Ghindesti
 Palanca|30.10|46.41|2020
 Beşghioz|28.87|46.12|1940|Besghioz
 Satul-Nou|28.91|46.62|1910
-Mitoc|28.78|47.39|1800
 Vişniovca|28.45|46.33|1800|Visniovca
 Hulboaca|28.80|47.12|1791
 Tudora|30.04|46.44|1767
@@ -120,13 +114,11 @@ Maiac|29.38|47.24|1500
 Popeştii de Sus|28.03|48.09|1463|Popestii de Sus
 Pogăneşti|28.23|46.69|1462|Poganesti
 Etulia|28.44|45.54|1457
-Pelivan|28.78|47.40|1430
 Chiperceni|28.84|47.52|1401
 Step-Soci|28.79|47.45|1398
 Selişte|28.78|47.34|1393|Seliste
 Pohrebeni|28.91|47.56|1385
 Brăviceni|28.66|47.43|1384|Braviceni
-Piatra|28.90|47.36|1367
 Ciocîlteni|28.61|47.49|1335|Ciocilteni
 Ivancea|28.86|47.29|1286
 Plopi|29.16|47.96|1277
@@ -138,9 +130,7 @@ Bugeac|28.66|46.37|1145
 Cucuruzeni|28.73|47.49|1131
 Joltai|28.87|46.18|1111
 Cîşliţa-Prut|28.17|45.54|1104|Cislita-Prut
-Revaca|28.94|46.91|1103
 Isacova|28.72|47.37|1102
-Cremenciug|29.67|46.71|1094
 Bulăieşti|28.98|47.48|1067|Bulaiesti
 Comisarovca Nouă|29.35|47.33|1059|Comisarovca Noua
 Svetlîi|28.57|46.02|1037|Svetlii

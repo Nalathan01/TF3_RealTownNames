@@ -184,7 +184,6 @@ Krasnyy Bereg|30.19|53.33|2359
 Parychy|29.42|52.80|2300
 Октябрьский|28.20|54.04|2300|Oktjabr'skij
 Mir|26.47|53.45|2248
-Novy Svyerzhan’|26.73|53.45|2200|Novy Svyerzhan'
 Novaya Huta|30.98|52.10|2159
 Vyaliki Trastsyanets|27.71|53.85|2100
 Myshkavichy|29.51|53.22|2000
@@ -200,7 +199,6 @@ Slabada|27.89|54.01|1819
 Myazhysyatki|30.18|53.78|1807
 Iĺja|27.30|54.42|1800|Ilja
 Zhirovichi|25.34|53.01|1800
-Blon’|28.17|53.53|1780|Blon'
 Kosava|25.16|52.76|1770
 Kadino|30.52|53.88|1753
 Kazhan-Haradok|27.01|52.21|1700
@@ -220,10 +218,8 @@ Mosar|27.46|55.23|1500
 Usiazh|28.01|54.08|1500
 Peramoga|31.07|52.40|1423
 Hlusha|28.86|53.09|1400
-Lyeskawka|27.71|54.00|1400
 Kholopenichi|28.96|54.52|1385
 Antopal’|24.79|52.20|1369|Antopal'
-Sarachy|28.02|52.79|1350
 Ramanavichy|30.56|53.87|1341
 Znamenka|23.66|51.88|1324
 Luhavaya Slabada|27.84|53.78|1306
@@ -232,7 +228,6 @@ Dukora|27.94|53.68|1300
 Timkovichi|26.99|53.07|1299
 Kryvichy|27.29|54.71|1298
 Novosel’ye|27.20|53.92|1269|Novosel'ye
-Nasilava|26.78|54.30|1259
 Atolina|27.43|53.78|1253
 Khal’ch|31.14|52.56|1249|Khal'ch
 Azyartso|27.39|53.84|1247
@@ -246,6 +241,5 @@ Khatsyezhyna|27.31|53.91|1145
 Karanyowka|31.11|52.35|1141
 Bobr|29.27|54.34|1100
 Hotsk|27.14|52.52|1100
-Korolëv Stan|27.80|53.99|1033|Korolev Stan
 Zhaludok|24.98|53.60|1017
 ]==]

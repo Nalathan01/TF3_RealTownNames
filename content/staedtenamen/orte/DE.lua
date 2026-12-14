@@ -438,7 +438,6 @@ Bad Neuenahr-Ahrweiler|7.11|50.54|27823
 Ehingen an der Donau|9.73|48.28|27764|Ehingen
 Wiesloch|8.70|49.30|27731
 Heiligenhaus|6.97|51.33|27700
-Dorstfeld|7.41|51.50|27655
 Sundern|8.00|51.33|27654
 Kulmbach|11.45|50.10|27565
 Bad Zwischenahn|8.00|53.18|27550
@@ -507,7 +506,6 @@ Ellwangen|10.13|48.96|25001
 Ingelheim am Rhein|8.06|49.97|24998
 Burg bei Magdeburg|11.85|52.27|24958
 Bedburg|6.57|50.99|24937
-Brackel|7.54|51.53|24930
 Wertheim|9.51|49.76|24869
 Rudolstadt|11.34|50.72|24852
 Apolda|11.52|51.03|24793
@@ -561,7 +559,6 @@ Dillenburg|8.29|50.74|22974
 Bad Harzburg|10.56|51.88|22954
 Nagold|8.72|48.55|22912
 Duderstadt|10.26|51.51|22910
-Neusäß|10.83|48.39|22904|Neusaess
 Öhringen|9.51|49.20|22765|Ohringen
 Kapellen|6.37|51.57|22711
 Lengerich|7.86|52.19|22697
@@ -591,7 +588,6 @@ Seesen|10.18|51.89|21909
 Westerstede|7.93|53.26|21902
 Hohen Neuendorf|13.28|52.68|21893
 Gelnhausen|9.19|50.20|21881
-Alfter|7.02|50.73|21814
 Sondershausen|10.87|51.37|21802
 Lindlar|7.38|51.02|21665
 Karben|8.77|50.23|21642
@@ -599,7 +595,6 @@ Bad Pyrmont|9.25|51.99|21629
 Luckenwalde|13.17|52.09|21616
 Guben|14.71|51.95|21608
 Donaueschingen|8.50|47.96|21604
-Gorbitz|13.66|51.05|21599
 Xanten|6.45|51.66|21587
 Meiningen|10.42|50.57|21580
 Eckernförde|9.84|54.47|21563|Eckernfoerde
@@ -618,7 +613,6 @@ Seligenstadt|8.97|50.04|21298
 Sonthofen|10.28|47.52|21285
 Groß-Umstadt|8.93|49.87|21245|Gross-Umstadt
 Traunreut|12.59|47.96|21244
-Löbtau|13.69|51.04|21205|Loebtau
 Eschwege|10.05|51.18|21191
 Eppingen|8.91|49.14|21179
 Klotzsche|13.77|51.11|21064
@@ -688,7 +682,6 @@ Bad Waldsee|9.75|47.92|19840
 Eitorf|7.45|50.77|19761
 Kaltenkirchen|9.96|53.83|19747
 Günzburg|10.28|48.46|19737|Guenzburg
-Bad Schwartau|10.70|53.92|19722
 Bad Driburg|9.02|51.73|19553
 Schmalkalden|10.44|50.72|19553
 Waldbröl|7.62|50.88|19533|Waldbroel
@@ -734,7 +727,6 @@ Sarstedt|9.85|52.23|18718
 Schwalbach|6.82|49.30|18708
 Bad Dürkheim|8.17|49.46|18698|Bad Duerkheim
 Radeberg|13.91|51.11|18683
-Vellmar|9.48|51.36|18623
 Freudenberg|7.87|50.90|18601
 Sachsenheim|9.06|48.96|18594
 Schramberg|8.39|48.22|18565
@@ -779,7 +771,6 @@ Reinheim|8.84|49.83|17841
 Holzwickede|7.63|51.50|17821
 Brakel|9.19|51.72|17808
 Bexbach|7.26|49.35|17793
-Krämpfervorstadt|11.06|50.98|17791|Kraempfervorstadt
 Taufkirchen|11.62|48.05|17791
 Munster|10.09|52.99|17746
 Kronberg|8.51|50.18|17730
@@ -796,7 +787,6 @@ Kronberg Tal|8.50|50.18|17550
 Bendorf|7.58|50.42|17495
 Renningen|8.94|48.77|17442
 Bad Tölz|11.56|47.76|17434|Bad Toelz
-Nordstadt|9.72|52.39|17429
 Nümbrecht|7.54|50.90|17427|Nuembrecht
 Oerlinghausen|8.66|51.95|17403
 Moosburg|11.94|48.47|17363
@@ -813,7 +803,6 @@ Blomberg|9.09|51.94|17183
 Zossen|13.45|52.22|17138
 Selb|12.13|50.17|17132
 Gescher|7.00|51.95|17115
-Elmschenhagen|10.19|54.29|17097
 Hochheim am Main|8.35|50.01|17027
 Eutin|10.61|54.14|16984
 Kamenz|14.09|51.27|16918
@@ -836,7 +825,6 @@ Mittweida|12.98|50.99|16619
 Nauen|12.87|52.61|16600
 Sigmaringen|9.23|48.09|16592
 Hille|8.75|52.33|16567
-Stockelsdorf|10.65|53.89|16562
 Bad Säckingen|7.95|47.55|16549|Bad Sackingen
 Hohenstein-Ernstthal|12.71|50.80|16542
 Eilenburg|12.63|51.46|16539
@@ -876,7 +864,6 @@ Erwitte|8.34|51.61|16081
 Penzberg|11.38|47.75|16079
 Witzenhausen|9.86|51.34|16055
 Bad Segeberg|10.31|53.94|16052
-Ginsheim-Gustavsburg|8.35|49.97|16043
 Damme|8.20|52.52|16024
 Wardenburg|8.20|53.06|16019
 Grefrath|6.34|51.34|16016
@@ -956,7 +943,6 @@ Wiefelstede|8.12|53.26|14775
 Langwedel|9.18|52.98|14755
 Oberndorf|8.57|48.29|14740
 Lubin|13.89|51.94|14713
-Stadtbergen|10.85|48.37|14705
 Anklam|13.69|53.86|14694
 Gernsbach|8.34|48.77|14649
 Pocking|13.31|48.40|14646
@@ -987,18 +973,15 @@ Bad Wurzach|9.90|47.91|14323
 Pegnitz|11.54|49.75|14279
 Sassenberg|8.04|51.99|14273
 Ottweiler|7.16|49.40|14255
-Sahlkamp|9.77|52.42|14246
 Malsch|8.33|48.88|14243
 Grünberg|8.96|50.59|14233|Gruenberg
 Barsinghausen|9.45|52.30|14200
 Bad Camberg|8.27|50.30|14195
 Ritterhude|8.74|53.18|14192
 Schwalbach am Taunus|8.53|50.15|14192
-Eppelheim|8.64|49.40|14190
 Langenau|10.12|48.50|14175
 Grünstadt|8.16|49.56|14169|Gruenstadt
 Schleiden|6.48|50.53|14160
-Schiffdorf|8.66|53.53|14143
 Wennigsen|9.57|52.27|14137
 Mindelheim|10.49|48.05|14122
 Altes Lager|9.54|48.42|14092
@@ -1022,7 +1005,6 @@ Höchstadt an der Aisch|10.81|49.71|13867|Hoechstadt an der Aisch
 Kelsterbach|8.53|50.06|13836
 Mahlow|13.41|52.36|13828
 Linnich|6.27|50.98|13827
-Lohfelden|9.53|51.27|13825
 Weilburg|8.26|50.48|13798
 Steinheim|9.09|51.87|13797
 Biedenkopf|8.53|50.91|13788
@@ -1059,7 +1041,6 @@ Bad Fallingbostel|9.69|52.87|13473
 Bergen auf Rügen|13.43|54.42|13457|Bergen auf Ruegen
 Preußisch Oldendorf|8.49|52.31|13447|Preussisch Oldendorf
 Genthin|12.16|52.41|13416
-Mickten|13.71|51.08|13389
 Thale|11.04|51.75|13386
 Weißenhorn|10.16|48.31|13377|Weissenhorn
 Eppstein|8.39|50.14|13374
@@ -1093,7 +1074,6 @@ Ketsch|8.53|49.37|13124
 Herbrechtingen|10.18|48.62|13110
 Perleberg|11.86|53.08|13102
 Löningen|7.76|52.74|13096|Loeningen
-Wettbergen|9.69|52.33|13091
 Tornesch|9.72|53.70|13079
 Bad Freienwalde|14.03|52.79|13075
 Velen|6.99|51.89|13074
@@ -1126,7 +1106,6 @@ Krumbach|10.36|48.24|12805
 Eching|11.62|48.30|12804
 Herzberg am Harz|10.34|51.66|12792
 Sulz am Neckar|8.63|48.36|12763
-Lappersdorf|12.09|49.05|12744
 Lorsch|8.57|49.65|12744
 Ubstadt-Weiher|8.63|49.16|12730
 Quakenbrück|7.95|52.67|12727|Quakenbrueck
@@ -1233,10 +1212,7 @@ Teningen|7.81|48.13|11887
 Besigheim|9.14|49.00|11883
 Osterhofen|13.02|48.70|11870
 Gardelegen|11.40|52.53|11868
-Kronshagen|10.08|54.34|11856
-Weinsberg|9.29|49.15|11855
 Wilkau-Haßlau|12.51|50.68|11850|Wilkau-Hasslau
-Rosdorf|9.90|51.50|11840
 Lauenburg|10.56|53.37|11814
 Neustadt in Sachsen|14.22|51.03|11810
 Recke|7.72|52.37|11800
@@ -1263,7 +1239,6 @@ Eichenau|11.32|48.17|11637
 Hildburghausen|10.73|50.43|11632
 Morsbach|7.73|50.87|11630
 Holzgerlingen|9.01|48.64|11613
-Dossenheim|8.67|49.45|11612
 Linkenheim-Hochstetten|8.41|49.13|11599
 Harrislee|9.38|54.80|11596
 Poing|11.82|48.17|11592
@@ -1271,13 +1246,11 @@ Lindenberg|9.89|47.60|11587
 Werther|8.42|52.08|11575
 Burgthann|11.31|49.35|11567
 Schotten|9.13|50.50|11566
-Gundelfingen|7.87|48.04|11563
 Bad Doberan|11.90|54.11|11559
 Möhnesee|8.13|51.50|11559|Mohnesee
 Münchberg|11.79|50.19|11557|Munchberg
 Bad Iburg|8.04|52.15|11554
 Zwönitz|12.81|50.63|11547|Zwoenitz
-Brandenburger Vorstadt|13.04|52.40|11544
 Heddesheim|8.60|49.51|11544
 Großräschen|14.01|51.59|11523|Grossraeschen
 Bad Dürrenberg|12.07|51.30|11521|Bad Duerrenberg
@@ -1331,7 +1304,6 @@ Raesfeld|6.85|51.77|11218
 Meitingen|10.85|48.55|11201
 Bockenem|10.13|52.01|11177
 Kirchlinde|7.37|51.53|11170
-Ahlem|9.66|52.38|11167
 Salem|9.29|47.76|11164
 Olbernhau|13.34|50.66|11162
 Kissing|10.97|48.30|11150
@@ -1394,8 +1366,6 @@ Reiskirchen|8.83|50.60|10734
 Neuenhaus|6.97|52.50|10732
 Nideggen|6.48|50.69|10727
 Leutenbach|9.39|48.89|10717
-Eningen unter Achalm|9.26|48.49|10715
-Klarenthal|8.20|50.09|10704
 Ostrhauderfehn|7.62|53.14|10699
 Nohfelden|7.14|49.59|10687
 Gernsheim|8.49|49.75|10685
@@ -1406,11 +1376,8 @@ Ostbevern|7.84|52.04|10644
 Kriftel|8.47|50.08|10633
 Langenzenn|10.79|49.49|10629
 Bad Staffelstein|11.00|50.10|10618
-Birkenfeld|8.63|48.87|10609
 Friedeburg|7.83|53.45|10607
-Winzerla|11.58|50.89|10605
 Salzhemmendorf|9.59|52.07|10603
-Melchendorf|11.07|50.95|10602
 Leingarten|9.12|49.15|10579
 Bischofswerda|14.18|51.13|10576
 Brachenfeld-Ruthenberg|10.01|54.07|10573
@@ -1418,7 +1385,6 @@ Gemeinde Friedland|9.93|51.42|10568
 Mörlenbach|8.73|49.60|10568|Morlenbach
 Betzdorf|7.87|50.79|10560
 Penig|12.70|50.93|10557
-Debschwitz|12.07|50.86|10540
 Oberderdingen|8.80|49.07|10515
 Planegg|11.42|48.11|10510
 Blumberg|8.53|47.84|10500
@@ -1433,12 +1399,10 @@ Gottmadingen|8.78|47.74|10452
 Mülheim-Kärlich|7.50|50.39|10451|Muelheim-Kaerlich
 Lößnitz|12.73|50.62|10433|Loessnitz
 Herxheim am Berg|8.18|49.51|10424
-Möglingen|9.13|48.89|10405|Moglingen
 Feldkirchen-Westerham|11.84|47.91|10399
 Riedlingen|9.48|48.15|10394
 Brieselang|12.99|52.59|10379
 Kümmersbruck|11.89|49.42|10365|Kummersbruck
-Denkendorf|9.32|48.70|10357
 Kirkel|7.23|49.28|10330
 Zwiesel|13.24|49.02|10327
 Birkenau|8.71|49.56|10318
@@ -1450,7 +1414,6 @@ Hambühren|9.97|52.63|10259|Hambuhren
 Schlitz|9.56|50.67|10258
 Bad Nenndorf|9.38|52.34|10255
 Nordkirchen|7.52|51.74|10231
-Kolkwitz|14.25|51.75|10225
 Rutesheim|8.95|48.81|10222
 Höchst im Odenwald|9.00|49.80|10209|Hoechst im Odenwald
 Laubach|8.99|50.54|10205
@@ -1473,7 +1436,6 @@ Lollar|8.70|50.65|10143
 Weeze|6.20|51.63|10131
 Steinen|7.74|47.64|10128
 Obernkirchen|9.13|52.27|10120
-Bobenheim-Roxheim|8.36|49.59|10106
 Premnitz|12.34|52.53|10105
 Rödinghausen|8.48|52.25|10101|Rodinghausen
 Oftersheim|8.58|49.37|10100
@@ -1499,13 +1461,11 @@ Tangermünde|11.98|52.54|9912|Tangermuende
 Giesen|9.90|52.20|9909
 Königsbach-Stein|8.61|48.97|9906|Konigsbach-Stein
 Augustdorf|8.73|51.91|9889
-Tungendorf|10.00|54.10|9882
 Runkel|8.15|50.41|9872
 Adendorf|10.44|53.28|9865
 Vetschau|14.08|51.79|9857
 Kaufering|10.88|48.09|9820
 Hohenhameln|10.06|52.26|9815
-Vahrenheide|9.75|52.42|9808
 Altenberge|7.47|52.05|9796
 Höhr-Grenzhausen|7.67|50.43|9794|Hoehr-Grenzhausen
 Bleckede|10.73|53.29|9793
@@ -1576,7 +1536,6 @@ Steinfeld|8.21|52.59|9392
 Töging am Inn|12.58|48.26|9392|Toging am Inn
 Wehrheim|8.57|50.30|9383
 Heilsbronn|10.79|49.34|9374
-Höchberg|9.88|49.78|9372|Hochberg
 Sande|8.01|53.50|9359
 Kirchen|7.89|50.81|9342
 Karlsdorf-Neuthard|8.53|49.13|9329
@@ -1624,7 +1583,6 @@ Goldenstedt|8.43|52.79|9110
 Kenzingen|7.77|48.20|9095
 Willstätt|7.89|48.54|9061|Willstaett
 Magstadt|8.97|48.74|9058
-Schlaatz|13.10|52.38|9056
 Waltenhofen|10.31|47.67|9045
 Schmitten|8.45|50.27|9042
 Reichelsheim|8.84|49.71|9036
@@ -1645,14 +1603,12 @@ Landstuhl|7.57|49.41|8989
 Delligsen|9.80|51.94|8986
 Schleiz|11.81|50.58|8976
 Bad Breisig|7.29|50.51|8959
-Vallendar|7.62|50.40|8959
 Wertingen|10.68|48.56|8958
 Biblis|8.46|49.69|8953
 Ebersbach|14.59|51.01|8952
 Ochsenhausen|9.95|48.07|8950
 Bockhorn|8.02|53.40|8924
 Bad Sooden-Allendorf|9.97|51.27|8915
-Reinsdorf|12.56|50.70|8907
 Florstadt|8.87|50.32|8905
 Zwenkau|12.33|51.22|8905
 Pfedelbach|9.51|49.18|8879
@@ -1683,7 +1639,6 @@ Niebüll|8.83|54.79|8752|Niebuell
 Neuötting|12.69|48.24|8741|Neuotting
 Meßkirch|9.11|47.99|8736|Messkirch
 Bad Endbach|8.50|50.75|8734
-Faldera|9.95|54.06|8734
 Mittenwalde|13.54|52.26|8730
 Elsenfeld|9.16|49.84|8727
 Schömberg|8.64|48.79|8725|Schomberg
@@ -1722,7 +1677,6 @@ Dornstadt|9.94|48.47|8502
 Ichenhausen|10.31|48.37|8499
 Bellheim|8.28|49.20|8494
 Borsdorf|12.53|51.35|8489
-Hallstadt|10.88|49.93|8485
 Nittenau|12.27|49.19|8478
 Beeskow|14.25|52.17|8468
 Titz|6.42|51.01|8461
@@ -1735,7 +1689,6 @@ Arnstein|9.97|49.98|8409
 Kleinostheim|9.07|50.00|8409
 Gomaringen|9.10|48.45|8400
 Kandel|8.20|49.08|8385
-Mainaschaff|9.09|49.98|8382
 Oberkochen|10.11|48.78|8373
 Söhlde|10.23|52.19|8361|Sohlde
 Staufenberg|8.73|50.66|8346
@@ -1746,7 +1699,6 @@ Meinersen|10.35|52.47|8322
 Bad Schussenried|9.66|48.00|8319
 Möckmühl|9.36|49.32|8304|Mockmuhl
 Großbottwar|9.29|49.00|8294|Grossbottwar
-Kusterdingen|9.12|48.52|8282
 Küps|11.28|50.19|8282|Kups
 Algermissen|9.97|52.25|8280
 Medebach|8.71|51.20|8276
@@ -1772,8 +1724,6 @@ Althengstett|8.79|48.72|8201
 Hausham|11.84|47.75|8177
 Roetgen|6.20|50.65|8177
 Neunburg vorm Wald|12.39|49.35|8172
-Barop|7.43|51.48|8170
-Eichlinghofen|7.41|51.48|8170
 Schöppingen|7.23|52.10|8165|Schoppingen
 Laage|12.35|53.93|8156
 Heiden|6.93|51.83|8147
@@ -1803,7 +1753,6 @@ Frohburg|12.56|51.06|7983
 Simmern|7.52|49.98|7979
 Niederwerrn|10.18|50.06|7974
 Elz|8.03|50.42|7972
-Sonnenberg|8.26|50.10|7960
 Egestorf|9.52|52.29|7959
 Bersenbrück|7.95|52.55|7958|Bersenbrueck
 Lenningen|9.48|48.55|7955
@@ -1834,7 +1783,6 @@ Altrip|8.49|49.44|7802
 Bruchmühlbach-Miesau|7.43|49.38|7800|Bruchmuhlbach-Miesau
 Hermsdorf|11.86|50.90|7800
 Waldeck|9.06|51.21|7785
-Neunkirchen am Main|11.65|49.92|7784
 Neuenbürg|8.60|48.85|7780|Neuenburg
 Salach|9.74|48.69|7778
 Werneuchen|13.73|52.63|7767
@@ -1862,16 +1810,12 @@ Sohland|14.42|51.04|7682
 Wörrstadt|8.12|49.85|7668|Worrstadt
 Ilvesheim|8.57|49.47|7667
 Gerolstein|6.66|50.22|7664
-Stockstadt am Main|9.07|49.97|7663
-Heidberg|10.53|52.23|7661
 Herscheid|7.74|51.18|7658
 Langweid|10.85|48.49|7653
 Ehningen|8.94|48.66|7652
 Schweich|6.75|49.82|7643
 Namborn|7.14|49.52|7642
 Bad Bergzabern|8.00|49.10|7641
-Detmerode|10.74|52.39|7640
-Weißenthurm|7.45|50.42|7639|Weissenthurm
 Rodalben|7.64|49.24|7638
 Bad Blankenburg|11.27|50.68|7625
 Dittelbrunn|10.22|50.07|7620
@@ -1898,13 +1842,10 @@ Untergruppenbach|9.28|49.09|7567
 Gundelsheim|9.16|49.28|7551
 Hengersberg|13.05|48.77|7551
 Vohenstrauß|12.34|49.62|7550|Vohenstrauss
-Potsdam West|13.02|52.39|7546
-Heuchelheim|8.63|50.58|7541
 Forst|8.58|49.16|7539
 Bischofswiesen|12.98|47.63|7535
 Kuppenheim|8.25|48.83|7533
 Krailling|11.40|48.10|7528
-Johannesvorstadt|11.03|50.99|7525
 Bad Herrenalb|8.44|48.80|7521
 Hardheim|9.47|49.61|7513
 Langenargen|9.54|47.60|7513
@@ -1924,7 +1865,6 @@ Bad Endorf|12.30|47.91|7465
 Knittlingen|8.76|49.02|7454
 Ostseebad Kühlungsborn|11.74|54.15|7453|Ostseebad Kuehlungsborn
 Schulzendorf|13.60|52.36|7452
-Mühlenberg|9.69|52.34|7448|Muehlenberg
 Nordheim|9.13|49.11|7440
 Dallgow-Döberitz|13.06|52.54|7439|Dallgow-Doeberitz
 Heroldsberg|11.16|49.53|7429
@@ -1954,7 +1894,6 @@ Ober-Saulheim|8.14|49.86|7325
 Lützelbach|8.77|49.74|7321|Luetzelbach
 Ortenburg|13.22|48.55|7317
 Annweiler am Trifels|7.98|49.21|7316
-Waldstetten|9.82|48.77|7316
 Großröhrsdorf|14.02|51.15|7306|Grossroehrsdorf
 Bad Brückenau|9.79|50.31|7304|Bad Bruckenau
 Pulsnitz|14.01|51.18|7301
@@ -1977,7 +1916,6 @@ Herdorf|7.95|50.78|7239
 Greding|11.36|49.05|7238
 Kurl-Husen|7.59|51.56|7235
 Osterburg|11.75|52.79|7231
-Bindlach|11.61|49.98|7229
 Dannstadt-Schauernheim|8.31|49.44|7228
 Hartha|12.97|51.10|7227
 Müncheberg|14.14|52.51|7214|Muencheberg
@@ -1992,8 +1930,6 @@ Enkenbach-Alsenborn|7.90|49.48|7189
 Karstädt|11.74|53.16|7189|Karstaedt
 Alfdorf|9.72|48.84|7187
 Ankum|7.87|52.54|7186
-Lichtentanne|12.43|50.69|7163
-Wellinghofen|7.49|51.47|7160
 Pfaffenhofen an der Roth|10.16|48.35|7158
 Heringen|10.01|50.89|7146
 Oederan|13.17|50.86|7143
@@ -2001,12 +1937,10 @@ Wagenfeld|8.59|52.55|7132
 Schelklingen|9.73|48.38|7130
 Lemwerder|8.61|53.16|7125
 Birkenwerder|13.28|52.69|7122
-Schutterwald|7.88|48.45|7105
 Vohburg an der Donau|11.62|48.77|7101
 Ruhstorf|12.68|48.54|7098
 Markneukirchen|12.33|50.31|7095
 Elzach|8.07|48.17|7088
-Cölbe|8.78|50.85|7083|Coelbe
 Havelberg|12.08|52.83|7078
 Baiersdorf|11.04|49.66|7071
 Burkhardtsdorf|12.92|50.73|7067
@@ -2026,7 +1960,6 @@ Reilingen|8.57|49.29|7022
 Alpirsbach|8.40|48.35|7011
 Goddelau|8.50|49.83|7000
 Lohne|7.22|52.50|7000
-Oberkassel|7.17|50.71|7000
 Teutschenthal|11.80|51.45|6996
 Burgkunstadt|11.25|50.14|6991
 Freyung|13.55|48.81|6987
@@ -2038,18 +1971,15 @@ Renchen|8.01|48.59|6969
 Bad Wimpfen|9.16|49.23|6968
 Leisnig|12.93|51.16|6968
 Otterndorf|8.90|53.81|6965
-Westerfilde|7.37|51.54|6965
 Nieheim|9.11|51.80|6961
 Volkmarsen|9.12|51.41|6959
 Bergkirchen|11.36|48.26|6955
 Neustadt-Glewe|11.59|53.38|6952
-Derne|7.52|51.57|6950
 Beerfelden|8.97|49.57|6942
 Diekholzen|9.92|52.10|6941
 Leuna|12.02|51.32|6929
 Blankenhain|11.34|50.86|6920
 Kiefersfelden|12.19|47.61|6912
-Bodenheim|8.32|49.94|6907
 Holm-Seppensen|9.87|53.29|6903
 Haslach im Kinzigtal|8.09|48.28|6893
 Dettelbach|10.17|49.80|6888
@@ -2061,7 +1991,6 @@ Geiselhöring|12.40|48.83|6872|Geiselhoring
 Laufen|12.93|47.94|6869
 Glandorf|8.00|52.08|6867
 Breidenbach|8.46|50.89|6866
-Großkarolinenfeld|12.08|47.89|6865|Grosskarolinenfeld
 Jettingen-Scheppach|10.44|48.39|6865
 Ebermannstadt|11.18|49.78|6864
 Nachrodt-Wiblingwerde|7.62|51.32|6860
@@ -2078,10 +2007,8 @@ Horstmar|7.31|52.08|6822
 Leipheim|10.22|48.45|6822
 Murg|8.02|47.55|6821
 Emlichheim|6.85|52.61|6820
-Rahm|7.39|51.52|6820
 Maulbronn|8.80|49.00|6817
 Salzweg|13.48|48.62|6805
-Stegaurach|10.84|49.87|6804
 Höchstädt an der Donau|10.57|48.61|6795|Hochstadt an der Donau
 Oberlungwitz|12.71|50.78|6794
 Gammertingen|9.22|48.25|6790
@@ -2091,7 +2018,6 @@ Engen|8.77|47.86|6787
 Zierenberg|9.30|51.37|6782
 Gerolzhofen|10.35|49.90|6781
 Bienenbüttel|10.49|53.14|6775|Bienenbuttel
-Wollmatingen|9.15|47.69|6775
 Fürstenberg|13.15|53.19|6774|Fuerstenberg
 Parsberg|11.72|49.16|6772
 Wüstenrot|9.46|49.08|6770|Wustenrot
@@ -2099,19 +2025,15 @@ Ruhla|10.37|50.89|6757
 Machern|12.63|51.37|6747
 Dinkelscherben|10.59|48.35|6742
 Mallersdorf-Pfaffenberg|12.23|48.77|6742
-Neue Kolonie Westhausen|7.37|51.55|6735
 Legden|7.10|52.03|6725
-Sinzing|12.03|49.00|6724
 Winterlingen|9.12|48.18|6722
 Burghaun|9.72|50.70|6713
 Eibenstock|12.60|50.49|6706
 Wallersdorf|12.75|48.74|6702
 Bad Füssing|13.31|48.35|6701|Bad Fussing
-Reppenstedt|10.35|53.25|6699
 Stadtroda|11.73|50.86|6695
 Ketzin|12.84|52.48|6684
 Lastrup|7.87|52.79|6684
-Durach|10.34|47.69|6675
 Wutöschingen|8.37|47.66|6675|Wutoeschingen
 Rheurdt|6.47|51.47|6669
 Edenkoben|8.13|49.28|6668
@@ -2127,7 +2049,6 @@ Wusterhausen|12.46|52.89|6632
 Ensdorf|6.78|49.30|6631
 Dietenheim|10.07|48.21|6630
 Biebesheim|8.47|49.78|6626
-Böcklersiedlung-Bugenhagen|9.96|54.07|6626|Boecklersiedlung-Bugenhagen
 Eichendorf|12.86|48.63|6617
 Deizisau|9.39|48.71|6608
 Klein Schwülper|10.43|52.34|6606|Klein Schwuelper
@@ -2141,7 +2062,6 @@ Sandersdorf|12.26|51.63|6580
 Großschönau|14.68|50.90|6571|Grossschonau
 Arnstorf|12.82|48.56|6570
 Vilseck|11.80|49.61|6560
-Flein|9.21|49.10|6558
 Holdorf|8.13|52.58|6557
 Lemsahl-Mellingstedt|10.10|53.69|6554
 Gau-Algesheim|8.02|49.96|6553
@@ -2153,7 +2073,6 @@ Loßburg|8.45|48.40|6533|Lossburg
 Aschheim|11.72|48.17|6531
 Eberdingen|8.97|48.88|6518
 Weiler-Simmerberg|9.91|47.58|6510
-Gochsheim|10.28|50.02|6495
 Bammental|8.78|49.36|6493
 Metelen|7.21|52.14|6490
 Neulußheim|8.52|49.29|6489|Neulussheim
@@ -2167,11 +2086,9 @@ Geithain|12.70|51.06|6459
 Bleicherode|10.57|51.44|6456
 Leinburg|11.31|49.45|6446
 Ottersweier|8.11|48.67|6441
-Mutlangen|9.80|48.83|6431
 Wathlingen|10.15|52.54|6431
 Obergünzburg|10.42|47.85|6424|Obergunzburg
 Ellrich|10.66|51.59|6423
-Altbach|9.38|48.72|6422
 Ruhpolding|12.65|47.77|6419
 Schliersee|11.86|47.74|6416
 Untermeitingen|10.81|48.16|6415
@@ -2185,7 +2102,6 @@ Wiernsheim|8.85|48.88|6391
 Mücheln|11.81|51.30|6389|Muecheln
 Altenkirchen|7.64|50.69|6385
 Zusmarshausen|10.60|48.40|6384
-Essingen|10.03|48.81|6383
 Fockbek|9.60|54.31|6380
 Ebersdorf|11.15|50.33|6378
 Schönkirchen|10.23|54.33|6375|Schonkirchen
@@ -2197,10 +2113,8 @@ Neuffen|9.38|48.55|6365
 Zellingen|9.82|49.90|6365
 Mudersbach|7.94|50.83|6358
 Lübz|12.03|53.46|6355|Luebz
-Nette|7.39|51.56|6355
 Gersfeld|9.91|50.45|6351
 Beelen|8.11|51.93|6344
-Riedenberg|9.21|48.74|6342
 Drebkau|14.22|51.65|6336
 Thannhausen|10.47|48.28|6336
 Ilsenburg|10.68|51.87|6326
@@ -2227,7 +2141,6 @@ Cappeln|8.11|52.81|6274
 Grabow|11.56|53.28|6268
 Bestensee|13.64|52.24|6265
 Schlangenbad|8.10|50.09|6265
-Ihringshausen|9.53|51.35|6264
 Wittichenau|14.24|51.38|6261
 Neugersdorf|14.61|50.98|6260
 Hirschau|11.95|49.54|6258
@@ -2247,7 +2160,6 @@ Haag in Oberbayern|12.18|48.16|6218
 Pleidelsheim|9.20|48.96|6217
 Roßleben|11.43|51.30|6216|Rossleben
 Königsfeld im Schwarzwald|8.42|48.14|6212|Konigsfeld im Schwarzwald
-Oestrich|7.37|51.56|6210
 Treffurt|10.23|51.14|6206
 Zell im Wiesental|7.85|47.71|6206
 Bruchhausen-Vilsen|8.99|52.83|6205
@@ -2267,7 +2179,6 @@ Möckern|11.95|52.14|6154|Moeckern
 Neustadt an der Waldnaab|12.18|49.73|6153
 Handewitt|9.33|54.77|6152
 Kitzscher|12.55|51.16|6152
-Gerbrunn|9.99|49.78|6149
 Bräunlingen|8.45|47.93|6141|Braunlingen
 Laudenbach|8.65|49.61|6141
 Dohna|13.86|50.96|6140
@@ -2275,7 +2186,6 @@ Sottrum|9.23|53.11|6131
 Deißlingen|8.61|48.11|6129|Deisslingen
 Dötlingen|8.38|52.94|6122|Dotlingen
 Weisendorf|10.83|49.62|6118
-Einfeld|9.99|54.12|6117
 Jahnsdorf|12.85|50.75|6117
 Leun|8.36|50.55|6116
 Wolfschlugen|9.28|48.65|6108
@@ -2297,13 +2207,11 @@ Ilshofen|9.92|49.17|6058
 Neuhaus|10.93|50.68|6052
 Barnstorf|8.50|52.71|6050
 Geisingen|8.65|47.93|6048
-Klausdorf|10.21|54.31|6047
 Spangenberg|9.66|51.12|6039
 Tangerhütte|11.81|52.43|6039|Tangerhuette
 Hänigsen|10.09|52.49|6033|Haenigsen
 Dunningen|8.51|48.21|6032
 Gadebusch|11.12|53.70|6030
-Bardowick|10.39|53.29|6026
 Bietigheim|8.25|48.91|6026
 Dierdorf|7.65|50.55|6023
 Duvenstedt|10.10|53.71|6022
@@ -2311,10 +2219,7 @@ Traben-Trarbach|7.12|49.95|6018
 Zeil|10.59|50.01|6016
 Rohrbach|11.57|48.62|6015
 Linz am Rhein|7.28|50.57|6008
-Ispringen|8.67|48.92|6007
-Lindenhorst|7.45|51.55|6005
 Niedereschach|8.53|48.13|6004
-Ehringsdorf|11.34|50.96|6000
 Lommatzsch|13.31|51.20|5999
 Wolfach|8.22|48.29|5998
 Nabburg|12.18|49.45|5994
@@ -2332,21 +2237,17 @@ Geislingen|8.81|48.29|5951
 Hutthurm|13.47|48.67|5950
 Norderney|7.16|53.71|5949
 Olbersdorf|14.77|50.87|5948
-Oberweimar|11.35|50.97|5947
 Immenstaad am Bodensee|9.37|47.67|5946
 Immendingen|8.73|47.93|5945
 Zschorlau|12.65|50.57|5944
 Tangstedt|10.09|53.73|5937
 Einhausen|8.55|49.68|5933
 Bodelshausen|8.98|48.39|5929
-Sölderholz|7.59|51.48|5925|Soelderholz
 Dahme|13.43|51.87|5924
 Ludweiler-Warndt|6.81|49.22|5922
 Oedheim|9.25|49.24|5921
-Oberkotzau|11.93|50.26|5920
 Ingelfingen|9.65|49.30|5914
 Kleinschwabhausen|11.36|48.40|5911
-Rombergpark-Lücklemberg|7.47|51.46|5900|Rombergpark-Luecklemberg
 Billigheim|9.25|49.35|5899
 Barleben|11.62|52.20|5895
 Thum|12.95|50.67|5892
@@ -2359,7 +2260,6 @@ Bernsdorf|14.07|51.37|5871
 Westerburg|7.97|50.56|5863
 Eisfeld|10.91|50.43|5855
 Külsheim|9.52|49.67|5854|Kulsheim
-Broitzem|10.48|52.23|5853
 Eichwalde|13.62|52.37|5849
 Zeitlarn|12.11|49.08|5849
 Hage|7.28|53.60|5848
@@ -2378,11 +2278,9 @@ Ihringen|7.65|48.04|5833
 Wernberg-Köblitz|12.16|49.54|5830|Wernberg-Koblitz
 Kölleda|11.24|51.19|5824|Koelleda
 Haiterbach|8.64|48.52|5820
-Bischberg|10.83|49.91|5819
 Wegscheid|13.79|48.60|5817
 Kleinwallstadt|9.17|49.87|5816
 Lütjenburg|10.59|54.29|5814|Luetjenburg
-Wittorf|9.97|54.06|5809
 Adorf|12.26|50.32|5806
 Lachendorf|10.24|52.62|5805
 Plaidt|7.39|50.39|5797
@@ -2410,14 +2308,11 @@ Pöcking|11.30|47.97|5734|Pocking
 Bondorf|8.84|48.52|5730
 Ebensfeld|10.96|50.07|5721
 Allendorf|8.67|51.03|5719
-Gadeland|10.03|54.06|5718
 Mockrehna|12.81|51.51|5718
-Wehrda|8.76|50.84|5718
 Markt Erlbach|10.65|49.49|5716
 Tarp|9.40|54.67|5711
 Hermeskeil|6.94|49.66|5710
 Dietenhofen|10.69|49.40|5709
-Dudenhofen|8.39|49.32|5709
 Tacherting|12.57|48.08|5704
 Battenberg|8.65|51.01|5703
 Niedenstein|9.31|51.23|5702
@@ -2427,14 +2322,12 @@ Mengkofen|12.44|48.72|5695
 Harburg|10.69|48.79|5694
 Hachenburg|7.82|50.66|5690
 Laer|7.36|52.06|5690
-Sinnersdorf|6.82|51.02|5690
 Riedenburg|11.69|48.96|5689
 Vogtsburg|7.64|48.10|5686
 Mainhardt|9.56|49.08|5680
 Bakum|8.20|52.74|5678
 Hüttlingen|10.10|48.89|5678|Huttlingen
 Willingen|8.61|51.29|5672
-Vorst|6.58|51.21|5670
 Wemding|10.72|48.87|5669
 Windischeschenbach|12.16|49.80|5659
 Sontheim an der Brenz|10.29|48.55|5656
@@ -2463,27 +2356,22 @@ Issum|6.43|51.53|5590
 Kronau|8.63|49.22|5585
 Baltmannsweiler|9.45|48.74|5584
 Beratzhausen|11.81|49.10|5583
-Eutingen an der Enz|8.75|48.91|5583
 Tiefenbronn|8.80|48.82|5583
 Feldkirchen|11.73|48.15|5573
 Johanngeorgenstadt|12.71|50.43|5573
 Dettingen unter Teck|9.45|48.62|5567
 Pfreimd|12.18|49.49|5565
-Rechberghausen|9.64|48.73|5557
 Horneburg|9.58|53.51|5547
 Bad Schlema|12.67|50.60|5540
 Neubulach|8.70|48.66|5540
 Adelsheim|9.39|49.40|5536
 Bad Birnbach|13.09|48.44|5533
-Heiningen|9.65|48.66|5532
 Ostseebad Binz|13.61|54.40|5531
-Neersen|6.48|51.25|5530
 Meersburg|9.27|47.69|5528
 Niederaula|9.60|50.80|5526
 Bad Lobenstein|11.64|50.45|5523
 Bad Kösen|11.72|51.13|5522|Bad Koesen
 Röbel|12.60|53.38|5521|Roebel
-Glessen|6.75|50.97|5520
 Ertingen|9.47|48.10|5516
 Biesenthal|13.64|52.77|5512
 Pottenstein|11.41|49.77|5501
@@ -2491,7 +2379,6 @@ Ellerau|9.93|53.76|5500
 Niederstetten|9.92|49.40|5496
 Hagenbach|8.25|49.02|5495
 Geltendorf|11.03|48.12|5490
-Pentling|12.06|48.98|5485
 Abenberg|10.96|49.24|5484
 Ronneburg|12.19|50.86|5482
 Benningen am Neckar|9.24|48.95|5481
@@ -2502,7 +2389,6 @@ Ebstorf|10.42|53.03|5471
 Fischbachau|11.95|47.72|5471
 Prüm|6.42|50.21|5471|Pruem
 Stetten am Kalten Markt|9.08|48.12|5471
-Lachen-Speyerdorf|8.20|49.33|5470
 Sulzbach an der Murr|9.50|49.00|5469
 Waakirchen|11.67|47.77|5464
 Sittensen|9.50|53.28|5462
@@ -2518,13 +2404,11 @@ Guxhagen|9.48|51.20|5433
 Lingenfeld|8.34|49.25|5433
 Pommelsbrunn|11.51|49.50|5432
 Sonsbeck|6.38|51.61|5430
-Stockum|7.37|51.47|5430
 Au in der Hallertau|11.74|48.56|5427
 Waldmohr|7.33|49.38|5426
 Triftern|13.01|48.39|5419
 Oerlenbach|10.13|50.15|5411
 Aschau im Chiemgau|12.32|47.78|5410
-Grafenwald|6.91|51.57|5410
 Rhade|6.94|51.75|5410
 Meckesheim|8.82|49.32|5409
 Kirchentellinsfurt|9.15|48.53|5406
@@ -2557,7 +2441,6 @@ Oettingen in Bayern|10.60|48.95|5336
 Hemhofen|10.93|49.68|5322
 Kemnath|11.89|49.87|5322
 Dasing|11.05|48.38|5321
-Gartenstadt|9.97|54.09|5321
 Röttgen|7.07|50.68|5320|Roettgen
 Laboe|10.23|54.40|5315
 Riedering|12.21|47.84|5315
@@ -2569,7 +2452,6 @@ Hambrücken|8.54|49.19|5302|Hambrucken
 Obrigheim|9.09|49.35|5299
 Stühlingen|8.45|47.75|5297|Stuhlingen
 Boll|9.61|48.64|5296
-Altlußheim|8.50|49.30|5289|Altlussheim
 Dusslingen|9.06|48.45|5286
 Stockheim|11.28|50.31|5286
 Kastellaun|7.44|50.07|5285
@@ -2592,7 +2474,6 @@ Grävenwiesbach|8.46|50.39|5245|Gravenwiesbach
 Bötzingen|7.72|48.08|5239|Botzingen
 Rabenau|8.86|50.68|5239
 Heimsheim|8.87|48.81|5234
-Rottendorf|10.03|49.79|5234
 Buldern|7.37|51.87|5230
 Westerrönfeld|9.65|54.28|5227|Westerronfeld
 Isen|12.06|48.21|5222
@@ -2613,7 +2494,6 @@ Ochtendung|7.38|50.35|5207
 Hollfeld|11.29|49.94|5206
 Augustusburg|13.10|50.81|5202
 Wirges|7.80|50.47|5201
-Niederwenigern|7.14|51.40|5200
 Hofheim in Unterfranken|10.52|50.14|5199
 Sersheim|9.02|48.97|5199
 Herbstein|9.35|50.56|5198
@@ -2622,10 +2502,8 @@ Rangendingen|8.89|48.38|5187
 Borkum|6.69|53.58|5186
 Horst|9.62|53.81|5183
 Schwarza|11.32|50.69|5183
-Weitramsdorf|10.88|50.26|5183
 Bischofsheim in der Rhön|10.01|50.40|5181|Bischofsheim in der Rhoen
 Sankt Johann|9.34|48.45|5181
-Zons|6.84|51.12|5180
 Peitz|14.41|51.86|5179
 Satteldorf|10.08|49.17|5176
 Hitzacker|11.04|53.15|5173
@@ -2659,7 +2537,6 @@ Großheubach|9.22|49.73|5126|Grossheubach
 Geringswalde|12.91|51.08|5125
 Hebertshausen|11.47|48.29|5121
 Schöllnach|13.18|48.75|5120|Schollnach
-Westhofen|7.53|51.42|5120
 Petersaurach|10.75|49.30|5116
 Rotthalmünster|13.20|48.36|5115|Rotthalmunster
 Trappenkamp|10.21|54.04|5113
@@ -2676,7 +2553,6 @@ Waldbüttelbrunn|9.85|49.79|5099|Waldbuttelbrunn
 Mudau|9.20|49.53|5094
 Gschwend|9.74|48.93|5092
 Hohenwestedt|9.65|54.09|5092
-Wannweil|9.15|48.52|5092
 Kranenburg|6.02|51.78|5090
 Wenden|7.87|50.97|5090
 Molfsee|10.07|54.26|5086
@@ -2708,16 +2584,13 @@ Waldkappel|9.88|51.14|5022
 Krauchenwies|9.25|48.02|5020
 Mittenaar|8.38|50.70|5020
 Bad Lauchstädt|11.87|51.39|5018|Bad Lauchstaedt
-Lamme|10.44|52.27|5017
 Zapfendorf|10.93|50.02|5017
 Nassau|7.80|50.31|5015
 Rennertshofen|11.05|48.76|5013
 Karlshuld|11.29|48.68|5012
 Heideck|11.13|49.13|5011
-Sechtem|6.95|50.79|5010
 Tönning|8.94|54.32|5008|Toenning
 Breitscheid|8.19|50.69|5000
-Stift Quernheim|8.63|52.24|5000
 Gemmingen|8.98|49.16|4998
 Leidersbach|9.22|49.90|4997
 Dahn|7.78|49.15|4994
@@ -2732,11 +2605,9 @@ Hilders|10.00|50.57|4973
 Letschin|14.36|52.64|4973
 Oppenau|8.16|48.47|4973
 Bernried|12.88|48.92|4972
-Bergrheinfeld|10.18|50.01|4971
 Crivitz|11.65|53.57|4970
 Kutenholz|9.32|53.48|4964
 Monheim|10.86|48.84|4950
-Heideviertel|9.82|52.38|4944
 Unkel|7.22|50.60|4938
 Dörpen|7.32|52.96|4933|Dorpen
 Wesendorf|10.54|52.59|4924
@@ -2744,7 +2615,6 @@ Niederstotzingen|10.24|48.54|4920
 Schönau|8.81|49.44|4918|Schonau
 Winhöring|12.65|48.27|4917|Winhoring
 Allmersbach im Tal|9.47|48.91|4908
-Estenfeld|10.01|49.83|4907
 Büsum|8.86|54.13|4904|Busum
 Wilhelmsdorf|9.43|47.87|4903
 Wackersdorf|12.18|49.32|4900
@@ -2768,9 +2638,7 @@ Gelenau|12.97|50.71|4869
 Eppendorf|13.23|50.80|4863
 Sternberg|11.83|53.71|4863
 Baar-Ebenhausen|11.47|48.67|4862
-Untermhaus|12.07|50.89|4858
 Herbertingen|9.43|48.07|4856
-Erlenbach|9.27|49.17|4853
 Winnweiler|7.85|49.57|4850
 Erdmannhausen|9.30|48.94|4848
 Weismain|11.24|50.09|4840
@@ -2785,7 +2653,6 @@ Frensdorf|10.87|49.82|4827
 Himmelpforten|9.31|53.61|4820
 Maßbach|10.28|50.18|4819|Massbach
 Königsbrück|13.91|51.26|4815|Konigsbruck
-Kumhausen|12.16|48.51|4812
 Pliening|11.80|48.20|4812
 Obersontheim|9.90|49.06|4810
 Schenklengsfeld|9.85|50.82|4806
@@ -2823,7 +2690,6 @@ Hartmannsdorf|12.80|50.89|4732
 Steinach|11.16|50.43|4729
 Thedinghausen|9.02|52.96|4727
 Helbra|11.50|51.55|4723
-Altenstadt an der Waldnaab|12.16|49.72|4707
 Gablingen|10.82|48.45|4707
 Crottendorf|12.95|50.52|4705
 Erfelden|8.47|49.84|4700
@@ -2841,9 +2707,7 @@ Steinhöfel|14.17|52.40|4672|Steinhofel
 Tengen|8.66|47.82|4670
 Mintraching|12.24|48.95|4668
 Schacht-Audorf|9.72|54.31|4667
-Hochdorf|9.46|48.69|4665
 Horgenzell|9.50|47.81|4663
-Merzhausen|7.83|47.97|4663
 Groß Pankow|12.05|53.12|4661|Gross Pankow
 Karlskron|11.42|48.68|4661
 Heimbach|6.47|50.64|4658
@@ -2854,7 +2718,6 @@ Pressath|11.94|49.77|4654
 Liebenwalde|13.39|52.87|4649
 Röttenbach|10.93|49.66|4649|Rottenbach
 Barby|11.88|51.97|4646
-Dachswald|9.12|48.75|4645
 Igensdorf|11.23|49.62|4645
 Breitengüßbach|10.89|49.97|4643|Breitengussbach
 Bad Bocklet|10.08|50.27|4642
@@ -2863,7 +2726,6 @@ Gersdorf|12.72|50.75|4637
 Waldershof|12.06|49.98|4634
 Boostedt|10.02|54.01|4630
 Brunnthal|11.68|48.01|4628
-Ahorn|10.95|50.24|4624
 Affalterbach|9.32|48.92|4623
 Rheinzabern|8.28|49.12|4620
 Burgheim|11.02|48.70|4616
@@ -2887,38 +2749,30 @@ Badbergen|7.98|52.64|4577
 Hanstedt|10.01|53.26|4574
 Philippsthal|10.01|50.84|4570
 Hagenburg|9.32|52.43|4569
-Unterensingen|9.36|48.65|4565
 Landsberg|12.16|51.53|4563
 Baindt|9.67|47.85|4561
 Wörth|11.90|48.25|4559|Worth
 Harpstedt|8.59|52.91|4558
 Allmendingen|9.72|48.33|4556
 Dischingen|10.37|48.70|4552
-Eiche|12.99|52.40|4552
 Wachau|13.91|51.16|4551
-Heidstock|6.88|49.26|4550
 Rattelsdorf|10.89|50.02|4550
-Röchling-Höhe|6.83|49.27|4550|Roechling-Hoehe
 Burg|14.15|51.83|4549
 Wartenberg|11.99|48.41|4548
 Biederitz|11.72|52.15|4545
-Uttenreuth|11.07|49.60|4545
 Oy-Mittelberg|10.43|47.63|4544
 Mammendorf|11.16|48.21|4540
 Neuzelle|14.65|52.09|4539
 Hartheim|7.63|47.93|4538
 Kreischa|13.76|50.95|4537
-Zwötzen|12.09|50.85|4537|Zwoetzen
 Maselheim|9.88|48.13|4534
 Vogt|9.77|47.77|4534
 Gerabronn|9.92|48.97|4527
 Lucka|12.33|51.10|4526
 Wörth an der Donau|12.41|49.00|4524|Worth an der Donau
 Rückersdorf|11.25|49.50|4518|Ruckersdorf
-Bubenreuth|11.02|49.63|4516
 Wöllstein|7.97|49.82|4516|Wollstein
 Seeon-Seebruck|12.47|47.97|4513
-Nauener Vorstadt|13.07|52.42|4512
 Bruck|12.31|49.25|4510
 Velpke|10.94|52.41|4506
 Baruth|13.50|52.04|4505
@@ -2955,13 +2809,11 @@ Netzschkau|12.24|50.61|4448
 Wilster|9.37|53.92|4443
 Pretzschendorf|13.52|50.87|4440
 Wittgensdorf|12.87|50.88|4440
-Tegernheim|12.17|49.02|4439
 Stadecken-Elsheim|8.13|49.91|4438
 Windhagen|7.35|50.64|4433
 Frontenhausen|12.53|48.55|4430
 Schechen|12.12|47.93|4430
 Gutach im Breisgau|7.99|48.12|4429
-Jarplund-Weding|9.42|54.74|4429
 Lähden|7.57|52.75|4429|Laehden
 Wyk auf Föhr|8.57|54.69|4429|Wyk auf Foehr
 Harzgerode|11.14|51.64|4428
@@ -2985,7 +2837,6 @@ Riederich|9.27|48.56|4395
 Breitungen|10.33|50.76|4394
 Eisingen|8.67|48.95|4393
 Ostrau|12.88|51.21|4390
-Ötigheim|8.23|48.89|4386|Otigheim
 Otterfing|11.68|47.91|4383
 Giebelstadt|9.94|49.65|4379
 Schnaittenbach|12.00|49.55|4375
@@ -2995,7 +2846,6 @@ Engelsbrand|8.65|48.83|4361
 Wolkenstein|13.07|50.66|4359
 Seehausen|11.75|52.89|4355
 Leeheim|8.44|49.86|4350
-Möhrendorf|11.00|49.63|4349|Mohrendorf
 Asbach-Bäumenheim|10.82|48.68|4346|Asbach-Baumenheim
 Kaisheim|10.80|48.77|4344
 Bürgstadt|9.27|49.71|4342|Burgstadt
@@ -3004,18 +2854,14 @@ Mittelherwigsdorf|14.77|50.92|4334
 Niederau|13.55|51.18|4334
 Kürnach|10.03|49.85|4332|Kurnach
 Ofterdingen|9.03|48.42|4329
-Ellerbek|9.87|53.66|4326
 Inzell|12.75|47.76|4320
 Eriskirch|9.54|47.62|4319
 Glonn|11.87|47.99|4317
-Lemberg|7.65|49.17|4317
 Neuburg|13.45|48.51|4313
 Nastätten|7.86|50.20|4310|Nastaetten
 Niederndodeleben|11.50|52.13|4307
 Oberteuringen|9.47|47.72|4304
 Malsfeld|9.54|51.09|4301
-Marbach|10.98|50.99|4296
-Oppenweiler|9.46|48.98|4295
 Aldersbach|13.09|48.59|4293
 Bad Wiessee|11.72|47.72|4293
 Feldafing|11.29|47.95|4293
@@ -3028,10 +2874,8 @@ Leutersdorf|14.65|50.95|4284
 Pockau|13.23|50.70|4283
 Wienhausen|10.19|52.58|4278
 Pressig|11.31|50.35|4277
-Niederbachem|7.18|50.65|4276
 Schliemannstadt Neubukow|11.67|54.03|4276
 Odelzhausen|11.20|48.31|4275
-Oespel|7.38|51.49|4275
 Großhabersdorf|10.78|49.40|4274|Grosshabersdorf
 Nüdlingen|10.12|50.22|4273|Nudlingen
 Bodman-Ludwigshafen|9.06|47.82|4272
@@ -3040,14 +2884,12 @@ Vellberg|9.88|49.08|4264
 Althütte|9.57|48.92|4263|Althutte
 Schonach im Schwarzwald|8.20|48.14|4259
 Ummendorf|9.83|48.07|4254
-Heiligenrode|9.58|51.31|4250
 Rodenkirchen|8.45|53.40|4250
 Trebsen|12.75|51.29|4244
 Seeheilbad Graal-Müritz|12.25|54.25|4242|Seeheilbad Graal-Mueritz
 Bad Schmiedeberg|12.73|51.69|4241
 Welzow|14.17|51.58|4240
 Loitz|13.39|53.44|4236
-Döhlau|11.95|50.28|4235|Dohlau
 Neubeuern|12.14|47.77|4234
 Strehla|13.23|51.35|4231
 Dahlem|6.55|50.39|4221
@@ -3072,10 +2914,8 @@ Remptendorf|11.65|50.53|4187
 Regis-Breitingen|12.44|51.09|4185
 Aichhalden|8.40|48.27|4184
 Großrinderfeld|9.73|49.67|4179|Grossrinderfeld
-Lanstrop|7.57|51.58|4176
 Neukloster|11.69|53.87|4176
 Kochel|11.37|47.66|4172
-Allendorf an der Lahn|8.62|50.55|4170
 Vöhrenbach|8.30|48.05|4167|Vohrenbach
 Gröningen|11.22|51.94|4166|Groeningen
 Nehren|9.07|48.43|4159
@@ -3129,33 +2969,26 @@ Gumtow|12.25|52.98|4093
 Sankt Peter-Ording|8.64|54.30|4092
 Neckarbischofsheim|8.96|49.30|4091
 Seßlach|10.84|50.19|4088|Sesslach
-Otterbach|7.73|49.49|4087
 Mögglingen|9.96|48.82|4085|Mogglingen
 Raschau|12.83|50.53|4085
 Ruhland|13.87|51.46|4083
 Großwallstadt|9.15|49.88|4081|Grosswallstadt
 Triebes|12.02|50.68|4081
-Volkmarode|10.60|52.29|4079
 Merzen|7.83|52.48|4078
 Tapfheim|10.68|48.67|4077
 Alten Buseck|8.75|50.62|4075
-Brünninghausen|7.46|51.48|4075|Bruenninghausen
 Rockenberg|8.74|50.43|4075
 Thyrnau|13.53|48.62|4075
 Traitsching|12.65|49.15|4074
 Nerchau|12.79|51.27|4073
-Üchtelhausen|10.27|50.09|4073|Uchtelhausen
 Wildenfels|12.61|50.67|4072
 Gemmrigheim|9.16|49.03|4071
 Beierfeld|12.79|50.57|4069
 Finsing|11.82|48.22|4068
-Maikammer|8.13|49.31|4066
 Allendorf an der Lumda|8.82|50.68|4060
 Waldaschaff|9.30|49.98|4056
-Sennfeld|10.26|50.04|4054
 Zörbig|12.12|51.63|4052|Zoerbig
 Plattenburg|12.03|52.96|4049
-Großbettlingen|9.31|48.59|4047|Grossbettlingen
 Münsing|11.37|47.90|4047|Munsing
 Bernstadt|14.83|51.05|4046
 Kröpelin|11.80|54.07|4044|Kroepelin
@@ -3167,7 +3000,6 @@ Billigheim-Ingenheim|8.09|49.14|4038
 Weiherhammer|12.07|49.63|4036
 Zell am Main|9.87|49.81|4035
 Krostitz|12.45|51.46|4033
-Zolling|11.77|48.45|4029
 Bad Muskau|14.71|51.55|4027
 Herzlake|7.60|52.69|4027
 Eberhardzell|9.82|48.00|4026
@@ -3177,10 +3009,8 @@ Schwebheim|10.25|49.99|4023
 Brück|12.77|52.20|4018|Brueck
 Rheinbrohl|7.33|50.50|4017
 Sprendlingen|7.98|49.87|4014
-Kirchderne|7.51|51.55|4010
 Liebenau|9.10|52.60|4009
 Marktrodach|11.38|50.25|4007
-Biessenhofen|10.64|47.83|4006
 Großrückerswalde|13.12|50.63|4005|Grossruckerswalde
 Reichenberg|9.91|49.73|4004
 Amstetten|9.87|48.58|3999
@@ -3189,7 +3019,6 @@ Krauschwitz|14.71|51.52|3998
 Kühbach|11.19|48.49|3997|Kuhbach
 Bad Fredeburg|8.31|51.19|3995
 Hirschfelde|14.89|50.94|3994
-Lambrecht|8.07|49.37|3991
 Moorrege|9.66|53.67|3988
 Bad Überkingen|9.80|48.60|3987|Bad Uberkingen
 Falkenhain|12.87|51.40|3987
@@ -3204,7 +3033,6 @@ Hohndorf|12.68|50.74|3976
 Lauf|8.13|48.65|3973
 Winkelhaid|11.30|49.39|3971
 Hecklingen|11.53|51.85|3969
-Hücheln|6.80|50.93|3969|Huecheln
 Langenbernsdorf|12.33|50.76|3968
 Winzer|13.08|48.72|3964
 Greußen|10.94|51.23|3962|Greussen
@@ -3212,7 +3040,6 @@ Hoya|9.14|52.81|3959
 Dietingen|8.65|48.20|3953
 Gernrode|11.14|51.73|3947
 Ebelsbach|10.67|49.99|3946
-Teltower Vorstadt|13.08|52.39|3941
 Kirchenlamitz|11.95|50.15|3939
 Obing|12.41|48.00|3938
 Adlkofen|12.27|48.55|3934
@@ -3243,7 +3070,6 @@ Thallwitz|12.68|51.43|3894
 Rennerod|8.07|50.61|3891
 Süderbrarup|9.77|54.64|3887|Suderbrarup
 Mehlingen|7.85|49.49|3882
-Durbach|8.02|48.49|3880
 Schondorf am Ammersee|11.09|48.05|3877
 Eging|12.19|48.46|3876
 Rickenbach|7.98|47.62|3875
@@ -3258,15 +3084,11 @@ Fahrland|13.01|52.47|3866
 Gerstungen|10.07|50.97|3865
 Wurzbach|11.54|50.46|3864
 Kreuzwertheim|9.52|49.77|3862
-Neckartailfingen|9.26|48.61|3862
-Litzelstetten|9.17|47.71|3861
 Untereisesheim|9.20|49.21|3861
 Lübtheen|11.08|53.30|3858|Luebtheen
 Mistelgau|11.47|49.91|3858
-Nobitz|12.49|50.98|3858
 Vacha|10.02|50.83|3856
 Kruft|7.33|50.38|3854
-Mascherode|10.57|52.22|3851
 Klein-Gerau|8.52|49.92|3850
 Wolfskehlen|8.50|49.85|3850
 Welden|10.66|48.46|3849
@@ -3282,9 +3104,7 @@ Badenweiler|7.67|47.80|3829
 Sigmaringendorf|9.26|48.07|3827
 Groß-Rohrheim|8.48|49.72|3822|Gross-Rohrheim
 Marklkofen|12.57|48.55|3818
-Mittelbiberach|9.75|48.08|3818
 Buggingen|7.64|47.85|3816
-Wurmlingen|8.78|48.00|3812
 Sailauf|9.26|50.02|3811
 Wiesa|13.01|50.61|3811
 Börnsen|10.28|53.48|3810|Boernsen
@@ -3295,14 +3115,10 @@ Malschwitz|14.52|51.24|3800
 Tittling|13.38|48.73|3800
 Grünsfeld|9.75|49.61|3799|Grunsfeld
 Eschershausen|9.64|51.93|3794
-Langewiesen|10.97|50.67|3793
-Bitz|9.09|48.24|3792
 Ludwigsstadt|11.39|50.49|3790
 Maroldsweisach|10.66|50.20|3788
 Bad Kleinen|11.47|53.77|3787
-Schlierbach|9.52|48.67|3784
 Ehekirchen|11.10|48.63|3782
-Kanzlerfeld|10.46|52.29|3782
 Pfaffing|12.11|48.05|3782
 Wössingen|8.61|49.01|3781|Woessingen
 Hettstadt|9.81|49.80|3780
@@ -3330,7 +3146,6 @@ Holzheim|10.53|48.51|3755
 Langenbach|11.85|48.43|3755
 Gornau|13.04|50.76|3749
 Mildenau|13.07|50.59|3749
-Melverode|10.53|52.23|3748
 Mertingen|10.81|48.66|3748
 Donaustauf|12.20|49.03|3745
 Hohenthann|12.09|48.66|3741
@@ -3343,8 +3158,6 @@ Raguhn|12.28|51.71|3732
 Wehingen|8.79|48.15|3731
 Ostheim|10.23|50.46|3729
 Schöneck|12.33|50.39|3728|Schoeneck
-Deutsch Evern|10.43|53.20|3727
-Amendingen|10.18|48.00|3724
 Heimenkirch|9.90|47.63|3723
 Farchant|11.11|47.53|3722
 Weißensee|11.07|51.20|3720|Weissensee
@@ -3377,7 +3190,6 @@ Heiligenstadt|11.17|49.86|3690
 Ursensollen|11.76|49.40|3690
 Markt Rettenbach|10.40|47.95|3688
 Marktleugast|11.63|50.17|3688
-Bissingen an der Teck|9.49|48.60|3687
 Plate|11.51|53.55|3686
 Viereth-Trunstadt|10.78|49.92|3684
 Kirchdorf|10.13|48.08|3679
@@ -3390,8 +3202,6 @@ Simbach|12.74|48.57|3672
 Mühlhausen-Ehingen|8.81|47.81|3669|Muhlhausen-Ehingen
 Rosenthal|11.70|50.40|3669
 Jeßnitz|12.30|51.68|3667|Jessnitz
-Dauchingen|8.55|48.09|3665
-Schlier|9.67|47.77|3665
 Lützen|12.14|51.26|3664|Luetzen
 Weil|10.92|48.12|3664
 Dorum|8.57|53.69|3658
@@ -3401,20 +3211,15 @@ Kirtorf|9.10|50.77|3649
 Wyhl|7.65|48.17|3645
 Bad Steben|11.64|50.37|3640
 Erlau|12.95|51.01|3638
-Michelfeld|9.68|49.10|3638
 Meißenheim|7.77|48.41|3636|Meissenheim
-Marschacht|10.38|53.42|3635
 Haldenwang|10.35|47.80|3634
 Grafrath|11.17|48.12|3630
 Wallhausen|10.06|49.21|3630
 Ölbronn-Dürrn|8.75|48.97|3627|OElbronn-Duerrn
-Hausen|11.03|49.69|3625
-Zwätzen|11.62|50.96|3624|Zwaetzen
 Drage|10.26|53.41|3623
 Hechthausen|9.24|53.64|3623
 Zahna|12.79|51.91|3623
 Mühlheim an der Donau|8.88|48.03|3622|Muehlheim an der Donau
-Halsbrücke|13.35|50.95|3619|Halsbrucke
 Bad Elster|12.23|50.28|3617
 Rott|12.09|47.92|3616
 Tarmstedt|9.08|53.23|3616
@@ -3439,7 +3244,6 @@ Kirchberg an der Murr|9.34|48.94|3593
 Werbach|9.64|49.67|3589
 Bodenfelde|9.56|51.64|3588
 Icking|11.43|47.95|3586
-Nickenich|7.33|50.41|3582
 Risum-Lindholm|8.87|54.76|3581
 Satrup|9.61|54.69|3581
 Ursberg|10.45|48.26|3579
@@ -3460,7 +3264,6 @@ Stadtsteinach|11.50|50.16|3563
 Geisa|9.95|50.71|3561
 Zornheim|8.22|49.89|3559
 Warmsen|8.85|52.46|3552
-Mönkeberg|10.20|54.35|3551|Monkeberg
 Sohren|7.32|49.93|3551
 Spraitbach|9.76|48.88|3550
 Rötz|12.53|49.34|3548|Roetz
@@ -3484,12 +3287,10 @@ Schildau|12.93|51.46|3522
 Steinbach|11.65|50.15|3522
 Bad Klosterlausnitz|11.87|50.92|3521
 Halblech|10.82|47.63|3521
-Burgstetten|9.37|48.93|3515
 Thaleischweiler-Fröschen|7.58|49.27|3515|Thaleischweiler-Froschen
 Albersdorf|9.29|54.14|3514
 Annaburg|13.05|51.73|3512
 Vettelschoß|7.35|50.62|3510|Vettelschoss
-Glattbach|9.15|50.01|3506
 Loiching|12.43|48.62|3506
 Claußnitz|12.88|50.93|3505|Claussnitz
 Luhe-Wildenau|12.15|49.58|3505
@@ -3499,24 +3300,20 @@ Groß Grönau|10.75|53.80|3502|Gross Gronau
 Bösingen|8.55|48.23|3501|Bosingen
 Mansfeld|11.45|51.59|3501
 Schwindegg|12.26|48.27|3501
-Tiefenbach|12.10|48.50|3501
 Stromberg|7.77|49.94|3500
 Mauer|8.80|49.34|3498
 Nesselwang|10.50|47.62|3498
 Beuren|9.40|48.57|3492
 Biberbach|10.81|48.52|3492
-Stammham|11.87|48.30|3487
 Langenenslingen|9.38|48.15|3486
 Klein-Winternheim|8.21|49.94|3485
 Oberaula|9.47|50.85|3481
-Urmitz|7.52|50.42|3480
 Bischoffen|8.45|50.70|3478
 Göda|14.32|51.18|3476|Goeda
 Mühlheim am Bach|8.70|48.38|3476|Muhlheim am Bach
 Oranienbaum|12.41|51.80|3476
 Rimsting|12.34|47.88|3476
 Bärnau|12.43|49.81|3475|Barnau
-Notzingen|9.46|48.67|3475
 Hildrizhausen|8.97|48.62|3474
 Forstinning|11.91|48.17|3473
 Wallerstein|10.48|48.89|3473
@@ -3528,13 +3325,9 @@ Laberweinting|12.32|48.80|3463
 Stauchitz|13.21|51.24|3463
 Wackersberg|11.55|47.73|3463
 Bergtheim|10.07|49.90|3460
-Hasloh|9.92|53.69|3460
-Hoisdorf|10.32|53.66|3460
 Neuhaus-Schierschnitz|11.24|50.31|3460
 Fürstenstein|13.33|48.72|3459|Furstenstein
 Joachimsthal|13.74|52.98|3459
-Randersacker|9.98|49.76|3459
-Aiterhofen|12.62|48.85|3454
 Niederorschel|10.42|51.37|3453
 Krakow am See|12.27|53.65|3450
 Münchenbernsdorf|11.93|50.82|3450|Muenchenbernsdorf
@@ -3542,7 +3335,6 @@ Windach|11.03|48.07|3449
 Kirchenthumbach|11.73|49.75|3448
 Lebus|14.53|52.43|3447
 Kisdorf|10.01|53.81|3445
-Kley|7.36|51.49|3445
 Ahlbeck|14.19|53.67|3444
 Eigeltingen|8.90|47.86|3444
 Colbitz|11.61|52.32|3443
@@ -3550,12 +3342,10 @@ Wolfegg|9.79|47.82|3440
 Benediktbeuern|11.42|47.71|3437
 Kleinheubach|9.21|49.72|3436
 Münstermaifeld|7.36|50.25|3435|Muenstermaifeld
-Rautheim|10.59|52.24|3434
 Wilhelmsfeld|8.75|49.47|3433
 Brome|10.94|52.60|3428
 Freden|9.89|51.93|3428
 Schernberg|10.77|51.33|3427
-Trierweiler|6.56|49.76|3424
 Steinigtwolmsdorf|14.35|51.06|3422
 Cadenberge|9.06|53.77|3421
 Neuental|9.22|51.00|3420
@@ -3567,13 +3357,11 @@ Jandelsbrunn|13.70|48.73|3408
 Dipperz|9.80|50.54|3405
 Großweitzschen|13.05|51.16|3405|Grossweitzschen
 Dänischenhagen|10.13|54.43|3402|Daenischenhagen
-Michelbach an der Bilz|9.76|49.07|3401
 Neuhaus am Inn|13.42|48.46|3398
 Barchfeld|11.18|50.83|3397
 Türkenfeld|11.08|48.11|3397|Tuerkenfeld
 Haina|8.97|51.03|3395
 Eystrup|9.21|52.78|3394
-Türnich|6.76|50.86|3393|Tuernich
 Redwitz an der Rodach|11.21|50.17|3392
 Burgoberbach|10.58|49.23|3391
 Bempflingen|9.27|48.57|3390
@@ -3601,14 +3389,12 @@ Hunderdorf|12.67|48.89|3352
 Pewsum|7.10|53.43|3352
 Wildflecken|9.91|50.38|3352
 Bürgel|11.76|50.94|3351|Buergel
-Sachsen bei Ansbach|10.66|49.29|3349
 Sülfeld|10.23|53.80|3349|Sulfeld
 Rinchnach|13.20|48.95|3348
 Straßkirchen|12.72|48.83|3348|Strasskirchen
 Wesenberg|12.97|53.28|3346
 Schrecksbach|9.28|50.83|3343
 Schuttertal|7.95|48.27|3343
-Grafenrheinfeld|10.20|50.00|3342
 Stotternheim|11.04|51.05|3338
 Eberstadt|9.32|49.18|3336
 Lindow|12.98|52.97|3336
@@ -3616,35 +3402,26 @@ Burgbrohl|7.28|50.45|3332
 Jevenstedt|9.66|54.23|3332
 Höpfingen|9.43|49.60|3331|Hopfingen
 Weidhausen bei Coburg|11.14|50.20|3331
-Hoffenheim|8.84|49.27|3330
 Rickling|10.17|54.01|3328
-Kettig|7.47|50.40|3325
 Burtenbach|10.45|48.34|3323
 Ellhofen|9.32|49.15|3321
 Illerrieden|10.05|48.27|3320
-Poppenricht|11.80|49.48|3319
 Thalmassing|12.15|48.91|3317
 Bismark|11.55|52.66|3313
-Ottenhofen|8.13|48.74|3311
 Selsingen|9.21|53.37|3310
 Vordorf|10.52|52.37|3310
 Birkenheide|8.26|49.48|3309
 Mettenheim|12.47|48.27|3307
 Kobern-Gondorf|7.46|50.30|3306
 Eußenheim|9.81|49.99|3302|Eussenheim
-Niedersachswerfen|10.77|51.55|3301
 Westheim|10.82|48.39|3300
-Lohmen|14.00|50.99|3298
-Buckenhof|11.05|49.59|3296
 Eicklingen|10.19|52.55|3292
 Lustadt|8.27|49.24|3291
 Seukendorf|10.88|49.49|3287
-Alling|11.30|48.14|3286
 Geising|13.79|50.76|3283
 Königheim|9.60|49.62|3283|Konigheim
 Plessa|13.62|51.47|3283
 Elterlein|12.87|50.58|3282
-Otterstadt|8.45|49.37|3282
 Neumark|12.36|50.66|3281
 Mettlach|6.59|49.49|3279
 Baddeckenstedt|10.23|52.08|3278
@@ -3652,7 +3429,6 @@ Fridingen an der Donau|8.92|48.02|3276
 Scharnebeck|10.50|53.29|3275
 Lauben|10.30|47.78|3274
 Reinsberg|13.37|51.01|3273
-Albertstadt|13.77|51.08|3269
 Pettendorf|12.36|49.35|3268
 Hauswalde|14.09|51.15|3265
 Ulmen|6.98|50.21|3265
@@ -3665,11 +3441,8 @@ Margetshöchheim|9.86|49.84|3256|Margetshochheim
 Dermbach|10.12|50.71|3254
 Egenhofen|11.17|48.28|3252
 Graben|10.82|48.19|3250
-Holzweißig|12.31|51.60|3250|Holzweissig
 Marksuhl|10.20|50.92|3250
-Völksen|9.63|52.21|3246|Voelksen
 Gerolsbach|11.36|48.49|3244
-Hauingen|7.70|47.64|3244
 Zarrentin am Schaalsee|10.92|53.55|3243
 Buttenheim|11.03|49.80|3242
 Dassow|10.98|53.91|3242
@@ -3695,7 +3468,6 @@ Legau|10.13|47.86|3215
 Rieden an der Kötz|10.26|48.38|3213|Rieden an der Koetz
 Hillesheim|6.67|50.29|3210
 Vollersode|8.91|53.33|3209
-Wangen|9.61|48.73|3209
 Staig|9.99|48.30|3205
 Bad Salzschlirf|9.51|50.62|3204
 Saara|12.42|50.93|3199
@@ -3703,30 +3475,23 @@ Merenberg|8.19|50.51|3198
 Zingst|12.69|54.44|3198
 Teuchern|12.02|51.12|3197
 Rieste|8.01|52.48|3196
-Moos|8.93|47.72|3195
 Braubach|7.65|50.27|3192
 Mundelsheim|9.21|49.00|3191
 Geroldsgrün|11.60|50.33|3189|Geroldsgrun
 Herleshausen|10.17|51.01|3189
 Alteglofsheim|12.20|48.92|3187
 Pfaffroda|12.51|50.86|3187
-Pürgen|10.92|48.02|3186|Purgen
-Sexau|7.91|48.10|3186
 Eichstetten|7.74|48.09|3184
 Wusterwitz|12.38|52.37|3184
-Gondelsheim|8.66|49.06|3183
 Andechs|11.18|47.97|3181
 Sand|10.59|49.99|3181
-Bolheim|10.15|48.63|3180
 Elstra|14.13|51.22|3176
-Ohlsbach|7.99|48.43|3176
 Surberg|12.70|47.87|3176
 Eldagsen|9.66|52.17|3175
 Jesewitz|12.56|51.42|3174
 Krölpa|11.54|50.68|3174|Krolpa
 Mönchweiler|8.42|48.10|3173|Moenchweiler
 Hodenhagen|9.59|52.77|3168
-Bischweier|8.28|48.84|3167
 Waischenfeld|11.35|49.85|3167
 Nentershausen|9.93|51.02|3166
 Ferdinandshof|13.89|53.66|3165
@@ -3741,7 +3506,6 @@ Höckendorf|13.91|51.22|3156|Hoeckendorf
 Ebeleben|10.73|51.28|3155
 Sollstedt|10.49|51.31|3154
 Allstedt|11.39|51.40|3153
-Urbar|7.63|50.38|3152
 Brietlingen|10.44|53.33|3150
 Dassendorf|10.36|53.50|3148
 Glauburg|9.00|50.32|3147
@@ -3781,19 +3545,16 @@ Wischhafen|9.32|53.78|3110
 Asendorf|9.00|52.77|3108
 Katharinenberg|10.26|51.18|3107
 Lehrberg|10.51|49.35|3104
-Beeckerheide|6.29|51.14|3102
 Kefenrod|9.21|50.34|3101
 Wallenfels|11.47|50.27|3101
 Putlitz|12.04|53.25|3100
 Schweina|10.34|50.83|3098
 Pohlitz|12.22|50.66|3097
-Holm|9.67|53.62|3094
 Reinhardtsgrimma|13.76|50.89|3094
 Bergatreute|9.75|47.85|3093
 Orsingen-Nenzingen|8.96|47.84|3093
 Hollenstedt|9.72|53.37|3092
 Röblingen am See|11.67|51.46|3092|Roeblingen am See
-Dorf Mecklenburg|11.46|53.84|3088
 Bodolz|9.67|47.57|3086
 Wustrow|11.13|52.92|3086
 Trippstadt|7.77|49.36|3085
@@ -3803,7 +3564,6 @@ Dirmstein|8.24|49.56|3080
 Stephansposching|12.80|48.82|3080
 Irschenberg|11.92|47.83|3079
 Bad Schandau|14.15|50.92|3078
-Grünkraut|9.66|47.74|3078|Gruenkraut
 Ellefeld|12.39|50.48|3077
 Mitwitz|11.21|50.25|3076
 Hanerau-Hademarschen|9.42|54.12|3074
@@ -3818,10 +3578,8 @@ Karlshagen|13.83|54.11|3066
 Garding|8.78|54.33|3065
 Harthausen|8.35|49.29|3061
 Hohburg|12.81|51.41|3061
-Buxheim|10.13|48.00|3060
 Lichtenberg|13.42|50.83|3060
 Oppach|14.50|51.07|3060
-Schkopau|11.95|51.39|3060
 Neudietendorf|10.91|50.91|3059
 Pfatter|12.38|48.96|3059
 Walheim|9.15|49.01|3057
@@ -3840,24 +3598,18 @@ Erkheim|10.34|48.04|3046
 Lütjensee|10.36|53.65|3046|Lutjensee
 Dorndorf|10.09|50.83|3045
 Vogtareuth|12.18|47.95|3045
-Heßheim|8.31|49.55|3044|Hessheim
 Hochdorf-Assenheim|8.28|49.42|3041
 Mylau|12.27|50.62|3041
 Münchweiler an der Rodalb|7.70|49.22|3040|Muenchweiler an der Rodalb
 Aidenbach|13.09|48.57|3038
 Pampow|12.61|53.75|3037
 Kalchreuth|11.13|49.56|3031
-Oberriexingen|9.03|48.93|3029
 Gaißach|11.58|47.75|3028|Gaissach
 Bad Sulza|11.62|51.09|3027
-Klein Nordende|9.65|53.72|3027
 Aystetten|10.78|48.41|3026
 Hirzenhain|9.13|50.39|3026
-Eschollbrücken|8.57|49.81|3020|Eschollbruecken
-Untermünkheim|9.73|49.15|3019|Untermunkheim
 Bingen|9.27|48.11|3017
 Lambrechtshagen|12.02|54.10|3016
-Neuler|10.07|48.93|3016
 Rhens|7.62|50.28|3016
 Bippen|7.74|52.58|3015
 Brehna|12.21|51.56|3014
@@ -3868,8 +3620,6 @@ Gailingen|8.76|47.70|3008
 Bad Peterstal-Griesbach|8.22|48.43|3006
 Elfershausen|9.96|50.15|3005
 Frasdorf|12.29|47.80|3005
-Isernhagen-Süd|9.80|52.44|3005|Isernhagen-Sued
-Unterwellenborn|11.43|50.65|3002
 Kaisersesch|7.14|50.23|3001
 Burkau|14.17|51.18|3000
 Durlangen|9.80|48.86|3000
@@ -3883,28 +3633,21 @@ Wrestedt|10.57|52.90|2996
 Adenau|6.93|50.38|2995
 Schlieben|13.38|51.72|2994
 Uffing|11.15|47.71|2994
-Parkstetten|12.60|48.92|2992
-Hargesheim|7.83|49.86|2991
 Körle|9.51|51.17|2991|Korle
-Escheburg|10.31|53.47|2988
 Ostritz|14.93|51.01|2988
-Apensen|9.62|53.44|2987
 Ried|11.26|48.48|2987
 Unterneukirchen|12.62|48.17|2987
 Hemmingstedt|9.08|54.15|2986
 Lorup|7.64|52.92|2986
 Zell unter Aichelberg|9.57|48.65|2984
 Rieden|11.94|49.32|2983
-Kaulsdorf|11.43|50.62|2980
 Kirchanschöring|12.83|47.95|2980|Kirchanschoring
 Wintersdorf|12.35|51.05|2978
 Fintel|9.67|53.17|2975
 Neuhaus an der Pegnitz|11.55|49.63|2974
-Mengersgereuth-Hämmern|11.12|50.40|2972|Mengersgereuth-Haemmern
 Nortrup|7.86|52.62|2972
 Perlesreut|13.44|48.78|2971
 Oberelsbach|10.12|50.44|2970
-Obermichelbach|10.91|49.53|2970
 Speicher|6.63|49.93|2970
 Valley|11.78|47.89|2968
 Frauenau|13.30|48.99|2966
@@ -3919,7 +3662,6 @@ Camburg|11.71|51.06|2958
 Neuhardenberg|14.24|52.60|2957
 Eiselfing|12.24|48.04|2956
 Blender|9.13|52.92|2954
-Münster-Sarmsheim|7.89|49.94|2952|Muenster-Sarmsheim
 Kamsdorf|11.45|50.64|2951
 Mantel|12.04|49.65|2951
 Schleife|14.53|51.53|2950
@@ -3928,7 +3670,6 @@ Mamming|12.61|48.65|2948
 Rossbach|12.95|48.58|2944
 Tribsees|12.76|54.10|2942
 Bad Wilsnack|11.95|52.96|2941
-Boffzen|9.40|51.75|2941
 Bayerisch Gmain|12.90|47.72|2940
 Hatzfeld|8.55|50.99|2939
 Münchsmünster|11.68|48.77|2938|Munchsmunster
@@ -3938,21 +3679,12 @@ Zschornewitz|12.40|51.72|2936
 Kollnburg|12.86|49.05|2934
 Feilitzsch|11.93|50.37|2932
 Gremberghoven|7.05|50.91|2932
-Kubschütz|14.50|51.17|2932|Kubschutz
 Waigolshausen|10.12|49.96|2931
-Wittenförden|11.33|53.63|2931|Wittenfoerden
-Niederdorfelden|8.80|50.19|2925
-Bornim|13.00|52.43|2924
-Beindersheim|8.32|49.56|2923
-Mauerstetten|10.67|47.89|2922
-Oberreichenbach|8.67|48.73|2922
 Großhartmannsdorf|13.33|50.80|2921|Grosshartmannsdorf
 Tussenhausen|10.56|48.10|2921
-Dansweiler|6.77|50.96|2920
 Waldburg|9.72|47.75|2920
 Jetzendorf|11.42|48.43|2919
 Bargfeld-Stegen|10.19|53.77|2917
-Steinmauern|8.20|48.90|2916
 Wankendorf|10.21|54.11|2914
 Morsum|9.08|52.95|2912
 Heiligenberg|9.31|47.82|2911
@@ -3960,15 +3692,12 @@ Wolframs-Eschenbach|10.73|49.23|2911
 Haag an der Amper|11.83|48.46|2909
 Schkölen|11.82|51.04|2909|Schkoelen
 Uehlfeld|10.72|49.67|2908
-Aschau am Inn|12.35|48.20|2907
 Eibelstadt|10.00|49.72|2907
 Malterdingen|7.79|48.16|2907
 Oberried|7.95|47.93|2904
 Rödersheim-Gronau|8.26|49.43|2903|Rodersheim-Gronau
-Hahn|8.56|49.79|2900
 Hahnstätten|8.07|50.30|2900|Hahnstatten
 Zemmer|6.70|49.90|2900
-Marzling|11.79|48.41|2899
 Straßlach-Dingharting|11.51|48.00|2899|Strasslach-Dingharting
 Fahrenbach|9.15|49.43|2898
 Merkendorf|10.70|49.20|2898
@@ -3976,7 +3705,6 @@ Schwarzach|12.81|48.92|2898
 Wurmberg|8.82|48.87|2898
 Rehna|11.05|53.78|2897
 Bamenohl|7.98|51.17|2896
-Döbernitz|12.35|51.51|2896|Doebernitz
 Kallmünz|11.96|49.16|2895|Kallmunz
 Unterkirnach|8.37|48.08|2895
 Fichtenberg|9.71|48.99|2894
@@ -4007,18 +3735,15 @@ Hülben|9.41|48.52|2854|Hulben
 Astheim|8.38|49.94|2850
 Großenaspe|9.97|53.98|2849|Grossenaspe
 Newel|6.58|49.81|2849
-Betzigau|10.38|47.73|2848
 Schillingsfürst|10.26|49.29|2847|Schillingsfurst
 Partenstein|9.52|50.04|2844
 Espenhain|12.48|51.19|2843
-Greppin|12.30|51.65|2840
 Langensendelbach|11.07|49.64|2837
 Oldendorf|9.25|53.59|2834
 Queidersbach|7.63|49.37|2834
 Herrnhut|14.74|51.02|2830
 Großenwiehe|9.25|54.70|2829|Grossenwiehe
 Seeg|10.60|47.65|2829
-Weihenzell|10.62|49.35|2829
 Masserberg|10.97|50.52|2828
 Steingaden|10.87|47.70|2828
 Klostermansfeld|11.50|51.58|2824
@@ -4033,40 +3758,33 @@ Eggstätt|12.38|47.93|2809|Eggstatt
 Mönsheim|8.87|48.87|2808|Monsheim
 Bärenstein|13.03|50.50|2804|Barenstein
 Engelsberg|12.54|48.12|2801
-Haste|9.39|52.38|2800
 Sternenfels|8.85|49.05|2797
 Bockelwitz|12.96|51.20|2794
 Hoogstede|6.95|52.58|2793
 Gerwisch|11.74|52.18|2791
 Niederzissen|7.22|50.46|2791
-Lägerdorf|9.57|53.89|2790|Lagerdorf
 Bassenheim|7.46|50.36|2787
 Mariaveen|7.09|51.84|2787
 Wald|12.35|49.15|2787
 Alsleben|11.68|51.70|2786
 Elmstein|7.93|49.37|2786
 Vörstetten|7.85|48.07|2785|Vorstetten
-Faulbach|9.44|49.79|2784
 Schwallungen|10.36|50.69|2782
-Südstadt|10.56|52.23|2781|Suedstadt
 Kottenheim|7.25|50.35|2780
 Volkertshausen|8.87|47.82|2779
 Effeltrich|11.09|49.66|2771
 Arrach|12.99|49.19|2769
 Hohenlinden|11.99|48.16|2769
-Siersdorf|6.23|50.90|2768
 Nordhastedt|9.18|54.17|2764
 Cleebronn|9.04|49.05|2762
 Oberwolfach|8.22|48.32|2758
 Aichstetten|10.08|47.89|2757
-Mochau|13.18|51.13|2757
 Eichenbühl|9.33|49.71|2756|Eichenbuhl
 Baierbrunn|11.49|48.02|2755
 Straßberg|9.09|48.18|2755|Strassberg
 Halfing|12.28|47.95|2754
 Mauern|11.90|48.52|2752
 Haundorf|10.77|49.18|2751
-Golm|12.97|52.41|2750
 Herrischried|8.00|47.67|2750
 Hoppstädten-Weiersbach|7.20|49.62|2749|Hoppstadten-Weiersbach
 Struppen|14.02|50.93|2749
@@ -4078,16 +3796,12 @@ Unterthingau|10.50|47.77|2747
 Oberschneiding|12.64|48.80|2745
 Aresing|12.61|48.28|2741
 Benshausen|10.60|50.65|2736
-Schlettau|12.95|50.56|2733
 Simmozheim|8.81|48.75|2731
-Judenbach|11.22|50.40|2730
 Pleystein|12.41|49.65|2730
 Groß Twülpstedt|10.92|52.37|2729|Gross Twulpstedt
 Grebenau|9.47|50.74|2728
 Kodersdorf|14.89|51.24|2728
 Thüngersheim|9.85|49.88|2726|Thungersheim
-Wallerstädten|8.45|49.90|2725|Wallerstaedten
-Köditz|11.85|50.33|2721|Koditz
 Schönsee|12.55|49.51|2720|Schonsee
 Weisenbach|8.35|48.73|2720
 Unterpleichfeld|10.04|49.87|2718
@@ -4095,18 +3809,15 @@ Sulzburg|7.71|47.84|2717
 Derenburg|10.91|51.87|2716
 Riede|8.95|52.97|2716
 Soyen|12.21|48.11|2712
-Weiler|7.86|49.96|2712
 Lieskau|11.86|51.50|2711
 Kriebstein|13.02|51.04|2710
 Burgsinn|9.65|50.15|2709
-Kammerstein|10.97|49.29|2709
 Pech|7.11|50.65|2707
 Wimsheim|8.83|48.85|2705
 Kastl|11.68|49.37|2701
 Dreierwalde|7.50|52.33|2700
 Stadtlengsfeld|10.13|50.78|2698
 Erligheim|9.10|49.02|2697
-Loffenau|8.38|48.77|2695
 Naundorf|13.11|51.26|2695
 Hatzenbühl|8.25|49.11|2693|Hatzenbuhl
 Alsheim|8.34|49.77|2691
@@ -4116,7 +3827,6 @@ Bastheim|10.20|50.40|2689
 Hornburg|10.60|52.03|2689
 Prackenbach|12.83|49.10|2688
 Detern|7.66|53.21|2687
-Klein Offenseth-Sparrieshoop|9.69|53.80|2687
 Teichwolframsdorf|12.25|50.72|2686
 Iffeldorf|11.32|47.77|2682
 Bokel|8.77|53.39|2680
@@ -4129,31 +3839,23 @@ Lobstädt|12.45|51.13|2675|Lobstaedt
 Apelern|9.34|52.29|2673
 Dürrwangen|10.38|49.11|2673|Durrwangen
 Rengsdorf|7.50|50.50|2671
-Bittermark|7.46|51.45|2670
 Chamerau|12.75|49.20|2667
 Grasleben|11.01|52.31|2667
 Beilrode|13.07|51.57|2666
 Dummerstorf|12.23|54.01|2666
 Wieren|10.66|52.89|2666
 Lenzen|11.47|53.09|2664
-Hillerse|9.95|51.69|2663
-Binzen|7.62|47.63|2661
 Suhlendorf|10.77|52.93|2661
 Frickingen|9.27|47.81|2660
-Pilsach|11.50|49.32|2659
 Creuzburg|10.25|51.05|2658
 Berkheim|10.08|48.04|2657
 Rosenberg|10.03|49.02|2656
 Jesberg|9.15|51.00|2655
-Weißensberg|9.73|47.58|2655|Weissensberg
 Brohl-Lützing|7.33|50.48|2654|Brohl-Lutzing
 Marktl|12.84|48.26|2654
-Weyhausen|10.72|52.46|2654
 Neschwitz|14.33|51.27|2653
-Wackernheim|8.12|49.97|2652
 Roitzsch|12.26|51.58|2650
 Föhren|6.76|49.86|2649|Foehren
-Rietheim-Weilheim|8.77|48.02|2649
 Lengdorf|12.05|48.26|2648
 Merdingen|7.68|48.02|2648
 Regnitzlosau|12.05|50.30|2648
@@ -4168,10 +3870,8 @@ Kaisersbach|9.64|48.93|2638
 Möser|11.79|52.21|2637|Moser
 Großerlach|9.51|49.05|2636|Grosserlach
 Erpel|7.23|50.58|2635
-Sengenthal|11.47|49.23|2633
 Ingoldingen|9.74|48.03|2632
 Hinterzarten|8.11|47.90|2631
-Kremperheide|9.48|53.89|2625
 Leimersheim|8.35|49.12|2624
 Monsheim|8.21|49.64|2624
 Stammbach|11.69|50.15|2623
@@ -4179,14 +3879,11 @@ Buttstädt|11.42|51.12|2622|Buttstaedt
 Eggebek|9.37|54.62|2622
 Oßling|14.17|51.36|2622|Ossling
 Scheer|9.29|48.07|2622
-Arsbeck|6.21|51.14|2621
 Flonheim|8.04|49.78|2618
-Bertsdorf-Hörnitz|14.74|50.89|2616|Bertsdorf-Hoernitz
 Kemberg|12.63|51.77|2616
 Söchtenau|12.23|47.93|2616|Sochtenau
 Klein Reken|7.04|51.79|2613
 Neukirch|9.70|47.66|2612
-Inzlingen|7.69|47.59|2611
 Freihung|11.91|49.62|2610
 Chorin|13.87|52.90|2609
 Dürmentingen|9.53|48.12|2609|Durmentingen
@@ -4199,7 +3896,6 @@ Grünhain|12.81|50.58|2602|Gruenhain
 Kasendorf|11.35|50.04|2602
 Seiffen|13.45|50.65|2600
 Bockau|12.69|50.54|2599
-Geldersheim|10.16|50.04|2598
 Hardt|8.42|48.18|2598
 Moosbach|12.41|49.59|2598
 Wriedel|10.30|53.03|2596
@@ -4219,18 +3915,14 @@ Reischach|12.73|48.29|2581
 Tellingstedt|9.28|54.22|2581
 Aitrach|10.08|47.93|2580
 Helmstadt|9.71|49.76|2579
-Memmingerberg|10.22|47.99|2579
 Hinterschmiding|13.60|48.82|2578
 Büsnau|9.08|48.75|2575|Buesnau
 Drebach|13.02|50.68|2574
 Marxheim|10.95|48.74|2574
 Ostseebad Boltenhagen|11.20|53.99|2574
 Eschelbronn|8.87|49.32|2572
-Westrich|7.35|51.52|2570
 Samerberg|12.19|47.78|2569
-Langendorf|11.96|51.18|2568
 Mauth|13.58|48.89|2566
-Teistungen|10.27|51.47|2566
 Hohenleipisch|13.55|51.50|2562
 Rieseby|9.82|54.54|2561
 Wiesent|12.38|49.02|2561
@@ -4240,10 +3932,8 @@ Eitelborn|7.72|50.38|2558
 Möttingen|10.59|48.81|2558|Mottingen
 Oberharmersbach|8.13|48.37|2558
 Lunestedt|8.75|53.44|2557
-Schwabenheim|8.10|49.93|2555
 Dorndorf-Steudnitz|11.68|51.01|2550
 Kenn|6.72|49.80|2550
-Bentwisch|12.20|54.12|2549
 Friedrichstadt|9.09|54.38|2548
 Kist|9.84|49.74|2547
 Oderberg|14.05|52.87|2546
@@ -4251,14 +3941,11 @@ Iggingen|9.88|48.83|2545
 Watenbüttel|10.47|52.31|2545|Watenbuettel
 Schwarme|9.02|52.90|2544
 Klein Wanzleben|11.37|52.07|2541
-Kölln-Reisiek|9.70|53.76|2541|Kolln-Reisiek
 Ostelsheim|8.85|48.73|2541
-Sasbachwalden|8.13|48.62|2541
 Walsdorf|10.78|49.87|2541
 Dernbach|7.79|50.46|2537
 Salzmünde|11.83|51.53|2536|Salzmuende
 Steinwenden|7.53|49.46|2535
-Niederfrohna|12.72|50.90|2533
 Beckdorf|9.61|53.41|2532
 Penzlin|13.09|53.50|2532
 Salching|12.57|48.81|2532
@@ -4284,7 +3971,6 @@ Tettau|11.26|50.47|2516
 Rothenberg|8.92|49.50|2515
 Burghaslach|10.60|49.73|2514
 Kossa|12.68|51.62|2514
-Papendorf|12.13|54.04|2514
 Unlingen|9.52|48.17|2512
 Meyenburg|14.24|53.05|2511
 Gerhardshofen|10.69|49.63|2510
@@ -4303,7 +3989,6 @@ Großmaischeid|7.63|50.50|2503|Grossmaischeid
 Epfenbach|8.91|49.34|2502
 Sauldorf|9.11|47.94|2501
 Wildpoldsried|10.40|47.77|2501
-Kork|7.87|48.57|2500
 Ohorn|14.05|51.17|2500
 Pretzfeld|11.17|49.75|2499
 Embsen|10.35|53.18|2496
@@ -4314,10 +3999,8 @@ Menteroda|10.56|51.31|2494
 Benndorf|11.49|51.57|2491
 Sontheim|10.35|48.01|2490
 Adelheidsdorf|10.06|52.56|2489
-Geyen|6.79|50.98|2489
 Irxleben|11.48|52.17|2489
 Neusalza-Spremberg|14.54|51.04|2489
-Berliner Vorstadt|13.08|52.41|2488
 Großlehna|12.17|51.31|2487|Grosslehna
 Griesstätt|12.18|47.99|2485|Griesstatt
 Walkenried|10.62|51.58|2485
@@ -4331,24 +4014,20 @@ Bad Tennstedt|10.84|51.15|2480
 Weihmichl|12.05|48.60|2479
 Höchenschwand|8.17|47.73|2478|Hochenschwand
 Rethem|9.38|52.79|2478
-Königswalde|13.05|50.55|2477|Konigswalde
 Huglfing|11.17|47.77|2476
 Oldisleben|11.17|51.31|2476
 Nußdorf|12.60|47.91|2475|Nussdorf
 Weiding|12.76|49.26|2472
 Jagstzell|10.10|49.03|2470
 Johanniskirchen|12.95|48.53|2470
-Salzert|7.68|47.60|2469
 Kirchzell|9.18|49.62|2468
 Loburg|12.08|52.12|2467
 Brüsewitz|11.24|53.68|2466|Bruesewitz
 Bansin|14.14|53.97|2465
 Dörzbach|9.71|49.38|2465|Dorzbach
-Dahlewitz|13.44|52.32|2461
 Denklingen|10.85|47.92|2461
 Hochstadt|8.21|49.25|2461
 Gröbers|12.12|51.43|2460|Groebers
-Bachhagel|10.32|48.63|2459
 Horgau|10.68|48.40|2459
 Ottenbach|9.75|48.74|2459
 Schwörstadt|7.88|47.59|2459|Schworstadt
@@ -4359,15 +4038,10 @@ Ittlingen|8.93|49.19|2457
 Winningen|7.52|50.32|2457
 Gottenheim|7.73|48.05|2456
 Bothel|9.50|53.07|2455
-Bretzenheim|7.90|49.88|2455
 Gyhum|9.31|53.22|2454
-Fahrdorf|9.60|54.50|2453
 Kulmain|11.90|49.90|2452
 Weitefeld|7.93|50.73|2451
-Goldlauter|10.74|50.63|2450
-Hasseldieksdamm|10.08|54.32|2450
 Langenaltheim|10.93|48.89|2450
-Alveslohe|9.91|53.79|2449
 Clenze|10.96|52.94|2448
 Hötensleben|11.02|52.12|2445|Hotensleben
 Vilgertshofen|10.92|47.95|2445
@@ -4380,7 +4054,6 @@ Krempe|9.49|53.84|2441
 Kürnbach|8.85|49.08|2440|Kurnbach
 Egglham|13.05|48.53|2439
 Friedrichskoog|8.88|54.01|2437
-Gaiberg|8.75|49.37|2437
 Heyerode|10.32|51.16|2437
 Fußgönheim|8.29|49.46|2436|Fussgonheim
 Friedewald|9.87|50.88|2435
@@ -4389,7 +4062,6 @@ Schwanebeck|11.12|51.97|2435
 Nahe|10.14|53.79|2434
 Simmershausen|9.52|51.37|2434
 Jengen|10.73|48.00|2433
-Berkum|7.13|50.62|2432
 Klingenmünster|8.02|49.14|2432|Klingenmunster
 Neuschönau|13.48|48.88|2432|Neuschonau
 Pfaffenhausen|10.46|48.12|2429
@@ -4400,22 +4072,18 @@ Obertaufkirchen|12.28|48.26|2424
 Berglern|11.93|48.38|2423
 Brücken|7.36|49.43|2422|Bruecken
 Lutter am Barenberge|10.27|51.99|2422
-Marienwerder|9.62|52.41|2422
 Neckargerach|9.07|49.40|2419
 Wanna|8.81|53.74|2419
 Lindwedel|9.69|52.61|2418
 Heigenbrücken|9.37|50.03|2417|Heigenbruecken
 Bad Kohlgrub|11.05|47.67|2416
-Hattstedt|9.02|54.53|2416
 Seehausen am Staffelsee|11.18|47.69|2416
 Unter-Abtsteinach|8.79|49.53|2414
 Hördt|8.33|49.17|2413|Hordt
 Jöhstadt|13.09|50.51|2413|Joehstadt
 Bolanden|8.01|49.64|2412
 Geiselwind|10.47|49.77|2412
-Zschortau|12.36|51.48|2412
 Ronshausen|9.85|50.95|2409
-Rüdesheim|7.81|49.85|2408|Rudesheim
 Osdorf|10.02|54.43|2407
 Pleiskirchen|12.60|48.31|2407
 Elxleben|10.95|51.05|2405
@@ -4426,11 +4094,7 @@ Vilsheim|12.11|48.45|2404
 Mutzschen|12.89|51.26|2402
 Röslau|11.98|50.08|2402|Roslau
 Eschenau|9.40|49.14|2400
-Irsch|6.70|49.73|2400
-Neuensalz|12.22|50.50|2400
 Wörth an der Isar|12.34|48.62|2400|Worth an der Isar
-Harsleben|11.10|51.87|2395
-Wichlinghofen|7.49|51.45|2395
 Bad Grund|10.24|51.81|2393
 Gehrde|8.00|52.58|2391
 Bann|7.62|49.38|2390
@@ -4442,20 +4106,16 @@ Schashagen|10.88|54.14|2385
 Osteel|7.25|53.54|2383
 Braunsbach|9.79|49.20|2382
 Rehling|10.93|48.48|2381
-Södel|8.80|50.39|2380|Soedel
 Warmensteinach|11.78|49.99|2379
 Großenseebach|10.87|49.63|2378|Grossenseebach
 Niederkirchen bei Deidesheim|8.21|49.41|2378
 Roßla|11.08|51.46|2378|Rossla
 Pähl|11.18|47.90|2377|Pahl
-Roxheim|7.81|49.86|2375
 Briesen|14.28|52.34|2374
 Berghaupten|7.99|48.41|2372
 Buch am Ahorn|9.56|49.54|2372
-Hollenbach|11.07|48.48|2372
 Mühlingen|9.02|47.92|2370|Muhlingen
 Breklum|8.98|54.60|2365
-Obergurig|14.40|51.13|2361
 Wittislingen|10.42|48.62|2360
 Markt Wald|10.58|48.14|2359
 Miltach|12.77|49.16|2359
@@ -4468,10 +4128,8 @@ Neumagen-Dhron|6.90|49.86|2355
 Mihla|10.33|51.08|2353
 Westerholt|7.46|53.59|2353
 Klosterlechfeld|10.83|48.16|2351
-Roggentin|12.20|54.07|2348
 Petting|12.82|47.91|2346
 Tannheim|10.08|48.00|2346
-Hostedde|7.53|51.56|2345
 Prittriching|10.93|48.20|2345
 Tawern|6.52|49.67|2345
 Gefell|11.86|50.44|2344
@@ -4482,10 +4140,7 @@ Fell|6.78|49.77|2342
 Pfaffenhofen|8.98|49.06|2342
 Weilbach|9.22|49.67|2342
 Reinsfeld|6.88|49.68|2341
-Mühlau|12.77|50.90|2340|Muhlau
-Berngau|11.40|49.25|2338
 Brüssow|14.13|53.40|2338|Bruessow
-Dogern|8.17|47.61|2337
 Fladungen|10.15|50.52|2337
 Theilheim|10.03|49.75|2337
 Lupburg|11.76|49.16|2336
@@ -4495,7 +4150,6 @@ Löbejün|11.90|51.64|2335|Loebejuen
 Mieste|11.21|52.48|2335
 Freudental|9.06|49.01|2333
 Waldböckelheim|7.72|49.82|2333|Waldbockelheim
-Altendiez|7.98|50.37|2332
 Lentföhrden|9.89|53.87|2332|Lentfohrden
 Niemegk|12.69|52.07|2332
 Treis-Karden|7.30|50.17|2332
@@ -4503,8 +4157,6 @@ Veringenstadt|9.21|48.19|2332
 Dollbergen|10.18|52.41|2331
 Glatten|8.51|48.44|2331
 Köfering|12.20|48.93|2329|Kofering
-Beeck|6.31|51.13|2328
-Britz|13.81|52.89|2327
 Osburg|6.78|49.72|2327
 Wolfersdorf|11.71|48.48|2327
 Bad Rippoldsau-Schapbach|8.33|48.43|2326
@@ -4512,62 +4164,45 @@ Hohn|9.50|54.30|2326
 Bahnhof Reken|7.04|51.80|2325
 Prutting|12.20|47.89|2325
 Schafflund|9.18|54.76|2323
-Darlingerode|10.73|51.85|2321
 Zeltingen-Rachtig|7.02|49.95|2321
 Gachenbach|11.23|48.50|2320
 Eldingen|10.34|52.68|2318
 Kröv|7.08|49.98|2318|Krov
 Julbach|12.96|48.25|2317
-Eschenbach|9.67|48.65|2316
 Salmtal|6.85|49.93|2316
-Neundorf|11.57|51.82|2315
 Wartmannsroth|9.78|50.17|2313
-Öpfingen|9.80|48.29|2312|Opfingen
-Holzhausen|8.14|50.74|2311
 Neubrunn|9.67|49.73|2311
 Salz|10.21|50.31|2311
-Dehrn|8.10|50.42|2307
 Leibertingen|9.01|48.04|2307
 Mespelbrunn|9.29|49.91|2307
-Bechhofen|7.40|49.35|2306
 Ellerstadt|8.26|49.46|2304
 Hanhofen|8.34|49.32|2304
 Kirchehrenbach|11.15|49.73|2304
-Kohlberg|9.34|48.56|2304
 Langlingen|10.28|52.56|2303
 Uebigau|13.30|51.59|2300
 Nauort|7.63|50.47|2299
-Vögelsen|10.35|53.27|2299|Voegelsen
 Seitingen-Oberflacht|8.72|48.02|2298
 Thiendorf|13.74|51.29|2298
 Heldrungen|11.22|51.30|2297
 Seedorf|10.41|54.05|2297
 Breitenworbis|10.43|51.41|2296
-Oberdorla|10.42|51.17|2296
-Ockenheim|7.97|49.94|2295
 Reichenschwand|11.37|49.51|2295
 Edesheim|8.13|49.26|2294
-Kloppenheim|8.31|50.09|2294
 Mainbernheim|10.22|49.71|2294
 Lauterecken|7.59|49.65|2292
 Börßum|10.58|52.07|2291|Boerssum
 Zeilarn|12.84|48.30|2291
 Jerichow|12.03|52.50|2289
 Parkstein|12.07|49.73|2289
-Bad Eilsen|9.10|52.24|2288
 Gebesee|10.93|51.11|2287
 Rhaunen|7.34|49.86|2287
 Hohenthurm|12.10|51.52|2285
-Irchwitz|12.22|50.65|2285
 Bad Brambach|12.32|50.22|2284
 Wang|11.94|48.50|2284
-Prisdorf|9.77|53.68|2283
 Rogätz|11.77|52.32|2283|Rogatz
 Zeiskam|8.25|49.23|2283
 Eilsleben|11.21|52.15|2282
-Timmerlah|10.45|52.24|2282
 Unterreichenbach|8.71|48.82|2282
-Hermaringen|10.26|48.60|2281
 Pastetten|11.94|48.20|2281
 Sauensiek|9.60|53.38|2281
 Painten|11.82|49.00|2280
@@ -4577,13 +4212,11 @@ Kirchweidach|12.65|48.09|2274
 Nordendorf|10.83|48.59|2274
 Puschendorf|10.83|49.52|2274
 Wiedemar|12.20|51.47|2274
-Großkugel|12.15|51.42|2272|Grosskugel
 Kerzenheim|8.06|49.58|2271
 Wanderup|9.33|54.68|2270
 Pemfling|12.62|49.27|2267
 Gornsdorf|12.88|50.70|2266
 Gruibingen|9.64|48.59|2266
-Wasserliesch|6.54|49.71|2265
 Hohnhorst|9.37|52.37|2262
 Selmsdorf|10.86|53.88|2261
 Opfenbach|9.83|47.63|2260
@@ -4592,35 +4225,28 @@ Deinste|9.44|53.53|2258
 Wiehe|11.41|51.27|2258
 Benneckenstein|10.72|51.67|2256
 Hohenkammer|11.53|48.42|2256
-Kiebitzreihe|9.61|53.78|2256
 Geschwenda|10.83|50.73|2255
 Eisenbach|8.27|47.96|2254
-Windischleuba|12.47|51.02|2254
 Dobel|8.50|48.80|2252
 Niederwinkling|12.80|48.88|2252
 Bockenheim|8.18|49.61|2251
 Bendestorf|9.96|53.34|2250
 Banzkow|11.52|53.52|2249
 Obercunnersdorf|13.56|50.92|2249
-Wohltorf|10.29|53.52|2249
 Aach|8.85|47.84|2248
 Holtland|7.58|53.28|2248
 Arberg|10.62|49.14|2247
 Bollschweil|7.79|47.92|2247
 Friedenweiler|8.26|47.92|2247
 Teuschnitz|11.38|50.40|2247
-Wees|9.52|54.81|2247
 Ducherow|13.78|53.76|2246
 Elmenhorst|10.26|53.77|2244
 Weichering|11.32|48.72|2244
-Mehring|12.78|48.18|2242
 Panschwitz-Kuckau|14.20|51.23|2242
 Süderlügum|8.91|54.87|2242|Suederluegum
-Heidgraben|9.68|53.71|2241
 Leinzell|9.88|48.85|2241
 Adelsried|10.72|48.42|2240
 Bernbeuren|10.78|47.74|2240
-Dettingen|9.72|48.26|2240
 Danndorf|10.91|52.42|2239
 Igstadt|8.33|50.08|2239
 Bücken|9.13|52.78|2238|Buecken
@@ -4628,7 +4254,6 @@ Eitting|11.89|48.36|2238
 Kirchensittenbach|11.42|49.56|2238
 Geiersthal|12.98|49.05|2236
 Sayda|13.42|50.71|2235
-Weddingstedt|9.09|54.23|2235
 Aholming|12.91|48.74|2234
 Kurort Gohrisch|14.11|50.91|2234
 Nachterstedt|11.33|51.80|2232
@@ -4642,7 +4267,6 @@ Sosa|12.65|50.50|2223
 Wechselburg|12.78|51.00|2223
 Leezen|11.50|53.66|2222
 Heede|7.30|52.99|2221
-Sillenstede|7.99|53.57|2220
 Heimbuchenthal|9.30|49.89|2219
 Löbnitz|12.46|51.59|2216|Lobnitz
 Rötgesbüttel|10.53|52.42|2216|Rotgesbuttel
@@ -4659,30 +4283,21 @@ Groß Köris|13.66|52.17|2205|Gross Koeris
 Kordel|6.63|49.83|2205
 Wachenroth|10.71|49.75|2205
 Wietzen|9.08|52.71|2205
-Ilmmünster|11.50|48.48|2204|Ilmmunster
-Insheim|8.15|49.16|2203
 Gutach|8.21|48.25|2202
 Rieschweiler-Mühlbach|7.50|49.23|2201|Rieschweiler-Muehlbach
-Fürstenhausen|6.87|49.24|2200|Fuerstenhausen
 Neukalen|12.79|53.82|2199
 Wiesensteig|9.63|48.56|2199
-Muldenstein|12.35|51.67|2197
 Gomadingen|9.39|48.40|2196
-Eimeldingen|7.60|47.63|2194
 Hehlen|9.47|51.99|2193
 Hessigheim|9.19|48.99|2193
 Laar|8.25|52.36|2193
 Willmering|12.67|49.25|2193
 Bad Bibra|11.59|51.21|2192
 Fremdingen|10.46|48.97|2192
-Rottenacker|9.69|48.23|2192
-Wasbek|9.90|54.07|2192
-Dohma|13.93|50.92|2190
 Grossenbrode|11.08|54.38|2190
 Ruhmannsfelden|12.98|48.98|2190
 Wewelsburg|8.65|51.61|2190
 Bartholomä|9.99|48.75|2189|Bartholoma
-Lahe|9.82|52.42|2189
 Roßhaupten|10.47|48.43|2189|Rosshaupten
 Waldthurn|12.33|49.67|2189
 Hespe|9.11|52.33|2188
@@ -4690,20 +4305,17 @@ Oberpframmern|11.81|48.02|2188
 Wefensleben|11.16|52.18|2188
 Vieselbach|11.15|51.00|2187
 Obertrubach|11.35|49.70|2185
-Saffig|7.42|50.38|2184
 Wilburgstetten|10.40|49.02|2183
 Sperenberg|13.37|52.14|2180
 Lottstetten|8.57|47.63|2179
 Osternienburg|12.03|51.79|2179
 Schulenburg|9.78|52.19|2178
 Spiegelberg|9.44|49.04|2178
-Deutzen|12.43|51.11|2176
 Kirchdorf im Wald|13.27|48.91|2176
 Unterdietfurt|12.67|48.38|2174
 Barendorf|10.52|53.23|2173
 Raisting|11.10|47.92|2173
 Zachenberg|13.00|48.97|2173
-Holzmaden|9.52|48.63|2172
 Krombach|9.21|50.08|2172
 Dittelsheim-Heßloch|8.24|49.74|2171|Dittelsheim-Hessloch
 Schafstädt|11.77|51.38|2170|Schafstaedt
@@ -4713,20 +4325,17 @@ Westerstetten|9.95|48.52|2166
 Mittel-Gründau|9.11|50.23|2165|Mittel-Gruendau
 Breitenberg|13.79|48.70|2163
 Ipsheim|10.48|49.53|2162
-Gottfrieding|12.54|48.64|2160
 Felde|9.94|54.30|2159
 Presseck|11.56|50.23|2159
 Grosselfingen|8.89|48.33|2158
 Rosche|10.75|52.99|2157
 Hohenfels|11.85|49.20|2156
-Ribbesbüttel|10.51|52.43|2156|Ribbesbuttel
 Muhr am See|10.72|49.15|2155
 Sachsenhagen|9.27|52.40|2154
 Zielitz|11.68|52.29|2154
 Lauenbrück|9.56|53.20|2152|Lauenbruck
 Waal|10.78|48.00|2152
 Waidhofen|11.34|48.58|2152
-Weitersburg|7.60|50.42|2152
 Itzstedt|10.16|53.81|2151
 Lohberg|13.11|49.18|2151
 Ringelai|13.47|48.81|2151
@@ -4734,11 +4343,9 @@ Dirlewang|10.50|48.00|2148
 Zwiefalten|9.46|48.23|2148
 Rieneck|9.65|50.09|2147
 Colmberg|10.41|49.35|2142
-Reichersbeuern|11.63|47.77|2142
 Schauenstein|11.74|50.28|2142
 Weibersbrunn|9.37|49.93|2142
 Erkenbrechtsweiler|9.43|48.56|2139
-Melsbach|7.48|50.48|2139
 Dietersheim|10.54|49.56|2138
 Geiselbach|9.20|50.12|2135
 Filsum|7.63|53.24|2134
@@ -4747,9 +4354,6 @@ Hohenwarth|12.93|49.20|2132
 Iggensbach|13.14|48.73|2132
 Scheden|9.73|51.45|2132
 Sipplingen|9.10|47.80|2132
-Lawalde|14.60|51.08|2131
-Meerbeck|9.15|52.34|2130
-Pforzen|10.61|47.93|2130
 Neu Kaliß|11.29|53.17|2128|Neu Kaliss
 Prettin|12.92|51.66|2128
 Blaibach|12.82|49.17|2127
@@ -4760,10 +4364,8 @@ Kirchgellersen|10.29|53.23|2122
 Toppenstedt|10.11|53.26|2122
 Rechtsupweg|7.32|53.53|2121
 Waidhaus|12.50|49.64|2121
-Schirmitz|12.17|49.65|2120
 Falkenau|13.12|50.86|2119
 Mackenbach|7.58|49.47|2119
-Benningen|10.22|47.97|2118
 Erfde|9.32|54.31|2118
 Bargstedt|9.44|53.46|2117
 Thiersheim|12.13|50.08|2117
@@ -4789,9 +4391,7 @@ Schönhausen|12.04|52.58|2100|Schoenhausen
 Ammerndorf|10.85|49.42|2099
 Westeregeln|11.39|51.96|2099
 Assamstadt|9.69|49.43|2098
-Dingelsdorf|9.16|47.74|2098
 Ebendorf|11.57|52.19|2096
-Albertshofen|10.17|49.77|2094
 Kleinrinderfeld|9.84|49.70|2094
 Großörner|11.49|51.62|2092|Grossoerner
 Illschwang|11.68|49.45|2091
@@ -4821,7 +4421,6 @@ Wessobrunn|11.02|47.87|2076
 Beltheim|7.46|50.11|2075
 Elsendorf|11.81|48.71|2073
 Bischofsgrün|11.80|50.05|2072|Bischofsgruen
-Deiningen|10.57|48.87|2070
 Miehlen|7.83|50.23|2070
 Landscheid|6.77|49.98|2067
 Münsterhausen|10.46|48.31|2067|Munsterhausen
@@ -4829,27 +4428,19 @@ Niederkirchen|7.70|49.58|2067
 Niepars|12.92|54.31|2067
 Adelberg|9.60|48.76|2065
 Remlingen|10.67|52.11|2065
-Borstel-Hohenraden|9.82|53.68|2064
 Handorf|10.35|53.34|2063
 Karsdorf|11.66|51.27|2063
-Grünendeich|9.61|53.57|2061|Grunendeich
 Neusorg|11.97|49.93|2061
-Niedernwöhren|9.15|52.35|2061|Niedernwohren
 Lampertswalde|13.68|51.31|2060
 Wolfstein|7.60|49.58|2060
 Hettingen|9.23|48.22|2059
 Arnschwang|12.82|49.28|2058
 Altfraunhofen|12.17|48.45|2057
 Kötzschau|12.13|51.31|2057|Koetzschau
-Spay|7.65|50.26|2056
 Bordelum|8.93|54.63|2053
 Horka|14.26|51.26|2053
-Ottensoos|11.34|49.51|2051
-Feldhausen|6.97|51.61|2050
 Obergriesbach|11.07|48.42|2050
 Rhumspringe|10.30|51.58|2050
-Schneppenhausen|8.58|49.93|2050
-Bönebüttel|10.06|54.08|2049|Bonebuttel
 Arnbruck|13.00|49.13|2048
 Wettin|11.81|51.59|2046
 Altenau|10.44|51.80|2045
@@ -4857,7 +4448,6 @@ Förderstedt|11.63|51.90|2045|Foerderstedt
 Bühlerzell|9.92|49.00|2044|Buhlerzell
 Polsingen|10.71|48.92|2042
 Saldenburg|13.36|48.77|2040
-Hackenheim|7.90|49.83|2037
 Sankt Andreasberg|10.52|51.71|2037
 Schönthal|12.60|49.35|2037|Schonthal
 Wolpertshausen|9.84|49.17|2037
@@ -4865,7 +4455,6 @@ Kitzen|12.22|51.22|2036
 Rottenbach|11.17|50.69|2036
 Eichenried|11.78|48.28|2035
 Teunz|12.38|49.48|2035
-Kirrweiler|8.16|49.30|2034
 Berkenthin|10.64|53.73|2033
 Krün|11.28|47.51|2032|Kruen
 Marienhafe|7.27|53.52|2032
@@ -4873,10 +4462,8 @@ Schwanfeld|10.14|49.92|2032
 Berghülen|9.76|48.46|2031|Berghulen
 Jänschwalde|14.50|51.86|2031|Janschwalde
 Kelberg|6.92|50.29|2031
-Pobershau|13.22|50.64|2031
 Illmensee|9.37|47.86|2030
 Osten|9.19|53.70|2030
-Friedersdorf|12.37|51.65|2028
 Nordrach|8.08|48.40|2027
 Rieder|11.17|51.73|2026
 Seth|10.17|53.85|2026
@@ -4887,14 +4474,12 @@ Greifenberg|11.08|48.07|2024
 Ausleben|11.11|52.09|2023
 Buchholz|9.56|53.01|2023
 Wremen|8.52|53.65|2023
-Ofterschwang|10.23|47.50|2021
 Schönfeld|13.70|51.30|2021|Schonfeld
 Esselbach|9.53|49.86|2018
 Weidenthal|8.00|49.42|2018
 Altendorf|11.17|50.08|2017
 Ammerthal|11.76|49.44|2017
 Groß Oesingen|10.46|52.65|2017|Gross Oesingen
-Legefeld|11.29|50.93|2017
 Neinstedt|11.09|51.75|2017
 Velgast|12.81|54.27|2016
 Waldrach|6.75|49.75|2015
@@ -4902,58 +4487,41 @@ Lostau|11.74|52.21|2014
 Sulzheim|10.33|49.95|2014
 Aitrang|10.53|47.82|2012
 Edelsfeld|11.70|49.58|2012
-Kummerfeld|9.79|53.69|2012
-Rothwesten|9.52|51.39|2009
 Simmertal|7.52|49.81|2009
 Egmating|11.80|48.00|2008
-Bichl|11.41|47.72|2007
 Oberdischingen|9.83|48.30|2006
 Ranis|11.57|50.66|2006
 Helpsen|9.12|52.31|2005
 Hetzerath|6.82|49.88|2005
 Katzwinkel|7.82|50.81|2005
-Igel|6.55|49.71|2003
 Wirsberg|11.61|50.11|2003
-Delingsdorf|10.25|53.71|2002
 Piesport|6.92|49.89|2001
-Birgte|7.65|52.25|2000
-Fedderwarden|8.04|53.56|2000
 Niederroth|11.39|48.32|2000
 Schillig|8.02|53.70|2000
-Sickenhausen|9.18|48.53|2000
-Waffenbrunn|12.67|49.27|1999
 Ralingen|6.50|49.82|1997
 Badenhausen|10.20|51.77|1996
 Langenstein|10.99|51.86|1996
 Oeversee|9.43|54.70|1996
-Fambach|10.37|50.73|1995
 Plaue|10.90|50.78|1995
 Gräfentonna|10.73|51.09|1991|Graefentonna
 Langeoog|7.48|53.75|1990
 Neusitz|10.23|49.37|1990
 Osloß|10.68|52.47|1990|Osloss
 Schmiedefeld am Rennsteig|10.81|50.61|1989
-Untersteinach|11.52|50.13|1989
 Lubmin|13.62|54.14|1987
 Lehrensteinsfeld|9.33|49.13|1986
 Kindelbrück|11.09|51.26|1985|Kindelbrueck
-Lohe-Rickelshof|9.07|54.19|1985
-Weilersbach|11.12|49.75|1985
 Greffern|8.01|48.75|1984
 Möllenhagen|12.93|53.52|1984|Moellenhagen
 Dienheim|8.35|49.84|1981
 Wahlbach|8.06|50.76|1981
-Holzdorf|11.28|50.94|1978
 Markt Bibart|10.42|49.65|1978
 Garz|13.35|54.32|1977
 Gau-Bischofsheim|8.27|49.92|1977
-Theißen|12.11|51.09|1977|Theissen
 Rothenbuch|9.39|49.97|1976
-Windischholzhausen|11.09|50.95|1976
 Thal|10.39|50.92|1975
 Parsau|10.89|52.53|1973
 Teising|12.61|48.23|1971
-Hangard|7.21|49.38|1970
 Prohn|13.02|54.37|1970
 Pörnbach|11.47|48.62|1969|Pornbach
 Widdern|9.42|49.32|1967
@@ -4963,14 +4531,12 @@ Glaubitz|13.38|51.32|1962
 Thuine|7.49|52.50|1962
 Jacobsdorf|14.35|52.33|1960
 Neufra|9.48|48.13|1960
-Pirk|12.17|49.63|1960
 Walpertskirchen|11.98|48.26|1960
 Groß Kummerfeld|10.08|54.05|1958|Gross Kummerfeld
 Siek|10.30|53.64|1958
 Aham|12.16|48.35|1957
 Stödtlen|10.30|49.00|1957|Stodtlen
 Otzing|12.81|48.76|1956
-Remse|12.57|50.85|1956
 Viöl|9.18|54.57|1956|Viol
 Waldbreitbach|7.42|50.55|1956
 Breitenbach|9.78|50.96|1955
@@ -4979,7 +4545,6 @@ Wonfurt|10.47|50.02|1955
 Höingen|8.92|50.72|1954|Hoeingen
 Hadmersleben|11.30|51.99|1953
 Kell|6.82|49.63|1953
-Spardorf|11.06|49.61|1953
 Windesheim|7.82|49.90|1951
 Altleiningen|8.07|49.51|1950
 Gablenz|14.67|51.53|1950
@@ -4993,34 +4558,26 @@ Hörgertshausen|11.87|48.55|1944|Horgertshausen
 Raubach|7.62|50.57|1944
 Neidlingen|9.56|48.58|1943
 Beetzendorf|11.09|52.70|1942
-Birenbach|9.66|48.75|1941
 Kößlarn|13.12|48.37|1941|Kosslarn
 Nagel|11.92|49.98|1941
 Motten|9.77|50.40|1939
 Samswegen|11.56|52.26|1939
 Bad Sülze|12.66|54.11|1938|Bad Suelze
 Donnersdorf|10.42|49.97|1938
-Pinzberg|11.10|49.69|1938
 Taching am See|12.73|47.96|1937
-Harbke|11.05|52.19|1935
-Hettenshausen|11.50|48.50|1935
 Aidhausen|10.43|50.15|1934
 Sünching|12.35|48.88|1934|Sunching
 Hassel|8.83|52.70|1933
 Midlum|8.62|53.73|1933
-Kaltenengers|7.55|50.42|1932
 Unnau|7.91|50.65|1932
 Appel|9.75|53.39|1930
-Rimschweiler|7.38|49.22|1930
 Albersweiler|8.03|49.22|1929
 Usedom|13.92|53.88|1929
 Grünbach|12.36|50.45|1927|Gruenbach
 Kuhardt|8.31|49.15|1927
 Henfenfeld|11.39|49.50|1926
 Reichartshausen|8.95|49.35|1926
-Heisterbacherrott|7.23|50.70|1925
 Heuchlingen|9.94|48.85|1925
-Münsterdorf|9.54|53.90|1924|Munsterdorf
 Körner|10.59|51.23|1923|Korner
 Rhinow|12.34|52.75|1923
 Gutenzell-Hürbel|9.98|48.12|1922|Gutenzell-Hurbel
@@ -5030,14 +4587,10 @@ Langenbogen|11.78|51.48|1918
 Siedlinghausen|8.47|51.25|1918
 Bromskirchen|8.63|51.09|1917
 Narsdorf|12.72|51.02|1917
-Ahlsdorf|11.47|51.55|1912
-Markersbach|12.86|50.54|1912
 Dorfprozelten|9.38|49.78|1911
-Leiferde|10.51|52.20|1911
 Balge|9.19|52.72|1909
 Gusterath|6.72|49.70|1909
 Horhausen|7.53|50.59|1908
-Dernau|7.05|50.53|1907
 Droyßig|12.03|51.04|1907|Droyssig
 Lichte|11.18|50.52|1906
 Kurort Jonsdorf|14.71|50.86|1905
@@ -5049,7 +4602,6 @@ Sachsenhausen|9.01|51.24|1903
 Pullenreuth|12.00|49.93|1902
 Immenreuth|11.87|49.90|1901
 Kirchberg an der Iller|10.08|48.13|1901
-Rauen|14.03|52.33|1901
 Elkenroth|7.88|50.73|1900
 Probsteierhagen|10.29|54.36|1899
 Radbruch|10.29|53.31|1899
@@ -5057,13 +4609,11 @@ Kaltennordheim|10.16|50.63|1896
 Erlbach|12.37|50.32|1895
 Niederalteich|13.02|48.77|1895
 Singhofen|7.83|50.27|1895
-Leutesdorf|7.38|50.45|1894
 Weinsheim|7.77|49.83|1893
 Offstein|8.24|49.61|1891
 Tremsbüttel|10.31|53.74|1891|Tremsbuttel
 Werben|14.18|51.82|1891
 Bernitt|11.89|53.90|1890
-Jägervorstadt|13.05|52.41|1889|Jaegervorstadt
 Kissenbrück|10.59|52.11|1889|Kissenbruck
 Rittersgrün|12.79|50.48|1889|Rittersgruen
 Römhild|10.54|50.40|1888|Roemhild
@@ -5072,15 +4622,12 @@ Ebergötzen|10.11|51.57|1886|Ebergoetzen
 Jembke|10.76|52.50|1886
 Pettstadt|10.93|49.83|1886
 Ering|13.15|48.30|1885
-Schmalfeld|9.98|53.88|1885
-Leimbach|10.20|50.82|1881
 Schönborn|13.49|51.60|1881|Schonborn
 Teupitz|13.62|52.13|1881
 Bischbrunn|9.49|49.87|1880
 Wülknitz|13.40|51.37|1877|Wulknitz
 Bechtheim|8.29|49.73|1876
 Alt Duvenstedt|9.64|54.36|1875
-Rüdnitz|13.63|52.72|1875|Rudnitz
 Zandt|12.73|49.15|1875
 Arzbach|7.75|50.38|1874
 Eschach|9.87|48.89|1874
@@ -5096,13 +4643,10 @@ Maitenbeth|12.09|48.15|1868
 Ruppertshofen|9.82|48.88|1868
 Tannhausen|10.36|48.98|1868
 Gelting|9.90|54.75|1867
-Müllheim-Feldberg|7.64|47.77|1866|Muellheim-Feldberg
 Eckartsberga|11.56|51.12|1865
 Gerzen|12.43|48.51|1864
 Ramsen|8.01|49.54|1863
 Wansleben|11.75|51.46|1862
-Pratau|12.64|51.84|1861
-Immelborn|10.28|50.79|1860
 Blekendorf|10.66|54.28|1859
 Bramstedt|8.69|53.37|1857
 Süpplingen|10.90|52.23|1857|Supplingen
@@ -5112,13 +4656,11 @@ Stötten am Auerberg|10.69|47.74|1856|Stotten am Auerberg
 Marktschellenberg|13.04|47.70|1855
 Schondra|9.86|50.27|1855
 Gerswalde|13.75|53.17|1854
-Oerel|9.06|53.48|1854
 Schleching|12.39|47.72|1854
 Elbe|10.28|52.08|1853
 Hagelstadt|12.22|48.90|1852
 Hennstedt|9.16|54.29|1852
 Wolfertschwenden|10.27|47.89|1852
-Zscherndorf|12.27|51.61|1852
 Sankt Märgen|8.09|48.01|1850|Sankt Margen
 Kleinkahl|9.28|50.11|1849
 Stöttwang|10.72|47.88|1847|Stottwang
@@ -5135,7 +4677,6 @@ Rettenbach|12.45|49.07|1841
 Lünne|7.43|52.43|1835|Luenne
 Brennberg|12.40|49.07|1834
 Hohendodeleben|11.50|52.10|1834
-Mainstockheim|10.15|49.77|1834
 Rasdorf|9.90|50.72|1833
 Nauendorf|11.89|51.60|1832
 Obernheim-Kirchenarnbach|7.58|49.35|1831
@@ -5147,10 +4688,8 @@ Wallertheim|8.05|49.84|1826
 Westendorf|10.72|47.93|1825
 Eisdorf am Harz|10.18|51.76|1824
 Schiltberg|11.25|48.46|1824
-Bei der Höhne|9.11|53.51|1823|Bei der Hoehne
 Monzingen|7.59|49.80|1823
 Eppishausen|10.52|48.17|1822
-Kerspleben|11.10|51.01|1822
 Patersdorf|12.98|49.02|1822
 Schenkenzell|8.37|48.31|1822
 Borkheide|12.85|52.22|1821
@@ -5162,7 +4701,6 @@ Fuchsstadt|9.93|50.11|1819
 Rullstorf|10.53|53.29|1819
 Langenburg|9.86|49.25|1817
 Solnhofen|11.00|48.90|1817
-Börtlingen|9.63|48.75|1816|Bortlingen
 Alsenz|7.82|49.72|1815
 Dachsbach|10.71|49.64|1815
 Ebersbach-Musbach|9.58|47.97|1815
@@ -5172,15 +4710,12 @@ Blankenrath|7.30|50.04|1812
 Woringen|10.20|47.92|1812
 Groß Rosenburg|11.89|51.92|1811|Gross Rosenburg
 Konzell|12.71|49.07|1810
-Trunkelsberg|10.22|48.00|1810
 Vorra|11.49|49.56|1810
 Bienrode|10.53|52.32|1808
 Hartenholm|10.06|53.90|1808
-Ponitz|12.42|50.86|1808
 Sandstedt|8.52|53.36|1808
 Michelsneukirchen|12.55|49.12|1806
 Ramsau|12.23|48.17|1806
-Schöngeising|11.20|48.14|1806|Schongeising
 Jersbek|10.22|53.74|1804
 Neidenstein|8.88|49.32|1804
 Dorfchemnitz|12.84|50.66|1803
@@ -5188,10 +4723,8 @@ Marktzeuln|11.17|50.17|1803
 Moisburg|9.70|53.41|1802
 Sparneck|11.84|50.16|1802
 Antriftal|9.19|50.79|1801
-Niederlauer|10.18|50.29|1801
 Sülzbach|9.34|49.15|1800|Suelzbach
 Jünkerath|6.58|50.34|1799|Juenkerath
-Himmelstadt|9.80|49.92|1798
 Ottersheim|8.23|49.19|1798
 Quarnbek|9.99|54.33|1798
 Holtgast|7.58|53.63|1796
@@ -5199,27 +4732,20 @@ Schönau-Berzdorf|14.88|51.06|1796|Schoenau-Berzdorf
 Scheuring|10.90|48.17|1794
 Kollmar|9.48|53.73|1793
 Reut|13.12|48.59|1793
-Breitenfelde|10.63|53.61|1792
 Eggermühlen|7.82|52.57|1792|Eggermuhlen
-Vagen|11.88|47.87|1792
 Bad Suderode|11.12|51.73|1791
 Rehden|8.48|52.61|1790
-Großbardau|12.70|51.20|1787|Grossbardau
 Crostau|14.46|51.08|1786
 Dittenheim|10.79|49.06|1786
-Wetschen|8.45|52.61|1785
 Dotternhausen|8.79|48.23|1784
 Meudt|7.89|50.50|1783
 Rammelsbach|7.44|49.54|1783
 Röthenbach|9.97|47.62|1783|Rothenbach
 Barum|10.41|53.35|1782
 Ihlienworth|8.92|53.74|1779
-Marktsteft|10.14|49.70|1779
-Staad|9.21|47.68|1779
 Thalfang|7.00|49.75|1779
 Hohenleuben|12.05|50.71|1778
 Reeßum|9.21|53.13|1778|Reessum
-Hergisdorf|11.48|51.53|1777
 Train|11.83|48.73|1777
 Odernheim|7.70|49.77|1776
 Zaisenhausen|8.81|49.11|1776
@@ -5233,7 +4759,6 @@ Rechtmehring|12.16|48.12|1772
 Eglofs|9.93|47.66|1771
 Rottenbuch|10.97|47.73|1771
 Königsfeld|12.75|51.07|1770|Konigsfeld
-Vachendorf|12.61|47.84|1770
 Ahausen|9.31|53.06|1769
 Aufhausen|12.28|48.87|1767
 Bruchweiler-Bärenbach|7.80|49.12|1767|Bruchweiler-Barenbach
@@ -5241,14 +4766,12 @@ Hattert|7.77|50.67|1767
 Elsdorf-Westermühlen|9.52|54.27|1766|Elsdorf-Westermuhlen
 Flechtingen|11.24|52.33|1766
 Monakam|8.75|48.79|1765
-Wildenhain|13.48|51.31|1765
 Hofstetten|10.97|48.01|1764
 Groß Börnecke|11.47|51.88|1763|Gross Boernecke
 Koserow|14.00|54.05|1763
 Adenbüttel|10.45|52.38|1762|Adenbuettel
 Kettenkamp|7.83|52.59|1760
 Bach|12.38|49.40|1759
-Norddeich|7.16|53.61|1759
 Untermerzbach|10.86|50.13|1759
 Heimertingen|10.15|48.03|1758
 Hedersleben|11.25|51.86|1757
@@ -5257,18 +4780,13 @@ Arneburg|12.01|52.68|1754
 Franzburg|12.88|54.19|1754
 Syrau|12.08|50.54|1754
 Wölpinghausen|9.23|52.42|1754|Wolpinghausen
-Hain-Gründau|9.14|50.24|1753|Hain-Gruendau
 Kettershausen|10.27|48.18|1753
-Niedercunnersdorf|14.66|51.05|1753
 Fleckeby|9.70|54.48|1751
 Juist|7.00|53.68|1751
 Langenneufnach|10.60|48.27|1751
-Jüngersdorf|6.37|50.81|1750|Juengersdorf
 Leese|9.12|52.50|1749
-Nieder-Gründau|9.11|50.21|1749|Nieder-Gruendau
 Ramsau bei Berchtesgaden|12.90|47.61|1748
 Flossenbürg|12.35|49.73|1747|Flossenburg
-Kramerhof|13.05|54.35|1747
 Börgerende-Rethwisch|11.93|54.14|1744|Boergerende-Rethwisch
 Damp|10.02|54.58|1743
 Haseldorf|9.59|53.64|1743
@@ -5280,7 +4798,6 @@ Vockerode|12.35|51.85|1741
 Völkenrode|10.44|52.30|1741|Voelkenrode
 Berstadt|8.87|50.43|1740
 Feilbingert|7.80|49.77|1739
-Stoßdorf|7.25|50.78|1739|Stossdorf
 Bidingen|10.73|47.83|1738
 Hermersberg|7.63|49.32|1738
 Stiefenhofen|10.00|47.59|1738
@@ -5288,12 +4805,8 @@ Saarhölzbach|6.61|49.52|1737|Saarhoelzbach
 Guttau|14.56|51.26|1736
 Kronburg|10.16|47.90|1736
 Aholfing|12.47|48.94|1735
-Deusen|7.43|51.54|1735
-Oelixdorf|9.56|53.93|1735
-Kirchheim an der Weinstraße|8.18|49.54|1734|Kirchheim an der Weinstrasse
 Spechbach|8.88|49.35|1734
 Bayerbach|12.30|48.70|1733
-Ohmden|9.53|48.65|1733
 Stadt Wehlen|14.03|50.96|1733
 Wistedt|9.68|53.27|1732
 Ornbau|10.66|49.18|1730
@@ -5302,7 +4815,6 @@ Ostseebad Prerow|12.58|54.44|1728
 Hinterweidenthal|7.75|49.20|1727
 Katzweiler|7.70|49.50|1727
 Höfen an der Enz|8.58|48.80|1726|Hofen an der Enz
-Heiligenstedten|9.47|53.93|1724
 Hergensweiler|9.78|47.62|1723
 Vinningen|7.55|49.16|1723
 Innernzell|13.28|48.85|1722
@@ -5316,17 +4828,13 @@ Wilstedt|9.10|53.19|1718
 Albisheim|8.09|49.65|1717
 Hornbach|7.37|49.19|1717
 Atting|12.49|48.89|1716
-Hornhausen|11.17|52.05|1716
 Zweiflingen|9.52|49.26|1716
 Stedesdorf|7.67|53.62|1715
-Schellhorn|10.29|54.23|1714
 Neupotz|8.32|49.12|1713
 Drakenburg|9.21|52.69|1712
-Wiesenthau|11.14|49.71|1711
 Dürrlauingen|10.43|48.47|1710|Durrlauingen
 Eresing|11.02|48.09|1709
 Estorf|9.14|52.59|1709
-Ruderatshofen|10.58|47.82|1709
 Westergellersen|10.25|53.23|1709
 Alerheim|10.62|48.85|1708
 Altenahr|6.99|50.52|1707
@@ -5334,31 +4842,21 @@ Beesten|7.50|52.43|1707
 Pinnow|11.55|53.60|1706
 Triebel|12.12|50.37|1705
 Trebgast|11.55|50.07|1704
-Breese|11.79|53.00|1703
 Hochstadt am Main|11.17|50.15|1702
 Stadtprozelten|9.41|49.78|1702
-Tettenweis|13.27|48.44|1702
-Oberröblingen|11.31|51.44|1701|Oberroeblingen
 Eisenharz|9.96|47.69|1700
 Hemdingen|9.84|53.76|1700
-Schaalby|9.63|54.55|1700
 Mühlenbach|8.12|48.25|1698|Muhlenbach
 Stützerbach|10.87|50.63|1698|Stuetzerbach
-Bobbau|12.27|51.69|1697
-Fahrenkrug|10.25|53.94|1697
 Attenweiler|9.70|48.13|1696
-Zinna|12.95|51.57|1696
 Gestorf|9.71|52.21|1695
 Zernien|10.88|53.07|1695
 Böbing|10.99|47.76|1694|Boebing
 Dürbheim|8.79|48.06|1694|Durbheim
-Ködnitz|11.53|50.10|1694|Koednitz
 Blindheim|10.62|48.63|1693
 Ellenberg|10.22|49.02|1693
-Friesenhagen|7.81|50.90|1692
 Starkenberg|12.31|50.98|1692
 Kleinlangheim|10.28|49.77|1691
-Niedernissa|11.10|50.95|1691
 Ostseebad Dierhagen|12.36|54.29|1691
 Pronstorf|10.47|53.96|1690
 Bliedersdorf|9.57|53.48|1689
@@ -5379,50 +4877,39 @@ Blankenbach|9.23|50.07|1683
 Haselbach|13.39|48.65|1683
 Stulln|12.13|49.42|1683
 Zerf|6.68|49.60|1683
-Framersheim|8.17|49.76|1682
 Obersüßbach|11.95|48.62|1682|Obersussbach
 Finningen|10.50|48.65|1681
 Kroppenstedt|11.31|51.94|1681
 Wörlitz|12.42|51.84|1681|Woerlitz
-Zöblitz|13.23|50.66|1681|Zoeblitz
 Bergwitz|12.59|51.79|1679
 Röttingen|9.97|49.51|1679|Rottingen
 Wandersleben|10.85|50.90|1679
 Aiglsbach|11.71|48.69|1677
-Siegelsbach|9.09|49.27|1677
 Deilingen|8.79|48.17|1676
 Krummennaab|12.10|49.83|1675
 Langenleuba-Niederhain|12.59|50.96|1675
-Pouch|12.40|51.62|1675
 Ronsberg|10.42|47.90|1675
 Banteln|9.75|52.07|1674
 Jugenheim|8.08|49.89|1673
 Rodleben|12.20|51.90|1673
 Unterreit|12.33|48.12|1673
-Albig|8.12|49.77|1672
 Etzenricht|12.10|49.63|1672
 Fischbach|7.71|49.09|1672
-Niederfüllbach|10.99|50.22|1672|Niederfuellbach
 Gudow|10.77|53.56|1668
 Gundersheim|8.20|49.70|1668
 Ahnsbeck|10.29|52.61|1667
-Krauthausen|10.27|51.02|1667
 Püchersreuth|12.23|49.75|1667|Puchersreuth
 Alpenrod|7.87|50.63|1664
 Saulgrub|11.02|47.67|1664
 Sommerhausen|10.03|49.70|1664
 Huisheim|10.70|48.83|1663
-Schlaitdorf|9.22|48.60|1663
 Enkirch|7.13|49.98|1662
 Reichertsheim|12.28|48.20|1662
 Reichling|10.93|47.92|1662
 Wölfis|10.78|50.81|1662|Woelfis
 Dombühl|10.29|49.25|1660|Dombuhl
 Marktschorgast|11.65|50.09|1660
-Burglauer|10.18|50.28|1658
 Mertesdorf|6.73|49.77|1658
-Schobüll|9.01|54.51|1658|Schobuell
-Nübbel|9.62|54.27|1656|Nubbel
 Osann-Monzel|6.95|49.92|1655
 Oberweißbach|11.14|50.58|1653|Oberweissbach
 Sieverstedt|9.47|54.64|1653
@@ -5430,14 +4917,10 @@ Lunden|9.03|54.33|1652
 Mönchenholzhausen|11.15|50.97|1652|Moenchenholzhausen
 Erlenmoos|9.98|48.07|1650
 Frankleben|11.93|51.31|1650
-Niederklein|9.00|50.79|1650
 Steinkirchen|9.61|53.57|1650
 Seeburg|10.15|51.57|1649
 Hochstetten-Dhaun|7.50|49.80|1648
-Oberottmarshausen|10.86|48.24|1648
 Büchenbeuren|7.28|49.92|1647|Buechenbeuren
-Eschenlohe|12.03|48.02|1647
-Würgendorf|8.13|50.76|1646|Wuergendorf
 Argenthal|7.60|49.97|1645
 Hormersdorf|12.88|50.67|1645
 Höhnstedt|11.74|51.50|1645|Hoehnstedt
@@ -5446,7 +4929,6 @@ Marnheim|8.04|49.63|1642
 Niederelbert|7.81|50.41|1642
 Artlenburg|10.49|53.37|1640
 Crawinkel|10.78|50.78|1640
-Dornach|11.68|48.15|1640
 Fischerbach|8.11|48.29|1639
 Ziltendorf|14.62|52.21|1639
 Lieberose|14.30|51.98|1638
@@ -5454,19 +4936,13 @@ Aub|10.07|49.55|1637
 Minfeld|8.15|49.07|1637
 Rentweinsdorf|10.80|50.06|1637
 Gröden|13.57|51.40|1636|Groden
-Luisenthal|6.90|49.25|1636
 Trogen|11.95|50.37|1636
-Niederwangen|9.80|47.67|1635
 Langsur|6.50|49.72|1634
 Volkenschwand|11.88|48.60|1634
 Euerdorf|10.02|50.15|1632
-Kamp-Bornhofen|7.62|50.22|1632
 Wattenheim|8.06|49.52|1632
-Langenaubach|8.18|50.72|1631
 Mittelstetten|11.10|48.25|1630
 Tschernitz|14.62|51.58|1630
-Bösdorf|10.49|54.14|1629|Boesdorf
-Neckarzimmern|9.13|49.32|1629
 Oberbergkirchen|12.38|48.30|1629
 Greußenheim|9.77|49.82|1628|Greussenheim
 Clausen|7.68|49.26|1626
@@ -5485,8 +4961,6 @@ Sandesneben|10.49|53.69|1620
 Buchdorf|10.83|48.78|1619
 Buckow|14.07|52.57|1619
 Hahnheim|8.24|49.86|1619
-Rath-Anhoven|6.33|51.11|1619
-Gaberndorf|11.28|51.00|1618
 Klietz|12.07|52.67|1618
 Rastow|11.43|53.46|1618
 Kurort Oybin|14.74|50.84|1617
@@ -5494,9 +4968,6 @@ Offenhausen|11.41|49.45|1616
 Gerdau|10.42|52.97|1614
 Pittenhart|12.39|47.98|1614
 Bevenrode|10.58|52.34|1613
-Marloffstein|11.06|49.62|1612
-Ließem|7.16|50.65|1611|Liessem
-Seggebruch|9.09|52.30|1611
 Brunnen|10.97|48.23|1609
 Pfarrweisach|10.73|50.15|1608
 Wilsum|6.85|52.54|1608
@@ -5510,16 +4981,12 @@ Hiltpoltstein|11.32|49.66|1601
 Panker|10.57|54.33|1601
 Staudernheim|7.69|49.78|1601
 Ennetach|9.32|48.05|1600
-Merkenbach|8.30|50.66|1600
-Obermeitingen|10.81|48.15|1600
 Oberrotweil|7.64|48.09|1600
 Stadtkyll|6.53|50.35|1600
 Zscherben|11.87|51.47|1600
 Haunsheim|10.37|48.60|1599
 Rottleberode|10.95|51.52|1599
 Freckenfeld|8.11|49.06|1597
-Wendisch Evern|10.47|53.22|1597
-Brey|7.63|50.27|1596
 Saal an der Saale|10.36|50.32|1595
 Südergellersen|10.30|53.21|1595|Sudergellersen
 Vestenbergsgreuth|10.65|49.69|1595
@@ -5528,9 +4995,7 @@ Zappendorf|11.80|51.51|1592
 Schornsheim|8.18|49.85|1590
 Willanzheim|10.23|49.68|1590
 Lalling|13.14|48.85|1589
-Birlenbach|8.00|50.36|1587
 Mehltheuer|12.04|50.55|1587
-Neukamperfehn|7.56|53.34|1587
 Atzendorf|11.60|51.92|1586
 Beesenlaublingen|11.70|51.71|1586
 Stapelfeld|10.21|53.61|1586
@@ -5541,35 +5006,26 @@ Weibern|7.15|50.41|1585
 Erlabrunn|9.84|49.86|1584
 Laugna|10.70|48.53|1583
 Hurlach|10.81|48.12|1582
-Maierhöfen|10.05|47.65|1582|Maierhofen
 Westensee|9.90|54.27|1582
 Wulfsen|10.14|53.30|1582
 Kasseedorf|10.72|54.17|1581
 Partenheim|8.08|49.88|1581
 Pfronstetten|9.36|48.28|1581
 Serrig|6.57|49.58|1580
-Altrich|6.91|49.96|1579
-Dattenberg|7.29|50.55|1579
 Wulkenzin|13.17|53.54|1579
 Hemslingen|9.60|53.09|1578
 Küllstedt|10.28|51.28|1578|Kuellstedt
-Kromsdorf|11.37|51.00|1577
 Oberstadion|9.69|48.19|1577
 Urbach-Überdorf|7.59|50.56|1577|Urbach-UEberdorf
 Vrees|7.77|52.89|1577
 Zarpen|10.52|53.87|1577
 Aga|12.08|50.95|1576
-Heeßen|9.10|52.23|1576|Heessen
-Schermen|11.81|52.23|1575
-Siersleben|11.54|51.60|1575
-Limbach|12.25|50.58|1574
 Ahlden|9.55|52.76|1573
 Mitteleschenbach|10.80|49.21|1573
 Bad Neualbenreuth|12.44|49.98|1572
 Deensen|9.59|51.86|1570
 Lübstorf|11.41|53.73|1570|Luebstorf
 Nonnenhorn|9.61|47.57|1570
-Niederdresselndorf|8.14|50.72|1569
 Adelshofen|11.12|48.18|1568
 Heinbockel|9.33|53.57|1568
 Neubörger|7.45|52.96|1568|Neuborger
@@ -5580,15 +5036,11 @@ Hohenberg an der Eger|12.22|50.10|1567
 Welschingen|8.76|47.82|1567
 Mönchsroth|10.36|49.02|1566|Monchsroth
 Oberreute|9.94|47.56|1566
-Hacheney|7.49|51.48|1565
-Barkelsby|9.84|54.50|1564
 Haßbergen|9.23|52.73|1563|Hassbergen
 Jüchsen|10.50|50.48|1563|Juechsen
-Neu Fahrland|13.04|52.45|1563
 Oppin|12.03|51.55|1563
 Schwenningen|9.00|48.10|1563
 Etzelwang|11.59|49.53|1562
-Grabenstetten|9.46|48.52|1562
 Pracht|7.65|50.76|1562
 Rantrum|9.13|54.44|1562
 Langendernbach|8.05|50.54|1560
@@ -5596,9 +5048,7 @@ Albaching|12.11|48.11|1558
 Bergen an der Dumme|10.96|52.89|1558
 Winterhausen|10.02|49.71|1558
 Achtrup|9.03|54.79|1557
-Drübeck|10.72|51.86|1557|Druebeck
 Selzen|8.26|49.86|1557
-Sechshelden|8.25|50.75|1556
 Bischleben-Stedten|10.98|50.93|1554
 Gingst|13.26|54.46|1554
 Obernheim|8.86|48.16|1554
@@ -5613,15 +5063,10 @@ Frose|11.38|51.80|1549
 Emkendorf|9.85|54.26|1548
 Tirpersdorf|12.25|50.43|1548
 Dexheim|8.32|49.85|1547
-Tarforst|6.69|49.74|1546
-Neuerburg|6.95|50.00|1545
 Hohenburg|11.80|49.30|1544
 Priesendorf|10.71|49.91|1544
 Wolmirsleben|11.48|51.95|1544
 Kleinsendelbach|11.16|49.60|1542
-Gremsdorf|10.83|49.70|1541
-Hiltenfingen|10.72|48.16|1541
-Leißling|11.91|51.18|1541|Leissling
 Zwota|12.42|50.35|1541
 Werftpfuhl|13.79|52.66|1540
 Basdahl|9.00|53.45|1539
@@ -5640,7 +5085,6 @@ Breiholz|9.52|54.21|1535
 Neu Darchau|10.89|53.23|1535
 Bell|7.23|50.38|1534
 Mertloch|7.31|50.27|1534
-Deisenhausen|10.33|48.26|1533
 Oldersum|7.34|53.33|1533
 Paunzhausen|11.56|48.47|1533
 Süstedt|8.92|52.86|1533|Suestedt
@@ -5654,18 +5098,13 @@ Poxdorf|11.12|49.94|1528
 Sonnen|13.72|48.68|1528
 Dranske|13.23|54.63|1527
 Görzke|12.38|52.17|1526|Goerzke
-Riestedt|11.36|51.49|1526
 Steeden|8.13|50.42|1526
-Böttingen|8.80|48.10|1525|Bottingen
-Lauenhagen|9.21|52.36|1524
 Friesenried|10.53|47.87|1523
 Niedermohr|7.47|49.46|1523
 Günzach|10.44|47.82|1522|Guenzach
 Rammenau|14.13|51.15|1522
 Langeneichstädt|11.74|51.35|1520|Langeneichstaedt
 Schopp|7.68|49.35|1520
-Wiemersdorf|9.90|53.96|1520
-Geusa|11.94|51.34|1519
 Löf|7.43|50.23|1519|Lof
 Trossin|12.82|51.62|1519
 Maring-Noviand|7.00|49.93|1518
@@ -5681,14 +5120,11 @@ Merxheim|7.56|49.79|1514
 Treia|9.32|54.52|1514
 Seelingstädt|12.24|50.77|1513|Seelingstaedt
 Freudenburg|6.53|49.54|1512
-Hohenfurch|10.90|47.85|1512
 Ostenfeld|9.23|54.46|1512
 Sankt Goarshausen|7.71|50.16|1511
 Klitten|14.61|51.35|1510
 Crossen an der Elster|11.98|50.97|1509
-Leubnitz|12.36|50.72|1509
 Wasserleben|10.76|51.92|1509
-Teugn|12.01|48.89|1508
 Georgenberg|12.42|49.70|1507
 Gielow|12.75|53.70|1506
 Wolfsegg|11.98|49.11|1506
@@ -5696,16 +5132,13 @@ Oberschefflenz|9.28|49.42|1505
 Sukow|11.56|53.54|1505
 Crinitz|13.77|51.73|1504
 Stubenberg|13.08|48.32|1503
-Eisenburg|10.21|48.01|1502
 Gremersdorf|10.93|54.33|1502
 Gundremmingen|10.40|48.50|1502
 Langballig|9.64|54.80|1502
 Wieda|10.59|51.63|1501
-Hilbersdorf|12.95|50.85|1500
 Jagsthausen|9.47|49.31|1500
 Ladelund|9.02|54.84|1500
 Martinhagen|9.29|51.29|1500
-Friedelsheim|8.22|49.45|1499
 Wincheringen|6.43|49.61|1499
 Adelzhausen|11.14|48.36|1498
 Mönchsdeggingen|10.58|48.78|1497|Monchsdeggingen
@@ -5713,23 +5146,16 @@ Langenmosen|11.21|48.61|1496
 Schwarzhofen|12.34|49.38|1496
 Weißenborn-Lüderode|10.42|51.53|1495|Weissenborn-Luederode
 Kadenbach|7.73|50.38|1494
-Rümmingen|7.64|47.64|1494|Ruemmingen
 Schaufling|13.07|48.85|1494
 Tülau|10.88|52.58|1494|Tulau
 Besch|6.37|49.50|1493
 Gillenfeld|6.90|50.13|1493
 Pechbrunn|12.17|49.97|1493
 Schwaförden|8.83|52.74|1493|Schwaforden
-Klein Rönnau|10.32|53.96|1492|Klein Roennau
 Niemberg|12.09|51.55|1492
-Kirchworbis|10.40|51.41|1491
 Dersum|7.27|52.96|1490
-Holthausen|7.44|51.57|1490
-Langenorla|11.58|50.74|1490
 Bechtolsheim|8.19|49.80|1489
 Kessin|13.31|53.73|1489
-Rohrenfels|11.16|48.69|1489
-Sierksdorf|10.77|54.07|1489
 Haidmühle|13.78|48.83|1488|Haidmuhle
 Kottgeisering|11.13|48.12|1488
 Schnega|10.89|52.89|1488
@@ -5737,23 +5163,17 @@ Uchtspringe|11.60|52.54|1487
 Freienwill|9.49|54.73|1486
 Hainsfarth|10.62|48.96|1486
 Plötzkau|11.68|51.75|1486|Plotzkau
-Destedt|10.71|52.24|1482
-Weißkeißel|14.72|51.49|1481|Weisskeissel
 Burgpreppach|10.65|50.14|1480
 Jesenwang|11.13|48.17|1480
 Oberschweinbach|11.16|48.24|1480
 Ayl|6.55|49.63|1479
-Baalberge|11.80|51.76|1479
-Schönstedt|10.58|51.12|1479|Schoenstedt
 Teicha|11.95|51.56|1479
-Gönnheim|8.24|49.45|1478|Gonnheim
 Hohenwarthe|11.72|52.23|1475
 Reichenbach-Steegen|7.55|49.50|1474
 Büsingen|8.69|47.70|1473|Busingen
 Winklarn|12.48|49.43|1473
 Dellfeld|7.47|49.23|1472
 Gräfenhain|10.70|50.82|1472|Graefenhain
-Lehmkuhlen|10.37|54.23|1472
 Schweigen-Rechtenbach|7.96|49.05|1472
 Seulingen|10.16|51.54|1472
 Gammelsdorf|11.95|48.55|1471
@@ -5761,45 +5181,34 @@ Schirnding|12.23|50.08|1471
 Lehmen|7.45|50.28|1470
 Jungingen|9.04|48.33|1469
 Wülfershausen|10.34|50.33|1469|Wuelfershausen
-Ermlitz|12.16|51.39|1468
 Drangstedt|8.76|53.61|1467
 Mühlanger|12.75|51.85|1467|Muehlanger
 Kluse|7.34|52.94|1466
 Wendisch Rietz|14.01|52.22|1466
 Burgwindheim|10.60|49.83|1465
 Nennslingen|11.13|49.05|1465
-Niederdorla|10.45|51.16|1464
 Lutzerath|7.01|50.13|1463
 Münchsteinach|10.60|49.64|1463|Muenchsteinach
 Lassan|13.85|53.95|1462
-Niederneisen|8.05|50.33|1462
 Roigheim|9.34|49.36|1462
 Waabs|9.99|54.53|1462
-Bösenbrunn|12.10|50.40|1460|Bosenbrunn
-Dennheritz|12.47|50.81|1460
 Leiwen|6.88|49.82|1460
 Garstedt|10.16|53.28|1459
 Gräfendorf|9.74|50.12|1459|Grafendorf
 Niederbreitbach|7.42|50.53|1459
 Salgen|10.48|48.13|1459
 Schloßvippach|11.15|51.10|1459|Schlossvippach
-Abtsdorf|12.73|51.89|1457
 Seibersbach|7.72|49.97|1457
 Weyerbusch|7.55|50.72|1456
 Aislingen|10.46|48.51|1455
 Eddelak|9.15|53.95|1455
-Uichteritz|11.92|51.21|1455
 Langenhahn|7.92|50.58|1454
-Mehrstetten|9.57|48.38|1454
-Obersöchering|11.22|47.73|1454|Obersochering
 Wendelsheim|8.00|49.77|1453
-Thür|7.28|50.36|1450|Thuer
 Küsten|11.06|52.98|1449|Kuesten
 Ruppertsweiler|7.69|49.20|1449
 Sterup|9.74|54.73|1449
 Hilgert|7.69|50.46|1448
 Mötzing|12.37|48.89|1447|Motzing
-Borgstedt|9.71|54.33|1446
 Sielenbach|11.17|48.40|1446
 Wallgau|11.28|47.52|1446
 Witzhave|10.34|53.57|1446
@@ -5810,20 +5219,14 @@ Kirchlauter|10.72|50.04|1445
 Steinbergkirche|9.76|54.75|1445
 Störnstein|12.21|49.73|1445|Stoernstein
 Wiesthal|9.43|50.03|1445
-Wört|10.27|49.03|1444|Wort
-Otter|9.74|53.24|1443
 Sankt Leonhard am Wonneberg|12.72|47.92|1443
 Todtenweis|10.93|48.52|1443
 Großenstein|12.20|50.90|1441|Grossenstein
 Missen-Wilhams|10.12|47.60|1441
-Pfofeld|10.84|49.11|1441
-Norheim|7.81|49.81|1438
 Buttlar|9.95|50.76|1437
 Hirschfeld|13.62|51.38|1436
 Emersacker|10.67|48.49|1435
-Heiligenroth|7.87|50.45|1435
 Kottweiler-Schwanden|7.53|49.48|1435
-Rümmelsheim|7.86|49.93|1435|Rummelsheim
 Unterammergau|11.03|47.62|1435
 Weißandt-Gölzau|12.07|51.67|1434|Weissandt-Goelzau
 Apfelstädt|10.89|50.90|1433|Apfelstaedt
@@ -5832,11 +5235,8 @@ Veckenstedt|10.73|51.90|1433
 Weiltingen|10.45|49.04|1433
 Borkwalde|12.83|52.25|1432
 Eldena|11.42|53.23|1432
-Rothenstein|11.60|50.85|1432
 Sommerach|10.21|49.83|1432
 Tucheim|12.18|52.29|1431
-Nohra|11.26|50.96|1430
-Tüllingen|7.64|47.60|1430|Tuellingen
 Inning am Holz|12.08|48.35|1429
 Richtenberg|12.89|54.20|1429
 Waake|10.06|51.56|1429
@@ -5845,16 +5245,11 @@ Borstel|8.97|52.67|1427
 Malliß|11.33|53.21|1427|Malliss
 Finsterbergen|10.59|50.83|1426
 Gammelshausen|9.65|48.64|1426
-Dibbesdorf|10.60|52.30|1425
 Oberschwarzach|10.41|49.86|1425
 Dahlenwarsleben|11.54|52.20|1424
 Geslau|10.32|49.37|1424
 Grattersdorf|13.15|48.80|1424
 Außernzell|13.20|48.72|1423|Aussernzell
-Breitbrunn|12.15|48.04|1423
-Ebertsheim|8.11|49.57|1423
-Nottensdorf|9.60|53.49|1423
-Wittnau|7.82|47.95|1423
 Evessen|10.71|52.19|1422
 Zurow|11.61|53.86|1421
 Dabel|11.90|53.66|1419
@@ -5864,53 +5259,38 @@ Busenberg|7.83|49.13|1418
 Lübow|11.52|53.85|1418|Luebow
 Trinwillershagen|12.62|54.25|1418
 Nahrendorf|10.81|53.17|1417
-Frauenneuharting|12.05|48.04|1416
 Ruppertsberg|8.20|49.40|1416
 Wechingen|10.61|48.89|1416
 Borne|11.56|51.95|1415
-Bubesheim|10.25|48.43|1414
-Hasloch|9.49|49.79|1414
 Mielkendorf|10.04|54.28|1414
-Scheubengrobsdorf|12.03|50.87|1413
 Rattiszell|12.66|49.03|1412
 Buttelstedt|11.34|51.08|1411
 Kunreuth|11.53|50.23|1411
 Perkam|12.44|48.86|1411
 Aufseß|11.23|49.88|1410|Aufsess
 Hohenpolding|12.13|48.38|1410
-Wimmelburg|11.51|51.52|1410
 Golzow|12.60|52.28|1409
 Großweil|11.30|47.68|1409|Grossweil
 Mehlmeisel|11.86|49.97|1409
 Malborn|6.98|49.72|1408
-Kasbach-Ohlenberg|7.27|50.58|1406
 Trabitz|11.90|49.80|1406
 Kirchenpingarten|11.78|49.93|1405
 Karbach|9.64|49.87|1403
 Weselberg|7.61|49.34|1402
 Klotten|7.20|50.17|1401
 Stolberg|10.96|51.57|1401
-Britten|6.68|49.52|1400
 Groß Ammensleben|11.52|52.23|1400|Gross Ammensleben
 Hüttisheim|9.94|48.28|1400|Huttisheim
 Stöckse|9.34|52.64|1400|Stockse
 Üxheim|6.75|50.35|1399|Uxheim
 Köngernheim|8.25|49.85|1398|Kongernheim
-Wesseln|9.08|54.21|1398
 Mariaposching|12.80|48.83|1397
 Steinhorst|10.40|52.69|1397
 Hammerbrücke|12.41|50.44|1395|Hammerbruecke
 Pölzig|12.20|50.95|1395|Polzig
 Brockel|9.52|53.10|1394
-Appenheim|8.03|49.93|1393
-Gutenstetten|10.63|49.62|1393
-Cospeda|11.56|50.95|1392
-Großniedesheim|8.31|49.58|1392|Grossniedesheim
 Kellmünz|10.13|48.12|1391|Kellmunz
-Niederwerth|7.62|50.40|1391
 Wittmar|10.64|52.13|1391
-Lachen|10.24|47.95|1390
-Syburg|7.49|51.43|1390
 Gartow|11.46|53.02|1389
 Weng|12.37|48.66|1389
 Wallerfing|12.88|48.68|1388
@@ -5922,21 +5302,13 @@ Lintig|8.88|53.60|1385
 Mehren|6.88|50.18|1385
 Landsberied|11.17|48.17|1384
 Döllnitz|12.03|51.41|1383|Doellnitz
-Grünhainichen|13.15|50.77|1383|Gruenhainichen
 Leupoldsgrün|11.80|50.30|1382|Leupoldsgrun
 Marktoffingen|10.47|48.93|1382
-Stallwang|12.23|48.56|1382
-Weißdorf|11.85|50.18|1382|Weissdorf
 Wiesenau|14.59|52.23|1382
 Horstedt|9.23|53.18|1381
 Angern|11.73|52.35|1380
-Kakenstorf|9.76|53.30|1380
 Goßwitz|11.48|50.64|1379|Gosswitz
-Großschweidnitz|14.64|51.07|1377|Grossschweidnitz
-Niederdorf|12.79|50.73|1377
-Wiedergeltingen|10.67|48.04|1377
 Lengenwang|10.60|47.70|1375
-Viereck|14.04|53.55|1375
 Ebnath|11.93|49.95|1374
 Stadensen|10.56|52.88|1374
 Fünfstetten|10.77|48.83|1373|Fuenfstetten
@@ -5946,7 +5318,6 @@ Markt Berolzheim|10.84|49.01|1370
 Unteregg|10.47|47.97|1370
 Wusterhusen|13.62|54.11|1370
 Beiersdorf|14.54|51.07|1369
-Greiling|11.62|47.77|1369
 Thüngen|9.86|49.94|1369|Thungen
 Herschweiler-Pettersheim|7.35|49.48|1368
 Meddersheim|7.62|49.78|1368
@@ -5957,7 +5328,6 @@ Liebstadt|13.86|50.86|1367
 Mickhausen|10.64|48.24|1367
 Schwabstedt|9.19|54.40|1367
 Osterfeld|11.93|51.08|1365
-Stetten|10.44|48.02|1365
 Grünenbach|10.01|47.63|1364|Gruenenbach
 Kropstädt|12.75|51.96|1364|Kropstaedt
 Pennigsehl|9.03|52.64|1364
@@ -5979,41 +5349,29 @@ Eichigt|12.17|50.35|1354
 Dausenau|7.77|50.33|1353
 Mödingen|10.43|48.64|1353|Moedingen
 Wildenberg|11.90|48.73|1353
-Attenhofen|11.85|48.65|1352
 Baisweil|10.54|47.94|1352
 Friedenfels|12.10|49.88|1352
-Osterspai|7.61|50.24|1351
 Wurmsham|12.33|48.35|1351
 Didderse|10.40|52.38|1350
 Urspringen|9.67|49.90|1350
-Zeppelinheim|8.61|50.04|1350
 Ziesendorf|12.04|53.99|1350
 Siedenburg|8.94|52.69|1349
 Steimel|7.63|50.62|1349
-Wiltingen|6.59|49.66|1349
 Trautskirchen|10.59|49.46|1348
-Glindenberg|11.68|52.24|1347
 Ramerberg|12.15|48.02|1346
-Irsee|10.57|47.91|1345
 Kosel|9.76|54.51|1345
-Reimlingen|10.52|48.82|1345
 Quern|9.72|54.76|1344
-Schwabsoien|10.83|47.83|1344
 Kuddewörde|10.40|53.59|1343|Kuddeworde
 Hagnau|9.32|47.68|1342
-Radis|12.51|51.75|1342
 Wallmerod|7.95|50.48|1341
 Häusern|8.17|47.75|1340|Hausern
 Niederrieden|10.18|48.06|1340
 Bausendorf|7.00|50.02|1339
-Dobien|12.61|51.91|1339
 Reinstorf|10.57|53.23|1338
 Trulben|7.54|49.14|1338
 Absberg|10.88|49.14|1336
-Liebschwitz|12.09|50.83|1336
 Frienstedt|10.91|50.95|1335
 Klausen|6.88|49.90|1335
-Kretzschau|12.07|51.05|1335
 Wöhrden|8.99|54.17|1335|Wohrden
 Bensdorf|12.35|52.41|1334
 Kirchwalsede|9.40|53.02|1334
@@ -6038,9 +5396,7 @@ Paulinenaue|12.71|52.68|1327
 Udenheim|8.17|49.86|1327
 Binswangen|10.64|48.56|1326
 Orenhofen|6.65|49.90|1326
-Padenstedt|9.92|54.05|1326
 Hauptstuhl|7.48|49.40|1325
-Oppurg|11.65|50.71|1325
 Anhausen|7.55|50.50|1324
 Hennweiler|7.43|49.82|1324
 Irrel|6.46|49.85|1324
@@ -6051,9 +5407,7 @@ Gütenbach|8.15|48.05|1322|Guetenbach
 Sankt Gangloff|11.89|50.86|1322
 Schnürpflingen|9.99|48.27|1322|Schnurpflingen
 Stolpe|10.22|54.13|1322
-Altenbüren|8.51|51.39|1321|Altenbueren
 Auhagen|9.29|52.40|1321
-Albeck|10.06|48.48|1320
 Bächingen an der Brenz|10.31|48.55|1320|Bachingen an der Brenz
 Kienberg|12.46|48.03|1320
 Bredenbek|9.87|54.32|1319
@@ -6061,31 +5415,23 @@ Gössenheim|9.78|50.02|1319|Gossenheim
 Bayerisch Eisenstein|13.20|49.12|1318
 Goldbeck|11.86|52.72|1318
 Vaale|9.38|54.00|1318
-Großgoltern|9.50|52.33|1317|Grossgoltern
-Hundeshagen|10.28|51.43|1317
-Niederstriegis|13.15|51.08|1317
 Porschdorf|14.13|50.94|1317
 Hamdorf|9.52|54.23|1316
-Untermaßfeld|10.42|50.53|1316|Untermassfeld
 Brandshagen|13.17|54.24|1315
 Hellenhahn-Schellenberg|8.03|50.61|1315
 Oberscheinfeld|10.43|49.71|1315
 Pielenhofen|11.96|49.07|1315
-Untergriesheim|9.22|49.27|1315
 Schöfweg|13.23|48.84|1314|Schofweg
 Waldsieversdorf|14.07|52.54|1314
 Gommersheim|8.27|49.29|1313
 Sprakensehl|10.49|52.77|1313
-Au|7.83|47.95|1312
 Georgsdorf|7.08|52.57|1312
 Altenbuch|9.40|49.83|1311
 Binau|9.06|49.37|1311
 Brunn|12.19|49.24|1311
 Cochstedt|11.41|51.88|1311
 Grönwohld|10.41|53.64|1311|Groenwohld
-Hörselgau|10.58|50.92|1311|Hoerselgau
 Steinheid|11.08|50.47|1311
-Weißenborn|11.88|50.92|1311|Weissenborn
 Groß Düben|14.57|51.57|1310|Gross Duben
 Offenbach-Hundheim|7.55|49.62|1310
 Pfaffen-Schwabenheim|7.95|49.85|1310
@@ -6093,22 +5439,12 @@ Pretzier|11.26|52.83|1310
 Ifta|10.18|51.07|1309
 Seck|8.05|50.58|1309
 Radegast|12.09|51.66|1308
-Steinsfeld|10.22|49.42|1308
-Rittersdorf|6.50|50.00|1307
-Templiner Vorstadt|13.05|52.38|1307
-Volkstedt|11.56|51.56|1307
-Heinrichs|10.66|50.60|1306
-Hüffelsheim|7.80|49.82|1305|Hueffelsheim
-Ellerhoop|9.77|53.73|1304
 Schönberg|10.43|53.68|1304|Schonberg
-Rammingen|10.17|48.52|1303
 Selent|10.43|54.29|1303
 Stettfeld|10.72|49.97|1302
-Altefähr|13.13|54.33|1301|Altefaehr
 Demen|11.77|53.63|1301
 Halsenbach|7.56|50.17|1301
 Monzelfeld|7.07|49.89|1301
-Bühren|8.22|52.81|1300|Buehren
 Bütthard|9.88|49.60|1300|Butthard
 Birresborn|6.63|50.18|1299
 Eggenthal|10.52|47.92|1299
@@ -6117,8 +5453,6 @@ Leuchtenberg|12.26|49.60|1299
 Tutow|13.25|53.92|1299
 Walchum|7.28|52.93|1299
 Großkmehlen|13.73|51.38|1298|Grosskmehlen
-Reichardtswerben|11.95|51.25|1298
-Biburg|11.86|48.79|1297
 Hipstedt|8.97|53.48|1296
 Ottenstein|9.41|51.95|1296
 Drelsdorf|9.04|54.61|1295
@@ -6128,45 +5462,34 @@ Kleinmaischeid|7.61|50.51|1295
 Schochwitz|11.75|51.53|1295
 Klein Gusborn|11.19|53.08|1294
 Unseburg|11.51|51.93|1294
-Breitenthal|10.30|48.24|1293
 Lüder|10.67|52.81|1293|Luder
-Sulzfeld am Main|10.13|49.71|1293
 Westerhorn|9.68|53.86|1293
 Weigendorf|11.57|49.50|1292
-Wolferode|11.51|51.51|1292
 Holzhausen an der Haide|7.91|50.22|1291
 Stelzenberg|7.74|49.38|1291
 Zusamaltheim|10.64|48.53|1290
 Etzbach|7.69|50.78|1289
 Gülzow|10.49|53.44|1289|Gulzow
-Rümpel|10.35|53.79|1289|Rumpel
 Beesenstedt|11.73|51.57|1287
 Frankenheim|10.07|50.54|1287
-Heustreu|10.26|50.35|1287
 Siefersheim|7.95|49.80|1287
 Sulzdorf|9.90|49.65|1287
 Enzklösterle|8.47|48.67|1286|Enzkloesterle
 Hetzles|11.13|49.63|1286
-Lichtenhain|11.57|50.91|1286
 Geismar|10.17|51.23|1285
 Groß Miltzow|13.59|53.54|1285|Gross Miltzow
-Hüpede|9.73|52.24|1285|Huepede
 Malching|13.19|48.31|1285
 Tarnow|12.02|53.78|1284
 Kirchhaslach|10.31|48.15|1283
 Königshain|14.87|51.18|1283|Konigshain
 Orlamünde|11.52|50.77|1283|Orlamuende
 Sonneborn|10.59|50.99|1283
-Tannenberg|12.94|50.61|1283
 Tiddische|10.81|52.52|1283
 Villenbach|10.61|48.51|1283
 Großthiemig|13.67|51.38|1282|Grossthiemig
 Neuhaus an der Oste|9.03|53.80|1281
-Obermaßfeld-Grimmenthal|10.44|50.53|1281|Obermassfeld-Grimmenthal
-Pöhla|12.82|50.51|1281|Poehla
 Roskow|12.72|52.47|1281
 Ostseebad Göhren|13.74|54.34|1280|Ostseebad Goehren
-Bartenshagen-Parkentin|11.98|54.08|1279
 Egglkofen|12.45|48.40|1279
 Jerxheim|10.90|52.08|1279
 Oldenswort|8.94|54.37|1278
@@ -6175,42 +5498,30 @@ Barenburg|8.80|52.62|1277
 Reuth|11.69|49.99|1277
 Arzfeld|6.27|50.09|1276
 Fürthen|7.67|50.78|1276|Furthen
-Hetlingen|9.64|53.61|1276
 Nanzdietschweiler|7.45|49.45|1276
 Mücka|14.70|51.32|1275|Mucka
 Oberotterbach|7.97|49.07|1275
 Bobitz|11.36|53.80|1274
 Neustadt Vogtland|12.33|50.46|1274
-Tappenbeck|10.74|52.47|1274
 Wittelshofen|10.48|49.06|1274
 Züssow|13.55|53.98|1274|Zuessow
-Tautenhain|11.92|50.92|1273
 Merzalben|7.73|49.24|1272
-Peißen|11.76|51.74|1271|Peissen
 Görisried|10.51|47.71|1269|Goerisried
-Höttingen|11.01|49.06|1269|Hottingen
 Palzem|6.37|49.57|1269
 Thomasburg|10.66|53.23|1269
 Wiek|13.29|54.62|1269
 Carlow|10.94|53.76|1268
-Hornstorf|11.53|53.91|1268
-Klein Rogahn|11.35|53.61|1268
 Obermarchtal|9.57|48.23|1268
 Oberostendorf|10.74|47.94|1268
 Gotteszell|12.97|48.97|1267
-Ebernhahn|7.77|50.47|1266
-Eppelsheim|8.17|49.71|1265
 Dobbertin|12.07|53.62|1264
 Münchweiler an der Alsenz|7.88|49.55|1264|Munchweiler an der Alsenz
 Stadelhofen|11.20|50.00|1264
 Löbichau|12.26|50.89|1263|Lobichau
-Neuwittenbek|10.03|54.37|1263
 Balzhausen|10.49|48.24|1262
 Burgsalach|11.10|49.03|1262
 Girod|7.92|50.45|1262
 Wenzendorf|9.77|53.35|1262
-Theisseil|12.23|49.69|1261
-Wallmenroth|7.83|50.80|1261
 Sankt Julian|7.52|49.62|1260
 Dobersdorf|10.28|54.32|1259
 Burow|13.27|53.77|1258
@@ -6222,18 +5533,13 @@ Neu Zauche|14.09|51.93|1257
 Dingolshausen|10.39|49.91|1256
 Rheden|9.79|52.06|1256
 Dorfhain|13.57|50.93|1255
-Gadheim|9.91|49.85|1255
 Bahrenborstel|8.81|52.57|1253
-Hemsbünde|9.47|53.09|1253|Hemsbuende
 Höheinöd|7.61|49.29|1253|Hoeheinoed
 Kemnitz|13.54|54.08|1253
-Niederroßla|11.48|51.03|1253|Niederrossla
 Heudeber|10.84|51.90|1252
 Neuhütten|9.42|50.00|1252|Neuhutten
-Tollwitz|12.10|51.29|1252
 Braschwitz|12.06|51.52|1251
 Dreetz|12.46|52.80|1251
-Hagenbüchach|10.77|49.53|1251|Hagenbuchach
 Marxen|10.00|53.31|1251
 Oederquart|9.24|53.80|1251
 Sachsenkam|11.64|47.81|1251
@@ -6242,8 +5548,6 @@ Welle|9.80|53.24|1251
 Dünsen|8.64|52.93|1250|Duensen
 Edderitz|11.94|51.70|1250
 Erfweiler|7.81|49.16|1250
-Keitum|8.37|54.89|1250
-Melbach|8.81|50.38|1250
 Stäbelow|12.02|54.04|1250|Staebelow
 Weidenstetten|10.00|48.55|1249
 Berlingerode|10.24|51.46|1248
@@ -6257,15 +5561,11 @@ Aichelberg|9.56|48.64|1245
 Wildsteig|10.94|47.70|1245
 Gesees|11.67|50.03|1244
 Maihingen|10.50|48.93|1244
-Tinz|12.07|50.90|1244
 Kleinfurra|10.76|51.42|1243
 Wingerode|10.24|51.39|1243
 Pollhagen|9.19|52.39|1242
-Wollbach|10.23|50.37|1242
 Burk|10.48|49.13|1241
-Nebelschütz|14.16|51.26|1241|Nebelschuetz
 Eyendorf|10.16|53.20|1239
-Guderhandviertel|9.61|53.55|1239
 Hunding|13.18|48.84|1238
 Angersdorf|11.91|51.46|1237
 Ehlscheid|7.47|50.51|1237
@@ -6274,11 +5574,7 @@ Pluwig|6.71|49.69|1237
 Deuben|12.07|51.11|1236
 Flöthe|10.48|52.08|1236|Flothe
 Breddorf|9.08|53.29|1235
-Büßleben|11.11|50.96|1235|Buessleben
-Elgersburg|10.85|50.71|1234
-Ilbesheim|8.05|49.18|1234
 Mellingen|11.40|50.94|1234
-Ahnsen|9.10|52.25|1233
 Blowatz|11.53|53.99|1233
 Farnstädt|11.57|51.43|1233|Farnstadt
 Hochdonn|9.28|54.03|1233
@@ -6293,7 +5589,6 @@ Niederbergkirchen|12.50|48.32|1227
 Oberwiera|12.54|50.89|1227
 Frankenstein|13.21|50.90|1226
 Bonstetten|10.71|48.44|1225
-Hitzhusen|9.85|53.92|1225
 Höchstädt im Fichtelgebirge|12.09|50.10|1225|Hoechstaedt im Fichtelgebirge
 Perach|12.77|48.27|1225
 Eggersdorf|11.71|51.98|1224
@@ -6322,42 +5617,28 @@ Jördenstorf|12.62|53.88|1213|Joerdenstorf
 Prosselsheim|10.13|49.86|1213
 Gersten|7.50|52.57|1212
 Ramsthal|10.07|50.14|1212
-Bucha|11.51|50.88|1211
-Jeinsen|9.79|52.22|1211
 Bockenau|7.68|49.83|1209
 Dölbau|12.06|51.47|1209|Doelbau
 Rannungen|10.20|50.17|1209
 Weiten|6.54|49.53|1209
-Aulhausen|7.89|49.99|1208
 Bruttig-Fankel|7.23|50.13|1208
 Eickendorf|11.68|51.95|1208
-Erpolzheim|8.22|49.49|1208
-Ilberstedt|11.67|51.80|1207
-Albrechts|10.64|50.62|1206
 Brand|11.91|49.96|1206
 Pahlen|9.30|54.27|1206
 Völkershausen|10.05|50.80|1206|Voelkershausen
-Hüttenrode|10.90|51.77|1204|Huettenrode
 Mogendorf|7.76|50.49|1204
 Prötzel|13.99|52.64|1204|Protzel
 Schlehdorf|11.31|47.66|1203
-Göhl|10.94|54.28|1202|Goehl
 Mastershausen|7.35|50.07|1202
-Schülp bei Rendsburg|9.63|54.26|1202|Schulp bei Rendsburg
 Thundorf in Unterfranken|10.32|50.20|1202
 Crostwitz|14.24|51.24|1201
-Reinhardshausen|9.08|51.11|1201
 Rübeland|10.85|51.76|1201|Ruebeland
 Ersingen|9.86|48.29|1200
 Glan-Münchweiler|7.44|49.47|1200|Glan-Munchweiler
 Manschnow|14.55|52.55|1200
 Niederlangen|7.28|52.86|1200
-Ovenstädt|8.97|52.42|1200|Ovenstaedt
 Großeibstadt|10.41|50.30|1199|Grosseibstadt
-Kriebitzsch|12.33|51.02|1199
-Leumnitz|12.11|50.88|1199
 Sembach|7.87|49.51|1199
-Heuchelheim bei Frankenthal|8.29|49.56|1198
 Lautrach|10.12|47.90|1198
 Malgersdorf|12.75|48.53|1198
 Fellheim|10.15|48.07|1197
@@ -6369,31 +5650,23 @@ Berg im Gau|11.25|48.63|1195
 Domsühl|11.77|53.49|1194|Domsuehl
 Jävenitz|11.50|52.52|1194|Jaevenitz
 Lüderitz|11.74|52.51|1194|Luederitz
-Mehringen|11.51|51.73|1194
 Mehlbach|7.72|49.52|1193
 Domersleben|11.44|52.09|1192
 Hohenbocka|14.01|51.43|1192
 Kayhude|10.13|53.76|1192
-Holler|7.83|50.42|1191
 Stößen|11.92|51.11|1191|Stoessen
 Sölden|7.82|47.93|1191|Solden
 Abbesbüttel|10.56|52.35|1190|Abbesbuettel
 Markt Einersheim|10.29|49.69|1190
-Flacht|8.05|50.35|1189
-Bad Alexandersbad|12.02|50.02|1188
-Bokholt-Hanredder|9.74|53.79|1188
 Krickenbach|7.67|49.37|1188
 Landolfshausen|10.10|51.53|1188
-Doberschau|14.40|51.15|1187
 Giersleben|11.57|51.77|1187
 Gusenburg|6.90|49.63|1187
 Ober-Flörsheim|8.16|49.68|1187|Ober-Florsheim
 Olsbrücken|7.66|49.54|1187|Olsbruecken
 Retgendorf|11.50|53.73|1187
 Lieser|7.02|49.92|1185
-Tuchenbach|10.86|49.53|1185
 Nordleda|8.82|53.77|1184
-Biebelried|10.08|49.77|1183
 Nauroth|7.88|50.70|1183
 Obermoschel|7.77|49.73|1183
 Axstedt|8.77|53.35|1182
@@ -6405,17 +5678,13 @@ Ströbeck|10.94|51.91|1181|Stroebeck
 Hürup|9.53|54.75|1180|Hurup
 Alt Meteln|11.34|53.75|1179
 Bleialf|6.28|50.23|1179
-Fellerdilln|8.20|50.79|1179
-Günthersdorf|12.17|51.35|1179|Guenthersdorf
 Kavelstorf|12.19|54.01|1179
 Neverin|13.33|53.62|1179
-Röfingen|10.44|48.42|1179|Rofingen
 Zenting|13.26|48.79|1179
 Trassem|6.53|49.58|1178
 Wiednitz|14.03|51.39|1178
 Klein Berßen|7.46|52.77|1177|Klein Berssen
 Kirchbrak|9.58|51.97|1176
-Muschwitz|12.12|51.19|1176
 Raitenbuch|11.12|49.01|1176
 Üdersdorf|6.80|50.15|1176|Udersdorf
 Görsbach|10.94|51.46|1175|Gorsbach
@@ -6433,26 +5702,17 @@ Engeln|8.92|52.79|1170
 Holzgünz|10.26|48.03|1170|Holzguenz
 Lonnig|7.41|50.31|1170
 Ergersheim|10.33|49.52|1169
-Kirschweiler|7.25|49.75|1169
 Schneidlingen|11.44|51.89|1169
 Uhyst|14.51|51.36|1169
-Altkirchen|12.35|50.93|1168
-Mühl Rosin|12.21|53.76|1168|Muehl Rosin
 Egg|10.28|48.09|1167
 Ellzee|10.32|48.34|1167
-Geisleden|10.20|51.35|1167
-Nützen|9.92|53.86|1167|Nutzen
 Zwochau|12.27|51.46|1167
 Frauenprießnitz|11.73|51.02|1166|Frauenpriessnitz
-Pölitz|10.38|53.77|1166|Poelitz
 Gnutz|9.82|54.13|1165
 Irlbach|12.75|48.84|1165
 Oberfell|7.44|50.26|1165
-Flegessen|9.44|52.16|1164
-Riegsee|11.23|47.70|1164
 Wilgartswiesen|7.87|49.21|1164
 Eichenbarleben|11.40|52.17|1163
-Groß Wokern|12.49|53.75|1163|Gross Wokern
 Eimen|9.78|51.88|1162
 Groß Munzel|9.48|52.37|1162|Gross Munzel
 Lasbek|10.37|53.73|1162
@@ -6465,113 +5725,81 @@ Klink|12.62|53.48|1160
 Schneckenlohe|11.19|50.21|1160
 Mellenbach-Glasbach|11.10|50.62|1159
 Sudwalde|8.84|52.79|1159
-Wiederstedt|11.53|51.67|1159
 Maxsain|7.79|50.54|1158
 Maßweiler|7.53|49.27|1158|Massweiler
-Großkarlbach|8.22|49.54|1157|Grosskarlbach
-Haigerseelbach|8.18|50.77|1157
 Hassendorf|9.26|53.11|1156
 Poseritz|13.27|54.30|1156
 Dommershausen|7.40|50.15|1155
 Lehe|9.02|54.34|1155
 Rathmannsdorf|14.14|50.93|1155
-Ruppach-Goldhausen|7.88|50.47|1155
-Mechterstädt|10.52|50.94|1154|Mechterstaedt
 Witterda|10.89|51.04|1153
 Pellworm|8.65|54.52|1152
 Udenhausen|9.46|51.46|1150
 Wagenhoff|10.52|52.55|1150
 Altengottern|10.58|51.16|1149
-Altenhagen Eins|9.52|52.17|1149
 Goseck|11.87|51.20|1149
 Kührstedt|8.80|53.58|1149|Kuehrstedt
-Kallstadt|8.18|49.49|1148
 Neunkhausen|7.90|50.71|1148
 Prebitz|11.68|49.83|1148
 Genderkingen|10.88|48.70|1147
-Ederheim|10.47|48.81|1146
 Emtmannsberg|11.64|49.89|1146
-Kauerndorf|12.43|51.00|1146
 Trittenheim|6.90|49.82|1146
 Unterschefflenz|9.27|49.39|1146
-Altenkrempe|10.82|54.13|1145
-Heistenbach|7.99|50.38|1145
 Kastorf|10.57|53.75|1145
 Neustadt am Kulm|11.84|49.83|1145
 Nindorf|9.12|54.09|1145
 Nörtershausen|7.48|50.22|1145|Nortershausen
 Wetterzeube|12.02|51.00|1145
-Felm|10.06|54.41|1144
 Insingen|10.17|49.30|1144
-Schmiechen|10.97|48.22|1144
 Born|12.53|54.39|1143
 Büchel|7.08|50.17|1143|Buechel
 Faid|7.12|50.14|1143
 Groß Ippener|8.62|52.96|1143|Gross Ippener
 Oberpöring|12.82|48.70|1143|Oberporing
 Burgschwalbach|8.08|50.28|1142
-Neuberend|9.53|54.55|1142
 Betzendorf|10.31|53.14|1141
-Schlagsdorf|10.83|53.73|1141
-Aletshausen|10.39|48.20|1140
 Lenhausen|7.97|51.20|1140
-Meerdorf|10.32|52.35|1140
-Kehrig|7.22|50.28|1139
 Krumpa|11.84|51.30|1139
 Wendtorf|10.29|54.41|1139
 Wiesen|9.37|50.12|1139
-Luhden|9.09|52.23|1138
-Mariental|10.98|52.28|1138
 Bundenthal|7.81|49.10|1137
 Rethen|10.48|52.38|1137
 Schleid|9.97|50.70|1137
 Badem|6.62|50.00|1135
 Glött|10.48|48.50|1135|Glott
-Hörden|10.28|51.67|1135|Hoerden
 Krebeck|10.12|51.58|1135
 Langula|10.42|51.15|1135
-Wildemann|10.28|51.83|1135
 Todenbüttel|9.56|54.13|1134|Todenbuttel
-Schönburg|11.87|51.17|1133|Schoenburg
 Dersekow|13.29|54.05|1132
 Gilten|9.58|52.71|1132
 Messingen|7.46|52.47|1132
 Theuma|12.22|50.47|1132
 Raben Steinfeld|11.50|53.60|1131
-Berkach|8.48|49.90|1130
 Leitzkau|11.95|52.06|1130
 Lissendorf|6.60|50.32|1130
-Mittelhof|7.80|50.78|1130
 Giekau|10.51|54.32|1129
 Gramkow|11.32|53.92|1129
 Kupferberg|11.58|50.14|1129
 Kölbingen|7.93|50.55|1129|Kolbingen
 Riol|6.79|49.79|1129
-Schwarzenbach|12.38|49.84|1129
 Bastorf|11.70|54.13|1128
-Kröppelshagen-Fahrendorf|10.32|53.49|1128|Kroeppelshagen-Fahrendorf
 Waxweiler|6.36|50.09|1128
 Dohren|7.58|52.65|1127
 Zarrendorf|13.10|54.24|1127
 Groß Santersleben|11.45|52.19|1126|Gross Santersleben
 Reil|7.12|50.02|1126
 Wipfeld|10.17|49.92|1126
-Haselau|9.62|53.66|1125
 Ippesheim|10.23|49.60|1125
 Lochau|12.05|51.40|1124
 Timmaspe|9.89|54.14|1124
 Wallwitz|11.93|51.58|1124
 Wester-Ohrstedt|9.19|54.51|1124
 Kusey|11.10|52.58|1123
-Reichenwalde|14.00|52.27|1123
 Reinberg|13.15|53.68|1123
 Geitelde|10.47|52.21|1122
 Uftrungen|10.98|51.50|1122
-Hammoor|10.32|53.71|1121
-Agathenburg|9.53|53.56|1120
 Walkertshofen|10.59|48.23|1120
 Wernersberg|7.93|49.19|1120
-Dalheim|6.18|51.15|1119
 Kinderbeuern|7.02|50.01|1119
 Mettendorf|6.33|49.95|1119
 Nauwalde|13.41|51.42|1119
@@ -6579,21 +5807,17 @@ Schwedelbach|7.59|49.50|1119
 Erdeborn|11.63|51.48|1117
 Irchenrieth|12.22|49.62|1117
 Altenfeld|10.96|50.56|1116
-Börnichen|13.14|50.75|1116|Boernichen
 Ebenweiler|9.52|47.90|1116
 Habach|11.28|47.73|1116
 Kühndorf|10.49|50.61|1116|Kuehndorf
 Langeln|10.79|51.91|1116
-Timmenrode|11.01|51.77|1116
 Wardow|12.41|53.93|1116
-Hasel|7.90|47.65|1115
 Schlegel|14.88|50.98|1115
 Stedten|11.69|51.44|1115
 Deuna|10.47|51.35|1114
 Meitzendorf|11.56|52.21|1113
 Windhausen|10.21|51.79|1113
 Wolferstadt|10.78|48.90|1113
-Urbich|11.10|50.96|1112
 Dunum|7.65|53.60|1111
 Klieken|12.37|51.89|1111
 Kriegsfeld|7.92|49.71|1111
@@ -6605,72 +5829,50 @@ Brockum|8.42|52.47|1109
 Sommersdorf|11.08|52.17|1108
 Wolsdorf|10.94|52.19|1108
 Auhausen|10.62|49.01|1107
-Antdorf|11.31|47.75|1106
 Holzappel|7.90|50.35|1106
-Trebendorf|14.57|51.53|1106
-Mainzweiler|7.12|49.42|1105
 Hohenfelde|10.50|54.37|1104
 Werpeloh|7.51|52.87|1104
 Clingen|10.93|51.23|1103
 Großnaundorf|13.93|51.20|1103|Grossnaundorf
 Heringsdorf|11.01|54.30|1103
 Herrngiersdorf|12.07|48.79|1103
-Weisen|11.79|53.03|1103
-Windeby|9.78|54.46|1103
 Bödefeld|8.39|51.25|1102|Boedefeld
 Seinsheim|10.22|49.64|1102
 Dormettingen|8.77|48.24|1101
-Lürschau|9.50|54.54|1101|Lurschau
-Ockenfels|7.28|50.58|1101
-Saeffelen|5.96|51.04|1100
 Barwedel|10.77|52.52|1099
 Klüsserath|6.85|49.84|1099|Kluesserath
 Straupitz|14.12|51.91|1098
 Mönchhagen|12.22|54.15|1097|Moenchhagen
 Raßnitz|12.09|51.39|1097|Rassnitz
 Tolk|9.64|54.58|1097
-Bechtsrieth|12.21|49.64|1096
-Groß Laasch|11.55|53.35|1096|Gross Laasch
 Löberitz|12.15|51.65|1096|Loeberitz
 Wirdum|7.21|53.48|1096
 Alt Wallmoden|10.30|52.02|1095
 Essel|9.64|52.69|1095
 Jameln|11.08|53.04|1095
-Spergau|12.02|51.29|1095
 Hiddensee|13.10|54.57|1094
-Rickert|9.67|54.33|1094
-Betheln|9.79|52.11|1093
 Bornich|7.77|50.13|1093
-Engelthal|11.40|49.47|1093
 Sandau|12.05|52.79|1093
 Wolken|7.47|50.33|1093
 Großkayna|11.93|51.29|1091|Grosskayna
 Milz|10.54|50.38|1091
 Niederfell|7.47|50.28|1091
-Suddendorf|7.23|52.30|1091
 Mellinghausen|8.90|52.71|1090
 Achslach|12.94|48.97|1089
 Auleben|10.93|51.43|1089
 Borrentin|12.97|53.81|1089
 Breitenborn|9.19|50.26|1089
 Groß Rodensleben|11.38|52.12|1089|Gross Rodensleben
-Heyersum|9.81|52.16|1089
 Körperich|6.26|49.92|1089|Koerperich
 Neufraunhofen|12.22|48.40|1089
-Roden|9.63|49.90|1089
 Beutelsbach|13.12|48.55|1088
 Polleben|11.60|51.58|1088
 Rhodt unter Rietburg|8.11|49.27|1088
-Rothenfels|9.59|49.89|1088
 Hülsede|9.36|52.25|1087|Hulsede
 Osterhausen|11.50|51.45|1087
-Wendorf|13.08|54.26|1087
 Derschen|7.98|50.72|1086
 Jühnde|9.80|51.47|1086|Juehnde
-Weddersleben|11.09|51.77|1086
-Duttenberg|9.19|49.25|1085
 Möbisburg|10.99|50.92|1085|Moebisburg
-Scharfenstein|13.06|50.70|1085
 Friedrichsbrunn|11.04|51.69|1083
 Hellwege|9.24|53.07|1083
 Kühnhausen|10.97|51.04|1083|Kuehnhausen
@@ -6692,20 +5894,16 @@ Rohrsen|9.24|52.70|1080
 Weißenohe|11.25|49.63|1080|Weissenohe
 Ediger-Eller|7.15|50.12|1079
 Neulewin|14.28|52.72|1079
-Lüdersfeld|9.25|52.36|1078|Ludersfeld
 Harsdorf|11.57|50.03|1076
 Soltendieck|10.76|52.87|1076
 Asselfingen|10.19|48.53|1075
-Dannewerk|9.51|54.49|1075
 Markt Taschendorf|10.56|49.70|1075
 Kellenhusen|11.06|54.19|1074
-Tröbsdorf|11.28|50.98|1074|Troebsdorf
 Zöschen|12.12|51.36|1074|Zoeschen
 Erkerode|10.71|52.20|1073
 Garlstorf|10.10|53.24|1073
 Munkbrarup|9.57|54.80|1073
 Warnow|11.88|53.79|1073
-Oberelbert|7.82|50.39|1072
 Sankt Margarethen|9.25|53.89|1072
 Niederzimmern|11.19|51.00|1071
 Rugendorf|11.47|50.20|1071
@@ -6725,24 +5923,14 @@ Haßleben|11.00|51.11|1066|Hassleben
 Dudeldorf|6.64|49.97|1065
 Horben|7.87|47.93|1065
 Ingersleben|10.94|50.92|1065
-Süplingen|11.32|52.29|1065|Sueplingen
-Groß Quenstedt|11.12|51.93|1064|Gross Quenstedt
-Trollenhagen|13.29|53.61|1064
 Aura im Sinngrund|9.58|50.18|1063
-Heuerßen|9.28|52.33|1063|Heuerssen
 Regesbostel|9.65|53.38|1063
-Burgwerben|11.98|51.22|1062
 Martinsheim|10.15|49.62|1062
 Struvenhütten|10.06|53.87|1062|Struvenhutten
-Todendorf|10.35|53.69|1062
 Wattmannshagen|12.41|53.78|1062
 Weste|10.70|53.06|1062
-Buchbrunn|10.14|49.76|1061
-Oberseifersdorf|14.80|50.94|1061
 Wiedensahl|9.12|52.38|1061
 Dachsenhausen|7.73|50.25|1059
-Herzhorn|9.48|53.79|1059
-Windberg|12.75|48.94|1059
 Briedel|7.15|50.02|1058
 Fürsteneck|13.47|48.72|1058|Fursteneck
 Mittelneufnach|10.60|48.18|1058
@@ -6752,18 +5940,14 @@ Apfeldorf|10.93|47.90|1056
 Groß Rheide|9.44|54.44|1056|Gross Rheide
 Mammelzen|7.67|50.70|1056
 Niederdürenbach|7.18|50.45|1056|Niederdurenbach
-Siebeldingen|8.05|49.21|1056
 Siggelkow|11.94|53.39|1056
 Ungerhausen|10.27|48.01|1056
-Volxheim|7.93|49.82|1056
 Bötersen|9.32|53.14|1055|Botersen
-Grebin|10.50|54.20|1054
 Kyllburg|6.59|50.04|1054
 Riepsdorf|10.97|54.23|1054
 Winden|8.12|49.10|1054
 Süderstapel|9.22|54.35|1053|Suederstapel
 Trechtingshausen|7.85|50.01|1053
-Uenglingen|11.81|52.62|1053
 Bonefeld|7.49|50.52|1052
 Langenbach bei Marienberg|7.95|50.64|1052
 Vorbach|11.74|49.82|1052
@@ -6774,38 +5958,30 @@ Sitzendorf|11.17|50.63|1051
 Drentwede|8.57|52.74|1050
 Freienbessingen|10.77|51.23|1050
 Hopferau|10.63|47.62|1050
-Wohnbach|8.83|50.43|1050
-Breitenburg|9.57|53.91|1049
 Imsbach|7.88|49.58|1049
 Nudersdorf|12.60|51.93|1049
 Obermehler|10.60|51.27|1049
 Puschwitz|14.29|51.25|1049
 Reußen|12.13|51.50|1049|Reussen
 Bolsterlang|10.23|47.47|1048
-Dägeling|9.53|53.88|1048|Dageling
 Flessau|11.67|52.76|1048
 Obersinn|9.62|50.21|1048
 Seehof|11.43|53.69|1048
 Heretsried|10.74|48.46|1047
 Pelm|6.69|50.23|1047
 Breddin|12.22|52.89|1046
-Brumby|11.72|51.90|1046
 Grabowhöfe|12.59|53.57|1046|Grabowhoefe
 Grafhorst|10.95|52.44|1046
 Hepstedt|9.08|53.26|1046
-Rechtenbach|9.51|49.98|1046
 Flomborn|8.15|49.69|1045
 Thanstein|12.47|49.38|1045
 Täferrot|9.84|48.85|1045|Taferrot
 Dettighofen|8.49|47.62|1044
 Dreikirchen|7.95|50.43|1044
-Ernstroda|10.62|50.86|1044
 Gries|7.40|49.42|1044
-Veltheim|10.68|52.22|1044
 Kirchwald|7.15|50.37|1043
 Kleinwenden|10.66|51.42|1043
 Mesekenhagen|13.32|54.15|1043
-Petkum|7.28|53.33|1043
 Retschow|11.88|54.05|1043
 Ringleben|11.22|51.37|1043
 Sehlde|10.27|52.04|1043
@@ -6814,7 +5990,6 @@ Golmbach|9.55|51.90|1042
 Neudorf-Bornstein|9.95|54.43|1042
 Sievern|8.60|53.65|1042
 Breitscheidt|7.65|50.75|1041
-Gückingen|8.01|50.39|1041|Guckingen
 Halbemond|7.29|53.57|1041
 Uehrde|10.77|52.10|1041
 Freisbach|8.27|49.27|1040
@@ -6822,60 +5997,43 @@ Jerrishoe|9.37|54.66|1040
 Plötzky|11.80|52.05|1040|Ploetzky
 Prittitz|11.93|51.15|1040
 Todesfelde|10.18|53.89|1040
-Frei-Laubersheim|7.90|49.80|1039
 Emmelsbüll-Horsbüll|8.70|54.82|1038|Emmelsbull-Horsbull
 Thomm|6.80|49.74|1038
 Bockhorst|7.58|53.03|1037
-Duhnen|8.64|53.88|1037
-Hachmühlen|9.48|52.16|1037|Hachmuehlen
 Langstedt|9.38|54.62|1037
 Loddin|14.01|54.02|1037
 Masburg|7.12|50.24|1037
 Mohrkirch|9.71|54.67|1037
 Trappstadt|10.57|50.32|1037
 Windelsbach|10.30|49.40|1037
-Sindelsdorf|11.33|47.72|1036
 Dollerup|9.68|54.78|1035
 Mixdorf|14.40|52.20|1035
 Großlittgen|6.80|50.03|1033|Grosslittgen
 Pottum|8.00|50.60|1033
 Quellendorf|12.13|51.75|1033
-Taubach|11.38|50.95|1033
 Treffelstein|12.62|49.42|1033
-Beuna|11.95|51.32|1032
 Dietzhausen|10.59|50.60|1032
-Negernbötel|10.25|53.98|1032|Negernbotel
 Bentzin|13.27|53.95|1031
 Steinberg|9.78|54.76|1031
 Tyrlaching|12.67|48.07|1031
 Bubsheim|8.83|48.12|1030
 Roggendorf|11.01|53.69|1029
-Kindenheim|8.16|49.61|1028
 Lauchröden|10.16|50.99|1028|Lauchroeden
 Dreisen|8.01|49.60|1027
 Pellingen|6.67|49.68|1027
 Wahlitz|11.78|52.10|1027
 Grafengehaig|11.59|50.20|1026
-Knittelsheim|8.25|49.19|1026
-Niedererbach|7.97|50.43|1026
 Bovenau|9.82|54.33|1025
 Carpin|13.24|53.36|1025
-Nöbdenitz|12.28|50.87|1025|Noebdenitz
 Sondheim vor der Rhön|10.16|50.47|1025|Sondheim vor der Rhoen
 Tiefthal|10.95|51.02|1025
-Weddelbrook|9.83|53.90|1025
 Berkenbrück|14.15|52.35|1024|Berkenbruck
-Heinade|9.63|51.83|1024
 Kaub|7.76|50.09|1024
 Marienrachdorf|7.72|50.55|1024
 Eimke|10.31|52.97|1023
-Sehlem|9.98|52.01|1023
 Altenpleen|12.96|54.35|1022
 Ehingen|10.80|48.60|1022
-Herschdorf|11.54|50.71|1022
-Obernfeld|10.23|51.55|1022
 Tating|8.71|54.33|1022
-Echem|10.54|53.34|1021
 Großbartloff|10.22|51.25|1021|Grossbartloff
 Hollingstedt|9.34|54.46|1021
 Kapsweyer|8.02|49.04|1021
@@ -6887,21 +6045,17 @@ Uthlede|8.58|53.31|1020
 Alt Tucheband|14.51|52.54|1019
 Brügge|10.07|54.18|1019|Bruegge
 Greimerath|6.68|49.56|1019
-Höheischweiler|7.55|49.23|1018|Hoheischweiler
 Nister|7.84|50.68|1018
 Ramberg|8.01|49.26|1018
-Bark|10.18|53.91|1017
 Nusse|10.58|53.66|1017
 Nessa|12.01|51.15|1016
 Glowe|13.47|54.57|1015
 Hendungen|10.35|50.39|1015
 Podelzig|14.53|52.47|1015
-Arenshausen|9.97|51.38|1014
 Christazhofen|9.96|47.72|1014
 Bettingen|6.40|49.94|1013
 Rehe|8.12|50.63|1013
 Weißig|13.44|51.29|1013|Weissig
-Balzfeld|8.79|49.27|1012
 Bundenbach|7.38|49.84|1012
 Büttstedt|10.31|51.26|1012|Buettstedt
 Görmin|13.27|53.99|1012|Goermin
@@ -6910,8 +6064,6 @@ Spiesheim|8.13|49.81|1012
 Sülstorf|11.38|53.51|1011|Suelstorf
 Ziertheim|10.40|48.65|1011
 Herforst|6.70|49.95|1009
-Teuchel|12.65|51.89|1009
-Großholbach|7.88|50.45|1008|Grossholbach
 Scherstetten|10.64|48.18|1008
 Groß Wittensee|9.77|54.41|1007|Gross Wittensee
 Grube|11.04|54.23|1007
@@ -6919,21 +6071,15 @@ Kirchtimke|9.15|53.25|1007
 Medlingen|10.32|48.57|1007
 Schlaitz|12.43|51.66|1007
 Großbardorf|10.37|50.27|1006|Grossbardorf
-Ramsin|12.24|51.61|1006
 Beedenbostel|10.26|52.64|1005
 Wallendorf|12.08|51.36|1005
 Belleben|11.63|51.67|1004
 Bennungen|11.12|51.46|1004
-Ehrenberg|12.46|50.96|1004
 Ellgau|10.87|48.60|1004
 Hanstedt Eins|10.37|53.05|1004
 Alesheim|10.86|49.05|1003
 Großwoltersdorf|13.10|53.07|1003|Grosswoltersdorf
-Niederdreisbach|7.92|50.75|1003
 Dörrenbach|7.96|49.09|1002|Dorrenbach
 Essing|11.79|48.93|1002
-Heinsen|9.66|52.06|1002
-Sehlen|13.39|54.38|1002
 Falkenfels|12.59|49.00|1001
-Pfeffelbach|7.33|49.54|1001
 ]==]

@@ -19,7 +19,6 @@ Rahovec|20.65|42.40|22049|Orahovac
 Llazicë|20.76|42.56|19863|Llazice
 Leposaviq|20.80|43.10|19000
 Zvečan|20.84|42.91|17000|Zvecan
-Kosovo Polje|21.10|42.66|16154
 Zubin Potok|20.69|42.91|14900
 Obiliq|21.07|42.69|11612
 Kačanik|21.26|42.23|9800|Kacanik
@@ -29,36 +28,16 @@ Lipljan|21.13|42.52|9047
 Klina|20.58|42.62|8050
 Štrpce|21.03|42.24|6913|Strpce
 Novo Brdo|21.43|42.62|6720
-Zhabari i Ultë|20.84|42.87|6470|Zhabari i Ulte
-Strellc i Epërm|20.29|42.58|6100|Strellc i Eperm
 Mamuša|20.73|42.33|5507|Mamusa
-Isniq|20.30|42.56|5500
 Srbica|20.79|42.75|5089
-Shipol|20.85|42.86|4195
 Gropa e Erenikut|20.17|42.52|3952
 Ranilug|21.60|42.49|3785
-Strellc i Ulët|20.32|42.58|2850|Strellc i Ulet
-Bradash|21.14|42.94|2567
-Klokot|21.37|42.37|2551
-Prilep|20.32|42.51|2500
 Mališevo|20.75|42.48|2300|Malisevo
-Irzniq|20.35|42.52|2200
-Dranoc|20.29|42.52|2000
 Gllogjan|20.36|42.51|2000
-Peqan|20.82|42.38|1883
 Partesh|21.43|42.40|1787
 Budakovo|20.93|42.35|1576
-Leshan|20.78|42.33|1575
-Gjinoc|20.82|42.32|1571
-Lluka e Eperme|20.31|42.55|1500
-Lumbardhi|20.35|42.55|1500
 Laplje Selo|21.14|42.60|1387
 Pagaruša|20.74|42.42|1374|Pagarusa
-Čabra|20.77|42.91|1300|Cabra
-Papraqan|20.33|42.55|1288
-Lëbushë|20.29|42.56|1250|Lebushe
 Kosuriq|20.46|42.57|1200
 Nishor|20.80|42.42|1154
-Lloqan|20.28|42.52|1050
-Cerrcë|20.45|42.78|1032|Cerrce
 ]==]

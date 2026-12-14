@@ -59,7 +59,6 @@ La Rochelle|-1.15|46.16|76810
 Champigny-sur-Marne|2.49|48.82|76726
 Rueil-Malmaison|2.19|48.88|76616
 Antibes|7.12|43.58|76393
-Gare|2.38|48.83|75580
 Saint-Maur-des-Fossés|2.49|48.79|75402|Saint-Maur-des-Fosses
 Cannes|7.01|43.55|74545
 Calais|1.86|50.95|74433
@@ -69,7 +68,6 @@ Mérignac|-0.65|44.84|69791|Merignac
 Bourges|2.40|47.08|67987
 Saint-Nazaire|-2.22|47.28|67054
 Colmar|7.36|48.08|65405
-Maison Blanche|2.35|48.83|64302
 Valence|4.91|44.93|63864
 Quimper|-4.10|48.00|63849
 Drancy|2.45|48.93|62488
@@ -87,11 +85,9 @@ La Roche-sur-Yon|-1.43|46.67|59410
 Lorient|-3.37|47.75|58112
 Sarcelles|2.38|49.00|57979
 Pessac|-0.63|44.81|57944
-Ivry-sur-Seine|2.38|48.82|57897
 Évreux|1.15|49.02|57795|Evreux
 Vénissieux|4.89|45.70|57584|Venissieux
 Cergy|2.08|49.04|57576
-Clichy|2.31|48.90|57467
 Saint-Quentin|3.29|49.85|55407
 Niort|-0.46|46.32|54660
 Belfort|6.85|47.64|54562
@@ -156,7 +152,6 @@ Nevers|3.16|46.99|43988
 Chartres|1.49|48.45|43838
 Le Cannet|7.02|43.58|43353
 Wattrelos|3.22|50.70|42826
-Caluire-et-Cuire|4.85|45.79|42763
 Gap|6.08|44.56|42715
 Talence|-0.59|44.81|42579
 Alès|4.08|44.12|42410|Ales
@@ -176,22 +171,18 @@ Roanne|4.07|46.04|39840
 Savigny-sur-Orge|2.35|48.68|39698
 Livry-Gargan|2.54|48.92|39518
 Épinal|6.45|48.18|39518|Epinal
-Saint-Ouen|2.33|48.91|39353
-Rezé|-1.57|47.19|39248|Reze
 Montigny-le-Bretonneux|2.03|48.77|39063
 Noisy-le-Sec|2.46|48.89|38955
 Melun|2.65|48.55|38953
 Bagneux|2.31|48.80|38900
 Massy|2.28|48.73|38768
 Haguenau|7.79|48.82|38721
-Montrouge|2.31|48.82|38708
 Marcq-en-Barœul|3.08|50.67|38629|Marcq-en-Baroeul
 Vitrolles|5.25|43.46|38591
 Draguignan|6.46|43.54|38573
 Lens|2.83|50.43|38265
 Gagny|2.53|48.88|38134
 Saint-Chamond|4.51|45.48|38014
-Bron|4.91|45.74|37825
 Vaulx-en-Velin|4.93|45.79|37489
 Joué-lès-Tours|0.67|47.35|37466|Joue-les-Tours
 Alfortville|2.42|48.81|37290
@@ -212,7 +203,6 @@ Saint-Martin-d'Hères|5.76|45.18|35528|Saint-Martin-d'Heres
 Mâcon|4.83|46.31|35484|Macon
 Romans-sur-Isère|5.07|45.05|35002|Romans-sur-Isere
 Saint-Raphaël|6.77|43.42|34918|Saint-Raphael
-Pontault-Combault|2.61|48.80|34798
 Six-Fours-les-Plages|5.82|43.09|34779
 Périgueux|0.71|45.19|34770|Perigueux
 Aurillac|2.44|44.93|34724
@@ -222,7 +212,6 @@ Agen|0.62|44.20|34367
 Franconville|2.23|48.98|34284
 Sainte-Geneviève-des-Bois|2.32|48.65|33689|Sainte-Genevieve-des-Bois
 Maubeuge|3.97|50.28|33684
-Bagnolet|2.42|48.87|33504
 Saumur|-0.08|47.26|33229
 Biarritz|-1.56|43.48|33188
 La Ciotat|5.60|43.17|33113
@@ -232,7 +221,6 @@ Châtenay-Malabry|2.27|48.77|32715|Chatenay-Malabry
 Stains|2.38|48.95|32601
 Châtillon|2.29|48.80|32383|Chatillon
 Vienne|4.87|45.53|32293
-Schiltigheim|7.75|48.61|32289
 Les Mureaux|1.91|48.99|32134
 Le Perreux-sur-Marne|2.50|48.85|32015
 Guyancourt|2.07|48.77|31989
@@ -249,7 +237,6 @@ Viry-Châtillon|2.39|48.67|31131|Viry-Chatillon
 Houilles|2.19|48.92|31121
 Soissons|3.32|49.38|31100
 Dreux|1.37|48.74|31058
-Charenton-le-Pont|2.41|48.82|30910
 Villeneuve-Saint-Georges|2.45|48.73|30881
 Élancourt|1.96|48.78|30831|Elancourt
 Alençon|0.09|48.43|30786|Alencon
@@ -270,10 +257,8 @@ Menton|7.50|43.78|29649
 Sant Laurenç de Var|7.19|43.67|29516|Saint-Laurent-du-Var
 Saintes|-0.63|45.75|29512
 Rochefort|-0.97|45.94|29427
-Malakoff|2.30|48.82|29420
 Draveil|2.41|48.68|29316
 Saint-Leu|4.50|46.73|29278
-Saint-Sébastien-sur-Loire|-1.50|47.21|29238|Saint-Sebastien-sur-Loire
 Le Chesnay|2.12|48.82|29154
 Tournefeuille|1.32|43.59|29124
 Clichy-sous-Bois|2.55|48.91|29062
@@ -285,7 +270,6 @@ Montbéliard|6.80|47.51|28865|Montbeliard
 Saint-Cloud|2.20|48.85|28839
 Sens|3.28|48.20|28700
 Laon|3.63|49.56|28688
-Lambersart|3.03|50.65|28613
 Trappes|2.02|48.77|28367
 Rodez|2.57|44.35|28337
 Bergerac|0.48|44.85|28317
@@ -295,8 +279,6 @@ Ermont|2.26|48.99|28117
 Rillieux-la-Pape|4.90|45.82|28076
 Villemomble|2.50|48.88|28001
 Pierrefitte-sur-Seine|2.36|48.97|27914
-Le Kremlin-Bicêtre|2.36|48.81|27867|Le Kremlin-Bicetre
-Champs-sur-Marne|2.60|48.85|27776
 Aix-les-Bains|5.91|45.69|27651
 Bezons|2.21|48.92|27570
 Vallauris|7.05|43.58|27286
@@ -319,15 +301,12 @@ Le Grand-Quevilly|1.05|49.40|26522
 Abbeville|1.84|50.11|26461
 La Garenne-Colombes|2.25|48.90|26385
 Montigny-lès-Metz|6.15|49.10|26369|Montigny-les-Metz
-Les Quinze-Vingts|2.37|48.85|26265|Quinze-Vingts
-Vanves|2.29|48.82|26068
 Vernon|1.46|49.09|26037
 Savigny-le-Temple|2.58|48.57|25925
 Dole|5.49|47.09|25878
 Villeneuve-sur-Lot|0.70|44.41|25869
 Les Ulis|2.17|48.68|25785
 Oyonnax|5.66|46.26|25697
-Oullins|4.81|45.71|25592
 Le Creusot|4.42|46.81|25590
 Hénin-Beaumont|2.96|50.41|25371|Henin-Beaumont
 Orvault|-1.62|47.27|25338
@@ -346,16 +325,13 @@ Auch|0.59|43.65|24494
 Bruay-la-Buissière|2.55|50.48|24474|Bruay-la-Buissiere
 Lisieux|0.23|49.15|24473
 Sarreguemines|7.07|49.11|24446
-Torcy|2.65|48.85|24386
 Gradignan|-0.61|44.77|24385
 Lanester|-3.34|47.76|24352
 Brétigny-sur-Orge|2.31|48.61|24317|Bretigny-sur-Orge
 Muret|1.33|43.46|24313
 Bois-Colombes|2.27|48.92|24300
-Blagnac|1.39|43.64|24263
 Hérouville-Saint-Clair|-0.31|49.21|24258|Herouville-Saint-Clair
 Libourne|-0.24|44.91|24240
-Le Bouscat|-0.60|44.86|24232
 Miramas|5.00|43.59|24173
 Beaune|4.84|47.02|24162
 Brunoy|2.49|48.69|24096
@@ -365,9 +341,7 @@ Montfermeil|2.58|48.90|23829
 Sèvres|2.22|48.82|23724|Sevres
 Fougères|-1.20|48.35|23719|Fougeres
 Sint-Pols-aan-Zee|2.34|51.03|23635|Saint-Pol-sur-Mer
-La Madeleine|3.08|50.65|23572
 Gif-sur-Yvette|2.13|48.68|23541
-Begla|-0.55|44.81|23504|Begles|Bègles
 Cahors|1.44|44.45|23331
 Hazebrouck|2.54|50.72|23307
 Millau|3.08|44.10|23307
@@ -376,7 +350,6 @@ La Valette-du-Var|5.98|43.14|23134
 Moulins|3.33|46.56|23095
 Mont-Saint-Aignan|1.09|49.46|23078
 Étampes|2.16|48.44|23012|Etampes
-Mons-en-Barœul|3.12|50.63|23006|Mons-en-Baroeul
 Agde|3.48|43.31|23001
 Saint-Ouen-l'Aumône|2.12|49.04|22977|Saint-Ouen-l'Aumone
 Vertou|-1.47|47.17|22921
@@ -388,17 +361,14 @@ Lormont|-0.52|44.88|22636
 Olivet|1.90|47.86|22604
 Ozoir-la-Ferrière|2.67|48.77|22530|Ozoir-la-Ferriere
 Le Plessis-Robinson|2.27|48.79|22510
-Cenon|-0.53|44.86|22393
 Combs-la-Ville|2.57|48.66|22322
 Dax|-1.05|43.71|22305
 Frontinhan|3.76|43.45|22251|Frontignan
 Voiron|5.59|45.36|22114
-Loos|3.02|50.61|22107
 Le Mée-sur-Seine|2.63|48.53|22058|Le Mee-sur-Seine
 Villeneuve-la-Garenne|2.31|48.94|22036
 Fécamp|0.37|49.76|22003|Fecamp
 Cormeilles-en-Parisis|2.20|48.97|21973
-Sainte-Foy-lès-Lyon|4.80|45.73|21893|Sainte-Foy-les-Lyon
 Verdun|5.38|49.16|21798
 Vélizy-Villacoublay|2.19|48.78|21741|Velizy-Villacoublay
 Saint-Lô|-1.09|49.12|21722|Saint-Lo
@@ -416,20 +386,16 @@ Aisinas|-0.65|44.88|21394|Eysines
 Croix|3.15|50.68|21361
 Forbach|6.89|49.19|21358
 Manosque|5.79|43.83|21351
-Saint-Mandé|2.42|48.84|21261|Saint-Mande
 Montmorency|2.34|48.99|21156
 Gardana|5.47|43.45|21140|Gardanne
-Les Lilas|2.42|48.88|21124
 Fleury-les-Aubrais|1.92|47.93|21085
 Dammarie-les-Lys|2.65|48.52|21066
-Roissy-en-Brie|2.65|48.79|20933
 Saint-Genis-Laval|4.79|45.70|20883
 Saint-Louis|7.56|47.59|20871
 Cognac|-0.33|45.70|20868
 Saint-Michel-sur-Orge|2.31|48.63|20824
 Longjumeau|2.29|48.69|20771
 Bressuire|-0.49|46.84|20743
-Vauréal|2.03|49.03|20699|Vaureal
 Lons-le-Saunier|5.56|46.68|20678
 Ploemeur|-3.43|47.74|20652
 Lagny-sur-Marne|2.72|48.87|20649
@@ -442,7 +408,6 @@ Montceau-les-Mines|4.37|46.67|20221
 Halluin|3.13|50.79|20171
 Riom|3.11|45.89|20142
 Chevilly-Larue|2.35|48.76|20125
-Croulebarbe|2.35|48.81|20062
 Romorantin-Lanthenay|1.75|47.37|19953
 Mantes-la-Ville|1.70|48.97|19947
 Pertuis|5.50|43.69|19926
@@ -471,7 +436,6 @@ Sanary-sur-Mer|5.80|43.12|19166
 Senlis|2.59|49.21|19160
 Albertville|6.39|45.67|19113
 Limeil-Brévannes|2.49|48.74|19104|Limeil-Brevannes
-Jouy-le-Moutier|2.04|49.01|19087
 Marmande|0.17|44.50|19069
 Royan|-1.03|45.63|19017
 Maurepas|1.93|48.76|19009
@@ -489,7 +453,6 @@ Neuilly-Plaisance|2.51|48.86|18725
 Bonneuil-sur-Marne|2.48|48.77|18723
 Sorgues|4.87|44.01|18681
 Vence|7.11|43.72|18668
-Le Plessis-Trévise|2.57|48.81|18618|Le Plessis-Trevise
 Bar-le-Duc|5.16|48.77|18595
 Seynod|6.09|45.89|18590
 Mitry-Mory|2.62|48.98|18562
@@ -500,7 +463,6 @@ Plaisance-du-Touch|1.30|43.57|18501
 La Chapelle-sur-Erdre|-1.55|47.30|18481
 Avion|2.83|50.41|18470
 Annonay|4.67|45.24|18423
-Ronchin|3.09|50.60|18331
 Mauguio|4.01|43.62|18320
 Chennevières-sur-Marne|2.54|48.80|18314|Chennevieres-sur-Marne
 Autun|4.30|46.95|18283
@@ -512,17 +474,14 @@ Givors|4.77|45.59|18198
 Joinville-le-Pont|2.47|48.83|18154
 Carquefou|-1.49|47.30|18056
 Cestas|-0.68|44.74|18036
-Castelnau-le-Lez|3.90|43.64|18011
 Montigny-lès-Cormeilles|2.20|48.98|17910|Montigny-les-Cormeilles
 La Crau|6.07|43.15|17905
 Firminy|4.29|45.39|17902
 Orsay|2.19|48.70|17817
 Saint-Amand-les-Eaux|3.43|50.45|17808
-Le Pré-Saint-Gervais|2.40|48.89|17786|Le Pre-Saint-Gervais
 Lucé|1.46|48.44|17780|Luce
 Les Clayes-sous-Bois|1.99|48.82|17776
 La Baule-Escoublac|-2.36|47.29|17775
-Salpêtrière|2.36|48.84|17708|Salpetriere
 Sin-le-Noble|3.13|50.36|17682
 Toul|5.89|48.68|17680
 Villeneuve-le-Roi|2.40|48.74|17575
@@ -530,14 +489,10 @@ Saint-Jean-de-la-Ruelle|1.86|47.91|17522
 Morlaix|-3.83|48.58|17516
 Montargis|2.73|48.00|17457
 Soisy-sous-Montmorency|2.30|48.99|17436
-Bischheim|7.75|48.62|17434
 Flers|-0.57|48.74|17430
 Marly-le-Roi|2.08|48.87|17404
-Lattes|3.90|43.57|17390
-Saint-Cyr-sur-Loire|0.67|47.40|17337
 Fos-sur-Mer|4.94|43.44|17317
 Arcueil|2.33|48.80|17308
-Lingolsheim|7.68|48.56|17284
 Vitré|-1.21|48.12|17266|Vitre
 Vitry-le-François|4.58|48.72|17250|Vitry-le-Francois
 Elbeuf|1.00|49.29|17231
@@ -546,7 +501,6 @@ Montereau-Fault-Yonne|2.95|48.38|16993
 Tulle|1.77|45.27|16969
 L'Isle-sur-la-Sorgue|5.05|43.92|16968
 Octeville|-1.64|49.63|16951
-Tassin-la-Demi-Lune|4.79|45.75|16920
 Bouguenais|-1.62|47.18|16824
 Verneuil-sur-Seine|1.96|48.97|16790
 Verrières-le-Buisson|2.27|48.75|16789|Verrieres-le-Buisson
@@ -557,31 +511,23 @@ Montivilliers|0.19|49.55|16706
 Domont|2.33|49.03|16684
 Blanquefort|-0.64|44.91|16636
 Douarnenez|-4.33|48.10|16590
-Osny|2.06|49.07|16545
 Le Pecq|2.10|48.89|16534
 Guérande|-2.43|47.33|16523|Guerande
-Floirac|-0.53|44.83|16497
-Saint-Cyr-l'École|2.07|48.80|16365|Saint-Cyr-l'Ecole
 Laxou|6.15|48.68|16323
 Fontenay-le-Comte|-0.81|46.47|16316
 Moissy-Cramayel|2.60|48.63|16259
 Saran|1.88|47.95|16243
 Bry-sur-Marne|2.52|48.84|16226
-Cesson-Sévigné|-1.60|48.12|16222|Cesson-Sevigne
 Le Pontet|4.86|43.96|16182
 Montbrison|4.07|45.61|16164
-Faches-Thumesnil|3.07|50.58|16163
 Viroflay|2.16|48.80|16137
 Les Sables-d'Olonne|-1.78|46.50|16105
 Saint-Leu-la-Forêt|2.25|49.02|16075|Saint-Leu-la-Foret
-Saint-Fons|4.85|45.71|16053
 Landerneau|-4.25|48.45|16052
-Saint-Avertin|0.74|47.36|16007
 Châteaudun|1.34|48.07|16006|Chateaudun
 Issoire|3.25|45.54|15984
 Gien|2.63|47.69|15966
 Bayeux|-0.70|49.28|15963
-Gentilly|2.34|48.81|15939
 Château-Thierry|3.40|49.05|15938|Chateau-Thierry
 Port-de-Bouc|4.98|43.41|15934
 Saint-Égrève|5.68|45.23|15904|Saint-Egreve
@@ -589,12 +535,10 @@ Villers-lès-Nancy|6.15|48.67|15899|Villers-les-Nancy
 Brie-Comte-Robert|2.61|48.69|15892
 Boissy-Saint-Léger|2.51|48.75|15877|Boissy-Saint-Leger
 Guéret|1.87|46.17|15853|Gueret
-Chenôve|5.00|47.29|15791|Chenove
 Lourdes|-0.05|43.09|15786
 Wittenheim|7.33|47.81|15747
 Canteleu|1.02|49.44|15742
 Crépy-en-Valois|2.89|49.23|15694|Crepy-en-Valois
-Haubourdin|2.99|50.61|15694
 Berck-Plage|1.56|50.41|15675
 Les Herbiers|-1.02|46.87|15664
 Yutz|6.19|49.36|15659
@@ -602,18 +546,13 @@ Outreau|1.59|50.71|15648
 Berck|1.60|50.40|15609
 Mayenne|-0.61|48.30|15583
 Audincourt|6.85|47.48|15577
-Balma|1.50|43.61|15553
 Hautmont|3.92|50.25|15540
-Lognes|2.63|48.84|15519
 Hayange|6.06|49.33|15501
 Tergnier|3.30|49.66|15475
 Carrières-sous-Poissy|2.04|48.95|15465|Carrieres-sous-Poissy
 Illzach|7.35|47.77|15457
 Pont-à-Mousson|6.06|48.91|15411|Pont-a-Mousson
 Cugnaux|1.34|43.54|15393
-Éragny|2.10|49.02|15385|Eragny
-Noisiel|2.62|48.85|15362
-Saint-Pierre-des-Corps|0.75|47.39|15284
 Coulommiers|3.08|48.81|15274
 Montesson|2.14|48.91|15256
 Noyon|3.00|49.58|15138
@@ -625,7 +564,6 @@ Courcouronnes|2.41|48.61|14856
 Rive-de-Gier|4.62|45.53|14852
 Mende|3.50|44.52|14837
 Beaucaire|4.64|43.81|14766
-Wattignies|3.04|50.59|14766
 Tarascon|4.66|43.81|14735
 Sablé-sur-Sarthe|-0.33|47.84|14734|Sable-sur-Sarthe
 Montmagny|2.35|48.97|14708
@@ -665,25 +603,17 @@ Lys-lez-Lannoy|3.22|50.67|13803
 Guipavas|-4.40|48.43|13755
 Thiers|3.55|45.86|13739
 Pont-Sainte-Maxence|2.60|49.30|13732
-Avrillé|-0.59|47.51|13723|Avrille
-Woippy|6.15|49.15|13721
 Raismes|3.48|50.38|13719
-Bois-Guillaume|1.12|49.46|13711
 Moissac|1.08|44.10|13703
 Plougastel-Daoulas|-4.37|48.37|13679
-Rixheim|7.40|47.75|13608
 Saint-Brice-sous-Forêt|2.35|49.00|13606|Saint-Brice-sous-Foret
 Sainte-Maxime|6.64|43.31|13582
 Saint-François|3.91|46.42|13577|Saint-Francois
 Harnes|2.90|50.45|13569
 Méru|2.13|49.23|13528|Meru
 La Motte-Servolex|5.87|45.60|13499
-Voisins-le-Bretonneux|2.05|48.76|13486
-Bois-d'Arcy|2.02|48.80|13475
-Seyssinet-Pariset|5.69|45.18|13473
 Villeneuve-lès-Avignon|4.79|43.97|13451|Villeneuve-les-Avignon
 Barentin|0.96|49.55|13441
-Pasteur|7.28|43.72|13440
 Yzeure|3.35|46.57|13435
 Château-d'Olonne|-1.74|46.50|13420|Chateau-d'Olonne
 Roncq|3.12|50.75|13387
@@ -710,22 +640,16 @@ Châteaubriant|-1.38|47.72|13024|Chateaubriant
 Valfin-lès-Saint-Claude|5.86|46.44|12966|Valfin-les-Saint-Claude
 Ambarès-et-Lagrave|-0.49|44.93|12955|Ambares-et-Lagrave
 Andrésy|2.06|48.98|12929|Andresy
-Les Ponts-de-Cé|-0.52|47.42|12915|Les Ponts-de-Ce
 Pornic|-2.10|47.12|12897
 Genas|5.00|45.73|12878
 Carrières-sur-Seine|2.18|48.91|12829|Carrieres-sur-Seine
 Épinay-sous-Sénart|2.51|48.69|12826|Epinay-sous-Senart
 Arnouville|2.42|48.98|12783
-Juvignac|3.81|43.61|12783
-Riedisheim|7.37|47.75|12724
 Pierrelatte|4.70|44.38|12691
-Kingersheim|7.33|47.79|12690
 Le Bourget|2.44|48.93|12690
 Amboise|0.98|47.41|12685
 Provins|3.30|48.56|12685
-Bruges|-0.61|44.88|12650
 Valbonne|7.00|43.63|12633
-Fontenay-le-Fleury|2.05|48.81|12611
 Oloron-Sainte-Marie|-0.61|43.19|12611
 Valentigney|6.83|47.46|12608
 Gaillac|1.90|43.90|12600
@@ -734,7 +658,6 @@ Triel-sur-Seine|2.01|48.98|12574
 Ramonville-Saint-Agne|1.47|43.55|12573
 Comines|3.01|50.76|12548
 Guebwiller|7.20|47.92|12548
-Vaires-sur-Marne|2.64|48.88|12547
 Roquebrune-sur-Argens|6.64|43.44|12485
 Saverne|7.36|48.74|12439
 Castelnaudary|1.95|43.32|12432
@@ -751,7 +674,6 @@ Arcachon|-1.17|44.66|12321
 Quimperlé|-3.55|47.87|12312|Quimperle
 Somain|3.28|50.36|12310
 Bischwiller|7.85|48.77|12308
-Beaumont|3.08|45.75|12295
 Château-Gontier|-0.71|47.83|12292|Chateau-Gontier
 Fameck|6.11|49.30|12291
 Auray|-2.98|47.67|12269
@@ -764,7 +686,6 @@ Ponthierry|2.54|48.53|12158
 L'Union|1.48|43.66|12139
 Obernai|7.48|48.46|12138
 Saint-Fargeau-Ponthierry|2.53|48.56|12097
-Talant|5.01|47.34|12082
 Francheville|4.76|45.74|12053
 Solliès-Pont|6.04|43.19|12052|Sollies-Pont
 L'Isle-d'Abeau|5.22|45.62|12033
@@ -776,7 +697,6 @@ Bully-les-Mines|2.73|50.44|11975
 Nœux-les-Mines|2.67|50.48|11970|Noeux-les-Mines
 Valenton|2.46|48.75|11969
 Le Pont-de-Claix|5.70|45.12|11963
-Allonnes|0.16|47.97|11949
 Aubergenville|1.85|48.96|11934
 Le Relecq-Kerhuon|-4.40|48.41|11911
 Orthez|-0.77|43.49|11857
@@ -796,7 +716,6 @@ Cosne-Cours-sur-Loire|2.93|47.41|11613
 Passy|6.70|45.92|11613
 Apt|5.40|43.88|11609
 Parthenay|-0.25|46.65|11599
-Mondeville|-0.32|49.17|11582
 Méricourt|2.86|50.40|11580|Mericourt
 Briançon|6.64|44.90|11577|Briancon
 Ploufragan|-2.80|48.49|11577
@@ -810,7 +729,6 @@ Châteauneuf-les-Martigues|5.16|43.38|11496|Chateauneuf-les-Martigues
 Oissel-sur-Seine|1.09|49.33|11495
 Figeac|2.03|44.61|11491
 Mazamet|2.37|43.49|11479
-Ville-d'Avray|2.19|48.82|11431
 Mions|4.95|45.66|11424
 Auchel|2.47|50.50|11419
 Étaples|1.63|50.52|11397|Etaples
@@ -818,8 +736,6 @@ Ussel|2.31|45.55|11384
 Morangis|2.34|48.70|11369
 Guilherand-Granges|4.87|44.93|11365
 Saint-Saulve|3.56|50.37|11303
-Bondues|3.09|50.70|11285
-Ostwald|7.71|48.54|11261
 Yvetot|0.76|49.62|11232
 Soyaux|0.20|45.64|11220
 Saint-André-les-Vergers|4.05|48.29|11203|Saint-Andre-les-Vergers
@@ -831,34 +747,25 @@ Hirson|4.08|49.92|11133
 Cernay|7.18|47.81|11127
 Sarlat-la-Canéda|1.22|44.89|11126|Sarlat-la-Caneda
 Plan-de-Cuques|5.46|43.35|11125
-Saint-Max|6.21|48.70|11123
 Le Portel|1.58|50.71|11100
 Chantilly|2.47|49.19|11085
 Claye-Souilly|2.69|48.94|11069
-Aubière|3.11|45.75|11054|Aubiere
 Clermont|2.41|49.38|11025
 Héricourt|6.76|47.57|10985|Hericourt
 Jeumont|4.10|50.30|10964
-Enghien-les-Bains|2.32|48.97|10951
 Rombas|6.09|49.25|10942
-Saint-André-lez-Lille|3.05|50.67|10931|Saint-Andre-lez-Lille
-Hœnheim|7.76|48.62|10921
 Chambray-lès-Tours|0.70|47.34|10910|Chambray-les-Tours
 Carros|7.19|43.79|10883
 Pernes-les-Fontaines|5.06|44.00|10868
 Limoux|2.22|43.05|10844
-Marquette-lez-Lille|3.07|50.68|10832
 Monteux|5.00|44.04|10828
 Tarare|4.43|45.90|10806
 Vauvert|4.28|43.69|10798
 Vieux-Condé|3.57|50.46|10773|Vieux-Conde
 Riorges|4.04|46.04|10763
 Florange|6.12|49.32|10758
-Croissy-sur-Seine|2.14|48.88|10751
 Biscarrosse|-1.17|44.39|10716
 Montigny-en-Gohelle|2.94|50.43|10713
-Dugny|2.42|48.95|10709
-Sassenage|5.66|45.21|10641
 Sallaumines|2.86|50.42|10637
 Chevigny-Saint-Sauveur|5.13|47.30|10620
 Chamonix-Mont-Blanc|6.87|45.92|10614
@@ -868,22 +775,18 @@ Pornichet|-2.34|47.27|10584
 Tournon-sur-Rhône|4.83|45.07|10571|Tournon-sur-Rhone
 Saint-Rémy-de-Provence|4.83|43.79|10562|Saint-Remy-de-Provence
 Loudéac|-2.76|48.18|10552|Loudeac
-Déville-lès-Rouen|1.05|49.47|10548|Deville-les-Rouen
 Fosses|2.51|49.10|10543
 Annoeullin|2.93|50.53|10528
 Mainvilliers|1.46|48.45|10505
 Varennes-Vauzelles|3.14|47.02|10464
 Carmaux|2.16|44.05|10413
 Bures-sur-Yvette|2.17|48.70|10411
-Saint-Estève|2.84|42.71|10403|Saint-Esteve
 Aire-sur-la-Lys|2.40|50.64|10397
 Saint-Brevin-les-Pins|-2.17|47.25|10396
 Quetigny|5.12|47.32|10372
-Roche-la-Molière|4.33|45.43|10372|Roche-la-Moliere
 Courrières|2.95|50.46|10330|Courrieres
 Douchy-les-Mines|3.39|50.30|10296
 Dourdan|2.01|48.53|10261
-Jarville-la-Malgrange|6.20|48.67|10248
 Andernos-les-Bains|-1.10|44.75|10236
 Behren-lès-Forbach|6.94|49.17|10225|Behren-les-Forbach
 Septèmes-les-Vallons|5.37|43.40|10220|Septemes-les-Vallons
@@ -892,13 +795,10 @@ Condé-sur-l'Escaut|3.59|50.45|10215|Conde-sur-l'Escaut
 Voreppe|5.63|45.29|10214
 Valréas|4.99|44.38|10211|Valreas
 La Ferté-Bernard|0.65|48.19|10201|La Ferte-Bernard
-Tinqueux|3.98|49.25|10197
-Eybens|5.75|45.15|10195
 Amnéville|6.13|49.26|10162|Amneville
 Lavaur|1.81|43.70|10148
 Luçon|-1.17|46.45|10140|Lucon
 Montlouis-sur-Loire|0.83|47.39|10137
-La Trinité|7.31|43.74|10128|La Trinite
 Aniche|3.25|50.33|10108
 Saint-Julien-en-Genevois|6.08|46.14|10108
 Caudebec-lès-Elbeuf|1.02|49.28|10104|Caudebec-les-Elbeuf
@@ -907,17 +807,12 @@ Bourg-de-Péage|5.05|45.03|10090|Bourg-de-Peage
 Gérardmer|6.88|48.07|10084|Gerardmer
 Villers-Cotterêts|3.09|49.25|10068|Villers-Cotterets
 Isbergues|2.46|50.62|10067
-Panazol|1.31|45.84|10055
 Argeles|3.02|42.55|10044
-Bussy-Saint-Georges|2.70|48.84|10043
 La Roche-sur-Foron|6.30|46.07|10026
 Pont-Saint-Esprit|4.65|44.26|10002
-Carabacel|7.28|43.71|9984
 Villebon-sur-Yvette|2.24|48.71|9983
-Pierre-Bénite|4.82|45.70|9971|Pierre-Benite
 Igny|2.22|48.74|9968
 Molsheim|7.49|48.54|9953
-Ormesson-sur-Marne|2.54|48.79|9922
 Villepreux|2.00|48.83|9895
 Thorigny-sur-Marne|2.72|48.89|9887
 Auriol|5.63|43.37|9872
@@ -925,7 +820,6 @@ Foix|1.61|42.97|9860
 Maizières-lès-Metz|6.16|49.21|9845|Maizieres-les-Metz
 Paray-le-Monial|4.12|46.45|9840
 Cogolin|6.53|43.25|9838
-Leers|3.24|50.68|9823
 Tonneins|0.31|44.39|9823
 Guidel-Plage|-3.52|47.77|9800
 Lillebonne|0.54|49.52|9797
@@ -944,7 +838,6 @@ Coutances|-1.45|49.05|9657
 Les Andelys|1.41|49.25|9655
 Erstein|7.66|48.42|9647
 Bondoufle|2.38|48.61|9619
-Ifs|-0.35|49.14|9617
 Grand-Couronne|1.01|49.36|9569
 Arques|2.30|50.73|9551
 Privas|4.60|44.73|9545
@@ -952,8 +845,6 @@ Feyzin|4.86|45.67|9539
 Vedène|4.90|43.98|9538|Vedene
 Saint-Jean-de-Maurienne|6.35|45.28|9536
 Beauchamp|2.20|49.02|9532
-La Chapelle-Saint-Mesmin|1.83|47.89|9532
-Longvic|5.06|47.29|9527
 Gouvieux|2.41|49.19|9526
 Chanteloup-les-Vignes|2.03|48.98|9521
 Épinay-sur-Orge|2.31|48.67|9507|Epinay-sur-Orge
@@ -968,7 +859,6 @@ Andrézieux-Bouthéon|4.26|45.53|9452|Andrezieux-Boutheon
 La Ferté-sous-Jouarre|3.13|48.95|9443|La Ferte-sous-Jouarre
 Le Passage|0.60|44.20|9434
 Saint-Doulchard|2.35|47.10|9433
-Neuville-en-Ferrain|3.16|50.75|9428
 Buxerolles|0.48|46.62|9415
 Lure|6.50|47.68|9415
 Chassieu|4.97|45.75|9412
@@ -989,9 +879,6 @@ Dombasle-sur-Meurthe|6.36|48.62|9256
 Aulnoye-Aymeries|3.84|50.20|9242
 Fleury-Mérogis|2.36|48.64|9241|Fleury-Merogis
 Champagnole|5.91|46.74|9239
-Fontaine-lès-Dijon|5.02|47.34|9234|Fontaine-les-Dijon
-Maxéville|6.17|48.71|9226|Maxeville
-Magny-les-Hameaux|2.06|48.74|9203
 Luxeuil-les-Bains|6.37|47.82|9200
 Gex|6.06|46.33|9177
 Carqueiranne|6.07|43.09|9175
@@ -1000,22 +887,18 @@ Larmor-Plage|-3.38|47.71|9151
 Saint-Jean|1.50|43.67|9147
 Gignac-la-Nerthe|5.24|43.39|9146
 Belley|5.69|45.76|9145
-Saint-Jean-de-Védas|3.83|43.58|9134|Saint-Jean-de-Vedas
 Rouvroy|2.90|50.39|9122
 Falaise|-0.20|48.89|9107
 Merville|2.64|50.64|9104
-Cabestany|2.94|42.68|9103
 Coulounieix-Chamiers|0.69|45.16|9103
 Sophia Antipolis|7.05|43.62|9102
 Moyeuvre-Grande|6.04|49.25|9099
 Ouistreham|-0.26|49.28|9067
-Darnétal|1.15|49.45|9064|Darnetal
 Pélissanne|5.15|43.63|9064|Pelissanne
 Beuvry|2.69|50.52|9052
 Lézignan-Corbières|2.76|43.20|9042|Lezignan-Corbieres
 Hagondange|6.16|49.25|9039
 Crolles|5.88|45.28|9026
-Saint-Jean-le-Blanc|1.92|47.89|9025
 Guingamp|-3.15|48.56|9023
 Domérat|2.53|46.36|9015|Domerat
 Beaumont-sur-Oise|2.29|49.14|9011
@@ -1025,9 +908,7 @@ Marguerittes|4.45|43.86|8974
 Bagnères-de-Bigorre|0.15|43.06|8967|Bagneres-de-Bigorre
 Ézanville|2.37|49.03|8950|Ezanville
 Digoin|3.98|46.48|8941
-La Riche|0.67|47.39|8934
 Saint-Avé|-2.73|47.69|8907|Saint-Ave
-Bougival|2.14|48.86|8895
 Léognan|-0.60|44.73|8890|Leognan
 Le Haillan|-0.68|44.87|8880
 Cuers|6.07|43.24|8869
@@ -1038,7 +919,6 @@ Rivesaltes|2.87|42.77|8836
 Meulan-en-Yvelines|1.91|49.01|8829
 Wingles|2.85|50.49|8815
 Wissembourg|7.95|49.04|8800
-Romagnat|3.10|45.73|8771
 Petit-Couronne|1.02|49.38|8761
 Pérols|3.95|43.56|8753|Perols
 Gleizé|4.70|45.99|8749|Gleize
@@ -1048,12 +928,9 @@ L'Isle-Jourdain|1.09|43.61|8729
 Fouesnant|-4.01|47.89|8722
 Revel|2.00|43.46|8710
 Castelginest|1.43|43.69|8709
-Villars|4.36|45.47|8709
 Jarny|5.88|49.16|8704
 Onnaing|3.60|50.39|8703
-Wambrechies|3.05|50.68|8699
 Saint-Germain-lès-Arpajon|2.26|48.60|8695|Saint-Germain-les-Arpajon
-Vaucresson|2.16|48.84|8693
 Portes-lès-Valence|4.87|44.88|8675|Portes-les-Valence
 Pézenas|3.42|43.46|8647|Pezenas
 Langres|5.33|47.86|8638
@@ -1067,7 +944,6 @@ Saint-Gély-du-Fesc|3.81|43.69|8605|Saint-Gely-du-Fesc
 Paimpol|-3.05|48.78|8603
 Saint-Pierre-lès-Elbeuf|1.04|49.28|8602|Saint-Pierre-les-Elbeuf
 Crosne|2.46|48.72|8592
-Bihorel|1.12|49.45|8589
 Le Beausset|5.80|43.20|8568
 Mèze|3.61|43.43|8557|Meze
 Dammartin-en-Goële|2.68|49.05|8552|Dammartin-en-Goele
@@ -1098,18 +974,13 @@ Eu|1.42|50.05|8425
 Ploërmel|-2.40|47.93|8422|Ploermel
 Lésigny|2.62|48.74|8421|Lesigny
 Pibrac|1.29|43.62|8413
-Jouy-en-Josas|2.17|48.76|8383
 Chantonnay|-1.05|46.69|8375
 Cassis|5.54|43.22|8361
-Pfastatt|7.30|47.77|8354
 Villeneuve-lès-Maguelone|3.86|43.53|8343|Villeneuve-les-Maguelone
-Aytré|-1.12|46.13|8335|Aytre
 Grigny-sur-Rhône|4.79|45.61|8331|Grigny-sur-Rhone
-Les Angles|4.77|43.95|8318
 Lempdes|3.19|45.77|8315
 Tournan-en-Brie|2.77|48.74|8309
 Bourg-Saint-Andéol|4.64|44.37|8301|Bourg-Saint-Andeol
-Cappelle-la-Grande|2.36|51.00|8293
 Saint-Laurent-de-la-Salanque|2.99|42.77|8293
 Chaponost|4.74|45.71|8286
 Harfleur|0.20|49.51|8286
@@ -1132,26 +1003,19 @@ Crozon|-4.49|48.25|8123
 Cabriès|5.38|43.44|8122|Cabries
 Houplines|2.92|50.69|8119
 Bourg-Saint-Maurice|6.77|45.61|8114
-Cébazat|3.10|45.83|8114|Cebazat
 Vern-sur-Seiche|-1.60|48.05|8110
 Mourenx|-0.63|43.37|8109
-Malzéville|6.18|48.71|8095|Malzeville
-Essey-lès-Nancy|6.23|48.70|8090|Essey-les-Nancy
 Doué-la-Fontaine|-0.28|47.19|8089|Doue-la-Fontaine
-Isle|1.23|45.80|8085
 Lambesc|5.26|43.65|8084
 Roussillon|4.81|45.37|8082
 Saint-Rémy-lès-Chevreuse|2.08|48.71|8072|Saint-Remy-les-Chevreuse
 Perros-Guirec|-3.44|48.81|8062
-Saint-Grégoire|-1.69|48.15|8058|Saint-Gregoire
-Linselles|3.08|50.74|8049
 Monistrol-sur-Loire|4.17|45.29|8049
 Neufchâteau|5.70|48.36|8047|Neufchateau
 Saint-Paul-Trois-Châteaux|4.76|44.35|8028|Saint-Paul-Trois-Chateaux
 Bessancourt|2.21|49.04|8026
 Thaon-les-Vosges|6.42|48.25|8009
 Ingré|1.83|47.92|8001|Ingre
-La Ricamarie|4.37|45.41|7997
 Velaux|5.26|43.53|7963
 Vizille|5.77|45.08|7962
 Montmorillon|0.87|46.43|7960
@@ -1162,8 +1026,6 @@ Thuir|2.76|42.63|7933
 Vidauban|6.43|43.43|7931
 Venelles|5.48|43.60|7917
 Beynes|1.87|48.86|7914
-Coulaines|0.20|48.02|7912
-Groslay|2.35|48.99|7902
 Ambert|3.74|45.55|7901
 Feurs|4.23|45.73|7901
 Saint-Yrieix-la-Perche|1.20|45.51|7895
@@ -1171,14 +1033,12 @@ Moirans|5.55|45.33|7886
 Valognes|-1.47|49.51|7873
 Aureilhan|0.10|43.24|7859
 Fuveau|5.56|43.46|7845
-Wintzenheim|7.29|48.07|7845
 Uzès|4.42|44.01|7841|Uzes
 Ancenis|-1.17|47.37|7840
 Auby|3.05|50.41|7836
 Beuvrages|3.49|50.38|7834
 Gretz-Armainvilliers|2.73|48.74|7831
 Mably|4.06|46.06|7830
-Notre-Dame-de-Bondeville|1.05|49.48|7817
 Quincy-sous-Sénart|2.53|48.67|7808|Quincy-sous-Senart
 Évron|-0.40|48.16|7808|Evron
 Wavrin|2.94|50.57|7770
@@ -1187,11 +1047,8 @@ Marcoussis|2.24|48.64|7756
 Breuillet|2.17|48.57|7755
 Fonsorbes|1.23|43.54|7745
 Ferney-Voltaire|6.11|46.26|7742
-Biot|7.10|43.63|7737
-Libération|7.26|43.71|7736|Liberation
 Barlin|2.62|50.45|7734
 Condom|0.37|43.96|7732
-Tomblaine|6.22|48.68|7703
 Ugine|6.42|45.76|7703
 Orchies|3.23|50.47|7692
 Tullins|5.49|45.30|7689
@@ -1205,15 +1062,12 @@ Beaugency|1.63|47.78|7659
 Chécy|2.02|47.89|7655|Checy
 Saint-Nicolas-de-Port|6.30|48.63|7653
 Nieppe|2.84|50.70|7638
-Saint-Denis-en-Val|1.97|47.87|7632
 Saint-Pol-de-Léon|-3.99|48.68|7627|Saint-Pol-de-Leon
 Houdain|2.54|50.45|7622
 Le Crès|3.94|43.65|7621|Le Cres
-Bompas|2.93|42.73|7619
 Sausset-les-Pins|5.10|43.33|7619
 Sisteron|5.95|44.19|7605
 Lisses|2.42|48.60|7601
-Saint-Benoît|0.34|46.55|7598|Saint-Benoit
 Ruelle-sur-Touvre|0.23|45.68|7597
 Saint-Marcellin|5.32|45.15|7592
 La Couronne|0.10|45.61|7590
@@ -1223,14 +1077,12 @@ Plabennec|-4.43|48.50|7585
 Urrugne|-1.70|43.36|7580
 Fresnes-sur-Escaut|3.58|50.43|7573
 Le Coteau|4.09|46.02|7571
-Chantepie|-1.62|48.09|7560
 Paray-Vieille-Poste|2.36|48.71|7559
 Cesson|2.61|48.56|7557
 Soisy-sur-Seine|2.45|48.65|7552
 Sorbiers|4.44|45.49|7549
 Boucau|-1.47|43.53|7532
 Chauvigny|0.64|46.57|7526
-Louveciennes|2.11|48.86|7523
 Bassens|-0.52|44.90|7521
 Biganos|-0.98|44.64|7521
 Lodève|3.32|43.73|7515|Lodeve
@@ -1242,7 +1094,6 @@ Saint-Germain-lès-Corbeil|2.49|48.62|7481|Saint-Germain-les-Corbeil
 Meximieux|5.20|45.91|7467
 Noyelles-sous-Lens|2.87|50.43|7467
 Peymeinade|6.88|43.64|7465
-Téteghem|2.44|51.02|7465|Teteghem
 Commentry|2.74|46.29|7461
 Neuville-sur-Saône|4.84|45.88|7453|Neuville-sur-Saone
 Brioude|3.38|45.29|7451
@@ -1251,11 +1102,9 @@ Châteauneuf-sur-Loire|2.22|47.87|7446|Chateauneuf-sur-Loire
 Louvroil|3.96|50.26|7446
 Saint-Genis-Pouilly|6.02|46.24|7428
 Segré|-0.87|47.69|7428|Segre
-Le Plessis-Bouchard|2.23|49.00|7420
 Saint-Jean-de-Monts|-2.06|46.79|7414
 Geispolsheim|7.65|48.52|7410
 Guénange|6.21|49.30|7409|Guenange
-Seyssins|5.69|45.16|7408
 Sautron|-1.67|47.26|7405
 Gray|5.59|47.45|7402
 Villard-Bonnot|5.88|45.23|7400
@@ -1270,10 +1119,8 @@ La Grande-Motte|4.08|43.56|7335
 Nyons|5.14|44.36|7330
 Guilers|-4.56|48.43|7328
 Jumelles|-0.10|47.44|7328
-Ergué-Gabéric|-4.02|48.00|7326|Ergue-Gaberic
 Blanzy|4.39|46.70|7312
 Aussillon|2.36|43.50|7309
-Pierrelaye|2.15|49.02|7295
 Divion|2.51|50.47|7290
 Yssingeaux|4.12|45.14|7286
 Saint-Gilles-Croix-de-Vie|-1.95|46.70|7280
@@ -1288,7 +1135,6 @@ Verneuil-sur-Avre|0.93|48.74|7229
 Saint-Prix|2.27|49.02|7226
 Corte|9.15|42.31|7217
 Entraigues-sur-la-Sorgue|4.93|44.00|7206
-La Mulatière|4.81|45.73|7185|La Mulatiere
 Bethoncourt|6.81|47.54|7182
 La Ferté-Saint-Aubin|1.94|47.72|7178|La Ferte-Saint-Aubin
 Thouaré-sur-Loire|-1.44|47.27|7172|Thouare-sur-Loire
@@ -1298,13 +1144,10 @@ Parempuyre|-0.61|44.95|7143
 Guichen|-1.80|47.97|7142
 Commercy|5.59|48.76|7138
 Loches|1.00|47.13|7132
-Trignac|-2.19|47.32|7132
 Fontaines-sur-Saône|4.84|45.84|7129|Fontaines-sur-Saone
-La Tronche|5.75|45.21|7125
 Malemort-sur-Corrèze|1.56|45.17|7124|Malemort-sur-Correze
 Frouard|6.13|48.76|7119
 Sarzeau|-2.77|47.53|7116
-Villefranche-sur-Mer|7.31|43.70|7105
 Langon|-0.25|44.55|7102
 Saint-Victoret|5.23|43.42|7100
 Othis|2.68|49.07|7084
@@ -1314,14 +1157,12 @@ Embrun|6.50|44.56|7069
 Farébersviller|6.87|49.12|7068|Farebersviller
 Saint-Jean-d'Angély|-0.52|45.94|7066|Saint-Jean-d'Angely
 Jœuf|6.02|49.23|7064|Joeuf
-L'Île-Saint-Denis|2.34|48.94|7061|L'Ile-Saint-Denis
 Bourbourg|2.20|50.95|7059
 Le Thor|5.00|43.93|7055
 Monts|0.62|47.28|7054
 Luisant|1.47|48.43|7049
 Cuincy|3.05|50.38|7048
 Carnoux-en-Provence|5.56|43.26|7042
-Jurançon|-0.39|43.29|7041|Jurancon
 Liffré|-1.51|48.21|7034|Liffre
 Ville-la-Grand|6.25|46.20|7033
 Lançon-Provence|5.13|43.59|7031|Lancon-Provence
@@ -1333,16 +1174,12 @@ Fouquières-lès-Lens|2.91|50.43|7008|Fouquieres-les-Lens
 Elne|2.97|42.60|7007
 Juigné|-0.39|47.72|7007|Juigne
 Saint-Girons|1.15|42.98|7004
-Sainte-Adresse|0.08|49.51|7004
-Émerainville|2.62|48.81|7002|Emerainville
 Ballancourt-sur-Essonne|2.39|48.53|7001
 Morières-lès-Avignon|4.90|43.94|7001|Morieres-les-Avignon
 Languidic|-3.16|47.83|7000
 Mirecourt|6.13|48.30|6998
 Saint-Juéry|2.21|43.95|6997|Saint-Juery
 La Colle-sur-Loup|7.10|43.69|6987
-Lagord|-1.15|46.19|6987
-Saint-Mandrier-sur-Mer|5.93|43.08|6987
 Moëlan-sur-Mer|-3.63|47.81|6984|Moelan-sur-Mer
 Marseillan|3.53|43.36|6981
 Léguevin|1.23|43.60|6976|Leguevin
@@ -1357,18 +1194,14 @@ Gargenville|1.81|48.99|6952
 Carentan|-1.25|49.30|6950
 Vineuil|1.38|47.58|6950
 Pontcharra|6.02|45.44|6948
-Champigneulles|6.16|48.73|6947
 Puget-sur-Argens|6.69|43.46|6943
-Couzeix|1.24|45.88|6942
 Vif|5.67|45.06|6942
 Ensisheim|7.35|47.87|6940
 Châtillon-sur-Seine|4.57|47.86|6939|Chatillon-sur-Seine
 Sérignan|3.28|43.28|6936|Serignan
 Beaupréau|-0.99|47.20|6932|Beaupreau
 Hettange-Grande|6.15|49.41|6922
-Saint-Péray|4.85|44.95|6922|Saint-Peray
 La Farlède|6.04|43.17|6918|La Farlede
-Le Mesnil-Saint-Denis|1.96|48.74|6915
 Bédarieux|3.16|43.62|6907|Bedarieux
 Saint-Chamas|5.04|43.55|6901
 Saint-Berthevin|-0.83|48.07|6887
@@ -1388,7 +1221,6 @@ Allières-et-Risset|5.68|45.10|6815|Allieres-et-Risset
 Ciboure|-1.67|43.38|6814
 Saint-Étienne-de-Montluc|-1.78|47.28|6809|Saint-Etienne-de-Montluc
 Martignas-sur-Jalle|-0.78|44.85|6803
-La Talaudière|4.43|45.48|6791|La Talaudiere
 Pont-l'Abbé|-4.22|47.87|6791|Pont-l'Abbe
 Boussy-Saint-Antoine|2.53|48.69|6786
 Rosporden|-3.83|47.96|6779
@@ -1396,7 +1228,6 @@ Divonne-les-Bains|6.13|46.36|6775
 Trégunc|-3.85|47.86|6775|Tregunc
 Savenay|-1.94|47.36|6770
 Épône|1.82|48.95|6770|Epone
-La Ravoire|5.96|45.56|6768
 Scionzier|6.55|46.06|6766
 Montoir-de-Bretagne|-2.15|47.33|6762
 Carbon-Blanc|-0.50|44.90|6760
@@ -1429,7 +1260,6 @@ Decize|3.46|46.83|6605
 Le Rheu|-1.80|48.10|6601
 Artigues-près-Bordeaux|-0.50|44.86|6582|Artigues-pres-Bordeaux
 Faverges|6.29|45.75|6580
-Cognin|5.89|45.56|6577
 Mamers|0.37|48.35|6575
 Lallaing|3.17|50.39|6573
 Treillières|-1.63|47.33|6572|Treillieres
@@ -1437,38 +1267,30 @@ Baillargues|4.01|43.66|6570
 Mimizan|-1.23|44.20|6565
 Fleurance|0.66|43.85|6564
 Montdidier|2.57|49.65|6556
-Saint-Thibault-des-Vignes|2.68|48.87|6545
-Saint-Julien-les-Villas|4.10|48.27|6542
 Bouchemaine|-0.61|47.42|6534
 Aizenay|-1.61|46.74|6531
 Montluel|5.06|45.85|6528
 Aigues-Mortes|4.19|43.57|6526
-Le Mesnil-le-Roi|2.13|48.94|6515
 Liverdun|6.06|48.75|6500
 Villemandeur|2.72|47.99|6498
 Quesnoy-sur-Deûle|3.00|50.71|6496|Quesnoy-sur-Deule
 Morez|6.03|46.53|6495
-Colombelles|-0.30|49.20|6493
 Grenay|2.75|50.45|6491
 Corbie|2.51|49.91|6486
 Grenade|1.29|43.77|6486
 Mordelles|-1.85|48.08|6484
 Clisson|-1.28|47.09|6480
-Cormontreuil|4.05|49.22|6479
 Eyguières|5.03|43.69|6475|Eyguieres
 Louhans|5.22|46.63|6466
 Seysses|1.31|43.50|6466
 Nort-sur-Erdre|-1.50|47.44|6461
 Étréchy|2.19|48.49|6461|Etrechy
-Périgny|-1.10|46.15|6460|Perigny
 Briare|2.74|47.63|6455
 Lagnieu|5.34|45.90|6454
 Gournay-en-Bray|1.72|49.48|6449
 Saint-Pierre-lès-Nemours|2.68|48.27|6435|Saint-Pierre-les-Nemours
 Carry-le-Rouet|5.15|43.33|6434
 Mortagne-sur-Sèvre|-0.95|46.99|6428|Mortagne-sur-Sevre
-La Verrière|1.95|48.75|6427|La Verriere
-Lesquin|3.12|50.58|6424
 Raon-l'Étape|6.84|48.40|6420|Raon-l'Etape
 Sainte-Livrade-sur-Lot|0.59|44.40|6420
 Frouzins|1.33|43.51|6418
@@ -1479,7 +1301,6 @@ L'Arbresle|4.62|45.84|6398
 Questembert|-2.45|47.66|6392
 Gouesnou|-4.46|48.45|6388
 Balaruc-les-Bains|3.68|43.44|6387
-Le Mesnil-Esnard|1.15|49.41|6380
 Le Soler|2.79|42.68|6377
 Algrange|6.05|49.36|6375
 Huningue|7.58|47.60|6375
@@ -1489,21 +1310,18 @@ Condé-sur-Noireau|-0.55|48.85|6364|Conde-sur-Noireau
 Trith-Saint-Léger|3.48|50.32|6357|Trith-Saint-Leger
 Montlhéry|2.27|48.64|6351|Montlhery
 Pignan|3.76|43.58|6348
-Souffelweyersheim|7.74|48.64|6344
 Barr|7.45|48.41|6343
 Morteau|6.61|47.06|6343
 Malesherbes|2.41|48.30|6335
 Sucé-sur-Erdre|-1.53|47.33|6335|Suce-sur-Erdre
 Caussade|1.54|44.16|6333
 Mutzig|7.46|48.54|6329
-Heillecourt|6.20|48.65|6327
 Guer|-2.12|47.90|6308
 Rochefort-du-Gard|4.69|43.97|6303
 Chabeuil|5.01|44.90|6302
 Saint-Quentin-Fallavier|5.11|45.64|6302
 Belleville|4.75|46.11|6299
 Bohain-en-Vermandois|3.45|49.99|6299
-Gières|5.79|45.18|6299|Gieres
 Doullens|2.34|50.16|6295
 La Salvetat-Saint-Gilles|1.27|43.58|6289
 Sully-sur-Loire|2.37|47.76|6285
@@ -1511,8 +1329,6 @@ Châteaugiron|-1.50|48.05|6274|Chateaugiron
 Le Poiré-sur-Vie|-1.51|46.77|6273|Le Poire-sur-Vie
 Maule|1.85|48.91|6272
 Manduel|4.47|43.82|6260
-Courdimanche|2.00|49.04|6256
-Eckbolsheim|7.69|48.58|6253
 La Penne-sur-Huveaune|5.52|43.28|6253
 Pavilly|0.95|49.57|6251
 Hasparren|-1.31|43.38|6250
@@ -1533,16 +1349,12 @@ Sainte-Marie-aux-Mines|7.18|48.25|6189
 Grand-Fort-Philippe|2.11|51.00|6188
 Delle|7.00|47.51|6186
 Rambervillers|6.64|48.34|6182
-Lutterbach|7.28|47.76|6180
 Cléon|1.03|49.31|6164|Cleon
-Migné|0.31|46.63|6164|Migne
 Escalquens|1.56|43.52|6162
 Châtillon-sur-Seiche|-1.67|48.03|6152|Chatillon-sur-Seiche
 Longpont-sur-Orge|2.29|48.64|6149
-Saint-Pierre-du-Perray|2.49|48.61|6140
 Saint-Lys|1.18|43.51|6130
 Ernée|-0.93|48.30|6127|Ernee
-Buc|2.13|48.78|6120
 Saint-Christol-les-Alès|4.08|44.08|6113|Saint-Christol-les-Ales
 Grabels|3.80|43.65|6107
 Calonne-Ricouart|2.47|50.49|6099
@@ -1551,8 +1363,6 @@ Jaunay-Clan|0.37|46.69|6097
 Gannat|3.20|46.10|6096
 Marvejols|3.29|44.55|6086
 Bon-Encontre|0.67|44.19|6076
-Saint-Jean-Bonnefonds|4.44|45.46|6076
-Gournay-sur-Marne|2.58|48.86|6073
 Nogent-sur-Seine|3.50|48.49|6071
 Tournus|4.91|46.57|6071
 Rives|5.50|45.35|6067
@@ -1560,7 +1370,6 @@ Le Tréport|1.38|50.06|6062|Le Treport
 Sénas|5.08|43.74|6062|Senas
 Châtelaillon-Plage|-1.09|46.07|6059|Chatelaillon-Plage
 Châtenoy-le-Royal|4.81|46.80|6058|Chatenoy-le-Royal
-Nieul-sur-Mer|-1.17|46.20|6058
 Palavas-les-Flots|3.93|43.53|6055
 Machecoul|-1.82|46.99|6054
 Pégomas|6.93|43.60|6052|Pegomas
@@ -1575,7 +1384,6 @@ Thônes|6.33|45.88|6032|Thones
 La Bassée|2.81|50.53|6027|La Bassee
 La Montagne|-1.68|47.19|6012
 Montfort-sur-Meu|-1.96|48.14|6007
-Bétheny|4.05|49.28|6002|Betheny
 Souppes-sur-Loing|2.74|48.18|6002
 Port-La Nouvelle|3.05|43.02|6000
 Saint-Florentin|3.72|48.00|5994
@@ -1583,7 +1391,6 @@ Arnage|0.19|47.93|5991
 Vétraz-Monthoux|6.26|46.17|5991|Vetraz-Monthoux
 Aubigny-sur-Nère|2.44|47.49|5984|Aubigny-sur-Nere
 Marsillargues|4.18|43.66|5983
-Coulogne|1.88|50.92|5979
 Estaires|2.73|50.65|5979
 Trèbes|2.44|43.21|5972|Trebes
 Chalonnes-sur-Loire|-0.76|47.35|5950
@@ -1592,9 +1399,7 @@ Malaunay|1.04|49.53|5943
 Saint-Tropez|6.64|43.27|5939
 Audun-le-Tiche|5.96|49.47|5935
 Janzé|-1.50|47.96|5927|Janze
-Saint-Priest-en-Jarez|4.38|45.47|5924
 Tain-l'Hermitage|4.86|45.07|5923
-Vaujours|2.57|48.93|5922
 Pouzauges|-0.84|46.78|5912
 Les Arcs|6.48|43.46|5910
 Ablon-sur-Seine|2.43|48.73|5906
@@ -1611,7 +1416,6 @@ Surgères|-0.75|46.11|5888|Surgeres
 Marignier|6.50|46.09|5883
 Plouguerneau|-4.51|48.61|5883
 Saint-Gervais-les-Bains|6.72|45.89|5882
-Ceyrat|3.06|45.73|5880
 Roost-Warendin|3.10|50.42|5875
 Viriat|5.22|46.25|5850
 Vendargues|3.97|43.66|5847
@@ -1619,19 +1423,14 @@ Labruguière|2.26|43.54|5846|Labruguiere
 Wasselonne|7.45|48.64|5844
 Jassans-Riottier|4.76|45.98|5839
 Ferrière-la-Grande|3.99|50.26|5834|Ferriere-la-Grande
-Saint-Memmie|4.38|48.95|5833
 Mer|1.51|47.71|5830
 Mourmelon-le-Grand|4.36|49.13|5829
-Toulouges|2.83|42.67|5820
 Sarrians|4.97|44.08|5817
-Brunstatt|7.32|47.72|5816
 Fumel|0.97|44.50|5816
 Salbris|2.05|47.42|5810
 Loriol-sur-Drôme|4.82|44.75|5803|Loriol-sur-Drome
 Saujon|-0.93|45.67|5803
 Pauillac|-0.75|45.20|5792
-Saint-Genest-Lerpt|4.34|45.44|5792
-Saint-Nicolas|2.78|50.30|5791
 Castries|3.98|43.68|5790
 Château-Renault|0.91|47.59|5789|Chateau-Renault
 Pluvigner|-3.01|47.78|5775
@@ -1651,7 +1450,6 @@ Jonage|5.05|45.80|5750
 Sézanne|3.72|48.72|5748|Sezanne
 Acigné|-1.53|48.14|5746|Acigne
 Arpajon-sur-Cère|2.46|44.90|5744|Arpajon-sur-Cere
-Sausheim|7.37|47.79|5744
 Montbard|4.34|47.62|5737
 Saint-Hilaire de Talmont|-1.60|46.47|5737
 Sainte-Sigolène|4.23|45.24|5734|Sainte-Sigolene
@@ -1659,7 +1457,6 @@ Vittel|5.95|48.20|5728
 Gémenos|5.63|43.30|5727|Gemenos
 Courthézon|4.88|44.09|5723|Courthezon
 Bouillargues|4.43|43.80|5714
-Saint-Laurent-Blangy|2.81|50.29|5713
 Marange-Silvange|6.10|49.21|5708
 Launaguet|1.46|43.68|5699
 Ham|3.07|49.75|5698
@@ -1673,13 +1470,11 @@ Cournonterral|3.72|43.56|5682
 Champagne-au-Mont-d'Or|4.79|45.79|5681
 Châtel-Guyon|3.06|45.92|5681|Chatel-Guyon
 Beaufort-en-Vallée|-0.22|47.44|5677|Beaufort-en-Vallee
-Gauchy|3.27|49.83|5676
 Melesse|-1.70|48.22|5675
 Bouaye|-1.69|47.14|5673
 Annezin|2.62|50.53|5672
 Cavalaire-sur-Mer|6.53|43.17|5670
 Querqueville|-1.69|49.66|5670
-Flers-en-Escrebieux|3.06|50.40|5669
 Bitche|7.43|49.05|5668
 Ustaritz|-1.46|43.40|5662
 Aixe-sur-Vienne|1.14|45.80|5661
@@ -1687,7 +1482,6 @@ Montpon-Ménestérol|0.16|45.01|5658|Montpon-Menesterol
 Bouffémont|2.30|49.04|5652|Bouffemont
 Itteville|2.34|48.52|5650
 Naintré|0.48|46.76|5644|Naintre
-Pia|2.92|42.74|5640
 Coursan|3.06|43.23|5632
 Parmain|2.21|49.11|5629
 Villeneuve-sur-Yonne|3.30|48.08|5627
@@ -1697,11 +1491,8 @@ Sainghin-en-Weppes|2.90|50.56|5611
 Laudun-l'Ardoise|4.66|44.10|5610
 Esbly|2.81|48.91|5609
 Saint-Pol-sur-Ternoise|2.33|50.38|5603
-Saint-Martin-le-Vinoux|5.72|45.20|5589
 Mouy|2.32|49.32|5588
 Seichamps|6.26|48.71|5588
-Dainville|2.73|50.28|5587
-Rungis|2.35|48.75|5583
 Thourotte|2.88|49.48|5581
 Villemur-sur-Tarn|1.50|43.87|5580
 Mundolsheim|7.71|48.64|5572
@@ -1723,9 +1514,7 @@ Scaër|-3.70|48.03|5525|Scaer
 Audenge|-1.01|44.68|5522
 Ostricourt|3.03|50.45|5522
 Simiane-Collongue|5.43|43.43|5521
-Canéjan|-0.65|44.76|5513|Canejan
 Le Trait|0.82|49.47|5506
-Nanteuil-lès-Meaux|2.90|48.93|5499|Nanteuil-les-Meaux
 Saint-Galmier|4.31|45.60|5485
 Bourbon-Lancy|3.77|46.62|5484
 Saint-Pourçain-sur-Sioule|3.29|46.31|5480|Saint-Pourcain-sur-Sioule
@@ -1735,11 +1524,9 @@ Ille-sur-Têt|2.62|42.67|5470|Ille-sur-Tet
 La Roque-d'Anthéron|5.31|43.72|5469|La Roque-d'Antheron
 La Charité-sur-Loire|3.02|47.18|5460|La Charite-sur-Loire
 Genlis|5.22|47.24|5453
-Saint-Alban-Leysse|5.95|45.58|5452
 Magny-en-Vexin|1.79|49.16|5444
 Pordic|-2.82|48.57|5441
 Saint-Aubin-de-Médoc|-0.72|44.91|5440|Saint-Aubin-de-Medoc
-Dechy|3.12|50.35|5439
 Le Pouliguen|-2.43|47.27|5438
 Feytiat|1.33|45.81|5437
 Roques|1.37|43.50|5436
@@ -1757,7 +1544,6 @@ Bar-sur-Aube|4.71|48.23|5387
 Mûrs-Erigné|-0.55|47.40|5384|Murs-Erigne
 Thyez|6.54|46.08|5383
 Menucourt|1.98|49.03|5382
-Saint-Pryvé-Saint-Mesmin|1.87|47.88|5382|Saint-Pryve-Saint-Mesmin
 Châteaulin|-4.09|48.20|5379|Chateaulin
 Saint-Alban|1.41|43.69|5379
 Vic-en-Bigorre|0.05|43.39|5375
@@ -1765,7 +1551,6 @@ Gan|-0.39|43.23|5373
 Chambourcy|2.04|48.91|5372
 Châteaubourg|-1.40|48.11|5362|Chateaubourg
 Combourg|-1.75|48.41|5362
-Horbourg-Wihr|7.39|48.08|5358
 Tonnerre|3.97|47.86|5352
 Grand-Charmont|6.83|47.53|5347
 Fenain|3.30|50.37|5346
@@ -1781,7 +1566,6 @@ Saint-Mihiel|5.55|48.89|5325
 Milhaud|4.31|43.79|5321
 Égletons|2.05|45.41|5316|Egletons
 La Souterraine|1.49|46.24|5311
-Saintry-sur-Seine|2.50|48.60|5308
 Mazan|5.13|44.06|5307
 Nuits-Saint-Georges|4.95|47.14|5300
 Mallemort|5.18|43.73|5298
@@ -1801,7 +1585,6 @@ Ligny-en-Barrois|5.33|48.69|5247
 Tignieu|5.19|45.75|5244
 Ploudalmézeau|-4.66|48.54|5243|Ploudalmezeau
 Saulx-les-Chartreux|2.27|48.69|5241
-Clapiers|3.89|43.66|5237
 Le Teich|-1.02|44.63|5237
 Sainte-Menehould|4.90|49.09|5237
 Salies-de-Béarn|-0.92|43.47|5235|Salies-de-Bearn
@@ -1811,10 +1594,8 @@ Monéteau|3.58|47.85|5225|Moneteau
 La Chevrolière|-1.61|47.09|5220|La Chevroliere
 Saint-Clément-de-Rivière|3.83|43.68|5216|Saint-Clement-de-Riviere
 Wormhout|2.47|50.88|5216
-Saint-Apollinaire|5.08|47.33|5211
 Trans-en-Provence|6.49|43.50|5209
 Labarthe-sur-Lèze|1.40|43.45|5208|Labarthe-sur-Leze
-Arradon|-2.82|47.63|5206
 Baud|-3.02|47.88|5206
 Pacy-sur-Eure|1.38|49.02|5201
 Briey|5.94|49.25|5200
@@ -1825,13 +1606,9 @@ Nueil-les-Aubiers|-0.58|46.93|5195
 La Mure|5.79|44.90|5190
 Barbezieux-Saint-Hilaire|-0.15|45.47|5184
 Douvres-la-Délivrande|-0.38|49.29|5182|Douvres-la-Delivrande
-Marsannay-la-Côte|4.99|47.27|5181|Marsannay-la-Cote
-Longueau|2.36|49.87|5180
 Lezoux|3.38|45.83|5170
-Laneuveville-devant-Nancy|6.23|48.66|5168
 Plouay|-3.33|47.91|5166
 Munster|7.14|48.04|5162
-Pont-Sainte-Marie|4.09|48.32|5161
 Reichstett|7.75|48.65|5135
 Peypin|5.58|43.39|5133
 Bazas|-0.21|44.43|5131
@@ -1840,7 +1617,6 @@ Megève|6.62|45.86|5129|Megeve
 Semur-en-Auxois|4.33|47.48|5124
 La Bouilladisse|5.59|43.40|5122
 Haillicourt|2.57|50.48|5121
-Le Poinçonnet|1.72|46.76|5120|Le Poinconnet
 La Glacerie|-1.58|49.61|5117
 Ars-sur-Moselle|6.07|49.08|5116
 Pont-Saint-Martin|-1.58|47.12|5114
@@ -1852,14 +1628,10 @@ Anse|4.72|45.94|5099
 La Bresse|6.86|48.00|5096
 Leffrinckoucke|2.46|51.03|5095
 Vigneux-de-Bretagne|-1.74|47.33|5095
-Bonchamp-lès-Laval|-0.70|48.07|5094|Bonchamp-les-Laval
 Veneux-les-Sablons|2.79|48.38|5091
-Villabé|2.45|48.59|5090|Villabe
 Arès|-1.13|44.77|5081|Ares
 Orgeval|1.98|48.92|5081
-Trilport|2.95|48.96|5080
 Lentilly|4.66|45.82|5079
-Saint-Étienne-au-Mont|1.63|50.68|5078|Saint-Etienne-au-Mont
 Valdahon|6.35|47.15|5077
 Le Cendre|3.19|45.72|5072
 Brech|-3.00|47.72|5071
@@ -1867,12 +1639,8 @@ Montaigu|-1.31|46.97|5070
 Villennes-sur-Seine|1.99|48.94|5070
 Santes|2.96|50.59|5069
 Bannalec|-3.70|47.93|5068
-Valdoie|6.84|47.67|5063
-Barberaz|5.94|45.56|5059
-Lambres-lez-Douai|3.06|50.36|5057
 Saint-Germain-du-Puy|2.48|47.10|5057
 Casteljaloux|0.09|44.31|5056
-Bizanos|-0.35|43.29|5055
 Foulayronnes|0.65|44.24|5055
 Mornant|4.67|45.62|5055
 Cucq|1.62|50.48|5050
@@ -1889,7 +1657,6 @@ Gignac|3.55|43.65|5025
 Bidart|-1.59|43.44|5021
 Quincy-Voisins|2.88|48.90|5018
 Agneaux|-1.11|49.12|5017
-Petite-Forêt|3.48|50.37|5017|Petite-Foret
 Saint-Valery-en-Caux|0.73|49.87|5017
 Blénod-lès-Pont-à-Mousson|6.05|48.88|5014|Blenod-les-Pont-a-Mousson
 Bédarrides|4.90|44.04|5014|Bedarrides
@@ -1898,14 +1665,12 @@ Banyuls de la Marenda|3.13|42.48|5006
 Gourin|-3.61|48.14|5005
 Ambazac|1.40|45.96|5004
 Mios|-0.94|44.61|5002
-Séméac|0.11|43.23|4999|Semeac
 Cap-d'Ail|7.41|43.72|4997
 Champniers|0.20|45.71|4997
 Parentis-en-Born|-1.07|44.35|4996
 Morcenx|-0.92|44.03|4993
 Pleurtuit|-2.06|48.58|4989
 Pont-de-Roide|6.77|47.39|4989
-Guesnain|3.15|50.35|4987
 Sées|0.17|48.60|4985|Sees
 Bellac|1.05|46.12|4973
 La Tremblade|-1.14|45.77|4970
@@ -1917,7 +1682,6 @@ Ribeauvillé|7.32|48.20|4961|Ribeauville
 Viarmes|2.37|49.13|4961
 Le Boulou|2.83|42.52|4952
 Octeville-sur-Mer|0.12|49.55|4949
-Roquefort-la-Bédoule|5.59|43.25|4946|Roquefort-la-Bedoule
 Vouziers|4.70|49.40|4946
 Riantec|-3.31|47.71|4945
 Moûtiers|6.53|45.48|4936|Moutiers
@@ -1925,23 +1689,19 @@ Rosny-sur-Seine|1.63|49.00|4936
 Montigny-en-Ostrevent|3.18|50.37|4935
 Selles-sur-Cher|1.55|47.28|4933
 Canon|-0.09|49.07|4926
-La Ville-aux-Dames|0.77|47.40|4925
 Die|5.37|44.75|4924
 Marolles-en-Hurepoix|2.30|48.56|4921
 Fegersheim|7.68|48.49|4919
 Courpière|3.54|45.76|4918|Courpiere
-Saint-Denis-lès-Bourg|5.19|46.20|4917|Saint-Denis-les-Bourg
 Saint-Astier|0.53|45.15|4914
 Saint-Sever|-0.57|43.76|4913
 Chazelles-sur-Lyon|4.39|45.64|4911
 Aubusson|2.17|45.95|4907
-Saint-Jean-de-Boiseau|-1.72|47.19|4906
 Vias|3.42|43.31|4906
 Sciez|6.38|46.33|4898
 Le Quesnoy|3.64|50.25|4897
 Mortagne-au-Perche|0.55|48.52|4893
 Salles|-0.87|44.55|4889
-Puilboreau|-1.12|46.19|4887
 Schweighouse-sur-Moder|7.73|48.82|4884
 La Crèche|-0.30|46.37|4883|La Creche
 Ollainville|2.22|48.59|4883
@@ -1961,23 +1721,15 @@ Friville-Escarbotin|1.55|50.09|4852
 Dieulouard|6.07|48.84|4851
 L'Île-d'Yeu|-2.35|46.73|4850|L'Ile-d'Yeu
 Saint-Hilaire-du-Harcouët|-1.09|48.58|4846|Saint-Hilaire-du-Harcouet
-Pulnoy|6.26|48.70|4842
 Nozay|2.24|48.66|4833
-Royat|3.05|45.76|4831
 Saint-Nom-la-Bretêche|2.02|48.86|4828|Saint-Nom-la-Breteche
 Cadaujac|-0.53|44.76|4826
 Charmes|6.29|48.37|4825
-Wimille|1.63|50.76|4825
 Noyal-sur-Vilaine|-1.52|48.11|4823
 Pierrefeu-du-Var|6.15|43.22|4818
-Aiffres|-0.41|46.29|4815
 Plourin-lès-Morlaix|-3.78|48.53|4815|Plourin-les-Morlaix
-Cormelles-le-Royal|-0.33|49.15|4808
-Bavilliers|6.84|47.62|4807
 Rosheim|7.47|48.50|4807
 Évin-Malmaison|3.03|50.44|4805|Evin-Malmaison
-Giberville|-0.28|49.18|4802
-Beaurains|2.79|50.27|4801
 Cambo-les-Bains|-1.40|43.36|4800
 Noirmoutier-en-l'Île|-2.24|47.00|4800|Noirmoutier-en-l'Ile
 Ventabren|5.30|43.54|4800
@@ -1987,8 +1739,6 @@ Annay|2.88|50.46|4797
 Vimy|2.81|50.37|4797
 Bléré|0.99|47.33|4794|Blere
 Mulsanne|0.25|47.91|4787
-Moulins-lès-Metz|6.11|49.10|4786|Moulins-les-Metz
-Fagnières|4.32|48.96|4783|Fagnieres
 Canohès|2.83|42.65|4780|Canohes
 Bégard|-3.30|48.63|4779|Begard
 Carnac|-3.08|47.58|4777
@@ -1996,33 +1746,26 @@ Cerizay|-0.66|46.82|4777
 Folschviller|6.68|49.08|4777
 Teyran|3.93|43.69|4773
 Mormant|2.89|48.61|4765
-Wissous|2.32|48.73|4765
 Saint-Laurent-de-Mure|5.04|45.69|4762
-Désertines|2.62|46.35|4760|Desertines
-Oberhausbergen|7.69|48.61|4758
 Solliès-Toucas|6.02|43.21|4751|Sollies-Toucas
 Aussonne|1.32|43.68|4749
 Boé|0.63|44.16|4746|Boe
 Ensuès-la-Redonne|5.20|43.35|4746|Ensues-la-Redonne
 Pont-l'Évêque|0.19|49.29|4739|Pont-l'Eveque
 Aubin|2.24|44.53|4735
-Coubron|2.58|48.92|4735
 Forcalquier|5.78|43.96|4729
 Genay|4.84|45.90|4729
-Sathonay-Camp|4.87|45.82|4726
 Herbignac|-2.32|47.45|4724
 Brives-Charensac|3.93|45.05|4721
 Phalempin|3.02|50.52|4719
 Rabastens|1.72|43.83|4714
 Les Avenières|5.56|45.64|4710|Les Avenieres
 Donzère|4.71|44.44|4700|Donzere
-Saint-Martin-de-Valgalgues|4.08|44.16|4696
 Vitry-en-Artois|2.98|50.33|4692
 Saint-Chéron|2.12|48.55|4690|Saint-Cheron
 La Châtre|1.99|46.58|4687|La Chatre
 Lannilis|-4.52|48.57|4686
 Sarralbe|7.03|49.00|4685
-Brou-sur-Chantereine|2.63|48.88|4682
 Saint-Pée-sur-Nivelle|-1.55|43.36|4682|Saint-Pee-sur-Nivelle
 Bray-Dunes|2.52|51.08|4681
 Audruicq|2.08|50.88|4680
@@ -2042,18 +1785,13 @@ Espalion|2.76|44.52|4652
 La Réole|-0.04|44.58|4651|La Reole
 Fumay|4.71|49.99|4650
 Noves|4.90|43.88|4650
-La Frette-sur-Seine|2.18|48.98|4649
 Lacroix-Saint-Ouen|2.79|49.36|4649
 Soufflenheim|7.96|48.83|4648
 Eschau|7.72|48.49|4641
-L'Étang-la-Ville|2.06|48.87|4641|L'Etang-la-Ville
 Montauroux|6.77|43.62|4641
-Le Port-Marly|2.11|48.89|4640
-La Roquette-sur-Siagne|6.96|43.60|4636
 Montbonnot-Saint-Martin|5.80|45.23|4632
 Montreuil-Bellay|-0.15|47.13|4631
 Lardy|2.27|48.52|4629
-Meyreuil|5.50|43.49|4611
 Niederbronn-les-Bains|7.64|48.95|4609
 Pont-de-Chéruy|5.17|45.75|4609|Pont-de-Cheruy
 Piolenc|4.76|44.18|4606
@@ -2074,13 +1812,11 @@ Cluny|4.66|46.43|4581
 Erquinghem-Lys|2.85|50.68|4581
 Charbonnières-les-Bains|4.75|45.78|4580|Charbonnieres-les-Bains
 Aiguillon|0.34|44.30|4576
-Lèves|1.48|48.47|4575|Leves
 Poussan|3.67|43.49|4572
 Vermelles|2.75|50.49|4568
 La Ferté-Gaucher|3.31|48.78|4567|La Ferte-Gaucher
 Saint-Jory|1.37|43.74|4564
 La Côte-Saint-André|5.26|45.39|4555|La Cote-Saint-Andre
-Angres|2.76|50.41|4553
 La Guerche-de-Bretagne|-1.23|47.94|4552
 Montauban-de-Bretagne|-2.05|48.20|4552
 Saint-Vit|5.82|47.18|4549
@@ -2107,7 +1843,6 @@ Drap|7.32|43.76|4504
 Fenouillet|1.39|43.68|4504
 Cours-la-Ville|4.32|46.10|4501
 Sochaux|6.83|47.51|4500
-Saint-Privat-des-Vieux|4.13|44.14|4496
 Laventie|2.77|50.63|4494
 Esvres|0.79|47.29|4492
 Jarnac|-0.17|45.68|4486
@@ -2119,13 +1854,11 @@ Kervignac|-3.24|47.76|4477
 Bricquebec|-1.63|49.47|4475
 Heyrieux|5.06|45.63|4475
 Caumont-sur-Durance|4.95|43.89|4472
-Issou|1.79|48.99|4469
 Le Houlme|1.04|49.51|4468
 Louvigné-du-Désert|-1.12|48.48|4467|Louvigne-du-Desert
 Billom|3.34|45.72|4466
 Le Lude|0.16|47.65|4465
 Rousies|4.00|50.27|4459
-Fleury-sur-Orne|-0.38|49.15|4457
 Volvic|3.04|45.87|4456
 Raimbeaucourt|3.09|50.43|4450
 Pont-du-Casse|0.68|44.23|4449
@@ -2134,11 +1867,9 @@ Coignières|1.92|48.75|4439|Coignieres
 Joinville|5.14|48.44|4439
 Herserange|5.79|49.52|4438
 Breteuil|2.30|49.63|4436
-Challes-les-Eaux|5.98|45.55|4436
 Haisnes|2.79|50.51|4436
 Plouha|-2.93|48.68|4435
 Limas|4.71|45.98|4434
-Fourqueux|2.06|48.89|4433
 Thoiry|5.98|46.24|4433
 Florensac|3.47|43.38|4428
 Herrlisheim|7.91|48.73|4428
@@ -2148,8 +1879,6 @@ Saint-Loup-sur-Semouse|6.28|47.88|4424
 Villers-le-Lac|6.67|47.06|4423
 Saint-Marcel-lès-Valence|4.95|44.97|4420|Saint-Marcel-les-Valence
 Vezin-le-Coquet|-1.76|48.12|4416
-Saint-Xandre|-1.10|46.20|4414
-Camon|2.34|49.89|4411
 Chazay-d'Azergues|4.71|45.88|4410
 Écrouves|5.84|48.68|4410|Ecrouves
 Rognes|5.35|43.66|4409
@@ -2157,16 +1886,11 @@ Bons-en-Chablais|6.37|46.26|4408
 Domfront|-0.65|48.59|4402
 Oraison|5.92|43.92|4399
 Fronton|1.39|43.84|4397
-Villerest|4.03|46.00|4397
 Dreslincourt|2.93|49.53|4395
-Mouguerre|-1.42|43.47|4392
 Yffiniac|-2.68|48.48|4392
-Vouneuil-sous-Biard|0.27|46.57|4391
 Saint-Maurice-de-Beynost|4.98|45.83|4379
 Bouchain|3.31|50.29|4377
-Condat-sur-Vienne|1.23|45.79|4372
 Grézieu-la-Varenne|4.69|45.75|4369|Grezieu-la-Varenne
-Ingersheim|7.30|48.10|4368
 Ay|4.00|49.05|4362
 La Ferrière|-1.31|46.71|4362|La Ferriere
 Crespin|3.66|50.42|4361
@@ -2185,14 +1909,10 @@ Melle|-0.14|46.22|4342
 Bruguières|1.41|43.73|4340|Bruguieres
 Billy-Berclau|2.87|50.52|4338
 Neuville-de-Poitou|0.24|46.69|4338
-Furiani|9.41|42.66|4337
 Aubignan|5.03|44.10|4336
-Saint-André-de-la-Roche|7.28|43.73|4336|Saint-Andre-de-la-Roche
 La Fouillouse|4.32|45.50|4335
 Ribérac|0.34|45.25|4333|Riberac
-Le Ban Saint-Martin|6.15|49.12|4332
 Escautpont|3.55|50.42|4324
-Bretteville-sur-Odon|-0.42|49.17|4320
 Varangéville|6.32|48.64|4320|Varangeville
 Mériel|2.21|49.08|4319|Meriel
 Plomelin|-4.15|47.94|4318
@@ -2200,32 +1920,25 @@ Izon|-0.36|44.92|4317
 Morhange|6.64|48.92|4316
 Varennes-sur-Allier|3.40|46.31|4314
 Plouigneau|-3.70|48.57|4311
-Bièvres|2.22|48.76|4310|Bievres
 Muzillac|-2.48|47.55|4308
 Chasseneuil-du-Poitou|0.37|46.65|4306
-Bailly|2.08|48.84|4300
-Saint-Sébastien-de-Morsent|1.09|49.01|4297|Saint-Sebastien-de-Morsent
 Cabannes|4.95|43.86|4295
 Bouzonville|6.53|49.29|4293
 Pourrières|5.73|43.51|4292|Pourrieres
 Montmélian|6.06|45.51|4291|Montmelian
-Flayosc|6.40|43.53|4290
 Saint-Sulpice|-0.40|44.91|4289
 Brionne|0.72|49.20|4288
 Villard-de-Lans|5.56|45.07|4287
 Héric|-1.65|47.41|4286|Heric
 Poligny|5.71|46.84|4283
-Chatuzange-le-Goubet|5.09|45.00|4278
 Douvaine|6.30|46.31|4278
 Tourrette-Levens|7.28|43.79|4276
-Plescop|-2.81|47.70|4275
 Saint-André-de-Sangonis|3.50|43.65|4270|Saint-Andre-de-Sangonis
 Nantua|5.61|46.15|4269
 Chavanoz|5.19|45.77|4265
 Le Bourget-du-Lac|5.85|45.65|4263
 Saleilles|2.95|42.65|4256
 Verneuil-en-Halatte|2.52|49.28|4254
-La Chaussée-Saint-Victor|1.37|47.62|4253|La Chaussee-Saint-Victor
 La Chapelle-sur-Crécy|2.93|48.86|4249|La Chapelle-sur-Crecy
 Duclair|0.88|49.48|4248
 Bousbecque|3.08|50.77|4245
@@ -2236,13 +1949,11 @@ Suippes|4.53|49.13|4241
 Ardres|1.98|50.86|4240
 Jargeau|2.13|47.86|4237
 Ornans|6.14|47.11|4235
-Salouël|2.24|49.87|4235|Salouel
 Aimargues|4.21|43.69|4233
 Le Barp|-0.77|44.61|4230
 Riec-sur-Belon|-3.70|47.83|4230
 Vernaison|4.81|45.65|4222
 Prigonrieux|0.40|44.85|4218
-Corenc|5.76|45.22|4217
 Carbonne|1.22|43.30|4215
 Beaurepaire|5.05|45.34|4213
 Bonneval|1.39|48.18|4213
@@ -2258,19 +1969,16 @@ La Norville|2.26|48.58|4191
 Bonnières-sur-Seine|1.58|49.04|4187|Bonnieres-sur-Seine
 Chauffailles|4.34|46.21|4184
 Contrexéville|5.90|48.18|4181|Contrexeville
-Locmiquélic|-3.34|47.73|4181|Locmiquelic
 Missillac|-2.16|47.48|4180
 Montoire-sur-le-Loir|0.87|47.75|4177
 Steenvoorde|2.58|50.81|4175
 Ecquevilly|1.92|48.95|4172
 Sangatte|1.75|50.95|4170
 Bréal-sous-Montfort|-1.87|48.05|4168|Breal-sous-Montfort
-Offemont|6.88|47.66|4163
 Moreuil|2.48|49.77|4162
 Morlaàs|-0.26|43.34|4162|Morlaas
 Saint-Chély-d'Apcher|3.28|44.80|4160|Saint-Chely-d'Apcher
 Bapaume|2.85|50.10|4157
-Sainte-Gemmes-sur-Loire|-0.56|47.42|4157
 Saint-Étienne-lès-Remiremont|6.61|48.02|4156|Saint-Etienne-les-Remiremont
 Cadenet|5.37|43.73|4150
 Luzarches|2.42|49.11|4149
@@ -2278,7 +1986,6 @@ Pagny-sur-Moselle|6.02|48.98|4149
 Le Pellerin|-1.75|47.20|4147
 Pontorson|-1.51|48.55|4147
 Eyragues|4.84|43.84|4146
-Chancelade|0.67|45.21|4144
 Dieuze|6.72|48.81|4140
 Neuville-aux-Bois|2.05|48.07|4140
 Montrond-les-Bains|4.24|45.64|4136
@@ -2302,10 +2009,8 @@ Hérimoncourt|6.88|47.44|4099|Herimoncourt
 Dagneux|5.08|45.85|4098
 Ingwiller|7.48|48.87|4098
 Lumbres|2.12|50.71|4097
-Blanzat|3.08|45.83|4096
 Hauteville-Lompnes|5.60|45.98|4096
 Mazé|-0.27|47.46|4094|Maze
-Noiseau|2.55|48.78|4094
 Saint-Saturnin-lès-Avignon|4.93|43.96|4093|Saint-Saturnin-les-Avignon
 Le Versoud|5.87|45.22|4092
 Ruy|5.32|45.59|4090
@@ -2324,10 +2029,8 @@ Gambsheim|7.88|48.69|4071
 Eauze|0.10|43.86|4069
 Tavaux|5.41|47.03|4066
 Courseulles-sur-Mer|-0.46|49.33|4061
-Crégy-lès-Meaux|2.87|48.98|4061|Cregy-les-Meaux
 Magny-le-Hongre|2.82|48.86|4061
 Nogent-le-Roi|1.53|48.65|4060
-Saint-Léonard|1.63|50.69|4057|Saint-Leonard
 Sauvian|3.26|43.29|4057
 Saint-Romain-de-Colbosc|0.36|49.53|4052
 La Ferté-Alais|2.35|48.48|4051|La Ferte-Alais
@@ -2336,20 +2039,16 @@ La Haie-Fouassière|-1.40|47.16|4047|La Haie-Fouassiere
 Ruffec|0.20|46.03|4047
 Saint-Nicolas-d'Aliermont|1.22|49.88|4045
 Charly|4.79|45.65|4038
-Wolfisheim|7.67|48.59|4035
 Langeais|0.40|47.33|4034
 Le Thillot|6.76|47.88|4032
-Le Plessis-Pâté|2.32|48.61|4031|Le Plessis-Pate
 Aubevoye|1.34|49.17|4030
 Serémange-Erzange|6.09|49.32|4030|Seremange-Erzange
 Saint-Méen-le-Grand|-2.19|48.19|4028|Saint-Meen-le-Grand
 Pleumeur-Bodou|-3.52|48.77|4027
-Hérin|3.45|50.36|4025|Herin
 Boissise-le-Roi|2.57|48.52|4021
 Garons|4.43|43.77|4019
 Reyrieux|4.81|45.94|4017
 Landrecies|3.69|50.12|4015
-Sevrier|6.14|45.86|4014
 Rostrenen|-3.32|48.24|4011
 Arbois|5.77|46.90|4007
 Argentré-du-Plessis|-1.15|48.06|4007|Argentre-du-Plessis
@@ -2359,7 +2058,6 @@ Sailly-sur-la-Lys|2.77|50.66|4004
 Sommières|4.09|43.78|4003|Sommieres
 Créhange|6.58|49.06|4002|Crehange
 Saint-Mars-du-Désert|-1.41|47.36|4002|Saint-Mars-du-Desert
-Grans|5.06|43.61|3999
 Saint-Georges-de-Reneins|4.72|46.06|3999
 Ganges|3.71|43.93|3997
 Langeac|3.49|45.10|3997
@@ -2368,7 +2066,6 @@ Villers-Bretonneux|2.52|49.87|3996
 Bouxwiller|7.48|48.82|3994
 Gondecourt|2.98|50.54|3994
 Coublevie|5.61|45.36|3992
-Saint-Hilaire-de-Brethmas|4.12|44.08|3992
 Pluneret|-2.96|47.68|3987
 Arbent|5.68|46.29|3986
 Ondres|-1.45|43.56|3983
@@ -2376,28 +2073,21 @@ Beaumont-lès-Valence|4.94|44.86|3982|Beaumont-les-Valence
 Fraisses|4.26|45.39|3982
 La Pommeraye|-0.86|47.36|3982
 Salaise-sur-Sanne|4.81|45.35|3981
-Saulxures-lès-Nancy|6.24|48.69|3981|Saulxures-les-Nancy
 Le Cannet-des-Maures|6.34|43.39|3980
-Saint-Paul-en-Jarez|4.57|45.49|3978
 Gigean|3.71|43.50|3977
 Locminé|-2.84|47.89|3976|Locmine
 Villeneuve-de-la-Raho|2.92|42.64|3973
 Espaly-Saint-Marcel|3.87|45.05|3971
-Longeville-lès-Metz|6.14|49.11|3970|Longeville-les-Metz
 Saint-Nabord|6.58|48.05|3970
 Cornimont|6.83|47.96|3966
 Pujols|0.69|44.39|3966
-Laigneville|2.45|49.29|3964
 Pollestres|2.87|42.64|3964
 Vimoutiers|0.20|48.93|3964
 Betschdorf|7.90|48.90|3961
 La Bouëxière|-1.44|48.18|3960|La Bouexiere
-Villiers-sur-Orge|2.30|48.66|3956
 Mauriac|2.33|45.22|3955
 Venansault|-1.51|46.69|3955
 Vergèze|4.22|43.74|3955|Vergeze
-Gravigny|1.17|49.05|3954
-Leuville-sur-Orge|2.27|48.62|3952
 Poulx|4.42|43.91|3950
 Le Neubourg|0.91|49.15|3947
 Souillac|1.47|44.90|3947
@@ -2407,7 +2097,6 @@ Maing|3.48|50.31|3940
 Pleyben|-3.97|48.23|3938
 Tiercé|-0.47|47.62|3936|Tierce
 Bresles|2.25|49.41|3934
-Toufflers|3.23|50.66|3931
 Hergnies|3.53|50.47|3930
 Rians|5.76|43.61|3929
 Sainte-Marie-Plage|3.04|42.72|3927
@@ -2421,9 +2110,7 @@ Coye-la-Forêt|2.47|49.14|3914|Coye-la-Foret
 Ploudaniel|-4.31|48.54|3910
 Kembs|7.50|47.69|3909
 Tresses|-0.46|44.85|3907
-Jarrie|5.76|45.12|3904
 Saverdun|1.57|43.23|3901
-Indre|-1.67|47.20|3897
 Écouflant|-0.53|47.53|3894|Ecouflant
 Quillan|2.18|42.88|3893
 Gramat|1.72|44.78|3892
@@ -2434,7 +2121,6 @@ Saint-Clair-du-Rhône|4.77|45.44|3888|Saint-Clair-du-Rhone
 Garchizy|3.10|47.05|3887
 Le Thillay|2.47|49.01|3887
 Saint-Céré|1.89|44.86|3887|Saint-Cere
-Villenoy|2.86|48.94|3887
 Saint-Père-en-Retz|-2.04|47.21|3882|Saint-Pere-en-Retz
 Bonson|4.21|45.52|3881
 Saint-Martin-au-Laërt|2.24|50.75|3881|Saint-Martin-au-Laert
@@ -2449,20 +2135,15 @@ Rochechouart|0.82|45.82|3868
 Loctudy|-4.17|47.83|3867
 Saint-Pantaléon-de-Larche|1.45|45.14|3863|Saint-Pantaleon-de-Larche
 Maîche|6.80|47.25|3862|Maiche
-Jacob-Bellecombette|5.91|45.56|3861
 Rang-du-Fliers|1.64|50.42|3860
 Vagney|6.72|48.01|3860
 Lourches|3.35|50.31|3859
-Caissargues|4.38|43.80|3858
 Carling|6.72|49.17|3858
 Le Val|6.07|43.44|3850
 Brou|1.17|48.22|3848
 Marckolsheim|7.54|48.16|3846
-Fort-Mardyck|2.31|51.03|3845
 Châteauneuf-du-Faou|-3.81|48.19|3841|Chateauneuf-du-Faou
-Offranville|1.05|49.87|3840
 Saint-Hilaire-de-Loulay|-1.33|47.00|3840
-Choisy-au-Bac|2.88|49.44|3839
 Bar-sur-Seine|4.38|48.11|3838
 Cazouls-lès-Béziers|3.10|43.39|3837|Cazouls-les-Beziers
 Cléder|-4.10|48.66|3837|Cleder
@@ -2478,18 +2159,14 @@ Plobsheim|7.72|48.47|3829
 els Banys d'Arles|2.67|42.47|3829
 Pujaut|4.77|44.00|3828
 La Garnache|-1.83|46.89|3826
-Beaulieu-sur-Mer|7.33|43.71|3824
 Elven|-2.59|47.73|3824
 Imphy|3.26|46.94|3823
 Vinay|5.41|45.21|3818
 La Mézière|-1.75|48.22|3808|La Meziere
 Mouilleron-le-Captif|-1.46|46.72|3807
 Vic-Fezensac|0.30|43.76|3799
-Ceyreste|5.63|43.21|3798
 Lizy-sur-Ourcq|3.02|49.02|3798
-Turckheim|7.28|48.09|3790
 Millas|2.70|42.69|3789
-Camaret-sur-Aigues|4.87|44.16|3788
 Servian|3.30|43.43|3786
 Mignaloux-Beauvoir|0.41|46.54|3784
 Allevard|6.08|45.39|3783
@@ -2512,19 +2189,16 @@ Verson|-0.46|49.15|3763
 Boissy-sous-Saint-Yon|2.21|48.55|3762
 Saint-Mard|2.70|49.04|3761
 Étrépagny|1.61|49.31|3761|Etrepagny
-Juillan|0.02|43.20|3759
 Charlieu|4.17|46.16|3758
 Vals-près-le-Puy|3.88|45.03|3758|Vals-pres-le-Puy
 Cruseilles|6.11|46.03|3757
 Thiviers|0.92|45.42|3757
-Rognonas|4.80|43.90|3754
 Saint-Aignan|1.38|47.27|3752
 Rilhac-Rancon|1.32|45.90|3751
 Saint-Germain-des-Fossés|3.43|46.21|3750|Saint-Germain-des-Fosses
 Viuz-en-Sallaz|6.41|46.15|3749
 Montrichard|1.19|47.34|3745
 Provin|2.91|50.51|3745
-La Séguinière|-0.94|47.06|3744|La Seguiniere
 Montech|1.23|43.96|3743
 Hondschoote|2.58|50.98|3742
 Jouarre|3.13|48.93|3742
@@ -2535,13 +2209,10 @@ Clouange|6.10|49.26|3740
 Vaux-sur-Mer|-1.06|45.64|3738
 Gréasque|5.54|43.43|3737|Greasque
 Sainte-Pazanne|-1.81|47.10|3734
-Le Revest-les-Eaux|5.93|43.18|3733
 Gattières|7.18|43.76|3732|Gattieres
 Orbey|7.16|48.13|3729
-Gelos|-0.37|43.28|3728
 Erquy|-2.47|48.63|3722
 Revigny-sur-Ornain|4.99|48.83|3720
-Aix-Noulette|2.71|50.43|3717
 Saint-Hippolyte-du-Fort|3.86|43.97|3717
 Mertzwiller|7.68|48.87|3716
 Violaines|2.79|50.54|3716
@@ -2555,7 +2226,6 @@ Tourves|5.92|43.41|3708
 Rupt-sur-Moselle|6.66|47.92|3707
 Bort-les-Orgues|2.50|45.40|3703
 Houplin-Ancoisne|3.00|50.56|3703
-Sequedin|2.98|50.63|3701
 Villefranche-de-Lauragais|1.72|43.40|3701
 Plestin-les-Grèves|-3.63|48.66|3700|Plestin-les-Greves
 Anneyron|4.89|45.27|3697
@@ -2573,12 +2243,9 @@ Touques|0.10|49.34|3681
 Soullans|-1.90|46.80|3676
 Sartène|8.98|41.62|3674|Sartene
 Salernes|6.23|43.56|3673
-Maurecourt|2.06|49.00|3668
-Neuville-Saint-Rémy|3.22|50.19|3667|Neuville-Saint-Remy
 Avesnes-les-Aubert|3.38|50.20|3665
 Saint-Pierre-sur-Dives|-0.03|49.02|3658
 Saint-Palais-sur-Mer|-1.09|45.64|3656
-Sargé-lès-le-Mans|0.24|48.03|3656|Sarge-les-le-Mans
 Beaumont-de-Lomagne|0.99|43.88|3655
 Châteauneuf-sur-Isère|4.93|45.02|3646|Chateauneuf-sur-Isere
 Roullet-Saint-Estèphe|0.05|45.58|3646|Roullet-Saint-Estephe
@@ -2604,11 +2271,9 @@ La Verrie|-1.00|46.96|3613
 Le Vaudreuil|1.21|49.25|3612
 Baden|-2.92|47.62|3611
 Sandillon|2.03|47.85|3611
-Coulanges-lès-Nevers|3.19|47.01|3610|Coulanges-les-Nevers
 Montrabé|1.52|43.64|3608|Montrabe
 Veyre-Monton|3.17|45.67|3608
 Ludon-Médoc|-0.60|44.98|3607|Ludon-Medoc
-Proville|3.21|50.16|3607
 Villeneuve-lès-Béziers|3.28|43.31|3607|Villeneuve-les-Beziers
 Millery|4.78|45.63|3604
 Celles-sur-Belle|-0.21|46.26|3600
@@ -2621,7 +2286,6 @@ Renage|5.49|45.33|3593
 Bollwiller|7.26|47.86|3592
 Châtenois|7.40|48.27|3584|Chatenois
 Mondragon|4.71|44.24|3583
-Épagny|6.08|45.94|3581|Epagny
 Lunel-Viel|4.09|43.68|3578
 Dompierre-sur-Besbre|3.68|46.52|3576
 Sancoins|2.92|46.83|3576
@@ -2629,19 +2293,14 @@ Chevry-Cossigny|2.66|48.72|3575
 Le Rouret|7.02|43.68|3575
 Plougasnou|-3.79|48.70|3575
 Sarre-Union|7.09|48.94|3572
-Latresne|-0.50|44.79|3571
 Saint-Nolff|-2.65|47.70|3571
 Brassac-les-Mines|3.33|45.41|3570
-Saint-Brice-Courcelles|3.98|49.27|3570
 Pierrevert|5.75|43.81|3564
 Marlenheim|7.49|48.62|3559
 Pouancé|-1.18|47.74|3559|Pouance
 Uchaud|4.27|43.76|3559
 Bouliac|-0.50|44.82|3558
 Laragne-Montéglin|5.82|44.32|3556|Laragne-Monteglin
-Boussois|4.04|50.29|3553
-Villers-Semeuse|4.75|49.74|3547
-Juziers|1.85|48.99|3545
 Wizernes|2.24|50.71|3544
 Mézières-sur-Seine|1.79|48.96|3543|Mezieres-sur-Seine
 Saint-Ambroix|4.20|44.26|3541
@@ -2657,7 +2316,6 @@ Nay|-0.26|43.18|3530
 Le Breuil|4.47|46.81|3529
 Vieillevigne|-1.43|46.97|3529
 Blangy-sur-Bresle|1.63|49.93|3527
-Danjoutin|6.86|47.62|3527
 Champagney|6.68|47.71|3526
 Thierville-sur-Meuse|5.35|49.17|3525
 Loperhet|-4.31|48.38|3524
@@ -2670,12 +2328,10 @@ Ghisonaccia|9.41|42.02|3515
 Templemars|3.05|50.57|3513
 Champ-sur-Drac|5.73|45.07|3511
 Lapalisse|3.64|46.25|3509
-Saïx|2.18|43.58|3509|Saix
 Aime|6.65|45.56|3507
 Mozac|3.10|45.89|3507
 Bas-en-Basset|4.11|45.31|3506
 Caveirac|4.27|43.82|3502
-Les Noës-près-Troyes|4.05|48.30|3502|Les Noes-pres-Troyes
 Rœulx|3.33|50.30|3502|Roeulx
 Jouques|5.64|43.64|3500
 Lapalud|4.69|44.31|3495
@@ -2685,7 +2341,6 @@ Collonges-sous-Salève|6.15|46.14|3493|Collonges-sous-Saleve
 Estrablin|4.96|45.52|3492
 Brie|0.24|45.74|3490
 Langogne|3.86|44.73|3490
-Saint-Gervais-la-Forêt|1.35|47.57|3489|Saint-Gervais-la-Foret
 Allennes-les-Marais|2.95|50.54|3488
 Chaniers|-0.56|45.72|3488
 Générac|4.35|43.73|3488|Generac
@@ -2706,15 +2361,11 @@ Donville-les-Bains|-1.58|48.85|3466
 Cany-Barville|0.64|49.79|3463
 Saint-Lyphard|-2.31|47.40|3463
 Saint-Cyr-en-Val|1.97|47.83|3461
-Étupes|6.87|47.51|3459|Etupes
 Thumeries|3.06|50.48|3458
 Angerville|2.00|48.31|3457
 Castelnau-de-Médoc|-0.80|45.03|3457|Castelnau-de-Medoc
-Rivery|2.32|49.90|3454
-Exincourt|6.83|47.49|3452
 Objat|1.41|45.26|3452
 Varades|-1.03|47.38|3452
-Odos|0.06|43.20|3451
 Venarey-les-Laumes|4.46|47.54|3447
 Villeneuve|6.57|44.94|3444
 Dompierre-sur-Yon|-1.39|46.74|3443
@@ -2724,7 +2375,6 @@ Montévrain|2.75|48.87|3442|Montevrain
 Woustviller|7.00|49.08|3442
 Pélussin|4.68|45.42|3441|Pelussin
 Saint-Marcellin-en-Forez|4.17|45.50|3440
-Idron|-0.31|43.29|3439
 Mésanger|-1.23|47.43|3435|Mesanger
 Saint-Michel-Chef-Chef|-2.16|47.18|3435
 Montry|2.83|48.88|3434
@@ -2759,28 +2409,21 @@ Contres|1.43|47.42|3406
 Gratentour|1.43|43.72|3406
 Argences|-0.17|49.13|3405
 La Rochette|6.11|45.46|3405
-Lezennes|3.11|50.62|3404
 Sainte-Tulle|5.77|43.79|3404
 Baugé-en-Anjou|-0.11|47.54|3403|Bauge-en-Anjou
 Plomeur|-4.28|47.84|3402
 Layrac|0.66|44.13|3400
-Barbazan-Debat|0.12|43.20|3399
 Soucieu-en-Jarrest|4.70|45.68|3395
 Spicheren|6.97|49.19|3393
 Capestang|3.04|43.33|3392
 Briis-sous-Forges|2.12|48.62|3391
-Rocquencourt|2.10|48.84|3389
 Wignehies|4.01|50.02|3386
 Lapugnoy|2.53|50.52|3384
 Saint-Cézaire-sur-Siagne|6.79|43.65|3383|Saint-Cezaire-sur-Siagne
 Clarensac|4.22|43.83|3382
-Mareil-Marly|2.07|48.88|3381
 Bagnères-de-Luchon|0.59|42.79|3380|Bagneres-de-Luchon
-Grésy-sur-Aix|5.93|45.72|3380|Gresy-sur-Aix
-Saint-Georges-sur-Baulche|3.53|47.80|3379
 Chavagne|-1.79|48.05|3378
 Cocheren|6.86|49.14|3378
-Escaudœuvres|3.27|50.20|3375|Escaudoeuvres
 Dangé-Saint-Romain|0.60|46.93|3373|Dange-Saint-Romain
 Saint-André-de-Corcy|4.95|45.93|3373|Saint-Andre-de-Corcy
 Fère-en-Tardenois|3.52|49.20|3370|Fere-en-Tardenois
@@ -2790,14 +2433,11 @@ Brienon-sur-Armançon|3.62|47.99|3366|Brienon-sur-Armancon
 Ascain|-1.62|43.35|3365
 Cerny|2.33|48.48|3365
 Saint-Ciers-sur-Gironde|-0.61|45.29|3365
-Ussac|1.51|45.19|3365
 Viry|6.04|46.11|3365
 Saint-Cast-le-Guildo|-2.26|48.63|3363
 Montagnac|3.48|43.48|3362
-Richwiller|7.28|47.78|3362
 Troarn|-0.18|49.18|3361
 Ailly-sur-Somme|2.20|49.93|3360
-Barby|5.98|45.57|3360
 Nanteuil-le-Haudouin|2.81|49.14|3359
 Iffendic|-2.04|48.13|3357
 Pechbonnieu|1.47|43.70|3357
@@ -2806,20 +2446,15 @@ Ardentes|1.83|46.74|3356
 Artix|-0.57|43.40|3356
 Gevrey-Chambertin|4.97|47.23|3356
 Saint-Venant|2.54|50.62|3356
-Allinges|6.46|46.34|3355
 Onzain|1.18|47.50|3354
-Saint-Maur|1.64|46.81|3354
 Le Bourg-d'Oisans|6.03|45.05|3352
 Salindres|4.16|44.17|3351
-Bohars|-4.51|48.43|3350
 Plouvien|-4.45|48.53|3346
-Voujeaucourt|6.77|47.48|3346
 Carignan-de-Bordeaux|-0.48|44.80|3343
 Éloyes|6.61|48.10|3343|Eloyes
 Moyenmoutier|6.90|48.38|3340
 Combrit|-4.16|47.89|3339
 Azé|-0.68|47.82|3336|Aze
-Arnas|4.71|46.02|3332
 Fontvieille|4.71|43.73|3332
 Graveson|4.77|43.85|3331
 Steenwerck|2.78|50.70|3331
@@ -2831,7 +2466,6 @@ Campbon|-1.97|47.41|3327
 Pluméliau|-2.97|47.96|3327|Plumeliau
 Gétigné|-1.25|47.08|3326|Getigne
 Quévert|-2.09|48.46|3325|Quevert
-Pomponne|2.68|48.88|3324
 Charolles|4.28|46.43|3323
 Plouézec|-2.98|48.75|3321|Plouezec
 La Bruffière|-1.20|47.01|3320|La Bruffiere
@@ -2846,7 +2480,6 @@ Valmont|6.70|49.08|3312
 Caromb|5.11|44.11|3309
 Morestel|5.46|45.68|3307
 Saint-Soupplets|2.81|49.04|3307
-Tresserve|5.90|45.68|3303
 Nissan-lez-Enserune|3.13|43.29|3301
 Anduze|3.98|44.05|3295
 Giromagny|6.83|47.74|3294
@@ -2884,17 +2517,13 @@ Verdun-sur-Garonne|1.23|43.85|3269
 Village-Neuf|7.57|47.61|3267
 Fontenilles|1.19|43.55|3266
 Sadirac|-0.41|44.78|3266
-Santeny|2.57|48.73|3266
 Saint-Chef|5.36|45.64|3265
 Samer|1.75|50.64|3265
 Castelmaurou|1.53|43.68|3261
-Collégien|2.67|48.84|3261|Collegien
 Plougonven|-3.71|48.52|3261
 Précy-sur-Oise|2.37|49.21|3261|Precy-sur-Oise
-Pusignan|5.07|45.76|3259
 Beuzeville|0.34|49.34|3257
 Bram|2.11|43.24|3255
-Orcines|3.01|45.78|3255
 Labastide-Saint-Pierre|1.37|43.92|3253
 Fontoy|5.99|49.36|3250
 Méréville|2.09|48.31|3250|Mereville
@@ -2904,21 +2533,17 @@ Hasnon|3.39|50.42|3248
 Miramont-de-Guyenne|0.36|44.60|3247
 Senonches|1.03|48.56|3247
 La Chapelle-Saint-Ursin|2.32|47.06|3245
-Marzy|3.09|46.98|3245
 Batz-sur-Mer|-2.48|47.28|3243
 Breteil|-1.90|48.15|3242
 Puiseaux|2.06|48.09|3242
 Crach|-3.00|47.62|3241
 Saint-Gildas-des-Bois|-2.04|47.52|3239
 Démouville|-0.27|49.18|3238|Demouville
-La Sentinelle|3.48|50.35|3238
 Saint-Pierre-Montlimart|-1.03|47.27|3238
 Rue|1.67|50.27|3235
-Lignan-sur-Orb|3.17|43.38|3232
 Paulhan|3.46|43.54|3232
 Bourg-Blanc|-4.51|48.50|3231
 Veynes|5.82|44.53|3230
-Saint-Julien-lès-Metz|6.20|49.13|3228|Saint-Julien-les-Metz
 Véretz|0.81|47.36|3227|Veretz
 Buhl|7.19|47.93|3223
 Ligné|-1.38|47.41|3222|Ligne
@@ -2930,7 +2555,6 @@ Rocbaron|6.08|43.31|3218
 Dieulefit|5.06|44.53|3214
 Montignac|1.16|45.07|3214
 Macau|-0.62|45.01|3212
-Olemps|2.55|44.35|3208
 Pipriac|-1.95|47.81|3208
 Vouvray|0.80|47.41|3208
 Castillon-la-Bataille|-0.05|44.85|3203
@@ -2944,18 +2568,14 @@ Belleville-sur-Vie|-1.43|46.78|3200
 Sillingy|6.04|45.95|3196
 Anor|4.10|49.99|3195
 Neuilly-en-Thelle|2.29|49.22|3194
-Soues|0.10|43.21|3192
-Saint-Léger-du-Bourg-Denis|1.16|49.43|3191|Saint-Leger-du-Bourg-Denis
 Cugand|-1.25|47.06|3189
 La Turbie|7.40|43.75|3188
 Montfrin|4.59|43.88|3188
 Montélier|5.03|44.93|3187|Montelier
 Colomars|7.22|43.76|3185
-Verquin|2.64|50.50|3185
 Bruyères-le-Châtel|2.19|48.59|3184|Bruyeres-le-Chatel
 La Chapelle-des-Marais|-2.24|47.45|3183
 Plobannalec-Lesconil|-4.22|47.82|3182
-Maraussan|3.16|43.37|3178
 Dormans|3.64|49.07|3177
 Saint-Georges-sur-Loire|-0.76|47.41|3177
 Crèvecœur-le-Grand|2.08|49.60|3176|Crevecoeur-le-Grand
@@ -2982,14 +2602,11 @@ Lalinde|0.74|44.84|3152
 Le Bosc-Roger-en-Roumois|0.93|49.28|3151
 Houdan|1.60|48.79|3150
 Mont-près-Chambord|1.46|47.56|3149|Mont-pres-Chambord
-Drocourt|2.92|50.39|3146
 Saint-Didier-en-Velay|4.28|45.30|3144
 Orgères|-1.67|48.00|3143|Orgeres
 Uzerche|1.56|45.42|3143
 Pannes|2.67|48.02|3141
-Chantraine|6.44|48.17|3140
 Iwuy|3.32|50.23|3140
-La Rivière-de-Corps|4.02|48.29|3140|La Riviere-de-Corps
 Créon|-0.35|44.77|3139|Creon
 Châteaugay|3.08|45.85|3138|Chateaugay
 Appoigny|3.53|47.87|3137
@@ -2998,7 +2615,6 @@ Isigny-sur-Mer|-1.10|49.32|3137
 Haveluy|3.40|50.35|3136
 Isigny-le-Buat|-1.17|48.62|3136
 Lissieu|4.74|45.86|3136
-Châteauneuf-Grasse|6.98|43.67|3134|Chateauneuf-Grasse
 Allouagne|2.51|50.53|3132
 Villelaure|5.43|43.71|3132
 Bischoffsheim|7.49|48.49|3131
@@ -3008,12 +2624,10 @@ Bernin|5.86|45.27|3129
 Pont-Aven|-3.75|47.86|3129
 Réalmont|2.19|43.78|3129|Realmont
 La Tessoualle|-0.85|47.00|3128
-Replonges|4.88|46.30|3128
 Derval|-1.67|47.67|3127
 Sourdeval|-0.92|48.72|3127
 Lampertheim|7.70|48.65|3126
 Les Mées|5.98|44.03|3126|Les Mees
-Rochecorbon|0.76|47.42|3124
 Hochfelden|7.57|48.76|3120
 Le Plessis-Belleville|2.76|49.10|3120
 Grisolles|1.30|43.83|3119
@@ -3034,36 +2648,26 @@ Tartas|-0.81|43.83|3105
 Confolens|0.67|46.01|3104
 Flixecourt|2.08|50.01|3104
 Montmerle-sur-Saône|4.77|46.08|3104|Montmerle-sur-Saone
-Sainte-Catherine|2.76|50.31|3102
 Tinchebray|-0.73|48.76|3102
 Saint-Jean-en-Royans|5.29|45.02|3101
 Chaumes-en-Brie|2.84|48.67|3100
-Creuzier-le-Vieux|3.43|46.16|3099
 Moréac|-2.82|47.92|3097|Moreac
-Puiseux-en-France|2.50|49.06|3096
 Weyersheim|7.80|48.72|3095
 Gasny|1.60|49.09|3093
 Montastruc-la-Conseillère|1.59|43.72|3093|Montastruc-la-Conseillere
-Saint-Baldoph|5.95|45.53|3093
 Grandvillars|6.97|47.54|3092
-Champhol|1.50|48.47|3091
 Saint-Évarzec|-4.02|47.94|3091|Saint-Evarzec
-Bias|0.67|44.42|3090
 Chaumont-en-Vexin|1.89|49.27|3089
 Gorges|-1.30|47.10|3087
 Pleslin-Trigavou|-2.07|48.53|3087
 Ronchamp|6.64|47.70|3086
-Emmerin|3.00|50.59|3085
 La Membrolle-sur-Choisille|0.63|47.44|3085
 Fay-aux-Loges|2.14|47.93|3082
 Landéda|-4.57|48.59|3082|Landeda
-Fléac|0.09|45.67|3079|Fleac
-Malissard|4.95|44.90|3078
 Chaingy|1.77|47.88|3077
 Louverné|-0.72|48.12|3077|Louverne
 Doussard|6.23|45.78|3076
 Breuil-le-Vert|2.44|49.36|3074
-Soubise|-1.01|45.92|3068
 Mirepoix|1.87|43.09|3062
 Bourron-Marlotte|2.70|48.34|3061
 Plœuc-sur-Lié|-2.75|48.35|3061|Ploeuc-sur-Lie
@@ -3074,20 +2678,15 @@ Ambès|-0.53|45.01|3058|Ambes
 Civray|0.30|46.15|3056
 Custines|6.14|48.79|3056
 Saint-Nicolas-de-Redon|-2.07|47.64|3055
-Semoy|1.95|47.93|3053
 Vivonne|0.26|46.43|3053
 La Roche-Blanche|3.13|45.70|3051
-Metz-Tessy|6.11|45.93|3051
 La Croix-Valmer|6.57|43.21|3050
 Fretin|3.14|50.56|3048
 Les Rousses|6.06|46.48|3048
 Mayet|0.27|47.76|3048
 Meymac|2.15|45.54|3048
-Saclay|2.17|48.73|3048
 Tence|4.29|45.11|3048
 Épouville|0.22|49.56|3047|Epouville
-Échillais|-0.95|45.90|3046|Echillais
-Le Coudray|1.50|48.42|3045
 Miniac-Morvan|-1.90|48.51|3045
 La Chapelle-la-Reine|2.57|48.32|3042
 Sains-du-Nord|4.01|50.09|3042
@@ -3116,19 +2715,13 @@ Coudoux|5.25|43.56|3024
 Saint-Germain-sur-Morin|2.85|48.88|3024
 Saint-Quay-Portrieux|-2.83|48.65|3024
 Soulac-sur-Mer|-1.13|45.51|3021
-Damigny|0.07|48.45|3020
-Port-Louis|-3.35|47.71|3020
 Hulluch|2.81|50.49|3019
 Bédoin|5.18|44.12|3016|Bedoin
 Dunières|4.34|45.22|3016|Dunieres
-Saint-Clément|3.30|48.22|3016|Saint-Clement
-Feillens|4.89|46.33|3015
 Paimboeuf|-2.03|47.29|3015
 Saint-James|-1.33|48.52|3014
 Fresnoy-le-Grand|3.42|49.95|3013
 Grandvilliers|1.94|49.67|3013
-Montgermont|-1.72|48.16|3012
-Boujan-sur-Libron|3.25|43.37|3011
 Tréguier|-3.23|48.78|3011|Treguier
 Dampmart|2.74|48.89|3009
 Plougonvelin|-4.72|48.34|3009
@@ -3144,13 +2737,11 @@ Watten|2.21|50.84|3000
 Hornaing|3.34|50.37|2998
 Iteuil|0.31|46.49|2995
 La Bazoge|0.15|48.10|2995
-Rosières-près-Troyes|4.07|48.26|2995|Rosieres-pres-Troyes
 Quintin|-2.91|48.40|2994
 Ruaudin|0.27|47.94|2994
 Mussidan|0.36|45.04|2993
 Belin-Béliet|-0.78|44.50|2991|Belin-Beliet
 Boyard-Ville|-1.24|45.97|2991
-Chéreng|3.21|50.61|2988|Chereng
 Prunelli-di-Fiumorbo|9.32|42.01|2988
 Pignans|6.23|43.30|2987
 Sennecey-le-Grand|4.87|46.64|2987
@@ -3161,31 +2752,25 @@ Vouillé|0.17|46.64|2986|Vouille
 Le Boupère|-0.93|46.80|2985|Le Boupere
 Les Houches|6.81|45.89|2985
 Limonest|4.77|45.84|2984
-Saint-Paul-de-Vence|7.12|43.70|2984
 Salomé|2.85|50.53|2984|Salome
 Saint-Germain-Laval|3.00|48.40|2983
 Beaumont-le-Roger|0.78|49.08|2981
-Chocques|2.57|50.54|2981
 Rieumes|1.12|43.41|2980
-Feucherolles|1.97|48.87|2976
 Cléry-Saint-André|1.75|47.82|2975|Clery-Saint-Andre
 Magné|-0.55|46.32|2975|Magne
 Plogonnec|-4.19|48.08|2974
-Orgon|5.04|43.79|2973
 Auxi-le-Château|2.12|50.23|2969|Auxi-le-Chateau
 Bourgtheroulde-Infreville|0.88|49.30|2969
 Coupvray|2.80|48.89|2964
 Saint-Romain-de-Jalionas|5.22|45.76|2964
 Traînou|2.10|47.97|2964|Trainou
 Éperlecques|2.15|50.81|2964|Eperlecques
-Éleu-dit-Leauwette|2.81|50.42|2962|Eleu-dit-Leauwette
 Magland|6.62|46.02|2961
 Merlimont|1.61|50.46|2960
 La Boisse|5.04|45.84|2958
 Richardménil|6.17|48.59|2958|Richardmenil
 Avord|2.65|47.04|2957
 La Roche-de-Glun|4.84|45.01|2956
-Le Coudray-Montceaux|2.50|48.56|2956
 La Forêt-Fouesnant|-3.98|47.91|2955|La Foret-Fouesnant
 Le Touvet|5.95|45.36|2955
 Le Nouvion-en-Thiérache|3.79|50.02|2951|Le Nouvion-en-Thierache
@@ -3193,46 +2778,36 @@ Romillé|-1.89|48.22|2951|Romille
 Gassin|6.59|43.23|2949
 Pont-à-Vendin|2.89|50.47|2949|Pont-a-Vendin
 Arcis-sur-Aube|4.14|48.53|2948
-Arcangues|-1.52|43.44|2947
 Senones|6.98|48.39|2947
 Ornex|6.10|46.27|2946
 Chanceaux-sur-Choisille|0.71|47.47|2944
 Pouillon|-1.00|43.60|2944
-Pringy|6.13|45.95|2944
-Villemoustaussou|2.36|43.25|2943
 Gerstheim|7.70|48.38|2942
 Sorède|2.96|42.53|2941|Sorede
 Taulé|-3.90|48.60|2941|Taule
 Trélon|4.10|50.06|2941|Trelon
 Renazé|-1.06|47.79|2940|Renaze
 Magnac-sur-Touvre|0.24|45.67|2939
-Rodilhan|4.43|43.83|2939
 Pontpoint|2.65|49.30|2936
 Vayres|-0.32|44.90|2934
 Auzeville-Tolosane|1.48|43.53|2933
 Beaumont-en-Véron|0.18|47.19|2933|Beaumont-en-Veron
 La Flotte|-1.33|46.19|2933
 Macheren|6.78|49.10|2933
-Neauphle-le-Château|1.91|48.81|2933|Neauphle-le-Chateau
 Jonquières-Saint-Vincent|4.56|43.83|2930|Jonquieres-Saint-Vincent
 Montréjeau|0.57|43.09|2930|Montrejeau
 Elliant|-3.89|48.00|2929
 Le Bugue|0.93|44.92|2928
-Amfreville-la-Mi-Voie|1.14|49.41|2927
 Boissy-le-Châtel|3.14|48.82|2926|Boissy-le-Chatel
 Les Abrets|5.58|45.54|2924
 Le Chambon-sur-Lignon|4.30|45.06|2923
 Cauchy-à-la-Tour|2.45|50.50|2920|Cauchy-a-la-Tour
 Aigueblanche|6.50|45.50|2919
-Courchelettes|3.06|50.34|2919
 Saint-Jean-du-Gard|3.89|44.11|2917
 Levroux|1.61|46.98|2916
-Fonbeauzard|1.43|43.68|2914
 Pont-de-Larn|2.41|43.50|2913
-Puygouzon|2.17|43.90|2910
 Le Tignet|6.85|43.64|2909
 Mouriès|4.87|43.69|2909|Mouries
-Ballainvilliers|2.30|48.67|2907
 Saint-Genès-Champanelle|3.02|45.72|2907|Saint-Genes-Champanelle
 Vourles|4.77|45.66|2906
 Saint-Genest-Malifaux|4.42|45.34|2905
@@ -3258,7 +2833,6 @@ Culoz|5.79|45.85|2893
 Les Lucs-sur-Boulogne|-1.49|46.84|2892
 Varilhes|1.63|43.05|2892
 Auneuil|2.00|49.37|2891
-Essert|6.82|47.63|2891
 Haucourt|5.80|49.49|2891
 Auboué|5.98|49.21|2890|Auboue
 Volx|5.84|43.88|2890
@@ -3270,12 +2844,10 @@ Rozay-en-Brie|2.96|48.68|2887
 Sainte-Bazeille|0.09|44.53|2885
 Saffré|-1.58|47.50|2884|Saffre
 Lorris|2.51|47.89|2883
-Venette|2.80|49.42|2883
 Bernis|4.29|43.77|2882
 Coubon|3.92|45.00|2882
 Servon|2.59|48.72|2881
 Sébazac-Concourès|2.60|44.40|2881|Sebazac-Concoures
-Colayrac-Saint-Cirq|0.55|44.22|2880
 La Fère|3.37|49.66|2880|La Fere
 Donnemarie-Dontilly|3.13|48.48|2879
 Cinq-Mars-la-Pile|0.46|47.35|2877
@@ -3285,16 +2857,12 @@ Dabo|7.24|48.65|2875
 Château-Salins|6.51|48.82|2874|Chateau-Salins
 Azay-sur-Cher|0.85|47.35|2873
 Châtillon-sur-Indre|1.17|46.99|2873|Chatillon-sur-Indre
-Fontaines-Saint-Martin|4.85|45.84|2873
-Morbecque|2.52|50.69|2873
 Lusignan|0.12|46.44|2871
 Loubert|0.59|45.91|2870
-Commelle|4.06|46.00|2868
 Pont-d'Ain|5.34|46.06|2867
 Claira|2.96|42.76|2866
 Maulévrier|-0.74|47.01|2864|Maulevrier
 Bourg-de-Thizy|4.30|46.03|2863
-Bressols|1.34|43.97|2862
 Cossé-le-Vivien|-0.91|47.95|2862|Cosse-le-Vivien
 Fruges|2.13|50.52|2862
 Damelevières|6.38|48.56|2860|Damelevieres
@@ -3303,7 +2871,6 @@ La Chaize-le-Vicomte|-1.29|46.67|2858
 Courcelles-Chaussy|6.40|49.11|2855
 La Jarrie|-1.01|46.13|2855
 Seignosse|-1.37|43.69|2855
-Willems|3.24|50.63|2855
 Albens|5.95|45.79|2854
 Apprieu|5.50|45.40|2854
 Saint-Romain-le-Puy|4.12|45.56|2854
@@ -3341,7 +2908,6 @@ Agon-Coutainville|-1.57|49.04|2826
 Boves|2.40|49.85|2826
 Pont-Scorff|-3.40|47.83|2826
 Échenoz-la-Méline|6.14|47.60|2823|Echenoz-la-Meline
-Manom|6.18|49.37|2822
 Cayeux-sur-Mer|1.49|50.18|2820
 Courville-sur-Eure|1.24|48.45|2820
 Verfeil|1.66|43.66|2819
@@ -3366,14 +2932,12 @@ Criel-sur-Mer|1.31|50.02|2805
 Foug|5.79|48.68|2805
 Le Bar-sur-Loup|6.98|43.70|2805
 Pleubian|-3.14|48.84|2804
-Saint-Just|4.11|43.66|2804
 Seurre|5.15|47.00|2804
 Orcet|3.17|45.70|2802
 Lafrançaise|1.24|44.13|2799|Lafrancaise
 Châtenois-les-Forges|6.85|47.56|2798|Chatenois-les-Forges
 Lewarde|3.17|50.34|2798
 Les Fins|6.63|47.08|2797
-Saint-Léger-sous-Cholet|-0.91|47.09|2797|Saint-Leger-sous-Cholet
 Montjean-sur-Loire|-0.86|47.39|2796
 Murviel-lès-Béziers|3.13|43.43|2796|Murviel-les-Beziers
 Craponne-sur-Arzon|3.85|45.33|2794
@@ -3381,7 +2945,6 @@ Crêches-sur-Saône|4.79|46.24|2793|Creches-sur-Saone
 Le Bignon|-1.49|47.10|2793
 Saint-Florent-le-Vieil|-1.02|47.36|2793
 Saint-Pons-de-Thomières|2.77|43.48|2792|Saint-Pons-de-Thomieres
-Fourques|4.61|43.69|2791
 Montamisé|0.42|46.62|2791|Montamise
 Tucquegnieux|5.89|49.31|2791
 Cléguérec|-3.07|48.13|2790|Cleguerec
@@ -3393,7 +2956,6 @@ Les Salles-du-Gardon|4.03|44.21|2789
 Romilly-sur-Andelle|1.26|49.33|2789
 Gruchet-le-Valasse|0.49|49.55|2788
 Lecelles|3.40|50.47|2788
-Étiolles|2.48|48.63|2788|Etiolles
 Chatte|5.28|45.14|2787
 Aiguefonde|2.32|43.49|2786
 Ambrières-les-Vallées|-0.63|48.40|2786|Ambrieres-les-Vallees
@@ -3405,30 +2967,23 @@ Saint-Cergues|6.32|46.23|2783
 Baraqueville|2.43|44.28|2782
 Pouilly-sous-Charlieu|4.11|46.15|2782
 Bonifacio|9.16|41.39|2781
-Narrosse|-1.01|43.70|2781
 Pierres|1.56|48.59|2781
 La Roche-Chalais|0.01|45.15|2780
-San-Martino-di-Lota|9.44|42.73|2780
 Quincampoix|1.19|49.53|2777
 Maisse|2.38|48.40|2776
 L'Île-Rousse|8.94|42.63|2774|L'Ile-Rousse
 Saint-Yvi|-3.93|47.97|2774
 Saint-Siméon-de-Bressieux|5.27|45.34|2773|Saint-Simeon-de-Bressieux
 Scherwiller|7.42|48.29|2773
-Ancerville|5.02|48.64|2771
 Labouheyre|-0.92|44.21|2769
 Noyers-sur-Cher|1.40|47.28|2768
 Précigné|-0.32|47.77|2768|Precigne
 Carcès|6.18|43.48|2767|Carces
 Condette|1.63|50.66|2764
-Scy-Chazelles|6.11|49.11|2763
-Armbouts-Cappel|2.35|50.98|2762
 Genech|3.22|50.53|2762
 Ploubezre|-3.45|48.70|2762
 Toury|1.93|48.19|2762
-Polignac|3.86|45.07|2761
 Lavérune|3.81|43.59|2760|Laverune
-Vic-la-Gardiole|3.80|43.49|2760
 Annet-sur-Marne|2.72|48.93|2759
 Bouligny|5.74|49.29|2758
 Chablis|3.80|47.81|2758
@@ -3438,12 +2993,10 @@ Bournezeau|-1.17|46.64|2755
 Candé|-1.04|47.56|2755|Cande
 Champcueil|2.45|48.52|2755
 Charly-sur-Marne|3.28|48.98|2754
-Morschwiller-le-Bas|7.27|47.74|2754
 Puy-Guillaume|3.47|45.96|2754
 Saint-Valery-sur-Somme|1.63|50.18|2754
 Frontenay-Rohan-Rohan|-0.54|46.25|2753
 Carentoir|-2.13|47.82|2752
-Margency|2.30|49.00|2751
 Villevêque|-0.42|47.56|2751|Villeveque
 Dordives|2.77|48.14|2749
 Montigny-sur-Loing|2.74|48.34|2749
@@ -3457,7 +3010,6 @@ Sérifontaine|1.77|49.35|2745|Serifontaine
 Alsting|6.99|49.18|2744
 Dettwiller|7.47|48.75|2743
 Les Vans|4.13|44.41|2743
-Pietranera|9.46|42.72|2743
 Saint-Caprais-de-Bordeaux|-0.44|44.75|2743
 Saint-Médard-d'Eyrans|-0.52|44.72|2743|Saint-Medard-d'Eyrans
 Vernou-la-Celle-sur-Seine|2.85|48.39|2742
@@ -3474,12 +3026,10 @@ Guécélard|0.13|47.88|2734|Guecelard
 Pompignac|-0.44|44.85|2734
 Neuville-sur-Escaut|3.35|50.30|2733
 Saint-Etienne-de-Tulmont|1.47|44.05|2731
-Baho|2.82|42.70|2727
 Saint-Géréon|-1.20|47.37|2727|Saint-Gereon
 Erdeven|-3.16|47.64|2725
 Plouvorn|-4.04|48.58|2725
 Saint-Florent-des-Bois|-1.32|46.59|2725
-Saint-Jouan-des-Guérets|-1.97|48.60|2725|Saint-Jouan-des-Guerets
 Saint-Lyé|4.00|48.37|2724|Saint-Lye
 Saint-Andiol|4.94|43.83|2722
 Malaucène|5.13|44.17|2721|Malaucene
@@ -3503,7 +3053,6 @@ Vendeuvre-sur-Barse|4.47|48.24|2703
 Fillinges|6.34|46.16|2702
 Saint-André-de-la-Marche|-0.99|47.10|2701|Saint-Andre-de-la-Marche
 Plouédern|-4.25|48.48|2700|Plouedern
-Saint-Étienne-de-Crossey|5.64|45.38|2699|Saint-Etienne-de-Crossey
 Rugles|0.71|48.82|2697
 Chomérac|4.66|44.71|2696|Chomerac
 Villenauxe-la-Grande|3.55|48.58|2695
@@ -3512,19 +3061,15 @@ Montois-la-Montagne|6.02|49.22|2692
 Ailly-sur-Noye|2.36|49.76|2691
 Villelongue-de-la-Salanque|2.98|42.73|2690
 La Gaubretière|-1.06|46.94|2689|La Gaubretiere
-Plombières-lès-Dijon|4.97|47.33|2688|Plombieres-les-Dijon
 Fay-de-Bretagne|-1.79|47.42|2687
 Savonnières|0.55|47.35|2686|Savonnieres
 Bessières|1.61|43.80|2685|Bessieres
 Combrée|-1.03|47.70|2685|Combree
 Meslay-du-Maine|-0.56|47.95|2685
-Saint-Maximin|2.45|49.22|2685
 Villeneuve-la-Guyard|3.06|48.34|2684
 Sainte-Geneviève|2.20|49.29|2682|Sainte-Genevieve
 Flassans-sur-Issole|6.22|43.37|2681
 Lay-Saint-Christophe|6.20|48.75|2681
-Saint-Julien-les-Rosiers|4.11|44.17|2681
-Fléville-devant-Nancy|6.20|48.62|2680|Fleville-devant-Nancy
 Corps-Nuds|-1.59|47.98|2679
 Firmi|2.31|44.54|2678
 Saint-Priest-Taurion|1.40|45.89|2678
@@ -3532,7 +3077,6 @@ Ouzouer-sur-Loire|2.48|47.77|2676
 Cour-Cheverny|1.46|47.51|2675
 Malestroit|-2.38|47.81|2675
 Le Landreau|-1.31|47.20|2674
-Montlignon|2.29|49.01|2674
 Lavernose-Lacasse|1.26|43.40|2673
 La Tranche-sur-Mer|-1.44|46.34|2671
 Saint-Savinien|-0.68|45.88|2671
@@ -3543,12 +3087,9 @@ Bréhal|-1.51|48.90|2669|Brehal
 Vonnas|4.99|46.22|2669
 Chabris|1.65|47.25|2668
 Châtillon-en-Michaille|5.80|46.14|2668|Chatillon-en-Michaille
-Saint-Christophe-du-Bois|-0.95|47.03|2667
 Ottange|6.02|49.44|2666
 Puisserguier|3.04|43.37|2666
 Galgon|-0.27|44.99|2665
-Caderousse|4.76|44.10|2663
-Saint-Parres-aux-Tertres|4.12|48.30|2663
 Soultz-sous-Forêts|7.88|48.94|2662|Soultz-sous-Forets
 Ivry-la-Bataille|1.46|48.88|2661
 Livarot|0.15|49.01|2656
@@ -3556,7 +3097,6 @@ Chalindrey|5.43|47.80|2654
 Bourg-Achard|0.82|49.35|2652
 Ventiseri|9.33|41.94|2652
 Châteauneuf-sur-Sarthe|-0.49|47.68|2651|Chateauneuf-sur-Sarthe
-Roissy-en-France|2.52|49.00|2651
 Lassay-les-Châteaux|-0.50|48.44|2650|Lassay-les-Chateaux
 La Châtaigneraie|-0.74|46.65|2649|La Chataigneraie
 Torigni-sur-Vire|-0.98|49.04|2648
@@ -3569,27 +3109,19 @@ Le Palais|-3.16|47.35|2645
 Cheny|3.53|47.95|2644
 Courtisols|4.52|48.99|2644
 Avesnelles|3.95|50.12|2643
-Crouy|3.36|49.40|2643
-Ibos|0.00|43.23|2643
 Saint-Génis-des-Fontaines|2.92|42.54|2643|Saint-Genis-des-Fontaines
 Fontanil-Cornillon|5.66|45.25|2642
-L'Étrat|4.38|45.49|2642|L'Etrat
 Callian|6.75|43.62|2641
 Rouillé|0.04|46.42|2641|Rouille
-Fontaine-la-Mallet|0.15|49.54|2640
 Ceyzériat|5.32|46.18|2639|Ceyzeriat
 Guignes|2.80|48.63|2639
 Arleux|3.10|50.28|2637
 Montesquieu-Volvestre|1.23|43.21|2635
 Pont-sur-Sambre|3.85|50.22|2635
-Vieux-Charmont|6.84|47.52|2634
 Venerque|1.44|43.43|2633
 Rantigny|2.44|49.33|2632
-Thiant|3.45|50.30|2632
 Asnières-sur-Oise|2.36|49.13|2631|Asnieres-sur-Oise
-Porcheville|1.78|48.97|2630
 La Guyonnière|-1.25|46.96|2629|La Guyonniere
-Lansargues|4.07|43.65|2629
 Petit-Mars|-1.45|47.39|2629
 Pfaffenhoffen|7.61|48.84|2629
 Grosseto-Prugna|8.96|41.87|2628
@@ -3612,7 +3144,6 @@ Vertus|4.00|48.91|2619
 Bouvron|-1.85|47.42|2618
 Pleudihen-sur-Rance|-1.97|48.52|2618
 Saint-Brice-en-Coglès|-1.37|48.41|2617|Saint-Brice-en-Cogles
-Augny|6.12|49.06|2615
 Aigueperse|3.20|46.02|2614
 Saint-Saëns|1.29|49.67|2613|Saint-Saens
 Camaret-sur-Mer|-4.60|48.27|2612
@@ -3626,24 +3157,19 @@ Pinsaguel|1.39|43.51|2609
 Weitbruch|7.78|48.75|2609
 Bouvigny-Boyeffles|2.67|50.42|2607
 Maignelay-Montigny|2.52|49.55|2607
-Sainghin-en-Mélantois|3.17|50.59|2606|Sainghin-en-Melantois
 Athis-de-l'Orne|-0.50|48.82|2605
-Saint-Vincent-de-Paul|-1.01|43.74|2604
 Moussy-le-Neuf|2.60|49.06|2603
 Audierne|-4.54|48.02|2601
-Champlan|2.28|48.71|2601
 Guenrouet|-1.96|47.52|2601
 Roiffieux|4.65|45.23|2599
 Sérézin-du-Rhône|4.82|45.63|2599|Serezin-du-Rhone
 Pleuven|-4.04|47.91|2598
 Saint-Seurin-sur-l'Isle|-0.00|45.01|2598
 Surzur|-2.63|47.58|2597
-La Buisse|5.61|45.35|2596
 La Destrousse|5.61|43.38|2596
 Montussan|-0.43|44.88|2596
 Plouarzel|-4.73|48.43|2596
 Podensac|-0.36|44.65|2595
-Arques-la-Bataille|1.13|49.88|2594
 Saint-Martin-le-Beau|0.91|47.36|2594
 Masnières|3.21|50.11|2593|Masnieres
 La Chapelle-en-Serval|2.53|49.13|2592
@@ -3653,9 +3179,6 @@ Port-Sainte-Foy-et-Ponchapt|0.21|44.84|2589
 Retournac|4.03|45.20|2588
 Guégon|-2.56|47.94|2587|Guegon
 Hambach|7.04|49.06|2587
-Villiers-Saint-Fréderic|1.88|48.82|2587|Villiers-Saint-Frederic
-Anzin-Saint-Aubin|2.75|50.31|2586
-Lipsheim|7.67|48.49|2586
 Moncé-en-Belin|0.20|47.90|2586|Monce-en-Belin
 Alata|8.74|41.98|2584
 Marmoutier|7.38|48.69|2584
@@ -3663,14 +3186,11 @@ Balbigny|4.19|45.82|2583
 Hanches|1.65|48.60|2583
 Chessy|2.77|48.88|2582
 Dolomieu|5.49|45.61|2582
-Puymoyen|0.18|45.62|2582
-Saint-Hilaire-Saint-Mesmin|1.83|47.87|2582
 Bâgé-la-Ville|4.94|46.32|2581|Bage-la-Ville
 La Couture|2.71|50.58|2581
 Samoëns|6.73|46.08|2581|Samoens
 Mauves-sur-Loire|-1.39|47.30|2579
 Vendeuvre-du-Poitou|0.31|46.74|2577
-Vendin-lès-Béthune|2.60|50.54|2575|Vendin-les-Bethune
 Le Pallet|-1.34|47.14|2574
 Coëx|-1.76|46.70|2571|Coex
 Portiragnes|3.34|43.30|2571
@@ -3687,14 +3207,12 @@ Marle|3.77|49.74|2561
 Treize-Septiers|-1.23|46.98|2561
 Vert-le-Petit|2.37|48.55|2561
 Névez|-3.79|47.82|2560|Nevez
-Recquignies|4.04|50.28|2560
 Richebourg-l'Avoué|2.75|50.57|2560|Richebourg-l'Avoue
 Bourbon-l'Archambault|3.06|46.58|2559
 Sierentz|7.45|47.66|2559
 Le Plan-de-la-Tour|6.55|43.33|2558
 Neufchef|6.02|49.32|2557
 Prayssac|1.19|44.50|2557
-Fleurbaix|2.83|50.65|2556
 Saint-Amarin|7.03|47.87|2556
 Brazey-en-Plaine|5.22|47.14|2555
 La Motte|6.54|43.49|2555
@@ -3714,19 +3232,15 @@ Vernou-sur-Brenne|0.85|47.42|2547
 Montanay|4.86|45.88|2546
 Mouzon|5.08|49.61|2546
 Saint-Jacques-sur-Darnétal|1.20|49.44|2546|Saint-Jacques-sur-Darnetal
-Couzon-au-Mont-d'Or|4.83|45.84|2545
 Penvénan|-3.30|48.81|2545|Penvenan
 Spay|0.15|47.92|2545
 Saint-Étienne-de-Fontbellon|4.39|44.60|2543|Saint-Etienne-de-Fontbellon
 Broons|-2.26|48.32|2542
 Gémozac|-0.67|45.57|2542|Gemozac
 Loyettes|5.21|45.78|2541
-Morsbach|6.87|49.17|2541
 Seiches-sur-le-Loir|-0.36|47.57|2537
 Zillisheim|7.30|47.70|2537
-Famars|3.52|50.32|2536
 Lion-sur-Mer|-0.32|49.30|2534
-Biéville-Beuville|-0.33|49.24|2533|Bieville-Beuville
 Fitz-James|2.43|49.39|2533
 Alénya|2.98|42.64|2532|Alenya
 Bignan|-2.77|47.88|2532
@@ -3737,12 +3251,10 @@ Saint-Nazaire-les-Eymes|5.85|45.25|2531
 Sauvagnon|-0.39|43.40|2531
 Épinac|4.52|46.98|2531|Epinac
 Messac|-1.81|47.82|2530
-Serris|2.79|48.85|2530
 Saulnes|5.82|49.53|2529
 Albias|1.45|44.09|2528
 Dirinon|-4.27|48.40|2528
 Faremoutiers|3.00|48.80|2527
-Gallargues-le-Montueux|4.17|43.72|2527
 Saint-Jean-de-Muzols|4.81|45.08|2527
 Cruas|4.76|44.66|2526
 Duttlenheim|7.57|48.53|2526
@@ -3751,7 +3263,6 @@ Bécon-les-Granits|-0.80|47.50|2525|Becon-les-Granits
 Bubry|-3.17|47.96|2523
 Saint-Saturnin-lès-Apt|5.38|43.93|2523|Saint-Saturnin-les-Apt
 Argent-sur-Sauldre|2.44|47.56|2522
-Champcevinel|0.73|45.22|2522
 Bourgbarré|-1.62|48.00|2521|Bourgbarre
 Saint-Didier-sur-Chalaronne|4.82|46.18|2521
 Le Cailar|4.24|43.68|2517
@@ -3768,7 +3279,6 @@ Ploubalay|-2.14|48.58|2506
 Châteauneuf-en-Thymerais|1.24|48.58|2505|Chateauneuf-en-Thymerais
 Ciry-le-Noble|4.30|46.61|2504
 Mardié|2.06|47.89|2504|Mardie
-Abrest|3.44|46.10|2503
 Gandrange|6.13|49.27|2502
 La Force|0.38|44.87|2500
 Mudaison|4.04|43.65|2500
@@ -3791,28 +3301,23 @@ Essômes-sur-Marne|3.38|49.03|2483|Essomes-sur-Marne
 Bonne|6.32|46.17|2481
 Le Crotoy|1.62|50.22|2481
 Montbert|-1.49|47.06|2481
-Prouvy|3.45|50.32|2481
 Saint-Thibéry|3.42|43.40|2481|Saint-Thibery
 Corcoué-sur-Logne|-1.58|46.97|2480|Corcoue-sur-Logne
 Moncourt-Fromonville|2.70|48.31|2480
 Saint-Lunaire|-2.11|48.63|2480
 Valensole|5.98|43.84|2479
 Cuise-la-Motte|3.01|49.39|2478
-Peyrins|5.05|45.09|2478
 Mauzé-sur-le-Mignon|-0.67|46.20|2477|Mauze-sur-le-Mignon
 Quissac|4.00|43.91|2477
 Casseneuil|0.62|44.44|2476
 Grenade-sur-l'Adour|-0.43|43.78|2476
 Saint-Sauveur|6.39|47.81|2476
 La Grande-Paroisse|2.90|48.39|2474
-Guichainville|1.19|49.00|2473
-Houppeville|1.08|49.51|2472
 Gesté|-1.11|47.18|2471|Geste
 Mortain|-0.94|48.65|2470
 Razac-sur-l'Isle|0.60|45.16|2470
 Nouan-le-Fuzelier|2.04|47.54|2469
 Baziège|1.61|43.45|2468|Baziege
-Plappeville|6.12|49.13|2468
 La Chapelle-Launay|-1.97|47.37|2467
 Saint-Sulpice-de-Royan|-1.01|45.67|2466
 Nersac|0.05|45.63|2464
@@ -3820,9 +3325,7 @@ Frossay|-1.94|47.24|2463
 Plounévez-Lochrist|-4.21|48.62|2463|Plounevez-Lochrist
 Argentré|-0.64|48.08|2462|Argentre
 Beaune-la-Rolande|2.43|48.07|2462
-Floing|4.93|49.72|2462
 Gergy|4.95|46.88|2462
-Rouillon|0.14|48.01|2460
 Montagny|4.75|45.63|2458
 Longlaville|5.80|49.53|2457
 Merlevenez|-3.23|47.74|2457
@@ -3840,13 +3343,11 @@ Saint-Mars-la-Brière|0.37|48.03|2447|Saint-Mars-la-Briere
 Nomain|3.25|50.50|2446
 Huriel|2.48|46.37|2445
 Étival-Clairefontaine|6.86|48.37|2445|Etival-Clairefontaine
-Perreux|4.13|46.04|2444
 Saint-Féliu-d'Avall|2.74|42.68|2444|Saint-Feliu-d'Avall
 Fresnay-sur-Sarthe|0.02|48.28|2443
 Commequiers|-1.84|46.76|2441
 Naves|1.77|45.31|2441
 Coarraze|-0.23|43.17|2440
-Coquelles|1.80|50.93|2439
 Thézan-lès-Béziers|3.17|43.42|2439|Thezan-les-Beziers
 Cassel|2.49|50.80|2438
 Lespinasse|1.38|43.71|2435
@@ -3860,43 +3361,32 @@ Mellac|-3.58|47.90|2432
 Réding|7.11|48.75|2432|Reding
 Saint-Erblon|-1.65|48.02|2431
 Camblanes|-0.49|44.77|2430
-Bassussarry|-1.51|43.45|2429
 Bozouls|2.73|44.47|2429
 Feuquières-en-Vimeu|1.60|50.06|2429|Feuquieres-en-Vimeu
 Groix|-3.45|47.64|2429
-Verlinghem|3.00|50.68|2427
-Houdemont|6.18|48.64|2425
 Biesheim|7.54|48.04|2424
-Figanières|6.50|43.57|2424|Figanieres
 Coullons|2.49|47.62|2423
-Vaivre-et-Montoille|6.10|47.63|2423
 Saint-Just-Chaleyssin|5.00|45.59|2422
 Valleiry|5.97|46.11|2421
 Baixas|2.81|42.75|2419
-Diémoz|5.09|45.59|2418|Diemoz
 Gainneville|0.26|49.52|2418
 Saint-Jean-du-Falga|1.63|43.09|2418
 Arudy|-0.43|43.11|2417
 Cattenom|6.24|49.41|2417
-Raillencourt-Sainte-Olle|3.17|50.18|2417
 Briollay|-0.51|47.56|2416
 Sainte-Croix-en-Plaine|7.39|48.01|2416
 Bachant|3.87|50.22|2415
 Bernes-sur-Oise|2.30|49.16|2414
 Saint-Philbert-de-Bouaine|-1.52|46.99|2413
 Arc-sur-Tille|5.19|47.34|2412
-Cosnac|1.59|45.13|2412
 Juigné sur Loire|-0.48|47.41|2412|Juigne sur Loire
-Cherves-Richemont|-0.35|45.74|2411
 Sallertaine|-1.96|46.86|2410
 Guillestre|6.65|44.66|2409
-Pennautier|2.32|43.25|2409
 Caudebec-en-Caux|0.73|49.53|2408
 Mirebeau|0.18|46.79|2408
 Montblanc|3.37|43.40|2408
 Hermes|2.24|49.36|2407
 Richebourg|2.73|50.58|2407
-Lompret|2.99|50.67|2406
 Kerlouan|-4.37|48.65|2405
 Plénée-Jugon|-2.40|48.36|2405|Plenee-Jugon
 Saint-Lambert-la-Potherie|-0.68|47.48|2405
@@ -3907,11 +3397,9 @@ Vitry-sur-Orne|6.11|49.27|2403
 Le Bois-Plage-en-Ré|-1.39|46.19|2401|Le Bois-Plage-en-Re
 Noyen-sur-Sarthe|-0.10|47.87|2401
 Rion-des-Landes|-0.92|43.93|2401
-Vaulx-Milieu|5.18|45.61|2401
 Fressenneville|1.58|50.07|2400
 Nexon|1.18|45.68|2400
 Villedieu-sur-Indre|1.54|46.85|2400
-Frépillon|2.21|49.05|2399|Frepillon
 Vertaizon|3.29|45.77|2399
 Dortan|5.66|46.32|2398
 Saint-Coulomb|-1.91|48.68|2398
@@ -3921,7 +3409,6 @@ Gouesnach|-4.12|47.91|2396
 Noé|1.27|43.35|2395|Noe
 Seilh|1.36|43.69|2395
 Étrelles|-1.19|48.06|2395|Etrelles
-Haulchin|3.44|50.32|2393
 Saint-Marcel-d'Ardèche|4.62|44.33|2393|Saint-Marcel-d'Ardeche
 Lailly-en-Val|1.69|47.77|2392
 Liffol-le-Grand|5.58|48.32|2392
@@ -3933,18 +3420,14 @@ Pers-Jussy|6.27|46.11|2386
 Sulniac|-2.57|47.68|2386
 Bouin|-2.00|46.97|2385
 Mouzillon|-1.28|47.14|2385
-Saint-Prest|1.53|48.49|2385
 Tignes|6.92|45.50|2385
-Doubs|6.35|46.93|2384
 L'Escarène|7.36|43.83|2384|L'Escarene
 Lavardac|0.30|44.18|2384
-Le Tholonet|5.51|43.52|2383
 Marboz|5.26|46.34|2382
 Garancières|1.76|48.82|2381|Garancieres
 Charmes-sur-Rhône|4.84|44.86|2380|Charmes-sur-Rhone
 Saint-Georges-de-Mons|2.84|45.94|2378
 Treffiagat|-4.26|47.80|2376
-Isneauville|1.15|49.50|2375
 Peyruis|5.94|44.03|2375
 Rocroi|4.52|49.93|2375
 Sennecey-lès-Dijon|5.10|47.29|2375|Sennecey-les-Dijon
@@ -3955,11 +3438,8 @@ Monflanquin|0.77|44.53|2372
 Pulversheim|7.30|47.84|2372
 Saint-Benoît-de-Carmaux|2.13|44.05|2371|Saint-Benoit-de-Carmaux
 Saint-Mars-la-Jaille|-1.18|47.53|2371
-Samoreau|2.76|48.43|2371
 Mornas|4.73|44.20|2370
-Donchery|4.87|49.70|2369
 Jard-sur-Mer|-1.58|46.42|2368
-Mours-Saint-Eusèbe|5.06|45.07|2368|Mours-Saint-Eusebe
 Lans-en-Vercors|5.59|45.13|2365
 Les Rosiers-sur-Loire|-0.23|47.35|2365
 Liré|-1.17|47.34|2365|Lire
@@ -3970,20 +3450,15 @@ Orgerus|1.70|48.84|2364
 Aniane|3.59|43.69|2362
 Péaule|-2.36|47.58|2362|Peaule
 Fains-Véel|5.13|48.78|2361|Fains-Veel
-Frelinghien|2.93|50.72|2361
 Saint-Mars-de-Coutais|-1.74|47.11|2360
 Valleroy|5.94|49.21|2360
 La Ferté-Milon|3.13|49.17|2359|La Ferte-Milon
-Sayat|3.05|45.83|2359
 Saint-Vallier-de-Thiey|6.85|43.70|2358
-Yvrac|-0.46|44.88|2357
 Saint-Mathurin-sur-Loire|-0.32|47.41|2356
 Aigrefeuille-sur-Maine|-1.40|47.08|2355
-Corbehem|3.05|50.33|2355
 Poilly-lez-Gien|2.60|47.68|2354
 Saint-Witz|2.57|49.09|2354
 Lacasse|1.27|43.40|2351
-Pavie|0.59|43.61|2350
 Bourbriac|-3.19|48.48|2349
 Avelin|3.08|50.54|2348
 Colombiers|3.14|43.31|2348
@@ -3994,17 +3469,14 @@ Sainte-Anne-d'Auray|-2.95|47.70|2347
 Avessac|-1.99|47.65|2346
 Moirans-en-Montagne|5.73|46.43|2345
 Plouguernével|-3.25|48.24|2343|Plouguernevel
-Hésingue|7.52|47.58|2342|Hesingue
 Saintes-Maries-de-la-Mer|4.43|43.45|2341
 Trégastel|-3.50|48.82|2341|Tregastel
-Villebarou|1.32|47.62|2341
 Ploemel|-3.07|47.65|2340
 Fère-Champenoise|3.99|48.75|2339|Fere-Champenoise
 Pîtres|1.23|49.32|2339|Pitres
 Poix-de-Picardie|1.98|49.78|2337
 Vallon-Pont-d'Arc|4.39|44.41|2337
 Brécey|-1.17|48.72|2336|Brecey
-Tourville-la-Rivière|1.11|49.33|2336|Tourville-la-Riviere
 Goderville|0.37|49.65|2335
 Muizon|3.89|49.27|2335
 Chailly-en-Bière|2.61|48.47|2334|Chailly-en-Biere
@@ -4014,7 +3486,6 @@ Pellouailles-les-Vignes|-0.44|47.52|2333
 Felletin|2.17|45.88|2332
 Plonévez-du-Faou|-3.83|48.25|2332|Plonevez-du-Faou
 Le Grand-Bornand|6.43|45.94|2331
-Villeneuve-Saint-Germain|3.36|49.38|2331
 Chavanay|4.73|45.42|2330
 Courlay|-0.57|46.78|2330
 Morainvilliers|1.94|48.93|2330
@@ -4023,15 +3494,11 @@ Ramatuelle|6.61|43.22|2330
 Sare|-1.58|43.31|2330
 Chapareillan|5.99|45.47|2329
 Crossac|-2.17|47.41|2329
-Flins-sur-Seine|1.87|48.97|2328
 Rougé|-1.45|47.78|2328|Rouge
 Sainte-Feyre|1.92|46.14|2328
 Sussargues|4.00|43.71|2326
-Brains|-1.72|47.17|2325
-Buchelay|1.67|48.98|2325
 Camiers|1.61|50.57|2325
 Palau-del-Vidre|2.96|42.57|2324
-Sainte-Marguerite|6.98|48.27|2324
 Bourg|-0.56|45.04|2323
 Locoal-Mendon|-3.11|47.71|2322
 Saint-Pierre-Quiberon|-3.13|47.52|2322
@@ -4045,7 +3512,6 @@ Murat|2.87|45.11|2316
 Brax|1.24|43.62|2314
 Bertry|3.44|50.09|2312
 Ampuis|4.81|45.49|2311
-Beuville|-0.33|49.24|2311
 La Bonneville-sur-Iton|1.03|49.00|2311
 Les Brouzils|-1.32|46.89|2311
 Vaucouleurs|5.67|48.60|2311
@@ -4055,21 +3521,15 @@ Roquecourbe|2.29|43.66|2310
 Barneville-Plage|-1.77|49.37|2308
 Landas|3.30|50.47|2308
 Lapeyrouse-Fossat|1.51|43.70|2308
-Pérignat-lès-Sarliève|3.14|45.74|2307|Perignat-les-Sarlieve
 Saint-Branchs|0.77|47.23|2307
 Urville-Nacqueville|-1.74|49.67|2307
 Bousse|6.20|49.28|2306
 Port-Saint-Père|-1.75|47.13|2306|Port-Saint-Pere
-Mazères-Lezons|-0.35|43.28|2305|Mazeres-Lezons
-Montbeton|1.28|44.01|2305
 Parçay-Meslay|0.75|47.44|2305|Parcay-Meslay
-Veyrier-du-Lac|6.18|45.88|2305
 Les Marches|6.00|45.50|2304
-Locon|2.67|50.57|2304
 Achenheim|7.63|48.58|2303
 Criquetot-l'Esneval|0.27|49.65|2303
 Andard|-0.40|47.46|2302
-Arthès|2.21|43.96|2301|Arthes
 Villeneuve-de-Marsan|-0.31|43.89|2301
 Bosmie-l'Aiguille|1.20|45.75|2300
 Smarves|0.35|46.51|2300
@@ -4078,12 +3538,10 @@ Saint-Germain|4.03|48.26|2298
 Soucelles|-0.42|47.57|2297
 Château-Renard|2.93|47.93|2296|Chateau-Renard
 La Bernerie-en-Retz|-2.04|47.08|2296
-École-Valentin|5.98|47.27|2295|Ecole-Valentin
 Aumetz|5.94|49.42|2293
 Mionnay|4.93|45.90|2293
 Cessieu|5.38|45.56|2292
 Dorlisheim|7.49|48.52|2291
-Condé-sur-Sarthe|0.03|48.43|2290|Conde-sur-Sarthe
 Plouagat|-3.00|48.54|2288
 Scorbé-Clairvaux|0.41|46.81|2288|Scorbe-Clairvaux
 Vendays-Montalivet|-1.06|45.36|2288
@@ -4110,7 +3568,6 @@ Le Cheylas|5.99|45.37|2276
 Lozanne|4.68|45.86|2275
 Pontcharra-sur-Turdine|4.49|45.87|2274
 Sainte-Cécile-les-Vignes|4.89|44.25|2273|Sainte-Cecile-les-Vignes
-Vulaines-sur-Seine|2.76|48.43|2273
 Corquilleroy|2.70|48.04|2272
 Ducey|-1.29|48.62|2272
 Formerie|1.73|49.65|2272
@@ -4121,7 +3578,6 @@ Gondreville|5.96|48.69|2270
 Landévant|-3.12|47.76|2270|Landevant
 Mérignies|3.11|50.51|2270|Merignies
 Attiches|3.06|50.52|2269
-Cailloux-sur-Fontaines|4.87|45.85|2269
 Maurs|2.20|44.71|2269
 Ploumilliau|-3.52|48.68|2268
 Ossun|-0.03|43.18|2267
@@ -4129,16 +3585,12 @@ Lauterbourg|8.18|48.98|2266
 Pont-à-Marcq|3.11|50.52|2265|Pont-a-Marcq
 Richelieu|0.32|47.01|2263
 Châteauneuf-du-Rhône|4.72|44.49|2262|Chateauneuf-du-Rhone
-Salbert|6.81|47.67|2262
 Salies-du-Salat|0.96|43.10|2262
 Villers-Outréaux|3.30|50.04|2261|Villers-Outreaux
 Longperrier|2.67|49.05|2260
 Torreilles|2.99|42.76|2260
 Luzy|3.97|46.79|2259
 Saint-Sauveur-le-Vicomte|-1.53|49.39|2259
-Villaz|6.19|45.95|2259
-Cauffry|2.45|49.32|2257
-Gonnehem|2.57|50.56|2257
 La Mothe-Achard|-1.66|46.62|2257
 Les Clouzeaux|-1.51|46.63|2257
 Marolles-les-Braults|0.31|48.25|2257
@@ -4147,9 +3599,7 @@ Bœrsch|7.44|48.48|2256|Boersch
 La Longueville|3.86|50.29|2256
 Les Epesses|-0.90|46.88|2255
 Vieux-Berquin|2.64|50.69|2255
-Jaux|2.78|49.39|2253
 La Possonnière|-0.69|47.37|2252|La Possonniere
-Miserey-Salines|5.97|47.29|2252
 Montferrat|6.48|43.61|2252
 Huttenheim|7.58|48.36|2250
 Montardon|-0.34|43.38|2250
@@ -4161,7 +3611,6 @@ Oissery|2.82|49.07|2247
 Allex|4.90|44.77|2245
 Fesches-le-Châtel|6.91|47.52|2245|Fesches-le-Chatel
 Hilsenheim|7.56|48.29|2244
-Loire-sur-Rhône|4.80|45.55|2244|Loire-sur-Rhone
 Léry|1.21|49.29|2244|Lery
 Prinquiau|-2.01|47.36|2243
 Saint-Georges-sur-Cher|1.13|47.33|2243
@@ -4178,12 +3627,10 @@ Villedieu-la-Blouère|-1.06|47.15|2236|Villedieu-la-Blouere
 Valencin|5.03|45.61|2234
 Lézat-sur-Lèze|1.35|43.28|2233|Lezat-sur-Leze
 Saint-Mars-d'Outillé|0.33|47.87|2233|Saint-Mars-d'Outille
-Linars|0.09|45.66|2232
 Saint-Brandan|-2.87|48.39|2232
 Châtel-Saint-Germain|6.08|49.12|2231|Chatel-Saint-Germain
 Louargat|-3.34|48.57|2231
 Alixan|5.03|44.97|2229
-Chavanod|6.04|45.89|2226
 Guignicourt|3.97|49.44|2226
 Monterblanc|-2.68|47.74|2226
 Conques-sur-Orbiel|2.42|43.27|2225
@@ -4192,11 +3639,6 @@ Lubersac|1.40|45.44|2224
 Magnac-Laval|1.17|46.22|2224
 Morbier|6.02|46.54|2224
 Vignacourt|2.20|50.01|2223
-Boulieu-lès-Annonay|4.67|45.27|2222|Boulieu-les-Annonay
-Cornas|4.85|44.96|2222
-Louvigny|-0.39|49.16|2222
-Solliès-Ville|6.04|43.18|2222|Sollies-Ville
-Souchez|2.74|50.39|2222
 Lapoutroie|7.17|48.15|2221
 Polliat|5.13|46.25|2221
 Rieux-Minervois|2.59|43.28|2221
@@ -4221,11 +3663,8 @@ Sermaize-les-Bains|4.91|48.79|2212
 Aubigné-Racan|0.27|47.69|2211|Aubigne-Racan
 Caux|3.37|43.51|2210
 Toulenne|-0.26|44.56|2210
-Hinges|2.62|50.57|2209
-La Richardais|-2.04|48.61|2207
 Montgiscard|1.57|43.46|2207
 Plouaret|-3.47|48.61|2207
-Champforgeuil|4.83|46.82|2206
 La Jarne|-1.07|46.13|2206
 Prémery|3.33|47.17|2206|Premery
 Cournonsec|3.71|43.55|2205
@@ -4235,11 +3674,9 @@ Coulon|-0.58|46.32|2203
 Beautiran|-0.45|44.70|2202
 Montrevel-en-Bresse|5.12|46.34|2202
 Signes|5.86|43.29|2202
-La Chapelle-Saint-Aubin|0.16|48.04|2201
 Bagard|4.05|44.07|2200
 Grisy-Suisnes|2.67|48.69|2200
 Cellettes|1.38|47.53|2199
-Montcenis|4.39|46.79|2199
 Pargny-sur-Saulx|4.84|48.77|2199
 Soudan|-1.31|47.74|2199
 Annequin|2.72|50.51|2198
@@ -4252,11 +3689,9 @@ Juilly|2.71|49.01|2195
 Lanmeur|-3.72|48.65|2195
 Ennezat|3.22|45.90|2194
 Arzon|-2.90|47.55|2193
-Hautot-sur-Mer|1.03|49.90|2193
 Saint-Agnant|-0.96|45.87|2193
 Chouzé-sur-Loire|0.12|47.24|2191|Chouze-sur-Loire
 Saint-Rambert-en-Bugey|5.44|45.95|2191
-Illange|6.18|49.33|2190
 Férel|-2.34|47.48|2189|Ferel
 Bourg-des-Comptes|-1.74|47.93|2188
 Eymoutiers|1.74|45.74|2188
@@ -4285,14 +3720,12 @@ Alleins|5.16|43.70|2176
 Lezay|-0.01|46.26|2176
 Espéraza|2.22|42.94|2175|Esperaza
 Schirrhein|7.91|48.80|2175
-Vauhallan|2.20|48.73|2175
 Flesselles|2.26|50.00|2174
 Saint-Pierre-de-Plesguen|-1.91|48.45|2174
 Donnery|2.10|47.91|2172
 Buxy|4.70|46.71|2171
 Longeville-sur-Mer|-1.50|46.42|2171
 Beaufort|6.57|45.72|2170
-Ennery|2.11|49.08|2170
 Le Mesnil-en-Thelle|2.29|49.18|2170
 Saint-Lupicin|5.79|46.40|2170
 Renescure|2.37|50.73|2169
@@ -4300,8 +3733,6 @@ Langoiran|-0.40|44.71|2168
 Sanguinet|-1.08|44.48|2168
 Val-de-Meuse|5.50|48.00|2168
 Aix-en-Othe|3.73|48.22|2167
-Arçonnay|0.09|48.40|2166|Arconnay
-Crissey|4.88|46.82|2166
 Fontaines|4.77|46.85|2166
 Gambais|1.67|48.77|2166
 Aubais|4.15|43.76|2165
@@ -4312,7 +3743,6 @@ Remoulins|4.57|43.94|2164
 Taissy|4.09|49.22|2164
 Aléria|9.51|42.10|2163|Aleria
 Gacé|0.30|48.79|2163|Gace
-Noidans-lès-Vesoul|6.13|47.61|2163|Noidans-les-Vesoul
 Saint-Cyprien|4.23|45.53|2163
 Beauzac|4.10|45.26|2162
 La Bourboule|2.74|45.59|2162
@@ -4324,7 +3754,6 @@ Selvigny|3.35|50.08|2162
 Vernet|1.42|43.43|2162
 Le Bois-d'Oingt|4.58|45.92|2161
 Saint-Amour|5.34|46.44|2161
-Athies-sous-Laon|3.68|49.57|2160
 Briscous|-1.33|43.46|2160
 La Terrasse|5.93|45.32|2159
 Puy-l'Évêque|1.14|44.50|2159|Puy-l'Eveque
@@ -4334,14 +3763,11 @@ Fégréac|-2.04|47.58|2156|Fegreac
 Grand-Fougeray|-1.73|47.72|2156
 Hirsingue|7.25|47.59|2156
 Roeschwoog|8.04|48.83|2156
-Cendras|4.07|44.15|2155
 Damville|1.07|48.87|2154
 Boisseron|4.08|43.76|2153
 Saint-Geoire-en-Valdaine|5.64|45.46|2153
 Vinassan|3.07|43.20|2152
 Brantôme|0.65|45.36|2150|Brantome
-Saint-Jean-Cap-Ferrat|7.33|43.69|2149
-Sarry|4.41|48.92|2149
 Méreau|2.05|47.16|2148|Mereau
 Saint-Germain-du-Puch|-0.32|44.86|2148
 Saint-Martin-des-Noyers|-1.18|46.72|2148
@@ -4353,13 +3779,11 @@ Aouste-sur-Sye|5.05|44.72|2145
 Saint-Vaast-la-Hougue|-1.26|49.59|2144
 La Fresnais|-1.84|48.60|2143
 Le Buisson-de-Cadouin|0.92|44.85|2143
-Drumettaz|5.92|45.66|2141
 Longages|1.24|43.36|2141
 Racquinghem|2.36|50.69|2140
 Verniolle|1.65|43.08|2140
 Luzinay|4.96|45.59|2139
 Séez|6.80|45.62|2139|Seez
-Andilly|2.30|49.01|2138
 Bessenay|4.55|45.78|2138
 Breil-sur-Roya|7.51|43.94|2138
 Gennes|-0.23|47.34|2138
@@ -4371,7 +3795,6 @@ Montredon-Labessonnié|2.33|43.72|2137|Montredon-Labessonnie
 Patay|1.70|48.05|2137
 Bray-sur-Seine|3.24|48.41|2135
 Coufouleux|1.73|43.82|2135
-Croissy-Beaubourg|2.67|48.83|2135
 Larçay|0.78|47.37|2135|Larcay
 Ribemont|3.46|49.80|2135
 Guérard|2.96|48.82|2134|Guerard
@@ -4388,19 +3811,14 @@ Rieux-Volvestre|1.20|43.26|2130
 Vailhauquès|3.72|43.67|2130|Vailhauques
 Estagel|2.70|42.77|2129
 Pré-en-Pail|-0.20|48.46|2129|Pre-en-Pail
-Saulcy-sur-Meurthe|6.96|48.24|2129
-Saultain|3.58|50.34|2129
 Wisches|7.27|48.51|2129
 Chabanière|4.63|45.58|2128|Chabaniere
 Pléchâtel|-1.75|47.89|2128|Plechatel
-Toussieu|4.98|45.65|2128
-Durtol|3.05|45.80|2127
 Jouy-sur-Morin|3.27|48.80|2127
 La Canourgue|3.21|44.43|2126
 Largentière|4.29|44.54|2126|Largentiere
 Saint-Folquin|2.12|50.94|2126
 Althen-des-Paluds|4.96|44.00|2125
-Prémilhat|2.54|46.31|2125|Premilhat
 Tréméven|-3.53|47.90|2125|Tremeven
 La Monnerie-le-Montel|3.60|45.87|2124
 Lurcy-Lévis|2.94|46.73|2124|Lurcy-Levis
@@ -4421,17 +3839,14 @@ Bezouce|4.49|43.88|2116
 Corsept|-2.06|47.28|2116
 Méteren|2.70|50.73|2116|Meteren
 Saint-Dolay|-2.15|47.54|2116
-Bouafle|1.90|48.96|2115
 Cissé|0.23|46.65|2115|Cisse
 Athée-sur-Cher|0.92|47.32|2114|Athee-sur-Cher
 Attignat|5.16|46.29|2114
 Châteauneuf-le-Rouge|5.57|43.49|2114|Chateauneuf-le-Rouge
-Givenchy-en-Gohelle|2.77|50.39|2114
 Loury|2.08|48.00|2114
 Saint-Beauzire|3.18|45.85|2114
 Aups|6.22|43.63|2113
 La Chapelle-Thouarault|-1.87|48.12|2113
-Les Forges|6.39|48.18|2113
 Sinceny|3.25|49.60|2113
 Cercy-la-Tour|3.65|46.86|2111
 Les Touches|-1.43|47.44|2111
@@ -4440,28 +3855,20 @@ Mozé-sur-Louet|-0.55|47.36|2110|Moze-sur-Louet
 Saint-Pierre-la-Palud|4.61|45.79|2110
 Théding|6.89|49.13|2110|Theding
 Bais|-1.29|48.01|2109
-Bazeilles|4.98|49.68|2108
 Butry-sur-Oise|2.20|49.09|2108
 Cuisiat|5.39|46.30|2108
 Eppeville|3.05|49.74|2108
 Mézériat|5.05|46.24|2108|Mezeriat
 Plomodiern|-4.23|48.18|2108
-Andolsheim|7.42|48.06|2107
-Boigny-sur-Bionne|2.02|47.93|2107
 La Capelle|3.92|49.98|2107
 Réquista|2.54|44.03|2107|Requista
-Chailles|1.31|47.54|2106
 Bourogne|6.92|47.56|2105
 Sorigny|0.70|47.24|2105
 Chanas|4.82|45.32|2104
 Villefranque|-1.45|43.44|2104
 Neuilly-Saint-Front|3.26|49.17|2103
-Opio|6.98|43.67|2103
-Balazé|-1.19|48.17|2101|Balaze
 Haybes|4.70|50.00|2101
-Saint-Contest|-0.40|49.21|2101
 Codognan|4.22|43.73|2100
-Fontcouverte|-0.59|45.77|2100
 Ittenheim|7.59|48.61|2100
 Labaroche|7.19|48.11|2099
 Mons-en-Pévèle|3.10|50.48|2099|Mons-en-Pevele
@@ -4472,10 +3879,8 @@ La Croix-en-Touraine|0.99|47.34|2094
 Orliénas|4.72|45.66|2094|Orlienas
 Plourivo|-3.07|48.75|2094
 Bordes|-0.28|43.24|2093
-Bréviandes|4.10|48.26|2093|Breviandes
 Perthes|2.56|48.48|2093
 Sixt-sur-Aff|-2.08|47.78|2093
-Bertrange|6.19|49.31|2092
 Gaillan-en-Médoc|-0.96|45.33|2092|Gaillan-en-Medoc
 Rochefort-sur-Loire|-0.66|47.36|2090
 Sessenheim|7.99|48.80|2090
@@ -4496,12 +3901,9 @@ Rebais|3.23|48.85|2081
 Beaumont-sur-Sarthe|0.13|48.23|2080
 Dannemarie|7.12|47.63|2078
 Mornac|0.27|45.68|2078
-Belbeuf|1.14|49.39|2077
 Lampaul-Guimiliau|-4.04|48.49|2077
-Clairoix|2.85|49.44|2076
 Hédé-Bazouges|-1.80|48.30|2076|Hede-Bazouges
 Aspremont|7.24|43.78|2074
-Livry-sur-Seine|2.68|48.52|2074
 Les Églisottes-et-Chalaures|-0.04|45.10|2073|Les Eglisottes-et-Chalaures
 Saint-Michel-Mont-Mercure|-0.88|46.83|2073
 Fauville-en-Caux|0.59|49.65|2072
@@ -4514,11 +3916,8 @@ Walincourt-Selvigny|3.33|50.07|2068
 Étel|-3.20|47.66|2068|Etel
 Boeschepe|2.70|50.80|2067
 Mauzé-Thouarsais|-0.28|46.98|2067|Mauze-Thouarsais
-Sailly-Labourse|2.70|50.50|2067
 Tressange|5.98|49.40|2067
 Boisseuil|1.33|45.77|2066
-Monchy-Saint-Éloi|2.47|49.29|2066|Monchy-Saint-Eloi
-Poisat|5.76|45.16|2066
 Gommegnies|3.71|50.27|2065
 Piré-sur-Seiche|-1.43|48.01|2065|Pire-sur-Seiche
 Varennes-le-Grand|4.87|46.72|2065
@@ -4526,22 +3925,18 @@ Bonnelles|2.03|48.62|2064
 Cambronne-lès-Ribécourt|2.90|49.51|2064|Cambronne-les-Ribecourt
 Langonnet|-3.49|48.10|2064
 Blaringhem|2.40|50.69|2063
-Labourse|2.68|50.50|2063
 Magalas|3.22|43.47|2063
 Beaurainville|1.90|50.42|2062
 Évenos|5.85|43.16|2062|Evenos
 Peschadoires|3.49|45.83|2060
 Samatan|0.93|43.49|2059
-La Saussaye|0.98|49.26|2058
 Plouguin|-4.60|48.52|2058
-Chirens|5.56|45.41|2057
 Semblançay|0.58|47.50|2057|Semblancay
 Mexy|5.78|49.50|2056
 Poix-du-Nord|3.61|50.19|2056
 Pugnac|-0.50|45.08|2056
 Chauché|-1.27|46.83|2055|Chauche
 Pont-de-Vaux|4.94|46.43|2055
-Samois-sur-Seine|2.75|48.45|2055
 Vivy|-0.06|47.33|2054
 Foëcy|2.16|47.18|2053|Foecy
 Noyal-Muzillac|-2.46|47.59|2053
@@ -4552,7 +3947,6 @@ Saint-Melaine-sur-Aubance|-0.50|47.37|2052
 Roche-lez-Beaupré|6.12|47.28|2051|Roche-lez-Beaupre
 Taupont|-2.44|47.96|2051
 Frénouville|-0.24|49.14|2050|Frenouville
-Oberschaeffolsheim|7.65|48.59|2050
 Roquefort|-0.32|44.03|2050
 Saint-Paul-de-Fenouillet|2.50|42.81|2049
 Beauvois-en-Cambrésis|3.38|50.14|2047|Beauvois-en-Cambresis
@@ -4565,7 +3959,6 @@ Saint-Amand|-0.96|49.04|2045
 Saint-Amé|6.66|48.02|2045|Saint-Ame
 Écaillon|3.22|50.35|2045|Ecaillon
 Illfurth|7.27|47.67|2044
-Seyssuel|4.84|45.56|2044
 Étival-lès-le-Mans|0.09|47.96|2044|Etival-les-le-Mans
 Laigné-en-Belin|0.23|47.88|2043|Laigne-en-Belin
 Maillane|4.78|43.83|2043
@@ -4586,7 +3979,6 @@ Varois-et-Chaignot|5.13|47.35|2036
 Champigny|3.13|48.32|2035
 L'Isle-en-Dodon|0.84|43.38|2034
 Vireux-Wallerand|4.73|50.08|2034
-Bettancourt-la-Ferrée|4.97|48.65|2033|Bettancourt-la-Ferree
 Couilly-Pont-aux-Dames|2.86|48.88|2033
 Espelette|-1.45|43.34|2032
 Ayguesvives|1.60|43.44|2030
@@ -4600,29 +3992,20 @@ Savigny|4.57|45.82|2025
 Ayse|6.45|46.08|2024
 Saint-Hippolyte|2.97|42.78|2024
 Ambleteuse|1.61|50.81|2023
-Brison-Saint-Innocent|5.89|45.72|2023
-Frans|4.78|45.99|2023
 Le Grand-Lucé|0.47|47.87|2023|Le Grand-Luce
 Picauville|-1.40|49.38|2023
 Saint-Pierre-le-Moûtier|3.12|46.79|2023|Saint-Pierre-le-Moutier
 Torfou|-1.12|47.04|2023
-Palaja|2.39|43.17|2022
 Roisel|3.10|49.95|2022
 Sain-Bel|4.60|45.81|2022
 Saint-Louis-de-Montferrand|-0.53|44.95|2022
-Follainville-Dennemont|1.71|49.02|2021
 Astaffort|0.65|44.06|2020
 La Ménitré|-0.27|47.40|2020|La Menitre
-Rouhling|7.00|49.14|2020
 Villers-sous-Saint-Leu|2.39|49.21|2020
 Égreville|2.87|48.18|2020|Egreville
 Flavin|2.61|44.29|2019
-Jardin|4.91|45.50|2019
 Sundhoffen|7.41|48.04|2019
-Varennes-Jarcy|2.56|48.68|2019
-Agny|2.76|50.26|2018
 Ottmarsheim|7.51|47.79|2018
-Balaruc-le-Vieux|3.69|43.46|2016
 Chorges|6.28|44.55|2016
 Saint-Vaury|1.76|46.20|2016
 Ennevelin|3.13|50.54|2015
@@ -4631,8 +4014,6 @@ Les Allues|6.56|45.43|2015
 Pierre-de-Bresse|5.25|46.88|2015
 Salles-sur-Mer|-1.06|46.10|2015
 Dadonville|2.27|48.16|2014
-Santa-Maria-di-Lota|9.43|42.75|2014
-Vert-le-Grand|2.36|48.57|2014
 Saint-Just-le-Martel|1.39|45.86|2013
 Saint-Léon-sur-l'Isle|0.50|45.11|2013|Saint-Leon-sur-l'Isle
 Nalliers|-1.03|46.47|2012
@@ -4644,12 +4025,10 @@ Orval|2.47|46.73|2010
 Sémalens|2.11|43.59|2010|Semalens
 Ammerschwihr|7.28|48.13|2009
 Étaules|-1.10|45.73|2009|Etaules
-Le Sourn|-2.99|48.04|2008
 Marigny|-1.24|49.10|2008
 Ramonchamp|6.74|47.89|2008
 Saint-Père-Marc-en-Poulet|-1.92|48.59|2008|Saint-Pere-Marc-en-Poulet
 Cosne-d'Allier|2.83|46.48|2006
-Loriol-du-Comtat|5.00|44.08|2006
 Marcilly-en-Villette|2.02|47.77|2005
 Le Longeron|-1.06|47.02|2004
 Saint-Aubin-le-Cloud|-0.35|46.65|2004
@@ -4658,15 +4037,12 @@ Listrac-Médoc|-0.79|45.07|2002|Listrac-Medoc
 Vernantes|0.05|47.39|2002
 La Flocellière|-0.86|46.83|2001|La Flocelliere
 Saint-Geniès-de-Malgoirès|4.22|43.95|2001|Saint-Genies-de-Malgoires
-Kaltenhouse|7.83|48.79|2000
 Quimiac|-2.48|47.41|2000
-Saint-Thuriau|-2.95|48.02|2000
 Berstett|7.66|48.68|1998
 Cappelle-en-Pévèle|3.17|50.51|1997|Cappelle-en-Pevele
 Fournes-en-Weppes|2.89|50.58|1997
 La Chapelle-Heulin|-1.34|47.18|1997
 Saint-Victor|2.61|46.40|1997
-Bucy-le-Long|3.40|49.39|1996
 Ponteilla|2.81|42.63|1996
 Saint-Georges-de-Commiers|5.71|45.05|1996
 Fleury-sur-Andelle|1.36|49.36|1995
@@ -4678,12 +4054,9 @@ Saint-Michel-sur-Meurthe|6.89|48.32|1993
 Saint-Bon-Tarentaise|6.64|45.43|1992
 Saint-Viaud|-2.02|47.26|1992
 Versonnex|5.93|45.93|1992
-Varreddes|2.93|49.00|1991
-Guerville|1.73|48.94|1990
 Huisseau-sur-Cosson|1.45|47.59|1990
 Lavans-lès-Saint-Claude|5.78|46.38|1990|Lavans-les-Saint-Claude
 Marcoing|3.17|50.12|1989
-Rochemaure|4.70|44.59|1989
 Septfonds|1.62|44.18|1989
 Souvigny|3.19|46.53|1987
 Arnay-le-Duc|4.49|47.13|1986
@@ -4694,13 +4067,10 @@ Saint-Gaultier|1.41|46.64|1985
 Brix|-1.58|49.55|1984
 Port-en-Bessin-Huppain|-0.76|49.34|1984
 Auffargis|1.89|48.70|1983
-Ranville|-0.26|49.23|1982
 Saint-Didier|5.11|44.00|1982
 Taluyers|4.72|45.64|1982
 Amanvillers|6.04|49.17|1981
-Monnetier-Mornex|6.21|46.16|1981
 Nieul-le-Dolent|-1.51|46.57|1981
-Pontcarré|2.71|48.80|1980|Pontcarre
 Ydes|2.44|45.35|1980
 Saint-Paul-de-Varces|5.64|45.07|1978
 Fussy|2.43|47.14|1977
@@ -4726,14 +4096,12 @@ Sizun|-4.08|48.41|1970
 Vatan|1.81|47.07|1970
 Montferrand-le-Château|5.92|47.18|1969|Montferrand-le-Chateau
 Couhé|0.18|46.30|1968|Couhe
-Ebersheim|7.50|48.30|1968
 Les Roches-de-Condrieu|4.77|45.45|1968
 Noyelles-lès-Vermelles|2.73|50.49|1968|Noyelles-les-Vermelles
 Nivolas-Vermelle|5.31|45.56|1967
 Plerguer|-1.85|48.53|1967
 Cessenon-sur-Orb|3.05|43.45|1966
 Cozes|-0.83|45.58|1966
-Brié-et-Angonnes|5.78|45.12|1965|Brie-et-Angonnes
 Hatten|7.98|48.90|1965
 Misérieux|4.81|45.97|1965|Miserieux
 Saint-Antoine-de-Breuilh|0.15|44.84|1965
@@ -4744,20 +4112,14 @@ Janville-sur-Juine|2.27|48.51|1962
 Plouguiel|-3.24|48.80|1962
 Reuilly|2.04|47.08|1962
 Saint-Martin-de-Fontenay|-0.37|49.12|1962
-Saint-Sulpice-de-Pommeray|1.27|47.60|1962
-Saint-Vigor-le-Grand|-0.69|49.28|1962
-Entzheim|7.64|48.53|1961
 Saint-Cosme-en-Vairais|0.46|48.27|1960
 Esnandes|-1.12|46.25|1959
 Froideconche|6.42|47.82|1959
 Saint-Nicolas-du-Pélem|-3.17|48.31|1959|Saint-Nicolas-du-Pelem
 Aoste|5.61|45.59|1958
 Féchain|3.21|50.27|1958|Fechain
-Génissieux|5.08|45.08|1958|Genissieux
-Prémesques|2.95|50.66|1958|Premesques
 Saint-Genix-sur-Guiers|5.64|45.60|1958
 Chaulnes|2.80|49.82|1957
-Grignon|6.38|45.65|1957
 Rety|1.77|50.80|1957
 Saint-Germain-en-Coglès|-1.26|48.41|1957|Saint-Germain-en-Cogles
 Sèvres-Anxaumont|0.47|46.57|1957|Sevres-Anxaumont
@@ -4766,7 +4128,6 @@ Le Theil-Bocage|-0.72|48.88|1955
 Saint-Christoly-de-Blaye|-0.51|45.13|1955
 Attichy|3.05|49.41|1954
 Bazancourt|4.17|49.37|1954
-Gometz-le-Châtel|2.14|48.68|1954|Gometz-le-Chatel
 Izeaux|5.42|45.33|1954
 Varennes-sur-Loire|0.05|47.24|1954
 Les Martres-d'Artière|3.27|45.83|1953|Les Martres-d'Artiere
@@ -4778,28 +4139,20 @@ Entrammes|-0.72|48.00|1951
 Bouray-sur-Juine|2.30|48.52|1950
 Saint-Herblon|-1.10|47.41|1950
 Amancy|6.33|46.07|1949
-Bart|6.77|47.49|1949
 Herbitzheim|7.08|49.02|1949
 Saint-Estèphe|-0.77|45.26|1949|Saint-Estephe
 Sainte-Marie|-2.00|47.69|1949
 Uxegney|6.37|48.20|1948
-Cravanche|6.83|47.65|1947
 Nesles-la-Vallée|2.17|49.13|1947|Nesles-la-Vallee
 Landeronde|-1.57|46.66|1946
 Les Hautes-Rivières|4.84|49.89|1945|Les Hautes-Rivieres
 Monswiller|7.38|48.76|1945
-Lauwin-Planque|3.05|50.39|1944
 Telgruc-sur-Mer|-4.36|48.23|1944
-Chanteloup-en-Brie|2.74|48.85|1943
 Plombières-les-Bains|6.46|47.96|1943|Plombieres-les-Bains
 Châtillon-Coligny|2.85|47.82|1942|Chatillon-Coligny
 St. Jean-Pla-de-Corts|2.79|42.51|1942
 Châteauneuf-de-Galaure|4.96|45.23|1941|Chateauneuf-de-Galaure
-Hardricourt|1.89|49.01|1941
-Sainte-Colombe|4.87|45.53|1941
 Valergues|4.06|43.67|1941
-Œting|6.91|49.17|1941|Oeting
-Basse-Ham|6.24|49.39|1940
 Port-Brillet|-0.97|48.11|1940
 Saint-Christophe-du-Ligneron|-1.76|46.82|1940
 La Queue-les-Yvelines|1.77|48.80|1939
@@ -4807,10 +4160,8 @@ Le Tallud|-0.30|46.63|1939
 Steinbourg|7.41|48.77|1939
 Burlats|2.32|43.64|1938
 Guissény|-4.41|48.63|1938|Guisseny
-Saint-Martin-Bellevue|6.16|45.96|1938
 Cubzac-les-Ponts|-0.45|44.97|1937
 Issé|-1.45|47.62|1937|Isse
-Saint-Éloi|3.22|46.97|1937|Saint-Eloi
 Tresques|4.59|44.11|1937
 Couffé|-1.29|47.39|1936|Couffe
 Le Gua|-0.94|45.73|1936
@@ -4818,11 +4169,7 @@ Le Russey|6.73|47.16|1936
 Urcuit|-1.34|43.49|1936
 Vic-sur-Cère|2.63|44.98|1936|Vic-sur-Cere
 Salles-la-Source|2.51|44.44|1935
-Seine-Port|2.55|48.56|1935
-Magenta|3.97|49.05|1934
-Pommiers|4.69|45.96|1934
 Saint-Briac-sur-Mer|-2.13|48.62|1934
-Saint-Sulpice-le-Guérétois|1.83|46.20|1934|Saint-Sulpice-le-Gueretois
 Flavigny-sur-Moselle|6.19|48.57|1932
 Montréal|2.14|43.20|1932|Montreal
 Sallebœuf|-0.40|44.83|1932|Salleboeuf
@@ -4842,7 +4189,6 @@ Saint-Loup-Cammas|1.48|43.70|1927
 Saint-Rogatien|-1.07|46.15|1927
 Beychac|-0.40|44.88|1926
 Châtillon-le-Duc|6.01|47.30|1926|Chatillon-le-Duc
-Rosenau|7.54|47.64|1926
 Sierck-les-Bains|6.36|49.44|1926
 Le Fuilet|-1.11|47.28|1925
 Mérindol|5.20|43.76|1925|Merindol
@@ -4850,7 +4196,6 @@ Sainte-Hélène|-0.88|44.97|1925|Sainte-Helene
 Alby-sur-Chéran|6.02|45.82|1924|Alby-sur-Cheran
 Besse-sur-Issole|6.18|43.35|1923
 Marcigny|4.04|46.28|1923
-Venoy|3.64|47.81|1923
 Colpo|-2.81|47.82|1922
 La Barre-de-Monts|-2.12|46.88|1922
 Florac|3.59|44.33|1921
@@ -4867,18 +4212,13 @@ Mieussy|6.52|46.13|1916
 Riaillé|-1.30|47.52|1916|Riaille
 Vignoux-sur-Barangeon|2.17|47.20|1915
 Ault|1.45|50.10|1914
-Mettray|0.65|47.45|1914
-Naveil|1.03|47.80|1914
 Eygalières|4.95|43.76|1913|Eygalieres
 Corbelin|5.54|45.61|1912
 Avensan|-0.76|45.04|1911
-Messei|-0.54|48.71|1910
 Saint-Geours-de-Maremne|-1.23|43.69|1910
-Taillades|5.09|43.84|1910
 Pomérols|3.50|43.39|1909|Pomerols
 Taden|-2.02|48.48|1909
 Thury-Harcourt|-0.48|48.98|1909
-Maincy|2.70|48.55|1908
 Saint-Hilaire-du-Rosier|5.25|45.10|1908
 Sarrola|8.84|42.03|1908
 Edern|-3.98|48.10|1907
@@ -4890,13 +4230,10 @@ Rivières|0.36|45.75|1905|Rivieres
 Saint-Julien-Chapteuil|4.06|45.03|1905
 Saint-Laurent-de-Chamousset|4.46|45.74|1905
 Saint-Laurent-des-Arbres|4.70|44.05|1905
-Domancy|6.65|45.91|1904
 Pompaire|-0.23|46.61|1904
 Warhem|2.49|50.98|1903
 Pouldreuzic|-4.36|47.95|1902
-Fleurines|2.58|49.26|1901
 Le Lardin-Saint-Lazare|1.22|45.13|1900
-Le Monastère|2.58|44.34|1900|Le Monastere
 Plumelin|-2.89|47.86|1900
 Veyrac|1.11|45.90|1900
 Feneu|-0.59|47.57|1899
@@ -4913,22 +4250,17 @@ Arlanc|3.73|45.41|1895
 Ully-Saint-Georges|2.28|49.28|1894
 Llupia|2.77|42.62|1893
 Boufféré|-1.34|46.96|1892|Bouffere
-Mézy-sur-Seine|1.88|49.00|1892|Mezy-sur-Seine
-Ablain-Saint-Nazaire|2.71|50.39|1891
 Parcé-sur-Sarthe|-0.20|47.84|1891|Parce-sur-Sarthe
 Chabanais|0.72|45.88|1889
 Font-Romeu-Odeillo-Via|2.04|42.51|1889
 Bras|5.95|43.47|1888
 Zonza|9.17|41.75|1888
-Mirefleurs|3.22|45.69|1887
 Avoine|0.18|47.21|1886
-Conches-sur-Gondoire|2.72|48.86|1886
 Noisy-sur-École|2.51|48.37|1886|Noisy-sur-Ecole
 Plougoumelen|-2.92|47.65|1885
 Rivedoux-Plage|-1.27|46.16|1885
 Jouy|1.55|48.51|1884
 Préseau|3.57|50.31|1884|Preseau
-Rosult|3.36|50.46|1884
 Charantonnay|5.11|45.54|1883
 Martigné-Briand|-0.43|47.23|1883|Martigne-Briand
 Calenzana|8.86|42.51|1882
@@ -4939,20 +4271,16 @@ Saint-Aubin-sur-Mer|-0.39|49.33|1881
 Sainte-Flaive-des-Loups|-1.58|46.61|1881
 Spézet|-3.72|48.19|1881|Spezet
 Champlitte-la-Ville|5.53|47.61|1880
-Anthy-sur-Léman|6.43|46.36|1879|Anthy-sur-Leman
-Arâches-la-Frasse|6.63|46.04|1879|Araches-la-Frasse
 Corbigny|3.68|47.26|1879
 Bennecourt|1.55|49.04|1877
 Corseul|-2.17|48.48|1877
 Bassillac|0.81|45.19|1876
 Saint-Agathon|-3.11|48.56|1876
 Saint-Paul-en-Chablais|6.62|46.38|1876
-Le Thuit-Signol|0.94|49.26|1873
 Crevin|-1.66|47.94|1872
 Castelnau-Montratier|1.35|44.27|1871
 Jujurieux|5.41|46.04|1871
 Pouilley-les-Vignes|5.94|47.26|1869
-Nohanent|3.06|45.81|1868
 Belgentier|6.00|43.25|1867
 Châlus|0.98|45.65|1867|Chalus
 Novéant-sur-Moselle|6.05|49.02|1867|Noveant-sur-Moselle
@@ -4961,11 +4289,8 @@ Sourcieux-les-Mines|4.62|45.81|1866
 Damprichard|6.88|47.24|1865
 Perriers-sur-Andelle|1.37|49.41|1865
 Menthon-Saint-Bernard|6.20|45.86|1864
-Fareins|4.76|46.02|1862
 Longueville|3.25|48.52|1862
 Urzy|3.20|47.05|1861
-Épron|-0.37|49.22|1861|Epron
-Cuverville|-0.26|49.19|1860
 La Mothe-Saint-Héray|-0.11|46.36|1860|La Mothe-Saint-Heray
 Le Meux|2.74|49.37|1860
 Les Grandes-Ventes|1.23|49.79|1859
@@ -4973,21 +4298,16 @@ Angles|-1.40|46.41|1858
 Urt|-1.29|43.49|1858
 Vernoux-en-Vivarais|4.65|44.90|1858
 Bergheim|7.36|48.21|1857
-Dizy|3.97|49.07|1857
 Mélisey|6.58|47.75|1857|Melisey
-Hélesmes|3.36|50.37|1856|Helesmes
 Artenay|1.88|48.08|1855
 Plouider|-4.30|48.61|1855
 Saint-Alban-de-Roche|5.23|45.59|1855
 Cénac|-0.46|44.78|1854|Cenac
 Dommartin-lès-Remiremont|6.64|48.00|1854|Dommartin-les-Remiremont
 Puget-Théniers|6.89|43.96|1854|Puget-Theniers
-Frontonas|5.20|45.64|1852
 Laruscade|-0.34|45.11|1852
 Les Attaques|1.93|50.91|1851
-Neuvy|3.29|46.56|1851
 Sens-de-Bretagne|-1.54|48.33|1851
-Chavenay|1.99|48.85|1850
 Cézac|-0.42|45.09|1850|Cezac
 Bazouges-la-Pérouse|-1.57|48.43|1849|Bazouges-la-Perouse
 Miribel-les-Échelles|5.71|45.43|1849|Miribel-les-Echelles
@@ -5000,20 +4320,14 @@ Mommenheim|7.64|48.76|1847
 Saint-Georges-du-Bois|0.10|47.97|1847
 Montournais|-0.77|46.74|1846
 Verny|6.20|49.01|1846
-Cherisy|1.43|48.75|1845
 Boulange|5.95|49.38|1844
 Franois|5.93|47.23|1844
 Beaulieu-sous-la-Roche|-1.61|46.68|1843
-Rouxmesnil-Bouteilles|1.08|49.91|1843
-Sancé|4.83|46.34|1843|Sance
-Didenheim|7.30|47.72|1842
 Cernay-la-Ville|1.97|48.67|1841
-Sabran|4.55|44.15|1841
 Saint-Sulpice-sur-Lèze|1.32|43.33|1841|Saint-Sulpice-sur-Leze
 Sauve|3.95|43.94|1841
 Sauveterre|4.79|44.02|1841
 Champtoceaux|-1.27|47.34|1840
-Harly|3.31|49.84|1839
 Saint-Amans-Soult|2.49|43.48|1839
 Sancerre|2.83|47.33|1839
 Tallard|6.05|44.46|1839
@@ -5021,14 +4335,11 @@ Limetz-Villez|1.55|49.07|1838
 Neuillé-Pont-Pierre|0.55|47.55|1838|Neuille-Pont-Pierre
 Pleaux|2.23|45.13|1838
 Le Syndicat|6.68|48.02|1837
-Rubelles|2.68|48.55|1837
 Targon|-0.26|44.74|1837
 Saint-Hilaire|5.88|45.30|1836
-Cenon-sur-Vienne|0.54|46.77|1835
 Le Monastier-sur-Gazeille|4.00|44.93|1835
 Massiac|3.20|45.25|1835
 Saint-Gervais-en-Belin|0.22|47.88|1835
-Attainville|2.34|49.06|1834
 Bourg de Joué-sur-Erdre|-1.42|47.50|1834|Bourg de Joue-sur-Erdre
 Ecques|2.29|50.67|1834
 Ferques|1.76|50.83|1834
@@ -5045,17 +4356,13 @@ Arrou|1.13|48.10|1830
 Saint-Georges-les-Bains|4.81|44.86|1830
 Saint-Pierre-Église|-1.40|49.67|1829|Saint-Pierre-Eglise
 Sainte-Reine-de-Bretagne|-2.19|47.44|1829
-Bénouville|-0.28|49.24|1828|Benouville
 Jussey|5.90|47.83|1828
-Foucherans|5.46|47.08|1827
 Jussac|2.42|44.99|1827
 Lévignac|1.19|43.67|1827|Levignac
-Saint-Germain-de-la-Grange|1.90|48.83|1827
 Saint-Jean-de-Liversay|-0.88|46.27|1827
 Auffay|1.10|49.72|1826
 Brain-sur-Allonnes|0.07|47.30|1826
 Grillon|4.93|44.40|1826
-Lévis-Saint-Nom|1.95|48.72|1826|Levis-Saint-Nom
 Soyons|4.85|44.89|1826
 Tulette|4.93|44.29|1826
 Vinça|2.53|42.64|1826|Vinca
@@ -5084,7 +4391,6 @@ Soliers|-0.30|49.13|1818
 Villers-Écalles|0.92|49.54|1817|Villers-Ecalles
 Arches|6.53|48.12|1815
 Lamanon|5.09|43.70|1815
-Naucelles|2.42|44.96|1815
 Lacrouzette|2.35|43.66|1814
 Orléat|3.42|45.86|1814|Orleat
 Saint-Germain-des-Prés|2.85|47.95|1814|Saint-Germain-des-Pres
@@ -5095,7 +4401,6 @@ Asson|-0.26|43.14|1810
 Bagnols-en-Forêt|6.70|43.54|1810|Bagnols-en-Foret
 Calmont|1.63|43.29|1810
 Chilleurs-aux-Bois|2.14|48.07|1810
-Ferrières-en-Brie|2.71|48.82|1810|Ferrieres-en-Brie
 Goetzenbruck|7.38|48.98|1810
 La Haye-du-Puits|-1.54|49.29|1810
 La Motte-d'Aveillans|5.74|44.96|1810
@@ -5103,7 +4408,6 @@ Pommerit-le-Vicomte|-3.09|48.62|1810
 Saint-Victor-de-Cessieu|5.39|45.54|1810
 Mercurol-Veaunes|4.89|45.07|1809
 Sainte-Fortunade|1.77|45.21|1809
-Seingbouse|6.83|49.11|1809
 La Calmette|4.26|43.92|1808
 Ménéac|-2.46|48.14|1808|Meneac
 Riscle|-0.09|43.66|1808
@@ -5111,18 +4415,13 @@ Truyes|0.85|47.27|1808
 Abondant|1.44|48.79|1807
 Chalamont|5.17|46.00|1807
 Corny-sur-Moselle|6.06|49.04|1806
-Fontenay-en-Parisis|2.45|49.05|1806
 Marzan|-2.32|47.54|1806
 Plouguenast|-2.70|48.28|1806
-Romagné|-1.28|48.34|1806|Romagne
 Saint-Germain-du-Bois|5.25|46.75|1806
-Baillet-en-France|2.30|49.06|1805
 Saint-Rémy-sur-Durolle|3.59|45.89|1805|Saint-Remy-sur-Durolle
 Auchy-lès-Hesdin|2.10|50.40|1804|Auchy-les-Hesdin
-La Lande-Patry|-0.60|48.76|1804
 Montlebon|6.61|47.04|1804
 Plogastel-Saint-Germain|-4.27|47.98|1804
-Sailly-lez-Lannoy|3.22|50.65|1804
 Bellême|0.57|48.37|1803|Belleme
 Bussang|6.85|47.88|1803
 Baule|1.67|47.81|1802
@@ -5138,11 +4437,9 @@ Lembach|7.79|49.00|1799
 Chouzy-sur-Cisse|1.25|47.53|1798
 Pluduno|-2.27|48.53|1798
 Saint-Cyr-sur-Morin|3.18|48.91|1798
-Saint-Laurent-sur-Saône|4.84|46.31|1798|Saint-Laurent-sur-Saone
 Saint-Pierre-des-Nids|-0.10|48.40|1798
 Fontenay-lès-Briis|2.15|48.62|1797|Fontenay-les-Briis
 Charny|3.10|47.89|1796
-Navenne|6.16|47.61|1796
 Pommeret|-2.63|48.46|1796
 Saucats|-0.60|44.65|1796
 Bavent|-0.19|49.23|1795
@@ -5153,25 +4450,20 @@ Plessala|-2.62|48.28|1795
 Domagné|-1.39|48.07|1794|Domagne
 Hénon|-2.68|48.39|1794|Henon
 Sainte-Consorce|4.69|45.78|1794
-Arveyres|-0.28|44.88|1793
 Castelculier|0.69|44.18|1793
 Solre-le-Château|4.09|50.17|1793|Solre-le-Chateau
-La Roche-Maurice|-4.20|48.47|1791
 Malguénac|-3.05|48.08|1791|Malguenac
-Tatinghem|2.21|50.74|1791
 Bû|1.50|48.80|1790|Bu
 Rai|0.58|48.75|1790
 Moisdon-la-Rivière|-1.37|47.62|1789|Moisdon-la-Riviere
 Méré|1.81|48.78|1789|Mere
 Saint-Satur|2.84|47.34|1789
-Saint-Sulpice-de-Faleyrens|-0.19|44.87|1789
 Mont-Dore|2.81|45.58|1787
 Morancé|4.70|45.90|1787|Morance
 Peillac|-2.22|47.71|1787
 Riez|6.09|43.82|1787
 Brens|1.91|43.89|1786
 Ernolsheim-Bruche|7.57|48.57|1786
-Sathonay-Village|4.88|45.83|1786
 Grièges|4.85|46.26|1785|Grieges
 La Chapelle-Saint-Laurent|-0.48|46.75|1785
 Landser|7.39|47.69|1785
@@ -5188,37 +4480,28 @@ Satolas-et-Bonce|5.13|45.69|1781
 Origny-Sainte-Benoite|3.50|49.83|1780
 Thouarcé|-0.50|47.27|1780|Thouarce
 Frangy|5.93|46.02|1779
-Les Gonds|-0.62|45.72|1779
 Mametz|2.32|50.63|1779
 Saint-Laurent-en-Grandvaux|5.95|46.58|1779
-Vernosc-lès-Annonay|4.71|45.22|1779|Vernosc-les-Annonay
-Frignicourt|4.59|48.70|1778
 Yèvres|1.19|48.21|1778|Yevres
 Ger|-0.05|43.25|1777
 La Garde-Freinet|6.47|43.32|1777
 Connaux|4.59|44.09|1776
 Volmerange-les-Mines|6.08|49.44|1776
-Druelle|2.51|44.36|1775
 Saint-Denis-la-Chevasse|-1.36|46.82|1775
 Saint-Macaire|-0.22|44.57|1775
 Diemeringen|7.19|48.94|1774
 Vergongheon|3.32|45.37|1774
 Carspach|7.21|47.62|1773
 Notre-Dame-des-Landes|-1.71|47.38|1773
-Ladoix-Serrigny|4.88|47.07|1772
-Saint-Joseph|4.62|45.56|1772
 Tracy-le-Mont|3.01|49.47|1772
 Voulx|2.97|48.28|1772
 Notre-Dame-de-Riez|-1.91|46.75|1771
 Noyant-la-Gravoyère|-0.96|47.70|1771|Noyant-la-Gravoyere
-Chauconin-Neufmontiers|2.85|48.97|1770
 Réguisheim|7.35|47.90|1770|Reguisheim
 Saint-Lumine-de-Coutais|-1.73|47.05|1770
 Saint-Thurial|-1.93|48.03|1770
 Pont-Hébert|-1.13|49.17|1769|Pont-Hebert
 Poullan-sur-Mer|-4.41|48.08|1769
-Wavrechain-sous-Denain|3.41|50.33|1769
-Saint-Désir|0.21|49.14|1768|Saint-Desir
 Ambierle|3.89|46.11|1767
 Neuilly-sous-Clermont|2.41|49.34|1765
 Saint-Denis-de-Gastines|-0.86|48.34|1764
@@ -5229,18 +4512,13 @@ Trémuson|-2.85|48.52|1763|Tremuson
 Brezolles|1.07|48.69|1762
 Cuiseaux|5.39|46.49|1762
 Fontaine-Étoupefour|-0.46|49.15|1762|Fontaine-Etoupefour
-Mareuil-lès-Meaux|2.86|48.93|1762|Mareuil-les-Meaux
-Perrigny|5.58|46.67|1762
 Briatexte|1.91|43.75|1761
 Marbache|6.11|48.80|1760
 Saint-Hilaire-de-Chaléons|-1.87|47.10|1760|Saint-Hilaire-de-Chaleons
-Villevaudé|2.65|48.92|1760|Villevaude
 Écourt-Saint-Quentin|3.07|50.25|1760|Ecourt-Saint-Quentin
 Huelgoat|-3.75|48.36|1759
-Labeuvrière|2.56|50.52|1759|Labeuvriere
 Manziat|4.91|46.36|1759
 Luzech|1.29|44.48|1758
-Ménétrol|3.12|45.87|1758|Menetrol
 Saint-Selve|-0.48|44.67|1758
 Amblainville|2.12|49.20|1757
 Castelmoron-sur-Lot|0.49|44.40|1757
@@ -5252,7 +4530,6 @@ Autrans|5.54|45.18|1756
 Auzielle|1.57|43.54|1756
 Charron|-1.11|46.30|1756
 Chevaigné|-1.63|48.21|1756|Chevaigne
-Les Molières|2.07|48.67|1756|Les Molieres
 Montfaucon-Montigné|-1.12|47.10|1756|Montfaucon-Montigne
 Verrières|4.15|48.23|1755|Verrieres
 Gourdan-Polignan|0.57|43.07|1754
@@ -5260,19 +4537,14 @@ L'Île-Bouchard|0.42|47.12|1754|L'Ile-Bouchard
 Saint-Hilaire-de-Clisson|-1.31|47.06|1754
 Taradeau|6.43|43.45|1754
 Vallon-en-Sully|2.61|46.54|1754
-Mittelhausbergen|7.69|48.61|1753
 Néoules|6.01|43.31|1753|Neoules
 Pouilly-sur-Loire|2.95|47.28|1753
-La Murette|5.54|45.38|1752
 Orgelet|5.61|46.52|1752
 Hôpital-Camfrout|-4.24|48.33|1751|Hopital-Camfrout
 Parigny|-1.08|48.59|1751
 Montreuil-le-Gast|-1.73|48.25|1750
 Orleix|0.12|43.28|1750
-Lagarrigue|2.28|43.58|1749
-Saint-Sernin-du-Bois|4.43|46.84|1749
 Zutkerque|2.07|50.85|1749
-Helfaut|2.24|50.70|1748
 Jumièges|0.82|49.43|1748|Jumieges
 Le Vigen|1.29|45.75|1748
 Villié-Morgon|4.68|46.16|1748|Villie-Morgon
@@ -5287,14 +4559,12 @@ Seilhac|1.71|45.37|1744
 Vendres|3.22|43.27|1744
 Romanèche-Thorins|4.74|46.18|1743|Romaneche-Thorins
 Sainte-Jamme-sur-Sarthe|0.17|48.14|1742
-Villejust|2.24|48.68|1742
 Cirey-sur-Vezouze|6.95|48.58|1741
 Malijai|6.03|44.05|1741
 Potigny|-0.24|48.97|1740
 Crépy|3.52|49.60|1739|Crepy
 Viviers-lès-Montagnes|2.18|43.55|1738|Viviers-les-Montagnes
 Bréval|1.53|48.95|1735|Breval
-Caëstre|2.60|50.76|1734|Caestre
 Perrecy-les-Forges|4.21|46.61|1734
 Vassy|-0.67|48.85|1734
 Pussay|1.99|48.35|1733
@@ -5313,7 +4583,6 @@ Pinon|3.45|49.49|1726
 Ploumoguer|-4.72|48.40|1726
 Portbail|-1.70|49.34|1726
 Prissé|4.74|46.32|1726|Prisse
-Aiglemont|4.76|49.78|1725
 Mathieu|-0.37|49.25|1725
 Pont-Salomon|4.25|45.34|1725
 Pédernec|-3.27|48.60|1725|Pedernec
@@ -5338,7 +4607,6 @@ Aydat|2.97|45.66|1714
 Cransac-les-Thermes|2.28|44.52|1714
 Montcornet|4.02|49.70|1714
 Prahecq|-0.35|46.26|1714
-Estevelles|2.91|50.48|1713
 Oradour-sur-Vayres|0.87|45.73|1713
 Secondigny|-0.42|46.61|1713
 Luçay-le-Mâle|1.44|47.13|1712|Lucay-le-Male
@@ -5354,9 +4622,7 @@ Saint-Armel|-1.59|48.01|1708
 Chaillé-les-Marais|-1.02|46.40|1707|Chaille-les-Marais
 Chéméré|-1.92|47.12|1707|Chemere
 Esquibien|-4.56|48.03|1707
-Falicon|7.28|43.75|1707
 Montgivray|1.98|46.60|1707
-Lannoy|3.21|50.67|1706
 Menetou-Salon|2.49|47.23|1706
 Saint-Germain-Lembron|3.24|45.46|1706
 Foissiat|5.18|46.37|1705
@@ -5366,15 +4632,12 @@ Reiningue|7.23|47.75|1705
 Ungersheim|7.31|47.88|1705
 Coray|-3.83|48.06|1704
 Haussy|3.48|50.22|1704
-Flourens|1.56|43.59|1703
 Le Faou|-4.18|48.29|1703
-Perrigny-lès-Dijon|5.01|47.27|1703|Perrigny-les-Dijon
 Sillery|4.13|49.20|1702
 Montmarault|2.95|46.32|1701
 Carcans|-1.04|45.08|1700
 Courchevel|6.64|45.42|1700
 Diebling|6.94|49.11|1700
-Saint-Didier-de-Formans|4.78|45.96|1700
 Montéléger|4.94|44.85|1699|Monteleger
 Saint-Geniès-des-Mourgues|4.04|43.70|1699|Saint-Genies-des-Mourgues
 Mondoubleau|0.90|47.98|1698
@@ -5392,9 +4655,7 @@ Nantiat|1.17|46.01|1695
 Sablons|4.77|45.32|1695
 Sornay|5.18|46.63|1695
 La Ferrière-aux-Étangs|-0.52|48.66|1694|La Ferriere-aux-Etangs
-Fontaine-Notre-Dame|3.16|50.17|1693
 Grane|4.92|44.73|1693
-Ligny-en-Cambrésis|3.38|50.10|1691|Ligny-en-Cambresis
 Belligné|-1.03|47.47|1690|Belligne
 Hanvec|-4.16|48.33|1690
 Vix|-0.86|46.36|1690
@@ -5402,15 +4663,10 @@ Aigurande|1.83|46.43|1689
 Châteauvillain|4.92|48.04|1689|Chateauvillain
 Dozulé|-0.04|49.23|1689|Dozule
 Querrien|-3.54|47.96|1689
-Dommartin-lès-Toul|5.91|48.67|1688|Dommartin-les-Toul
 Langrune-sur-Mer|-0.37|49.32|1688
 Donzy|3.13|47.37|1687
 Gensac-la-Pallue|-0.25|45.65|1687
-Morancez|1.49|48.40|1687
-Wettolsheim|7.30|48.06|1687
 Guengat|-4.21|48.04|1686
-La Forest-Landerneau|-4.32|48.43|1686
-Écuisses|4.54|46.76|1686|Ecuisses
 Taulignan|4.97|44.44|1685
 Villé|7.30|48.34|1685|Ville
 Roujan|3.31|43.50|1684
@@ -5419,11 +4675,8 @@ Saint-Trivier-sur-Moignans|4.90|46.07|1683
 Brando|9.45|42.77|1682
 Colleret|4.08|50.26|1682
 Couvron-et-Aumencourt|3.52|49.64|1682
-Javené|-1.22|48.32|1682|Javene
-Margencel|6.41|46.34|1682
 Maubec|5.14|43.84|1682
 Pamproux|-0.05|46.40|1682
-Pont-de-Metz|2.24|49.88|1682
 Crouy-sur-Ourcq|3.08|49.09|1681
 Sermaises|2.21|48.30|1681
 Lantriac|4.00|45.00|1680
@@ -5431,26 +4684,19 @@ Plancher-Bas|6.73|47.72|1680
 Rurange-lès-Thionville|6.23|49.28|1680|Rurange-les-Thionville
 Vezins|-0.71|47.12|1680
 Morannes|-0.42|47.74|1679
-Roche|5.16|45.59|1679
 Saint-André-sur-Orne|-0.38|49.12|1679|Saint-Andre-sur-Orne
 Lacroix-Falgarde|1.41|43.50|1678
 Suze-la-Rousse|4.84|44.29|1678
 Saint-Jacut-les-Pins|-2.21|47.69|1677
-Biard|0.31|46.58|1676
 Bourghelles|3.24|50.57|1676
-Challuy|3.15|46.95|1675
 Cairon|-0.45|49.24|1674
 Saint-Fargeau|3.07|47.64|1674
 Steenbecque|2.48|50.67|1674
-Chavigny|6.12|48.63|1673
 Osséja|1.98|42.41|1673|Osseja
 Préaux|1.22|49.49|1673|Preaux
-Saint-Bonnet-près-Riom|3.11|45.93|1673|Saint-Bonnet-pres-Riom
 Villiers-sur-Morin|2.88|48.86|1673
-Essars|2.67|50.55|1672
 Saint-Hilaire-lez-Cambrai|3.41|50.18|1672
 Châteauneuf-la-Forêt|1.61|45.71|1671|Chateauneuf-la-Foret
-Courmelles|3.31|49.35|1671
 Mamirolle|6.16|47.20|1671
 Walscheid|7.15|48.65|1671
 Pollionnay|4.66|45.76|1670
@@ -5459,7 +4705,6 @@ Void-Vacon|5.62|48.68|1670
 Plaimpied-Givaudins|2.45|47.00|1669
 Saint-Sorlin-en-Valloire|4.95|45.29|1669
 Lavit|0.92|43.96|1668
-Maffliers|2.31|49.08|1668
 Orchamps-Vennes|6.52|47.13|1668
 Tavel|4.70|44.01|1668
 Vourey|5.52|45.32|1668
@@ -5470,7 +4715,6 @@ Sainte-Anastasie-sur-Issole|6.12|43.34|1667
 Tourouvre|0.65|48.59|1667
 Bois-d'Amont|6.14|46.53|1665
 Le Temple-de-Bretagne|-1.79|47.33|1665
-Chanteheux|6.53|48.60|1664
 La Rivière-Saint-Sauveur|0.27|49.41|1664|La Riviere-Saint-Sauveur
 Loupian|3.61|43.45|1664
 Réalville|1.48|44.11|1664|Realville
@@ -5499,10 +4743,8 @@ Erbrée|-1.12|48.10|1655|Erbree
 Meursault|4.77|46.98|1655
 Saint-Fort|-0.72|47.80|1655
 Toulon-sur-Arroux|4.14|46.69|1655
-Peltre|6.23|49.07|1654
 Cagny|-0.26|49.15|1653
 Lautenbach|7.16|47.94|1653
-Merten|6.66|49.25|1653
 Rothau|7.21|48.46|1653
 Saint-Just-Luzac|-1.03|45.80|1653
 La Romagne|-1.02|47.06|1652
@@ -5511,17 +4753,13 @@ Aillevillers-et-Lyaumont|6.34|47.92|1651
 Collobrières|6.31|43.24|1651|Collobrieres
 Marquette-en-Ostrevant|3.27|50.28|1651
 Porspoder|-4.77|48.51|1651
-Saint-Paterne|0.11|48.42|1651
-Houssen|7.38|48.13|1650
 Le Bourgneuf-la-Forêt|-0.97|48.16|1650|Le Bourgneuf-la-Foret
 Tourbes|3.38|43.45|1650
 Bantzenheim|7.51|47.82|1649
-Cuffies|3.32|49.40|1649
 Le Thoronet|6.30|43.45|1649
 Plogoff|-4.67|48.04|1649
 Westhoffen|7.44|48.60|1649
 La Motte-Saint-Martin|5.72|44.95|1647
-Sainte-Maure|4.06|48.35|1647
 Corneilla-del-Vercol|2.95|42.62|1646
 Fougerolles-du-Plessis|-0.97|48.47|1646
 Mortagne-du-Nord|3.45|50.50|1646
@@ -5530,7 +4768,6 @@ Lutzelhouse|7.29|48.52|1645
 Étreux|3.65|49.98|1645|Etreux
 Curtin|5.49|45.64|1644
 Roquetoire|2.34|50.67|1643
-Aron|-0.56|48.30|1642
 Castres-Gironde|-0.44|44.70|1642
 Crusnes|5.92|49.43|1642
 Landiras|-0.42|44.57|1642
@@ -5584,12 +4821,10 @@ Abbaretz|-1.53|47.55|1627
 Notre-Dame-de-Monts|-2.13|46.83|1627
 Pénestin|-2.48|47.48|1627|Penestin
 Gontaud-de-Nogaret|0.30|44.45|1626
-Saint-Denis-les-Ponts|1.30|48.07|1626
 Le Perrier|-1.99|46.82|1625
 Naizin|-2.83|47.99|1625
 Neuvy-Saint-Sépulchre|1.81|46.60|1625|Neuvy-Saint-Sepulchre
 Sonchamp|1.88|48.58|1625
-Cinqueux|2.53|49.32|1624
 Herrlisheim-près-Colmar|7.33|48.02|1624|Herrlisheim-pres-Colmar
 Sainte-Mère-Église|-1.32|49.41|1624|Sainte-Mere-Eglise
 Labry|5.88|49.17|1623
@@ -5597,12 +4832,9 @@ Nortkerque|2.02|50.88|1623
 Surbourg|7.85|48.91|1623
 Ychoux|-0.96|44.33|1623
 Lécluse|3.04|50.28|1622|Lecluse
-Ruitz|2.59|50.47|1622
 Saussan|3.77|43.57|1622
-Viviers-du-Lac|5.90|45.65|1622
 Clermont-en-Argonne|5.07|49.11|1621
 Ottrott|7.43|48.46|1621
-Rospez|-3.38|48.73|1621
 Aulnay|-0.35|46.02|1620
 Matignon|-2.29|48.60|1620
 Sumène|3.72|43.98|1620|Sumene
@@ -5612,7 +4844,6 @@ Brette-les-Pins|0.34|47.91|1618
 Thil|5.91|49.47|1618
 Badonviller|6.89|48.50|1617
 Bégrolles-en-Mauges|-0.94|47.14|1617|Begrolles-en-Mauges
-Comps|4.61|43.85|1617
 Fellering|6.99|47.90|1617
 Miremont|1.42|43.37|1617
 Ozouer-le-Voulgis|2.77|48.66|1617
@@ -5633,11 +4864,9 @@ Planguenoual|-2.58|48.53|1614
 Vergt|0.72|45.03|1614
 La Meilleraie-Tillay|-0.85|46.74|1613
 Luché-Pringé|0.08|47.70|1613|Luche-Pringe
-Saint-Paul-lès-Romans|5.13|45.07|1613|Saint-Paul-les-Romans
 Castellane|6.51|43.85|1612
 Entre-Deux-Guiers|5.75|45.43|1612
 Volonne|6.01|44.11|1612
-Vimines|5.87|45.55|1611
 Bazemont|1.87|48.93|1610
 Champtocé-sur-Loire|-0.87|47.41|1610|Champtoce-sur-Loire
 Les Matelles|3.81|43.73|1610
@@ -5645,11 +4874,9 @@ Maureilhan|3.12|43.36|1610
 Seignelay|3.60|47.91|1610
 Châbons|5.43|45.44|1609|Chabons
 Fayl-Billot|5.60|47.78|1609
-Malay-le-Grand|3.34|48.18|1609
 Séreilhac|1.08|45.77|1609|Sereilhac
 Thuellin|5.51|45.64|1609
 Saint-Bonnet-en-Champsaur|6.08|44.68|1608
-Arnières-sur-Iton|1.10|49.00|1607|Arnieres-sur-Iton
 Guîtres|-0.19|45.04|1607|Guitres
 Cormery|0.84|47.27|1606
 Peujard|-0.44|45.04|1606
@@ -5664,7 +4891,6 @@ Talloires|6.21|45.84|1604
 Chameyrat|1.70|45.23|1603
 Lablachère|4.21|44.46|1602|Lablachere
 Roches-Prémarie-Andillé|0.37|46.48|1602|Roches-Premarie-Andille
-Angicourt|2.50|49.31|1601
 Cintré|-1.87|48.11|1601|Cintre
 Courcelles-sur-Seine|1.36|49.18|1601
 Le Bousquet-d'Orb|3.17|43.69|1601
@@ -5681,14 +4907,10 @@ Bains-les-Bains|6.26|48.00|1597
 Briouze|-0.37|48.70|1597
 Cérilly|2.82|46.62|1597|Cerilly
 Plouezoc'h|-3.82|48.64|1596
-Marnes-la-Coquette|2.17|48.83|1595
-Oeyreluy|-1.08|43.67|1595
 Pleucadeuc|-2.38|47.76|1595
 Saint-Vivien-de-Médoc|-1.04|45.43|1595|Saint-Vivien-de-Medoc
-Sermoise-sur-Loire|3.18|46.95|1595
 Buellas|5.13|46.21|1594
 Diou|3.74|46.53|1594
-Forest-sur-Marque|3.19|50.63|1594
 Vacon|5.60|48.67|1594
 Caunes-Minervois|2.53|43.33|1593
 Champs-sur-Yonne|3.60|47.73|1593
@@ -5701,7 +4923,6 @@ Oberhaslach|7.33|48.55|1592
 Évaux-les-Bains|2.49|46.17|1592|Evaux-les-Bains
 Corzé|-0.39|47.56|1591|Corze
 La Capelle-lès-Boulogne|1.70|50.73|1591|La Capelle-les-Boulogne
-Lagnes|5.11|43.89|1591
 Longpré-les-Corps-Saints|1.99|50.01|1591|Longpre-les-Corps-Saints
 Saint-Manvieu|-0.50|49.18|1591
 Beaumont-sur-Lèze|1.36|43.38|1590|Beaumont-sur-Leze
@@ -5715,13 +4936,10 @@ Civray-de-Touraine|1.05|47.33|1589
 La Houssaye-en-Brie|2.87|48.75|1589
 Montescot|2.93|42.61|1589
 Veyras|4.56|44.74|1589
-Atur|0.75|45.14|1588
 Nyoiseau|-0.92|47.72|1588
 Saint-Paterne-Racan|0.48|47.60|1588
 Amou|-0.75|43.59|1587
 Boulbon|4.69|43.86|1587
-Kintzheim|7.39|48.25|1587
-La Francheville|4.71|49.73|1587
 Krautergersheim|7.57|48.48|1586
 Villemeux-sur-Eure|1.46|48.67|1586
 Barraux|5.98|45.43|1585
@@ -5739,7 +4957,6 @@ Beaulon|3.67|46.60|1581
 Coux|4.62|44.73|1581
 Crécy-sur-Serre|3.62|49.70|1581|Crecy-sur-Serre
 Rioz|6.07|47.43|1581
-Gidy|1.84|47.99|1580
 Montagnat|5.29|46.17|1580
 Saint-Symphorien|-0.49|46.26|1580
 Moulins-Engilbert|3.81|46.99|1579
@@ -5757,14 +4974,12 @@ Duppigheim|7.59|48.53|1575
 Neulliac|-2.98|48.13|1575
 Plélan-le-Petit|-2.22|48.43|1575|Plelan-le-Petit
 Boëge|6.40|46.21|1574|Boege
-Camphin-en-Carembault|2.99|50.51|1574
 Novillars|6.13|47.28|1574
 Vougy|4.12|46.10|1574
 Beaulieu|4.02|43.73|1573
 Bonnes|0.60|46.60|1573
 Léon|-1.30|43.88|1573|Leon
 Vergigny|3.72|47.97|1573
-Étrembières|6.23|46.18|1573|Etrembieres
 Bretteville-sur-Laize|-0.33|49.04|1572
 Brécé|-1.48|48.11|1572|Brece
 Charbuy|3.47|47.82|1572
@@ -5776,8 +4991,6 @@ Drulingen|7.19|48.87|1571
 Lit-et-Mixe|-1.26|44.03|1571
 Rions|-0.35|44.66|1571
 Tremblay|-1.48|48.42|1571
-Bagneaux-sur-Loing|2.71|48.23|1569
-Creissels|3.06|44.09|1569
 Amanlis|-1.48|48.01|1568
 Landemont|-1.24|47.27|1568
 Le Plessis-Brion|2.89|49.46|1568
@@ -5798,60 +5011,43 @@ Bagnac-sur-Célé|2.17|44.67|1562|Bagnac-sur-Cele
 Burnhaupt-le-Haut|7.14|47.73|1562
 Saint-Étienne-en-Coglès|-1.33|48.40|1562|Saint-Etienne-en-Cogles
 Bouvignies|3.24|50.44|1561
-Marcellaz-Albanais|6.00|45.88|1561
-Nommay|6.84|47.54|1561
 Peyrestortes|2.85|42.75|1561
 Saint-Pabu|-4.60|48.56|1561
 Sainte-Marie-des-Champs|0.78|49.62|1561
 Thorigné-sur-Dué|0.54|48.04|1561|Thorigne-sur-Due
 Évran|-1.98|48.38|1561|Evran
 Les Mathes|-1.15|45.72|1560
-Mezel|3.24|45.76|1560
 Plaisance|0.05|43.61|1560
 Flines-lès-Mortagne|3.46|50.50|1559|Flines-les-Mortagne
 Joyeuse|4.24|44.48|1559
 La Guérinière|-2.23|46.97|1559|La Gueriniere
 Saint-Sulpice-sur-Risle|0.66|48.78|1559
-Vaudry|-0.85|48.84|1559
-Bruyères-et-Montbérault|3.66|49.53|1558|Bruyeres-et-Montberault
 Gabarret|0.01|43.99|1558
 Monségur|0.08|44.65|1558|Monsegur
 Remouillé|-1.38|47.06|1558|Remouille
-Capinghem|2.96|50.65|1557
 Domarin|5.25|45.59|1557
 Guipel|-1.72|48.30|1557
-Montcy-Notre-Dame|4.74|49.78|1557
 Poncin|5.41|46.09|1557
-Virazeil|0.22|44.51|1557
 Calonne-sur-la-Lys|2.62|50.62|1556
 Graçay|1.85|47.14|1556|Gracay
 La Bâtie-Montgascon|5.53|45.58|1556|La Batie-Montgascon
-Tilloy-lès-Mofflaines|2.81|50.28|1556|Tilloy-les-Mofflaines
 Restinclières|4.04|43.72|1555|Restinclieres
-Voglans|5.89|45.62|1555
 Crespières|1.92|48.88|1554|Crespieres
 Marigny-le-Châtel|3.74|48.40|1554|Marigny-le-Chatel
 Molières-sur-Cèze|4.16|44.26|1554|Molieres-sur-Ceze
 Mézeray|-0.02|47.83|1554|Mezeray
 Novalaise|5.78|45.59|1554
 La Roche-Posay|0.81|46.79|1553
-Rumilly-en-Cambrésis|3.22|50.13|1553|Rumilly-en-Cambresis
 Demigny|4.83|46.93|1552
-Dogneville|6.46|48.22|1552
 Trouillas|2.81|42.61|1552
 Villeneuve-de-Rivière|0.67|43.12|1552|Villeneuve-de-Riviere
-Creney-près-Troyes|4.13|48.33|1551|Creney-pres-Troyes
-Valframbert|0.11|48.46|1551
-Cambes-en-Plaine|-0.39|49.23|1550
 Caylus|1.77|44.24|1550
 Hérépian|3.11|43.59|1550|Herepian
 Loyat|-2.38|47.99|1550
 Saint-Lambert-du-Lattay|-0.63|47.30|1550
 Yzeures-sur-Creuse|0.87|46.79|1550
-Cabris|6.87|43.66|1549
 Crécy-en-Ponthieu|1.88|50.25|1549|Crecy-en-Ponthieu
 Igoville|1.15|49.32|1549
-Maizières-la-Grande-Paroisse|3.79|48.51|1549|Maizieres-la-Grande-Paroisse
 Paimpont|-2.17|48.02|1549
 Plaudren|-2.69|47.78|1549
 Cabanac-et-Villagrains|-0.55|44.60|1548
@@ -5862,18 +5058,11 @@ Saint-Romans|5.32|45.11|1547
 Sauveterre-de-Béarn|-0.94|43.40|1547|Sauveterre-de-Bearn
 Laruns|-0.43|42.99|1546
 Lunery|2.27|46.94|1546
-Saint-Romain-en-Gal|4.86|45.53|1546
-Cazilhac|2.36|43.18|1545
 Charavines|5.51|45.43|1545
-Laguenne|1.78|45.24|1545
-Saint-Augustin|3.03|48.78|1545
 Vineuil-Saint-Firmin|2.50|49.20|1545
-Acquigny|1.18|49.17|1544
 Colombe|5.45|45.40|1544
 Treffléan|-2.61|47.68|1544|Trefflean
 Cheptainville|2.28|48.55|1543
-Châteaufort|2.09|48.74|1543|Chateaufort
-Eguisheim|7.31|48.04|1543
 Laissac|2.82|44.38|1543
 Montescourt-Lizerolles|3.26|49.74|1543
 Saint-Victurnien|1.01|45.88|1543
@@ -5884,18 +5073,13 @@ Xonrupt-Longemer|6.93|48.08|1542
 Nordhouse|7.67|48.45|1541
 Cublac|1.31|45.14|1540
 Sannerville|-0.22|49.18|1540
-Les Loges-en-Josas|2.14|48.76|1539
 Louvigné-de-Bais|-1.33|48.05|1539|Louvigne-de-Bais
 Montaigu-de-Quercy|1.02|44.34|1539
-Saint-Martin-de-Boscherville|0.96|49.44|1539
-Trie-Château|1.82|49.29|1539|Trie-Chateau
 Châtillon-sur-Cher|1.49|47.28|1538|Chatillon-sur-Cher
 Colombier-Fontaine|6.69|47.45|1538
 Corneilla-la-Rivière|2.73|42.70|1538|Corneilla-la-Riviere
 Grandfresnoy|2.65|49.37|1538
-Guermantes|2.70|48.85|1537
 Les Ormes|0.61|46.97|1537
-Mardeuil|3.93|49.05|1537
 Glomel|-3.40|48.22|1535
 Pont-Remy|1.92|50.05|1535
 Saint-Alban-sur-Limagnole|3.39|44.78|1535
@@ -5903,18 +5087,13 @@ Saint-Didier-de-la-Tour|5.48|45.56|1535
 Vauchrétien|-0.48|47.33|1534|Vauchretien
 Belcodène|5.59|43.43|1533|Belcodene
 Cuttoli-Corticchiato|8.92|41.98|1533
-Hurigny|4.80|46.35|1533
 Saint-Gence|1.14|45.92|1533
 Saint-Gildas-de-Rhuys|-2.84|47.50|1533
 Fréhel|-2.37|48.63|1532|Frehel
-Messein|6.14|48.61|1532
 Moidieu|5.01|45.52|1532
-Montboucher-sur-Jabron|4.80|44.55|1531
 Aillant-sur-Tholon|3.35|47.87|1530
 Fontenay-le-Marmion|-0.35|49.09|1530
 Liesse-Notre-Dame|3.80|49.62|1530
-Saint-Laurent-de-Brévedent|0.25|49.53|1530|Saint-Laurent-de-Brevedent
-Saint-Martin-du-Vivier|1.17|49.47|1530
 Saint-Pargoire|3.52|43.53|1530
 Ambérieux-en-Dombes|4.90|46.00|1529|Amberieux-en-Dombes
 Flavy-le-Martel|3.19|49.71|1529
@@ -5922,13 +5101,11 @@ Fontenay-sur-Loing|2.78|48.10|1529
 La Chapelle-sur-Loire|0.22|47.25|1529
 Saint-Jean-des-Mauvrets|-0.45|47.40|1529
 Belmont-de-la-Loire|4.35|46.17|1528
-Buros|-0.31|43.35|1528
 Saint-Gelais|-0.39|46.38|1528
 Saint-Sauveur-d'Aunis|-0.89|46.22|1528
 Sillans|5.39|45.34|1528
 Villar-Saint-Pancrace|6.63|44.87|1528
 Keskastel|7.04|48.97|1527
-Rémelfing|7.09|49.09|1527|Remelfing
 Sauvigny-les-Bois|3.27|46.97|1527
 Tocane-Saint-Apre|0.49|45.25|1527
 Castillonnès|0.59|44.65|1526|Castillonnes
@@ -5937,8 +5114,6 @@ Sorel-Moussel|1.37|48.83|1526
 Capendu|2.56|43.19|1525
 Jouy-le-Châtel|3.13|48.67|1525|Jouy-le-Chatel
 Lavilledieu|4.45|44.58|1525
-Sourdun|3.35|48.54|1525
-Dampierre-les-Bois|6.91|47.51|1524
 Gavray|-1.35|48.91|1524
 Antrain|-1.48|48.46|1523
 Irodouër|-1.95|48.25|1523|Irodouer
@@ -5966,19 +5141,13 @@ Barbâtre|-2.18|46.94|1517|Barbatre
 Douzy|5.04|49.67|1517
 Jullouville|-1.56|48.78|1517
 Melay|-0.69|47.18|1517
-Villegailhenc|2.35|43.27|1517
 Jouet-sur-l'Aubois|2.99|47.05|1516
 Longueil-Sainte-Marie|2.72|49.36|1516
-Pocé-sur-Cisse|0.99|47.44|1516|Poce-sur-Cisse
 Malataverne|4.75|44.49|1515
 Pont-de-Salars|2.73|44.28|1515
 Saint-Ouën-des-Toits|-0.90|48.14|1515|Saint-Ouen-des-Toits
-Chavelot|6.44|48.23|1514
 Étauliers|-0.57|45.22|1514|Etauliers
-Cellieu|4.54|45.52|1513
-Champdieu|4.05|45.65|1513
 Le Val-Saint-Germain|2.06|48.57|1513
-Saint-Jans-Cappel|2.72|50.76|1513
 Saint-Laurent-sur-Gorre|0.96|45.77|1513
 Saint-Gervais-d'Auvergne|2.82|46.03|1512
 Beaurevoir|3.31|50.00|1511
@@ -5991,21 +5160,16 @@ Lussac|-0.10|44.95|1510
 Volstroff|6.26|49.31|1510
 Choisy|6.06|45.99|1509
 Maël-Carhaix|-3.42|48.28|1509|Mael-Carhaix
-Saint-Paul|2.01|49.43|1509
 Bailleau-le-Pin|1.33|48.37|1508
 Moutiers-les-Mauxfaits|-1.43|46.49|1508
 Quettehou|-1.30|49.59|1508
-Saint-Privat|4.41|44.63|1508
 Saint-Maurice-sur-Moselle|6.82|47.86|1507
 Chaptelat|1.26|45.91|1506
-Esquerdes|2.19|50.70|1506
-Digosville|-1.53|49.63|1505
 Magescq|-1.22|43.78|1505
 Offenheim|7.62|48.63|1505
 Vœuil-et-Giget|0.15|45.58|1505|Voeuil-et-Giget
 Dauendorf|7.66|48.83|1504
 Perrignier|6.44|46.31|1504
-Pirey|5.96|47.26|1504
 Plonéis|-4.21|48.02|1504|Ploneis
 Barjac|4.35|44.31|1503
 Ingrandes|-0.92|47.41|1503
@@ -6018,7 +5182,6 @@ Bléneau|2.95|47.70|1500|Bleneau
 Folembray|3.29|49.54|1500
 Guern|-3.09|48.03|1500
 Treignac|1.80|45.54|1500
-Bruille-Saint-Amand|3.50|50.47|1499
 Gosné|-1.47|48.25|1499|Gosne
 La Pouëze|-0.81|47.55|1499|La Poueze
 Labastide-Saint-Sernin|1.47|43.74|1499
@@ -6029,17 +5192,11 @@ Callas|6.54|43.59|1497
 Chaudron-en-Mauges|-0.99|47.29|1497
 Fontevraud-l'Abbaye|0.05|47.18|1497
 Meillac|-1.81|48.41|1497
-Castelnau-de-Lévis|2.08|43.94|1496|Castelnau-de-Levis
 Gaillefontaine|1.62|49.65|1496
-Liergues|4.66|45.97|1496
-Mées|-1.11|43.70|1496|Mees
 Saint-Félix-Lauragais|1.89|43.45|1495|Saint-Felix-Lauragais
 Belvès|1.01|44.78|1494|Belves
-Deûlémont|2.95|50.73|1494|Deulemont
-Dreuil-lès-Amiens|2.23|49.91|1494|Dreuil-les-Amiens
 Velaine-en-Haye|6.03|48.70|1494
 Ercé-près-Liffré|-1.52|48.26|1493|Erce-pres-Liffre
-Homblières|3.36|49.85|1493|Homblieres
 Mugron|-0.75|43.75|1493
 Ségny|6.07|46.30|1493|Segny
 Thoissey|4.80|46.17|1493
@@ -6050,7 +5207,6 @@ Fontaine-le-Bourg|1.16|49.56|1492
 Saint-Aubin-sur-Gaillon|1.33|49.15|1492
 Saint-Aulaye|0.14|45.20|1492
 Baulon|-1.93|47.99|1491
-Bois-Grenier|2.87|50.65|1491
 Mareuil-sur-Ourcq|3.08|49.14|1491
 Bellegarde-en-Forez|4.30|45.64|1490
 Creully|-0.54|49.28|1490
@@ -6059,25 +5215,19 @@ Munchhouse|7.45|47.87|1490
 Quarante|2.96|43.35|1490
 Bailleval|2.46|49.35|1489
 Hornoy-le-Bourg|1.90|49.85|1489
-Neuville-sur-Oise|2.07|49.02|1489
 Devecey|6.02|47.32|1488
 Brioux-sur-Boutonne|-0.22|46.14|1487
 Chanonat|3.09|45.69|1487
-Saint-Ouen-du-Tilleul|0.95|49.30|1487
 Ercuis|2.30|49.23|1486
 Gaël|-2.22|48.13|1486|Gael
 Reugny|0.88|47.48|1486
 Saint-Sever-Calvados|-1.05|48.84|1486
-Chailly-en-Brie|3.12|48.79|1485
 Saint-Rémy-en-Rollat|3.39|46.18|1483|Saint-Remy-en-Rollat
 Nolay|4.63|46.95|1482
-Aubry-du-Hainaut|3.47|50.37|1480
 Bayard-sur-Marne|5.08|48.55|1480
 Bueil|1.44|48.93|1480
-Deyvillers|6.52|48.20|1480
 Le Fleix|0.25|44.87|1480
 Marcilly-sur-Tille|5.13|47.52|1480
-Arbonne|-1.55|43.43|1479
 Domessin|5.70|45.55|1479
 Montrottier|4.47|45.79|1479
 Norrent-Fontes|2.40|50.58|1479
@@ -6086,20 +5236,15 @@ Crédin|-2.77|48.03|1478|Credin
 Livet-et-Gavet|5.93|45.11|1478
 Saint-Épain|0.54|47.14|1478|Saint-Epain
 Sion-les-Mines|-1.59|47.74|1478
-Vred|3.23|50.39|1478
-Épervans|4.90|46.75|1478|Epervans
-Chevannes|2.44|48.53|1477
 Condé-Sainte-Libiaire|2.84|48.90|1477|Conde-Sainte-Libiaire
 Doingt|2.97|49.92|1477
 Fontaine-lès-Luxeuil|6.33|47.86|1477|Fontaine-les-Luxeuil
 Andres|1.92|50.87|1476
-Charnècles|5.53|45.34|1476|Charnecles
 Corbeilles|2.55|48.07|1476
 Lusigny|3.49|46.59|1476
 Marles-en-Brie|2.88|48.73|1476
 Montenay|-0.89|48.29|1476
 Niévroz|5.06|45.83|1476|Nievroz
-Saint-Martin-Longueau|2.60|49.34|1476
 Haverskerque|2.54|50.64|1475
 Incheville|1.49|50.01|1475
 Licques|1.94|50.78|1475
@@ -6108,21 +5253,16 @@ Saint-Crespin-sur-Moine|-1.19|47.10|1474
 Saint-Léger-des-Bois|-0.71|47.46|1474|Saint-Leger-des-Bois
 Saint-Trojan-les-Bains|-1.21|45.84|1474
 Thénezay|-0.03|46.72|1474|Thenezay
-Barjouville|1.48|48.41|1473
 Cussac-Fort-Médoc|-0.73|45.12|1473|Cussac-Fort-Medoc
 Paulx|-1.76|46.96|1473
 Varzy|3.39|47.36|1473
-Groffliers|1.61|50.38|1472
-Hangenbieten|7.61|48.56|1472
 Le Fauga|1.29|43.40|1472
 Saint-Romain-de-Benet|-0.85|45.69|1472
 Assas|3.90|43.70|1471
 Cépet|1.43|43.75|1471|Cepet
 Génissac|-0.26|44.86|1471|Genissac
-Châteauneuf|4.64|45.52|1470|Chateauneuf
 Habas|-0.93|43.57|1470
 Saint-Georges-Buttavent|-0.69|48.31|1470
-Venizel|3.39|49.37|1470
 Cast|-4.14|48.16|1469
 Cussac-sur-Loire|3.88|44.99|1469
 Anetz|-1.11|47.38|1468
@@ -6136,16 +5276,13 @@ Denée|-0.61|47.38|1467|Denee
 Assérac|-2.39|47.43|1466|Asserac
 Ménestreau-en-Villette|2.02|47.70|1466|Menestreau-en-Villette
 Saint-Vincent-de-Mercuze|5.95|45.37|1466
-Vendeville|3.08|50.58|1466
 Baguer-Morvan|-1.77|48.52|1465
 La Génétouze|-1.52|46.73|1465|La Genetouze
 Lusigny-sur-Barse|4.27|48.25|1465
 Sassenay|4.93|46.83|1465
-Saubens|1.35|43.48|1465
 Tessy-sur-Vire|-1.06|48.97|1465
 La Sauve|-0.31|44.77|1464
 Mouchard|5.80|46.97|1464
-Médan|1.99|48.96|1463|Medan
 Saint-Clément-de-la-Place|-0.75|47.53|1463|Saint-Clement-de-la-Place
 Chéroy|3.00|48.20|1462|Cheroy
 Marlhes|4.40|45.28|1462
@@ -6154,8 +5291,6 @@ San-Nicolao|9.51|42.37|1462
 Chaudon|1.50|48.66|1461
 Cérons|-0.34|44.63|1461|Cerons
 Montpezat-de-Quercy|1.48|44.24|1461
-Péchabou|1.51|43.50|1461|Pechabou
-Saint-Martin-du-Manoir|0.24|49.53|1460
 Soussans|-0.70|45.06|1460
 Auzouer-en-Touraine|0.92|47.54|1459
 Chiché|-0.36|46.80|1459|Chiche
@@ -6163,7 +5298,6 @@ Coubert|2.70|48.67|1459
 Monthyon|2.83|49.01|1459
 Angervilliers|2.07|48.59|1458
 Chauriat|3.28|45.75|1458
-Rieulay|3.25|50.38|1458
 Le Mayet-de-Montagne|3.67|46.07|1457
 Ménilles|1.37|49.03|1457|Menilles
 Huismes|0.25|47.23|1456
@@ -6172,12 +5306,10 @@ Origny-en-Thiérache|4.02|49.89|1456|Origny-en-Thierache
 Trédrez-Locquémeau|-3.57|48.70|1456|Tredrez-Locquemeau
 Usson-du-Poitou|0.53|46.28|1456
 Ancy-sur-Moselle|6.06|49.06|1455
-Cantin|3.13|50.31|1455
 Margaux|-0.68|45.04|1455
 Saint-Laurent-de-la-Prée|-1.04|45.98|1455|Saint-Laurent-de-la-Pree
 Felleries|4.03|50.15|1454
 Lucenay|4.70|45.91|1454
-Niederhausbergen|7.70|48.62|1454
 Saint-Martin-du-Fouilloux|-0.70|47.43|1454
 Sars-Poteries|4.03|50.17|1454
 Bardos|-1.20|43.48|1453
@@ -6190,7 +5322,6 @@ Oytier-Saint-Oblas|5.03|45.56|1453
 Saint-Jean-la-Poterie|-2.13|47.64|1453
 Saint-Viance|1.45|45.22|1453
 Vigneulles-lès-Hattonchâtel|5.70|48.98|1453|Vigneulles-les-Hattonchatel
-Daix|5.00|47.35|1452
 Dingé|-1.72|48.36|1452|Dinge
 Drefféac|-2.06|47.48|1452|Dreffeac
 Latillé|0.07|46.62|1452|Latille
@@ -6206,11 +5337,8 @@ La Varenne|-1.32|47.31|1451
 Lombez|0.91|43.48|1451
 Meilhan-sur-Garonne|0.03|44.52|1451
 Plouasne|-2.01|48.30|1451
-Saint-Andéol-le-Château|4.70|45.59|1451|Saint-Andeol-le-Chateau
 Saint-Lumine-de-Clisson|-1.34|47.08|1451
-Warcq|4.68|49.78|1451
 Euville|5.63|48.75|1450
-Laloubère|0.07|43.20|1450|Laloubere
 Lempdes-sur-Allagnon|3.28|45.38|1450
 Dieue-sur-Meuse|5.42|49.07|1449
 La Baconnière|-0.89|48.18|1449|La Baconniere
@@ -6221,7 +5349,6 @@ Cherré|0.66|48.17|1448|Cherre
 Lumigny-Nesles-Ormeaux|2.95|48.73|1448
 Mancieulles|5.90|49.28|1448
 Saint-Aubert|3.42|50.21|1448
-Villiers-en-Lieu|4.90|48.67|1448
 Nuaillé|-0.80|47.09|1447|Nuaille
 Plestan|-2.45|48.42|1447
 Artas|5.16|45.54|1446
@@ -6253,26 +5380,18 @@ Hindisheim|7.64|48.47|1441
 Chazelles|0.37|45.65|1440
 Corbenay|6.33|47.89|1440
 Grandfontaine|5.90|47.20|1440
-Marin|6.53|46.38|1440
 Saint-Maurice-Montcouronne|2.13|48.58|1440
 Bodilis|-4.12|48.53|1439
-Folkling|6.89|49.15|1439
 Mirabel-aux-Baronnies|5.10|44.31|1439
-Montfaucon|6.08|47.24|1439
-Pierry|3.94|49.02|1439
 Bayon|6.32|48.47|1438
 Figari|9.13|41.49|1438
 Hauterives|5.02|45.26|1438
-Prix-lès-Mézières|4.69|49.76|1438|Prix-les-Mezieres
 Saint-Sauveur-Lendelin|-1.41|49.13|1438
 Seyne-les-Alpes|6.36|44.35|1438
 Saint-Porchaire|-0.78|45.82|1437
 Sainte-Cécile|-1.11|46.74|1437|Sainte-Cecile
 Tiffauges|-1.11|47.01|1437
 Carlepont|3.02|49.51|1436
-Distroff|6.27|49.33|1436
-Hallines|2.23|50.71|1436
-Mogneville|2.47|49.32|1436
 Saint-Forgeux|4.47|45.86|1436
 Saint-Just-la-Pendue|4.24|45.89|1436
 Urmatt|7.33|48.53|1436
@@ -6293,16 +5412,12 @@ Pierrefontaine-les-Varans|6.54|47.22|1433
 Saint-Martin-du-Mont|5.33|46.10|1433
 Casson|-1.56|47.39|1432
 Dammarie|1.49|48.34|1432
-Menneval|0.62|49.10|1432
 Brassac|2.50|43.63|1431
 Eslettes|1.06|49.55|1431
 Hundling|6.98|49.11|1431
 Le Mas-d'Agenais|0.22|44.41|1431
-Lormaison|2.11|49.26|1431
 Paslières|3.50|45.93|1431|Paslieres
 Saint-Maixant|-0.26|44.58|1431
-Beure|6.01|47.21|1430
-Boutiers-Saint-Trojan|-0.30|45.71|1430
 Saint-Romain-la-Motte|3.99|46.08|1430
 Chevillon|5.13|48.53|1429
 Coursac|0.64|45.13|1429
@@ -6333,15 +5448,10 @@ Ahetze|-1.57|43.41|1422
 Le Teilleul|-0.87|48.54|1422
 Maroilles|3.76|50.14|1422
 Saint-Just-Sauvage|3.78|48.55|1422
-Saulny|6.11|49.16|1422
-Bessines|-0.52|46.30|1421
 Saint-Donan|-2.89|48.47|1421
 Trévou-Tréguignec|-3.36|48.81|1421|Trevou-Treguignec
-Boulleret|2.87|47.42|1420
 Couches|4.57|46.87|1420
 Porcieu|5.40|45.83|1420
-Enval|3.05|45.90|1419
-Champvans|5.44|47.10|1418
 Cunlhat|3.56|45.63|1418
 Farschviller|6.90|49.09|1418
 Lagorce|-0.14|45.07|1418
@@ -6362,7 +5472,6 @@ Bessay-sur-Allier|3.36|46.44|1414
 Colombey-les-Belles|5.89|48.53|1414
 La Villedieu-du-Clain|0.37|46.46|1414
 Saint-Barnabé|-2.70|48.14|1414|Saint-Barnabe
-Sainte-Suzanne|6.77|47.50|1414
 Beaumont-Hague|-1.84|49.66|1413
 Certines|5.27|46.13|1413
 Chandon|4.21|46.15|1413
@@ -6373,7 +5482,6 @@ Aubigny-en-Artois|2.58|50.35|1412
 Blonville-sur-Mer|0.03|49.34|1412
 Champagné-les-Marais|-1.12|46.38|1412|Champagne-les-Marais
 Montgaillard|1.63|42.94|1412
-Saint-Pierre-du-Vauvray|1.22|49.23|1412
 Aigné|0.12|48.07|1411|Aigne
 Beaucamps-le-Vieux|1.78|49.85|1411
 Blavozy|3.98|45.06|1411
@@ -6384,11 +5492,9 @@ Reillanne|5.66|43.88|1410
 Tanneron|6.88|43.59|1410
 Thaon|-0.46|49.26|1410
 Benquet|-0.50|43.83|1409
-Dasle|6.90|47.48|1409
 Marcamps|-0.49|45.04|1409
 Saint-Jean-de-Sauves|0.09|46.84|1409
 Sainte-Colombe-en-Bruilhois|0.52|44.18|1409
-Ahuy|5.02|47.37|1408
 Chens-sur-Léman|6.27|46.32|1408|Chens-sur-Leman
 Lérouville|5.54|48.79|1408|Lerouville
 Saint-Privat-la-Montagne|6.04|49.19|1408
@@ -6398,10 +5504,8 @@ Le Fief-Sauvin|-1.04|47.22|1407
 Metzervisse|6.28|49.31|1407
 Teillé|-1.28|47.46|1407|Teille
 Touvois|-1.68|46.90|1407
-Villebernier|-0.03|47.25|1407
 Fors|-0.41|46.24|1406
 Tauriac|-0.50|45.05|1406
-Tigery|2.51|48.64|1406
 Juvigné|-1.04|48.23|1405|Juvigne
 Laroque-Timbaut|0.76|44.28|1405
 Limésy|0.92|49.61|1405|Limesy
@@ -6417,7 +5521,6 @@ Rœux|2.90|50.30|1403|Roeux
 Saint-André-de-Seignanx|-1.35|43.56|1403|Saint-Andre-de-Seignanx
 Cusy|6.03|45.77|1402
 Saméon|3.34|50.47|1402|Sameon
-Savigny-lès-Beaune|4.82|47.06|1402|Savigny-les-Beaune
 Les Riceys|4.37|47.99|1401
 Givrand|-1.89|46.67|1400
 Maretz|3.42|50.05|1400
@@ -6429,19 +5532,15 @@ Veurey-Voroize|5.61|45.27|1399
 Arzano|-3.44|47.90|1398
 Biesles|5.29|48.09|1398
 Chappes|3.22|45.87|1398
-Maidières|6.04|48.90|1398|Maidieres
 Plounévez-Moëdec|-3.45|48.56|1398|Plounevez-Moedec
 Pontfaverger-Moronvilliers|4.32|49.30|1398
 Saint-Amand-en-Puisaye|3.07|47.53|1398
-Taintrux|6.90|48.25|1398
 Gondrecourt-le-Château|5.51|48.51|1397|Gondrecourt-le-Chateau
 Rieux-en-Cambrésis|3.35|50.20|1397|Rieux-en-Cambresis
 Châtillon-la-Palud|5.25|45.97|1396|Chatillon-la-Palud
 Montbazens|2.23|44.48|1396
 Montcuq|1.21|44.34|1396
 Piégut-Pluviers|0.69|45.62|1396|Piegut-Pluviers
-Cours-de-Pile|0.55|44.84|1395
-Labégude|4.37|44.64|1395|Labegude
 Nueil-sur-Layon|-0.37|47.12|1395
 Saint-Léger-en-Yvelines|1.77|48.72|1395|Saint-Leger-en-Yvelines
 Soisy-sur-École|2.49|48.48|1395|Soisy-sur-Ecole
@@ -6449,12 +5548,10 @@ Pontailler-sur-Saône|5.41|47.30|1394|Pontailler-sur-Saone
 Saint-Christo-en-Jarez|4.49|45.55|1394
 Auberives-sur-Varèze|4.82|45.42|1393|Auberives-sur-Vareze
 La Coquille|0.98|45.54|1393
-Marthod|6.40|45.73|1393
 Sabres|-0.74|44.15|1393
 Branoux-les-Taillades|3.99|44.22|1392
 Cornil|1.69|45.21|1392
 La Roche-Vineuse|4.72|46.35|1392
-Saint-Jean-de-Thouars|-0.21|46.96|1392
 Saint-Éloy-de-Gy|2.34|47.16|1392|Saint-Eloy-de-Gy
 Courpalay|2.96|48.65|1391
 Lorrez-le-Bocage-Préaux|2.90|48.23|1391|Lorrez-le-Bocage-Preaux
@@ -6462,18 +5559,14 @@ Losne|5.26|47.10|1391
 Rabastens-de-Bigorre|0.15|43.39|1391
 Saint-Pé-de-Bigorre|-0.16|43.10|1391|Saint-Pe-de-Bigorre
 Cabasse|6.22|43.43|1390
-Camps-la-Source|6.10|43.39|1390
 Fitilieu|5.56|45.55|1390
-Férin|3.07|50.33|1390|Ferin
 Saint-Prouant|-0.96|46.76|1390
 Damery|3.88|49.07|1389
-Dirac|0.25|45.60|1389
 Lormes|3.82|47.29|1389
 Béville-le-Comte|1.71|48.44|1388|Beville-le-Comte
 Lentigny|3.98|45.99|1388
 Monticello|8.95|42.62|1388
 Ouges|5.07|47.26|1388
-Seraincourt|1.87|49.04|1388
 Clonas-sur-Varèze|4.79|45.41|1387|Clonas-sur-Vareze
 Daumeray|-0.36|47.70|1387
 Damazan|0.28|44.29|1386
@@ -6486,14 +5579,11 @@ Coron|-0.65|47.13|1384
 Saint-Martin-sur-Oust|-2.25|47.75|1384
 Théza|2.95|42.64|1384|Theza
 Grez-Neuville|-0.68|47.60|1383
-Sainte-Verge|-0.21|47.01|1383
-Battenheim|7.38|47.82|1382
 Brézé|-0.06|47.17|1382|Breze
 Saint-Étienne-de-Chigny|0.53|47.38|1382|Saint-Etienne-de-Chigny
 Trévé|-2.79|48.21|1382|Treve
 Ver-sur-Mer|-0.53|49.33|1382
 Goult|5.24|43.86|1381
-Martin-Église|1.14|49.90|1381|Martin-Eglise
 Saint-Hilaire-la-Palud|-0.71|46.26|1381
 Boussac|2.22|46.35|1380
 Méry-sur-Seine|3.89|48.51|1380|Mery-sur-Seine
@@ -6502,17 +5592,14 @@ La Haye-Pesnel|-1.40|48.80|1379
 Aunay-sous-Auneau|1.81|48.44|1378
 Houlbec-Cocherel|1.37|49.07|1378
 Oderen|6.97|47.91|1378
-Vallières|5.94|45.90|1378|Vallieres
 Beauvoir-sur-Niort|-0.47|46.18|1377
 Chambretaud|-0.97|46.92|1377
-Distré|-0.11|47.22|1377|Distre
 Manzat|2.94|45.96|1377
 Pierrevillers|6.10|49.22|1377
 Saint-Martin-de-Valamas|4.37|44.94|1377
 Vennecy|2.05|47.95|1377
 Villers-sur-Coudun|2.80|49.48|1377
 Bollezeele|2.35|50.87|1376
-Meistratzheim|7.54|48.45|1376
 Rosières|3.99|45.13|1376|Rosieres
 Sacy-le-Grand|2.54|49.35|1376
 Buchères|4.11|48.24|1375|Bucheres
@@ -6527,7 +5614,6 @@ Le Trévoux|-3.64|47.89|1374|Le Trevoux
 Trélévern|-3.37|48.81|1374|Trelevern
 Yébleron|0.54|49.63|1374|Yebleron
 Lanta|1.65|43.56|1373
-Poulainville|2.31|49.95|1373
 Villers-la-Montagne|5.83|49.47|1373
 Bonnac-la-Côte|1.28|45.94|1372|Bonnac-la-Cote
 Chantôme|1.56|46.41|1372|Chantome
@@ -6538,7 +5624,6 @@ Fréland|7.19|48.17|1371|Freland
 Mouchin|3.30|50.52|1371
 Neuvy-sur-Loire|2.88|47.52|1371
 Guémar|7.40|48.19|1370|Guemar
-Guéthary|-1.61|43.42|1370|Guethary
 Martigné-sur-Mayenne|-0.67|48.20|1370|Martigne-sur-Mayenne
 Neuville-sur-Ain|5.37|46.07|1369
 Archamps|6.13|46.13|1368
@@ -6577,18 +5662,14 @@ Bray-sur-Somme|2.72|49.94|1360
 Cauville-sur-Mer|0.13|49.60|1360
 Feigères|6.08|46.11|1360|Feigeres
 Lacapelle-Marival|1.93|44.73|1360
-Luray|1.40|48.72|1360
 Miélan|0.31|43.43|1360|Mielan
 Montaigut-sur-Save|1.23|43.69|1360
-Rozérieulles|6.08|49.11|1360|Rozerieulles
 Ambillou|0.45|47.45|1359
-Erre|3.32|50.36|1359
 Ribaute-les-Tavernes|4.08|44.04|1359
 Bouleurs|2.91|48.88|1358
 La Chapelle-Gauthier|2.90|48.55|1358
 Lathus-Saint-Rémy|0.96|46.33|1358|Lathus-Saint-Remy
 Moigny-sur-École|2.46|48.43|1358|Moigny-sur-Ecole
-Pompertuzat|1.52|43.49|1357
 Saint-Georges-de-Luzençon|2.99|44.06|1357|Saint-Georges-de-Luzencon
 Saint-Jean-de-Niost|5.22|45.83|1357
 Soings-en-Sologne|1.52|47.41|1357
@@ -6598,24 +5679,17 @@ Brêmes|1.98|50.85|1356|Bremes
 Cancon|0.63|44.54|1356
 Montcresson|2.81|47.91|1356
 Burie|-0.42|45.77|1355
-Denicé|4.65|46.00|1355|Denice
 Englefontaine|3.64|50.19|1355
 Lagor|-0.65|43.39|1355
-Viesly|3.46|50.15|1355
 Hénanbihen|-2.38|48.56|1354|Henanbihen
 Montaren-et-Saint-Médiers|4.38|44.03|1354|Montaren-et-Saint-Mediers
 Saint-Mamet-la-Salvetat|2.31|44.86|1354
-Valff|7.52|48.42|1354
 Viriville|5.20|45.32|1354
 Bouzillé|-1.11|47.34|1353|Bouzille
 Méounes-lès-Montrieux|5.97|43.28|1353|Meounes-les-Montrieux
 Pirou|-1.57|49.18|1353
 Turretot|0.23|49.61|1353
-Bouzigues|3.66|43.45|1352
-Lucinges|6.32|46.19|1352
 Montigny-Lencoup|3.07|48.45|1352
-Murviel-lès-Montpellier|3.74|43.61|1352|Murviel-les-Montpellier
-Serpaize|4.92|45.56|1352
 Fargues-Saint-Hilaire|-0.44|44.82|1351
 Mercy-le-Bas|5.76|49.39|1351
 Saint-Geniès-de-Fontedit|3.18|43.47|1351|Saint-Genies-de-Fontedit
@@ -6624,25 +5698,16 @@ Boisgervilly|-2.06|48.17|1350
 Cheillé|0.41|47.26|1350|Cheille
 Lachapelle-sous-Aubenas|4.36|44.56|1350
 Pontvallain|0.19|47.75|1350
-Saint-Mathurin|-1.71|46.56|1350
-Spycker|2.32|50.97|1350
-Vesseaux|4.44|44.65|1350
-Virey-le-Grand|4.87|46.83|1350
 Annesse-et-Beaulieu|0.57|45.16|1349
 Reignac|-0.51|45.23|1349
 Saint-Souplet|3.53|50.06|1349
 Beaucroissant|5.47|45.34|1348
 Caumont-l'Éventé|-0.81|49.09|1348|Caumont-l'Evente
 Corbarieu|1.37|43.94|1348
-Holnon|3.22|49.86|1348
 Romagnieu|5.64|45.57|1348
-Grez-sur-Loing|2.69|48.32|1347
 Massay|1.99|47.15|1347
 Ohlungen|7.70|48.81|1347
-Pouldergat|-4.33|48.04|1347
 Saint-Just-en-Chevalet|3.84|45.91|1347
-Théoule-sur-Mer|6.94|43.51|1347|Theoule-sur-Mer
-Artiguelouve|-0.48|43.32|1346
 Bretenoux|1.84|44.92|1346
 Lanrivoaré|-4.64|48.47|1346|Lanrivoare
 Ousse|-0.27|43.28|1346
@@ -6672,19 +5737,15 @@ Saint-Romain-sur-Cher|1.40|47.32|1342
 Ambon|-2.56|47.55|1341
 Charbonnières-les-Varennes|3.00|45.91|1341|Charbonnieres-les-Varennes
 Niederschaeffolsheim|7.74|48.77|1341
-Baincthun|1.68|50.71|1340
 Ons-en-Bray|1.92|49.42|1340
 Dachstein|7.53|48.56|1339
 Ligny-le-Châtel|3.76|47.90|1339|Ligny-le-Chatel
 Mansac|1.38|45.17|1339
-Quintenas|4.69|45.19|1339
-Bellaing|3.43|50.37|1338
 Civrieux|4.88|45.92|1338
 Monclar-de-Quercy|1.58|43.97|1338
 Eckwersheim|7.70|48.68|1337
 Quistinic|-3.13|47.90|1337
 Saint-Pardoux|-0.31|46.57|1337
-Le Sequestre|2.12|43.91|1336
 Busnes|2.52|50.59|1335
 Mareuil-le-Port|3.76|49.08|1335
 Oletta|9.35|42.63|1335
@@ -6694,8 +5755,6 @@ Matzenheim|7.62|48.39|1334
 Le Vieil-Baugé|-0.12|47.53|1333|Le Vieil-Bauge
 Vay|-1.70|47.55|1333
 Abreschviller|7.10|48.64|1332
-Allonne|2.11|49.41|1332
-Saint-Restitut|4.79|44.32|1332
 Saint-Sauveur-de-Montagut|4.58|44.82|1332
 Bazet|0.07|43.29|1331
 Les Gets|6.66|46.16|1331
@@ -6705,18 +5764,12 @@ Thairé|-1.00|46.07|1331|Thaire
 Chamberet|1.72|45.58|1330
 Lapte|4.22|45.19|1330
 Oermingen|7.13|49.00|1330
-Pencran|-4.23|48.44|1330
-Saint-Pierre-des-Fleurs|0.97|49.25|1330
 Croth|1.38|48.85|1329
 Neuilly-le-Réal|3.43|46.46|1329|Neuilly-le-Real
 Herzeele|2.54|50.89|1328
-Neufgrange|7.07|49.08|1328
 Oisemont|1.77|49.96|1328
-Saint-Jean-du-Cardonnay|1.01|49.50|1328
 Sainte-Solange|2.55|47.14|1328
-Alizay|1.18|49.32|1327
 Berné|-3.39|48.00|1327|Berne
-Heuringhem|2.28|50.70|1327
 Beaulieu-sur-Dordogne|1.84|44.98|1326
 Bussières|4.27|45.84|1326|Bussieres
 Chamigny|3.15|48.97|1326
@@ -6730,14 +5783,11 @@ Harbonnières|2.67|49.85|1325|Harbonnieres
 Jonquerettes|4.93|43.95|1325
 Mens|5.75|44.82|1325
 Saint-Romain-de-Popey|4.53|45.85|1325
-Breuil-Magné|-0.96|45.98|1324|Breuil-Magne
 Claret|3.91|43.86|1324
 Mouilleron-en-Pareds|-0.85|46.68|1324
 Vue|-1.88|47.20|1324
 Saint-Denis-de-Cabanne|4.21|46.17|1323
 Simandres|4.87|45.62|1323
-Sonnaz|5.92|45.62|1323
-Étampes-sur-Marne|3.42|49.03|1323|Etampes-sur-Marne
 Albitreccia|8.94|41.86|1322
 Rochegude|4.83|44.24|1322
 Argeliers|2.91|43.31|1321
@@ -6745,13 +5795,9 @@ Armentières-en-Brie|3.02|48.98|1321|Armentieres-en-Brie
 Bréhand|-2.57|48.40|1321|Brehand
 Vercel-Villedieu-le-Camp|6.40|47.18|1321
 Échenevex|6.04|46.31|1321|Echenevex
-Aulnois-sous-Laon|3.61|49.61|1320
 Coulombs|1.55|48.65|1320
-La Selle-la-Forge|-0.54|48.73|1320
-Saint-Michel-le-Cloucq|-0.75|46.48|1320
 Vernègues|5.17|43.69|1320|Vernegues
 Chépy|1.65|50.06|1319|Chepy
-Dugny-sur-Meuse|5.39|49.11|1319
 Villefranche-d'Allier|2.86|46.40|1319
 Cazes-Mondenard|1.20|44.23|1318
 Sartilly|-1.46|48.75|1318
@@ -6770,7 +5816,6 @@ Oppède le Vieux|5.16|43.83|1314|Oppede le Vieux
 Pierrefitte-Nestalas|-0.07|42.96|1314
 Saint-Nauphary|1.43|43.96|1314
 Coulans-sur-Gée|0.01|48.02|1313|Coulans-sur-Gee
-Niedernai|7.52|48.45|1313
 Chabreloche|3.70|45.88|1312
 Flaxlanden|7.31|47.70|1312
 Labastide-Saint-Georges|1.85|43.70|1312
@@ -6781,21 +5826,16 @@ Aspiran|3.45|43.57|1311
 Clécy|-0.48|48.92|1311|Clecy
 Locquémeau|-3.56|48.72|1311|Locquemeau
 Marnay|5.77|47.29|1311
-Ormoy|2.45|48.57|1311
 Saint-Etienne-de-Cuines|6.28|45.35|1311
 Saint-Étienne-de-Tinée|6.92|44.26|1311|Saint-Etienne-de-Tinee
 Tilly-sur-Seulles|-0.63|49.18|1311
 Gilley|6.48|47.05|1310
-La Daguenière|-0.43|47.42|1310|La Dagueniere
 Mercurey|4.72|46.84|1310
 Armissan|3.10|43.19|1309
 Avesnes-le-Sec|3.38|50.25|1309
 Châtel|6.84|46.26|1309|Chatel
-Eschentzwiller|7.40|47.71|1309
 Laboissière-en-Thelle|2.16|49.29|1309|Laboissiere-en-Thelle
-Lembras|0.52|44.88|1309
 Alzonne|2.18|43.25|1308
-Cantaron|7.32|43.76|1308
 Fontannes|3.76|45.30|1308
 Gouy-sous-Bellonne|3.06|50.31|1308
 Magny-le-Désert|-0.33|48.57|1308|Magny-le-Desert
@@ -6815,19 +5855,15 @@ Montfort-en-Chalosse|-0.84|43.71|1305
 Bazainville|1.67|48.80|1304
 Chanteloup|-1.61|47.97|1304
 Guénin|-2.98|47.91|1304|Guenin
-Vallabrègues|4.63|43.85|1304|Vallabregues
 Villevieille|4.10|43.79|1304
 Évires|6.22|46.04|1304|Evires
 Le Minihic-sur-Rance|-2.01|48.58|1303
 Vignot|5.61|48.77|1303
 Blausasc|7.36|43.81|1302
 Gilette|7.16|43.85|1302
-Pérignat-sur-Allier|3.23|45.73|1302|Perignat-sur-Allier
 Saint-Paul-de-Jarrat|1.66|42.91|1302
 Tessé-la-Madeleine|-0.43|48.55|1302|Tesse-la-Madeleine
 Cars|-0.62|45.13|1301
-Chacé|-0.07|47.21|1301|Chace
-La Bohalle|-0.40|47.42|1301
 Lamothe-Montravel|0.03|44.85|1301
 Marcilly-sur-Eure|1.35|48.83|1301
 Pontrieux|-3.16|48.70|1301
@@ -6836,7 +5872,6 @@ Villedômer|0.89|47.55|1301|Villedomer
 Boué|3.70|50.01|1300|Boue
 Jussy|3.23|49.72|1300
 Portieux|6.34|48.34|1300
-Sarreinsming|7.11|49.09|1300
 Guarbecque|2.49|50.61|1299
 Gumbrechtshoffen|7.63|48.91|1299
 Burnhaupt-le-Bas|7.16|47.72|1298
@@ -6853,17 +5888,14 @@ Lassy|-1.87|47.98|1297
 Saint-Jean-de-Gonville|5.95|46.21|1297
 Saint-Paul-de-Varax|5.13|46.10|1297
 Wihr-au-Val|7.20|48.05|1297
-Bernardswiller|7.46|48.45|1296
 Cavignac|-0.39|45.10|1296
 Mont-Saxonnex|6.47|46.05|1296
 Méziré|6.92|47.53|1296|Mezire
 Saint-Jean-de-Fos|3.55|43.70|1296
 Saint-Maurice-en-Gourgois|4.18|45.40|1296
-Steinbach|7.15|47.82|1296
 Pierre-Châtel|5.77|44.96|1295|Pierre-Chatel
 Saint-Germain-Nuelles|4.61|45.85|1295
 Valence-d'Albigeois|2.40|44.02|1295
-Arthaz-Pont-Notre-Dame|6.27|46.16|1294
 Dhuizon|1.66|47.59|1294
 Dignac|0.28|45.56|1294
 Moyaux|0.36|49.20|1294
@@ -6875,9 +5907,7 @@ Cormeray|1.41|47.49|1293
 Ville-sous-la-Ferté|4.79|48.12|1293|Ville-sous-la-Ferte
 Aveizieux|4.37|45.56|1292
 Dollon|0.59|48.04|1292
-Margon|0.83|48.34|1292
 Oisy-le-Verger|3.12|50.25|1292
-Pissy-Pôville|0.99|49.53|1291|Pissy-Poville
 Saint-Malô-du-Bois|-0.90|46.93|1291|Saint-Malo-du-Bois
 Saint-Étienne-sur-Chalaronne|4.87|46.15|1291|Saint-Etienne-sur-Chalaronne
 Serres|5.71|44.43|1291
@@ -6886,22 +5916,17 @@ Léré|2.87|47.47|1290|Lere
 Marconnelle|2.01|50.38|1290
 Guémené-sur-Scorff|-3.20|48.07|1289|Guemene-sur-Scorff
 Saint-Pierre-du-Regard|-0.55|48.84|1289
-Valmondois|2.19|49.10|1289
 Dourgne|2.14|43.49|1288
 Hirel|-1.80|48.61|1288
 Sévérac|-2.08|47.55|1288|Severac
 Chimilin|5.60|45.57|1287
-Méaulte|2.66|49.98|1287|Meaulte
 Neuvy-Pailloux|1.86|46.88|1287
 Signy-le-Petit|4.28|49.90|1287
 Tavers|1.61|47.76|1287
-Bezannes|3.99|49.22|1286
 Dannes|1.61|50.59|1286
 La Bazoche-Gouet|0.98|48.14|1286
 Saints|3.05|48.76|1286
-Longeville-en-Barrois|5.21|48.74|1285
 Simandre|4.99|46.62|1285
-Tréon|1.33|48.68|1285|Treon
 Vernoil-le-Fourrier|0.08|47.39|1285
 Villeréal|0.74|44.64|1285|Villereal
 Andrest|0.06|43.32|1284
@@ -6919,30 +5944,25 @@ Foussais-Payré|-0.68|46.53|1283|Foussais-Payre
 Plurien|-2.40|48.63|1283
 Saint-Bauzille-de-Putois|3.74|43.90|1283
 L'Escale|6.02|44.08|1282
-Pruillé-le-Chétif|0.11|47.99|1282|Pruille-le-Chetif
 Rogerville|0.27|49.50|1282
 Rougemont-le-Château|6.97|47.74|1282|Rougemont-le-Chateau
 Saint-Chaptes|4.28|43.97|1282
-Chèvremont|6.92|47.63|1281|Chevremont
 Couiza|2.26|42.94|1281
 Illies|2.83|50.56|1281
 Montcaret|0.06|44.86|1281
 Saint-Antoine-du-Rocher|0.63|47.50|1280
 Vianne|0.32|44.20|1280
-Aviron|1.12|49.05|1279
 Baignes-Sainte-Radegonde|-0.24|45.38|1279
 Ceaucé|-0.63|48.49|1279|Ceauce
 Chamagnieu|5.17|45.68|1278
 La Tourlandry|-0.70|47.14|1278
 Malemort-du-Comtat|5.16|44.02|1278
 Meslan|-3.43|47.99|1278
-Moisenay|2.74|48.56|1278
 Sant Llorenç de Cerdans|2.61|42.38|1278|Sant Llorenc de Cerdans
 Thenon|1.07|45.14|1278
 Luant|1.56|46.73|1277
 Bourlon|3.11|50.18|1276
 Le Vigan-en-Quercy|1.44|44.74|1276
-Méry|5.94|45.64|1276|Mery
 Navailles-Angos|-0.34|43.41|1276
 Obenheim|7.69|48.36|1276
 Ouzouer-sur-Trézée|2.81|47.67|1276|Ouzouer-sur-Trezee
@@ -6957,23 +5977,19 @@ Arinthod|5.57|46.39|1273
 Arnac-Pompadour|1.37|45.41|1273
 Beauquesne|2.39|50.09|1273
 Bellevaux|6.53|46.26|1273
-Candillargues|4.07|43.62|1273
 Chaulgnes|3.10|47.13|1273
 Choisy-en-Brie|3.22|48.76|1273
 Cormeilles|0.38|49.25|1273
 Massongy|6.33|46.32|1273
 Mensignac|0.56|45.23|1273
 Saint-Saturnin-sur-Loire|-0.44|47.39|1273
-Saint-Urbain|-4.23|48.40|1273
 Cantenac|-0.65|45.03|1272
 Flize|4.77|49.70|1272
 Fénay|5.06|47.23|1272|Fenay
 La Couarde-sur-Mer|-1.43|46.19|1272
-Lieu-Saint-Amand|3.35|50.27|1272
 Savigny-en-Véron|0.14|47.20|1272|Savigny-en-Veron
 Étriché|-0.44|47.65|1272|Etriche
 Arenthon|6.33|46.11|1271
-Belberaud|1.57|43.51|1271
 Bretteville-du-Grand-Caux|0.40|49.67|1271
 Brugheas|3.37|46.08|1271
 Reynès|2.71|42.48|1271|Reynes
@@ -6981,15 +5997,12 @@ Riquewihr|7.30|48.17|1271
 Villiers-le-Morhier|1.56|48.62|1271
 Chemaudin|5.89|47.22|1270
 La Salvetat-sur-Agout|2.70|43.60|1270
-Peillon|7.38|43.78|1270
 Saint-Pardoux-Isaac|0.37|44.61|1270
-Féternes|6.55|46.36|1269|Feternes
 Laplume|0.53|44.11|1269
 Saint-Ouen-en-Belin|0.21|47.83|1269
 Saizerais|6.04|48.79|1269
 Vayrac|1.70|44.95|1269
 Authon-du-Perche|0.89|48.20|1268
-Chanteau|1.97|47.97|1268
 La Chapelle-Janson|-1.10|48.35|1268
 Pelousey|5.92|47.28|1268
 Rémalard|0.77|48.43|1268|Remalard
@@ -7004,7 +6017,6 @@ Cadalen|1.98|43.85|1266
 Fleurie|4.70|46.19|1266
 Mary-sur-Marne|3.03|49.02|1266
 Montigné-le-Brillant|-0.82|48.01|1266|Montigne-le-Brillant
-Otterswiller|7.38|48.73|1266
 Laroque|3.72|43.92|1265
 Sainte-Foy-l'Argentière|4.47|45.71|1265|Sainte-Foy-l'Argentiere
 Vilallonga dels Monts|2.90|42.53|1265
@@ -7027,31 +6039,25 @@ Taponnat|0.41|45.78|1261
 Wangenbourg-Engenthal|7.30|48.63|1261
 Aiton|6.26|45.56|1260
 Ercé-en-Lamée|-1.56|47.83|1260|Erce-en-Lamee
-Frotey-lès-Vesoul|6.19|47.62|1260|Frotey-les-Vesoul
 Sains-en-Amiénois|2.32|49.82|1260|Sains-en-Amienois
 Saint-Martin-de-Landelles|-1.17|48.55|1260
 Loisin|6.31|46.29|1259
-Saint-Aubin-sur-Scie|1.07|49.87|1259
 Boissy-le-Cutté|2.28|48.47|1258|Boissy-le-Cutte
 Candé-sur-Beuvron|1.26|47.49|1258|Cande-sur-Beuvron
-La Chapelle-du-Noyer|1.31|48.03|1258
 Marciac|0.16|43.52|1258
 Vaulnaveys-le-Bas|5.83|45.10|1258
 Blérancourt|3.15|49.52|1257|Blerancourt
 Chambourg-sur-Indre|0.97|47.18|1257
 Chaunay|0.16|46.21|1257
 Cheniménil|6.60|48.14|1257|Chenimenil
-Chiry-Ourscamp|2.95|49.54|1257
 Crézancy|3.51|49.05|1257|Crezancy
 Soulaire|-0.55|47.58|1257
 Vermenton|3.74|47.66|1257
 Bains|3.78|45.01|1256
 Dracy-le-Fort|4.76|46.80|1256
 Dry|1.71|47.80|1256
-Leudeville|2.33|48.57|1256
 Marcilly-le-Châtel|4.03|45.70|1256|Marcilly-le-Chatel
 Saint-Jean-sur-Mayenne|-0.75|48.13|1256
-Brasles|3.43|49.05|1255
 Cresserons|-0.36|49.29|1255
 Lieurey|0.50|49.23|1255
 Moussan|2.95|43.23|1255
@@ -7071,7 +6077,6 @@ Nouvion|1.78|50.20|1251
 Oursbelille|0.04|43.29|1251
 Russ|7.26|48.50|1251
 Vinneuf|3.14|48.35|1251
-Andelnans|6.87|47.60|1250
 Hermonville|3.91|49.34|1250
 Longfossé|1.81|50.65|1250|Longfosse
 Montlivault|1.44|47.64|1250
@@ -7091,8 +6096,6 @@ Saint-Médard-sur-Ille|-1.66|48.27|1248|Saint-Medard-sur-Ille
 Us|1.97|49.10|1248
 Doncourt-lès-Conflans|5.93|49.14|1247|Doncourt-les-Conflans
 Henvic|-3.93|48.63|1247
-Hénouville|0.96|49.48|1247|Henouville
-Labarthe-Rivière|0.67|43.08|1247|Labarthe-Riviere
 Louplande|-0.05|47.95|1247
 Nogent-le-Phaye|1.58|48.45|1247
 Beausemblant|4.83|45.22|1246
@@ -7108,14 +6111,11 @@ Mane|5.77|43.94|1243
 Port à Binson|3.76|49.08|1243|Port a Binson
 Saint-Nicolas-de-Bourgueil|0.13|47.28|1243
 Thénac|-0.65|45.67|1243|Thenac
-Voisenon|2.66|48.57|1243
-Auzebosc|0.73|49.60|1242
 Le Champ-près-Froges|5.94|45.28|1242|Le Champ-pres-Froges
 Saint-Sylvain|-0.22|49.06|1242
 Selles-Saint-Denis|1.92|47.39|1242
 Chaillevette|-1.06|45.73|1241
 Einville-au-Jard|6.48|48.66|1241
-Maisnil-lès-Ruitz|2.59|50.45|1241|Maisnil-les-Ruitz
 Mur-de-Sologne|1.61|47.41|1241
 Parigné|-1.19|48.43|1241|Parigne
 Saint-Germain-de-Marencennes|-0.79|46.08|1241
@@ -7123,20 +6123,17 @@ Saint-Paër|0.88|49.51|1241|Saint-Paer
 Chenoise|3.19|48.61|1240
 Faverolles-sur-Cher|1.19|47.32|1240
 Waldighofen|7.32|47.55|1240
-Herbeys|5.79|45.14|1239
 Hirtzbach|7.22|47.60|1239
 Upie|4.98|44.80|1239
 Chanu|-0.68|48.73|1238
 Plounéour-Trez|-4.32|48.65|1238|Plouneour-Trez
 Saint-Just-d'Ardèche|4.61|44.30|1238|Saint-Just-d'Ardeche
 Saint-Thonan|-4.34|48.48|1238
-Sevrey|4.84|46.74|1238
 Belpech|1.75|43.20|1237
 Bélesta|1.93|42.90|1237|Belesta
 La Ville-aux-Clercs|1.09|47.92|1237
 Le Pin-en-Mauges|-0.90|47.25|1237
 Le Theil-de-Bretagne|-1.43|47.92|1237
-Mareuil-sur-Ay|4.04|49.05|1237
 Neuf-Berquin|2.67|50.66|1237
 Pfulgriesheim|7.67|48.64|1237
 Chasné-sur-Illet|-1.56|48.24|1236|Chasne-sur-Illet
@@ -7144,28 +6141,19 @@ Heugas|-1.08|43.64|1236
 Rebréchien|2.04|47.99|1236|Rebrechien
 Jons|5.08|45.81|1235
 La Loubière|2.67|44.37|1235|La Loubiere
-Lumes|4.79|49.73|1235
 Quend|1.64|50.32|1235
 Ban-de-Laveline|7.07|48.24|1234
 Cambes|-0.46|44.73|1234
 Cornillon-Confoux|5.07|43.56|1234
 Cussac|0.85|45.71|1234
-Marigny-les-Usages|2.01|47.96|1234
 Rougemont|6.36|47.48|1234
 Beynat|1.72|45.12|1233
-Bruille-lez-Marchiennes|3.24|50.36|1233
-Cernay-lès-Reims|4.10|49.26|1233|Cernay-les-Reims
-Béning-lès-Saint-Avold|6.84|49.14|1232|Bening-les-Saint-Avold
-Gron|3.26|48.16|1232
-Juigné-sur-Sarthe|-0.29|47.86|1232|Juigne-sur-Sarthe
 Saint-Aubin-des-Ormeaux|-1.04|46.99|1232
 Saint-Paul-en-Forêt|6.69|43.57|1232|Saint-Paul-en-Foret
-Saint-Samson-sur-Rance|-2.03|48.49|1232
 Sottevast|-1.59|49.52|1232
 Nouzilly|0.75|47.54|1231
 Saint-Marcel-lès-Annonay|4.63|45.29|1231|Saint-Marcel-les-Annonay
 Tossiat|5.31|46.14|1231
-Bligny-lès-Beaune|4.83|46.99|1230|Bligny-les-Beaune
 Ploëzal|-3.20|48.72|1230|Ploezal
 Saint-Gatien-des-Bois|0.18|49.35|1230
 Sundhouse|7.60|48.25|1230
@@ -7173,36 +6161,25 @@ Warluis|2.14|49.39|1230
 Andancette|4.81|45.25|1229
 Angy|2.33|49.33|1229
 Blaincourt-lès-Précy|2.35|49.23|1229|Blaincourt-les-Precy
-Dallet|3.24|45.77|1229
-Fréthun|1.83|50.92|1229|Frethun
 Guewenheim|7.09|47.75|1229
 Plounéour-Ménez|-3.89|48.44|1229|Plouneour-Menez
 Tournehem-sur-la-Hem|2.05|50.80|1229
 Armenonville-les-Gâtineaux|1.65|48.54|1228|Armenonville-les-Gatineaux
-Gruson|3.21|50.60|1228
-Montans|1.89|43.87|1228
 Paradou|4.79|43.72|1228
 Zegerscappel|2.40|50.88|1228
 Épaignes|0.44|49.28|1228|Epaignes
 Angevillers|6.04|49.39|1227
 Beaupuy|1.56|43.65|1227
-Cunac|2.22|43.93|1227
 Enchenberg|7.34|49.01|1227
-La Celle|6.04|43.40|1227
-Morre|6.08|47.23|1227
 Régusse|6.13|43.66|1227|Regusse
 Soucht|7.33|48.96|1227
 Longecourt-en-Plaine|5.15|47.20|1226
 Saint-Sulpice-de-Cognac|-0.38|45.76|1226
-Bézu-Saint-Éloi|1.70|49.30|1225|Bezu-Saint-Eloi
 Lédenon|4.51|43.92|1225|Ledenon
 Saint-Florent-sur-Auzonnet|4.11|44.24|1225
-Saint-Martin-sur-Ocre|2.66|47.66|1225
 Thésée|1.31|47.32|1225|Thesee
 Tours-sur-Marne|4.12|49.05|1225
-Couchey|4.98|47.26|1224
 Mareau-aux-Prés|1.78|47.87|1224|Mareau-aux-Pres
-Saint-Sernin|4.39|44.57|1224
 Savennières|-0.66|47.38|1224|Savennieres
 Varengeville-sur-Mer|0.99|49.90|1224
 Tallende|3.12|45.67|1223
@@ -7218,13 +6195,10 @@ Saint-Hilaire-de-la-Côte|5.32|45.39|1221|Saint-Hilaire-de-la-Cote
 Sainte-Euphémie|4.80|45.97|1221|Sainte-Euphemie
 Dornes|3.35|46.72|1220
 Mesnières-en-Bray|1.38|49.76|1220|Mesnieres-en-Bray
-Neydens|6.10|46.12|1220
 Teting-sur-Nied|6.66|49.06|1220
-Varrains|-0.06|47.22|1220
 Bourth|0.81|48.77|1219
 Cajarc|1.84|44.49|1219
 Castets-en-Dorthe|-0.15|44.56|1219
-Gazeran|1.77|48.63|1219
 Pluherlin|-2.36|47.70|1219
 Antigny|-0.77|46.62|1218
 Appietto|8.77|42.01|1218
@@ -7235,14 +6209,9 @@ Saint-André-le-Puy|4.26|45.65|1217|Saint-Andre-le-Puy
 Tonnay-Boutonne|-0.71|45.97|1217
 Tournon-Saint-Martin|0.96|46.73|1217
 Essigny-le-Grand|3.28|49.78|1216
-Échalas|4.72|45.55|1216|Echalas
-Bussac-sur-Charente|-0.63|45.78|1215
 Cabrières|4.47|43.90|1215|Cabrieres
-Etzling|6.96|49.18|1215
-Gosnay|2.59|50.51|1215
 La Tour|6.43|46.13|1215
 Saint-Riquier|1.95|50.13|1215
-Villiers-sur-Loir|1.00|47.81|1215
 Hordain|3.31|50.26|1214
 Illats|-0.37|44.60|1214
 Looberghe|2.27|50.92|1214
@@ -7251,13 +6220,10 @@ Saint-Didier-sous-Riverie|4.61|45.60|1214
 Saint-Georges-de-Pointindoux|-1.62|46.64|1214
 Céreste|5.59|43.86|1213|Cereste
 Chanac|3.34|44.47|1212
-Etaux|6.30|46.07|1212
 Steene|2.37|50.95|1212
 La Celle-sur-Morin|2.97|48.81|1211
-Les Ageux|2.60|49.32|1211
 Neuvy-sur-Barangeon|2.25|47.31|1211
 Riotord|4.40|45.23|1210
-Saint-Eustache-la-Forêt|0.46|49.55|1210|Saint-Eustache-la-Foret
 Triguères|2.99|47.94|1210|Trigueres
 Ars-sur-Formans|4.82|45.99|1209
 Aurignac|0.88|43.22|1209
@@ -7268,7 +6234,6 @@ Ambleny|3.18|49.38|1208
 Brouckerque|2.29|50.95|1208
 Montbizot|0.18|48.15|1208
 Pérouges|5.18|45.90|1208|Perouges
-Valliquerville|0.69|49.61|1208
 Verdun-sur-le-Doubs|5.02|46.90|1208
 Villers-en-Cauchies|3.40|50.23|1208
 Viuz-la-Chiésaz|6.07|45.81|1208|Viuz-la-Chiesaz
@@ -7279,24 +6244,20 @@ La Remuée|0.40|49.53|1207|La Remuee
 Lorquin|7.00|48.67|1207
 Plougourvest|-4.09|48.55|1207
 Sibiril|-4.06|48.66|1207
-Vicq|3.60|50.41|1207
 Attigny|4.58|49.48|1206
 Labatut|-0.98|43.55|1206
 Saint-Julien-de-Peyrolas|4.56|44.29|1206
 Sireuil|0.01|45.62|1206
 la Guingueta d'Ix|1.94|42.43|1206
-Anstaing|3.19|50.60|1205
 Courzieu|4.57|45.74|1205
 La Chambre|6.30|45.36|1205
 Larequille|2.70|46.25|1205
 Pulligny|6.14|48.54|1205
 Hinx|-0.93|43.70|1204
 Saubrigues|-1.31|43.61|1204
-Billy-sur-Aisne|3.38|49.36|1203
 Bracieux|1.54|47.55|1203
 La Motte-Saint-Jean|3.96|46.50|1203
 Ladon|2.54|48.00|1203
-Marsat|3.08|45.88|1203
 Montaigut|3.45|45.61|1203
 Muides-sur-Loire|1.53|47.67|1203
 Coligny|5.35|46.38|1202
@@ -7304,20 +6265,15 @@ Condé-sur-Huisne|0.85|48.38|1202|Conde-sur-Huisne
 Le Pin|5.50|45.46|1202
 Mont-Bernanchon|2.58|50.58|1202
 Neufmanil|4.80|49.81|1202
-Peillonnex|6.38|46.13|1202
-Pissotte|-0.81|46.50|1202
 Quincié-en-Beaujolais|4.62|46.12|1202|Quincie-en-Beaujolais
 Abeilhan|3.29|43.45|1201
 Avignonet-Lauragais|1.79|43.37|1201
 Champagnac|2.40|45.36|1201
 Chevillon-sur-Huillard|2.63|47.96|1201
-Escoutoux|3.56|45.82|1201
-Gorbio|7.44|43.79|1201
 Montreuil-aux-Lions|3.20|49.02|1201
 Trizay|-0.90|45.88|1201
 Buxières-les-Mines|2.96|46.47|1200|Buxieres-les-Mines
 Ervy-le-Châtel|3.91|48.04|1200|Ervy-le-Chatel
-Lavault-Sainte-Anne|2.60|46.31|1200
 Le Houga|-0.18|43.77|1200
 Méaudre|5.53|45.13|1200|Meaudre
 Ruminghem|2.16|50.86|1200
@@ -7330,21 +6286,16 @@ Coincy|3.42|49.16|1198
 Férolles|2.11|47.83|1198|Ferolles
 Manthelan|0.79|47.14|1198
 Peri|8.92|42.00|1198
-Troissereux|2.04|49.48|1198
 Bazouges-sur-le-Loir|-0.17|47.69|1197
 Lorgies|2.79|50.57|1197
 Mellecey|4.73|46.81|1197
 Praz-sur-Arly|6.57|45.84|1197
 Saint-Sauveur-en-Rue|4.50|45.27|1197
 Cerelles|0.68|47.50|1196
-Chamarandes-Choignes|5.15|48.08|1196
-Goincourt|2.04|49.43|1196
 Pleumartin|0.77|46.74|1196
 Saint-Martin-Lacaussade|-0.64|45.15|1196
-Tollevast|-1.63|49.57|1196
 Valence-sur-Baïse|0.38|43.88|1196|Valence-sur-Baise
 Bainville-sur-Madon|6.10|48.59|1195
-Châlonvillars|6.78|47.64|1195|Chalonvillars
 Duras|0.18|44.68|1195
 Faverges-de-la-Tour|5.52|45.59|1195
 Londinières|1.40|49.83|1195|Londinieres
@@ -7353,10 +6304,8 @@ Alba-la-Romaine|4.60|44.56|1194
 La Tour-sur-Orb|3.15|43.65|1194
 Meyssac|1.67|45.06|1194
 Pleugriffet|-2.69|47.99|1194
-Rochetaillée-sur-Saône|4.85|45.85|1194|Rochetaillee-sur-Saone
 Réville|-1.26|49.62|1194|Reville
 Saint-Wandrille-Rançon|0.76|49.53|1194|Saint-Wandrille-Rancon
-Champfleur|0.13|48.39|1193
 La Cerlangue|0.41|49.51|1193
 Saint-Ciers-d'Abzac|-0.28|45.03|1193
 Saint-Viâtre|1.93|47.52|1193|Saint-Viatre
@@ -7376,23 +6325,18 @@ Broglie|0.53|49.01|1190
 Chantenay-Saint-Imbert|3.18|46.73|1190
 Chindrieux|5.85|45.82|1190
 Doyet|2.80|46.34|1190
-Ledeuix|-0.62|43.22|1190
 Montmoreau-Saint-Cybard|0.13|45.40|1190
 Neuvy-le-Roi|0.59|47.60|1190
 Saint-Marc-le-Blanc|-1.41|48.36|1190
 Vignoc|-1.78|48.25|1190
-Chapet|1.93|48.97|1189
-Gasville-Oisème|1.54|48.47|1189|Gasville-Oiseme
 Pissos|-0.78|44.31|1189
 Sagy|1.95|49.05|1189
 Saint-Mamert-du-Gard|4.19|43.89|1189
 Uzein|-0.43|43.40|1189
 Allonzier-la-Caille|6.12|46.00|1188
-Le Garric|2.16|44.01|1188
 Lourmarin|5.36|43.76|1188
 Saint-Marcel-lès-Sauzet|4.81|44.60|1188|Saint-Marcel-les-Sauzet
 La Peyratte|-0.15|46.67|1187
-La Tour-en-Jarez|4.39|45.48|1187
 Pommerit-Jaudy|-3.24|48.73|1187
 Château-Guibert|-1.24|46.58|1186|Chateau-Guibert
 Le Fœil|-2.92|48.43|1186|Le Foeil
@@ -7405,15 +6349,9 @@ Préfailles|-2.22|47.13|1185|Prefailles
 Saint-Germain-sur-Avre|1.27|48.76|1185
 Béthisy-Saint-Martin|2.82|49.29|1184|Bethisy-Saint-Martin
 Cavan|-3.35|48.67|1184
-Curgies|3.60|50.33|1184
-Feuchy|2.84|50.29|1184
 Jenlain|3.63|50.31|1184
 Lanvénégen|-3.54|48.00|1184|Lanvenegen
-Diesen|6.68|49.18|1183
-Oinville-sur-Montcient|1.85|49.03|1183
 Villeneuve-sur-Bellot|3.34|48.86|1183
-Augy|3.61|47.77|1182
-Fouquières-lès-Béthune|2.61|50.52|1182|Fouquieres-les-Bethune
 Mont-de-Lans|6.13|45.04|1182
 Monteils|1.58|44.17|1182
 Polminhac|2.58|44.95|1182
@@ -7424,24 +6362,19 @@ Saint-Mathieu|0.76|45.71|1181
 Vion|-0.24|47.82|1181
 Aigre|0.01|45.89|1180
 Aiserey|5.16|47.17|1180
-Aspach-le-Haut|7.13|47.78|1180
 Creys-Mépieu|5.48|45.73|1180|Creys-Mepieu
 Pléhédel|-3.01|48.70|1180|Plehedel
 Saint-Vincent-sur-Oust|-2.15|47.70|1180
-Savasse|4.78|44.60|1180
 Villecroze|6.28|43.58|1180
 Kertzfeld|7.57|48.38|1179
 Moult|-0.16|49.11|1179
 Saint-Germain-de-Lusignan|-0.46|45.45|1179
 Saint-Julien-des-Landes|-1.71|46.64|1179
-Saint-Laurent|4.77|49.76|1179
 Saint-Morillon|-0.50|44.65|1179
-Beaucé|-1.16|48.34|1178|Beauce
 Le Crest|3.13|45.69|1178
 Molinet|3.94|46.47|1178
 Bennwihr|7.32|48.14|1177
 Béruges|0.21|46.57|1177|Beruges
-Corneville-sur-Risle|0.59|49.34|1177
 Gros-Réderching|7.22|49.07|1177|Gros-Rederching
 Neulise|4.18|45.90|1177
 Saint-Jean-d'Aulps|6.65|46.23|1177
@@ -7456,7 +6389,6 @@ Ciré-d'Aunis|-0.93|46.06|1175|Cire-d'Aunis
 Herbault|1.14|47.61|1175
 Saint-Martin sous Mouzeuil|-0.99|46.46|1175
 Kernilis|-4.42|48.57|1174
-Lézigneux|4.07|45.57|1174|Lezigneux
 Mareuil|0.45|45.45|1174
 Pontenx-les-Forges|-1.12|44.24|1174
 Saint-Martin-Belle-Roche|4.86|46.38|1174
@@ -7465,7 +6397,6 @@ Châtres-sur-Cher|1.91|47.27|1173|Chatres-sur-Cher
 Courçon|-0.81|46.24|1173|Courcon
 Dampierre-en-Burly|2.52|47.76|1173
 La Barthe-de-Neste|0.38|43.08|1173
-La Méaugon|-2.84|48.50|1173|La Meaugon
 Sainte-Lizaigne|2.02|47.01|1173
 Villegouge|-0.31|44.97|1173
 Épinouze|4.93|45.31|1173|Epinouze
@@ -7473,18 +6404,14 @@ Catenoy|2.51|49.37|1172
 Chaillac|1.30|46.43|1172
 Hauville|0.77|49.40|1172
 Laure-Minervois|2.52|43.27|1172
-Manéglise|0.26|49.57|1172|Maneglise
 Saint-Denis-d'Oléron|-1.38|46.03|1172|Saint-Denis-d'Oleron
 Saint-Maxire|-0.48|46.40|1172
 Sonzay|0.46|47.53|1172
-Trémery|6.22|49.25|1172|Tremery
 Civens|4.25|45.78|1171
 Combrand|-0.69|46.86|1171
 Deville|4.71|49.88|1171
-La Cluse-et-Mijoux|6.38|46.88|1171
 Lamarche|5.78|48.07|1171
 Longchamp|5.29|47.26|1171
-Saint-Cyr|4.73|45.25|1171
 Serrières|4.76|45.32|1171|Serrieres
 Cartignies|3.84|50.09|1170
 Gerde|0.17|43.06|1170
@@ -7493,52 +6420,39 @@ La Bridoire|5.74|45.53|1170
 La Madeleine-de-Nonancourt|1.20|48.77|1170
 Chamboulive|1.70|45.43|1169
 Jeanménil|6.69|48.34|1169|Jeanmenil
-La Garde-Adhémar|4.76|44.40|1169|La Garde-Adhemar
 Congénies|4.16|43.78|1168|Congenies
 Coësmes|-1.44|47.88|1168|Coesmes
 Hargarten-aux-Mines|6.61|49.22|1168
-Hérouvillette|-0.24|49.22|1168|Herouvillette
 Peyrat-de-Bellac|1.04|46.14|1168
 Félines|4.73|45.32|1167|Felines
 La Regrippière|-1.18|47.18|1167|La Regrippiere
 Lantic|-2.88|48.61|1167
 Saint-Senoux|-1.79|47.90|1167
 Aschères-le-Marché|2.01|48.11|1166|Ascheres-le-Marche
-Kersaint-Plabennec|-4.37|48.47|1166
 Vélines|0.11|44.86|1166|Velines
-Altorf|7.53|48.52|1165
 Cambremer|0.05|49.15|1165
-Farnay|4.58|45.50|1165
 Gonneville-la-Mallet|0.22|49.64|1165
 Guéreins|4.77|46.10|1165|Guereins
 La Chapelle-du-Genêt|-1.02|47.18|1165|La Chapelle-du-Genet
 Maché|-1.69|46.76|1165|Mache
-Marboué|1.33|48.11|1165|Marboue
 Sorges|0.87|45.31|1165
 Tencin|5.96|45.31|1165
 Caro|-2.32|47.86|1164
 Chênehutte-Trèves-Cunault|-0.16|47.31|1164|Chenehutte-Treves-Cunault
-Don|2.92|50.55|1164
 Eyvigues-et-Eybènes|1.35|44.93|1164|Eyvigues-et-Eybenes
 Grambois|5.59|43.76|1164
 La Gouesnière|-1.90|48.60|1164|La Gouesniere
-Rolleville|0.21|49.58|1164
 Saint-Amant-de-Boixe|0.13|45.80|1164
 Chalo-Saint-Mars|2.06|48.42|1163
 Launac|1.18|43.74|1163
-Lyaud|6.53|46.34|1163
-Poses|1.24|49.31|1163
-Isques|1.65|50.67|1162
 La Boissière-des-Landes|-1.46|46.56|1162|La Boissiere-des-Landes
 Vieille-Église|2.08|50.93|1162|Vieille-Eglise
 La Jubaudière|-0.89|47.17|1161|La Jubaudiere
-Louzy|-0.19|47.01|1161
 Montmacq|2.90|49.48|1161
 Souraïde|-1.48|43.34|1161|Souraide
 Vacquiers|1.48|43.78|1161
 Vitteaux|4.54|47.40|1161
 Walbourg|7.79|48.89|1161
-Aulnay-sur-Mauldre|1.84|48.93|1160
 Nébian|3.43|43.61|1160|Nebian
 Névian|2.90|43.21|1160|Nevian
 Rivière|2.69|50.23|1160|Riviere
@@ -7556,10 +6470,8 @@ Droue-sur-Drouette|1.70|48.60|1158
 Flogny-la-Chapelle|3.87|47.95|1158
 Fort-Mahon-Plage|1.56|50.34|1158
 Mézières-en-Brenne|1.21|46.82|1158|Mezieres-en-Brenne
-Saint-Planchers|-1.53|48.82|1158
 Tôtes|1.05|49.68|1158|Totes
 Batilly|5.97|49.17|1157
-Chalifert|2.77|48.89|1157
 Quéménéven|-4.12|48.11|1157|Quemeneven
 Salles-Curan|2.79|44.18|1157
 Souprosse|-0.71|43.79|1157
@@ -7567,7 +6479,6 @@ Thiron Gardais|0.98|48.32|1157
 Vieille-Brioude|3.40|45.26|1157
 Lalevade-d'Ardèche|4.32|44.65|1156|Lalevade-d'Ardeche
 Le Pizou|0.06|45.03|1156
-Maillot|3.31|48.18|1156
 Vertheuil|-0.83|45.25|1156
 Breuschwickersheim|7.60|48.58|1155
 Champenoux|6.35|48.74|1155
@@ -7575,11 +6486,7 @@ Clion|1.23|46.94|1155
 Lepuix|6.81|47.76|1155
 Silly-le-Long|2.79|49.11|1155
 Souesmes|2.17|47.46|1155
-Wandignies-Hamage|3.31|50.40|1155
 Aspet|0.80|43.01|1154
-Ennetières-en-Weppes|2.94|50.64|1154|Ennetieres-en-Weppes
-Villeneuve-la-Rivière|2.80|42.69|1154|Villeneuve-la-Riviere
-Villiers-le-Bâcle|2.12|48.73|1154|Villiers-le-Bacle
 La Séauve-sur-Semène|4.25|45.30|1153|La Seauve-sur-Semene
 Lavalette|2.27|43.18|1153
 Meysse|4.72|44.61|1153
@@ -7587,11 +6494,9 @@ Pouru-Saint-Remy|5.08|49.68|1153
 Saint-Léger-de-Montbrun|-0.13|47.00|1153|Saint-Leger-de-Montbrun
 Salviac|1.26|44.68|1153
 Bidache|-1.14|43.48|1152
-Martinvast|-1.66|49.60|1152
 Neung-sur-Beuvron|1.81|47.53|1152
 Saint-Germain-les-Belles|1.50|45.62|1152
 Saint-Julien-Molin-Molette|4.62|45.32|1152
-Saint-Sauveur-sur-École|2.55|48.50|1152|Saint-Sauveur-sur-Ecole
 Tercis-les-Bains|-1.11|43.67|1152
 Roz-Landrieux|-1.82|48.54|1151
 Antonne|0.83|45.21|1150
@@ -7607,17 +6512,14 @@ Connantre|3.92|48.73|1149
 Curgy|4.38|46.99|1149
 Flaviac|4.67|44.75|1149
 Montenois|6.67|47.49|1149
-Montigny|1.00|49.46|1149
 Oberhergheim|7.40|47.97|1149
 Saint-Martin-du-Frêne|5.55|46.14|1149|Saint-Martin-du-Frene
 Grignols|-0.04|44.39|1148
 La Chapelle-Saint-Florent|-1.06|47.33|1148
 Marcorignan|2.92|43.23|1148
-Pusey|6.13|47.65|1148
 Restigné|0.23|47.28|1148|Restigne
 Rougiers|5.85|43.39|1148
 Allouville-Bellefosse|0.68|49.60|1147
-Coudekerque-Village|2.42|51.00|1147
 Festubert|2.74|50.54|1147
 Le Châtelet|2.28|46.64|1147|Le Chatelet
 Robecq|2.56|50.60|1147
@@ -7635,7 +6537,6 @@ Montjoire|1.53|43.77|1145
 Sainte-Honorine-du-Fay|-0.49|49.08|1145
 Soultzeren|7.10|48.06|1145
 Tauxigny|0.83|47.21|1145
-Vénéjan|4.66|44.20|1145|Venejan
 Bouilly|4.00|48.20|1144
 Peipin|5.96|44.14|1144
 Saint-Jean-des-Champs|-1.46|48.83|1144
@@ -7644,8 +6545,6 @@ Blainville-Crevon|1.30|49.50|1143
 Condat|2.76|45.34|1143
 Droué|1.08|48.04|1143|Droue
 Fréjairolles|2.23|43.88|1143|Frejairolles
-Orsan|4.67|44.13|1143
-Ouches|3.99|46.02|1143
 Serrières-de-Briord|5.45|45.81|1143|Serrieres-de-Briord
 Tanlay|4.09|47.84|1143
 Commer|-0.62|48.24|1142
@@ -7653,13 +6552,11 @@ Cours-les-Barres|3.03|47.03|1142
 Griesheim-sur-Souffel|7.67|48.64|1142
 Lalbenque|1.55|44.34|1142
 Le Ménil|6.78|47.90|1142|Le Menil
-Sahurs|0.94|49.36|1142
 Saint-Michel-l'Observatoire|5.72|43.91|1142
 Cheux|-0.53|49.17|1141
 Hambye|-1.26|48.95|1141
 Kédange-sur-Canner|6.34|49.31|1141|Kedange-sur-Canner
 Québriac|-1.83|48.35|1141|Quebriac
-Sainte-Agnès|7.46|43.80|1141|Sainte-Agnes
 Salignac-Eyvigues|1.32|44.97|1141
 Vaugrigneuse|2.12|48.60|1141
 Barbechat|-1.29|47.28|1140
@@ -7671,7 +6568,6 @@ Belle-Isle-en-Terre|-3.40|48.54|1139
 Celle-Lévescault|0.19|46.42|1139|Celle-Levescault
 Désaignes|4.52|44.99|1139|Desaignes
 Naours|2.28|50.04|1139
-Bout-du-Pont-de-Larn|2.40|43.50|1138
 La Vraie-Croix|-2.54|47.69|1138
 Le Vieux-Marché|-3.45|48.60|1138|Le Vieux-Marche
 Longchaumois|5.93|46.46|1138
@@ -7680,19 +6576,14 @@ Saint-Même-le-Tenu|-1.79|47.02|1138|Saint-Meme-le-Tenu
 Fromelennes|4.86|50.12|1137
 Néville|0.71|49.82|1137|Neville
 Saint-Cernin|2.42|45.06|1137
-Saint-Cyr-sur-le-Rhône|4.85|45.52|1137|Saint-Cyr-sur-le-Rhone
 Meyenheim|7.36|47.91|1136
-Saint-Perreux|-2.11|47.67|1136
 Fillé|0.13|47.90|1135|Fille
 Saint-Martin-de-la-Place|-0.15|47.32|1135
-Thiverny|2.44|49.25|1135
 Vacqueyras|4.98|44.14|1135
 Dingsheim|7.67|48.63|1134
 Neuwiller-lès-Saverne|7.41|48.83|1134|Neuwiller-les-Saverne
 Saint-Aubin-en-Bray|1.88|49.42|1134
-Sand|7.61|48.38|1134
 Winnezeele|2.55|50.84|1134
-Antran|0.54|46.85|1133
 Darnieulles|6.35|48.20|1133
 Epiniac|-1.70|48.51|1133
 Gray-la-Ville|5.57|47.44|1133
@@ -7702,35 +6593,22 @@ Plouëc-du-Trieux|-3.20|48.68|1133|Plouec-du-Trieux
 Seigy|1.40|47.26|1133
 Vaulx-Vraucourt|2.91|50.15|1133
 Cercoux|-0.21|45.13|1132
-Gouvernes|2.69|48.86|1132
 Saint-Marc-Jaumegarde|5.52|43.55|1132
-Vecoux|6.64|47.98|1132
-Aspach-le-Bas|7.15|47.76|1131
 Auxon-Dessous|5.95|47.30|1131
-Chancenay|4.99|48.67|1131
 Les Loges|0.28|49.70|1131
 Mervent|-0.76|46.52|1131
 Plumieux|-2.58|48.10|1131
 Pragoulin|3.39|46.05|1131
 Rauzan|-0.13|44.78|1131
-Roumare|0.97|49.51|1131
-Argancy|6.20|49.20|1130
-Beuvillers|0.25|49.13|1130
-Fontaine-au-Pire|3.38|50.13|1130
 Juillac|1.32|45.32|1130
 La Courtine|2.26|45.70|1130
 Maxilly-sur-Léman|6.63|46.40|1130|Maxilly-sur-Leman
 Pierre-Buffière|1.36|45.69|1130|Pierre-Buffiere
-Villeneuve-les-Sablons|2.08|49.24|1130
 Cazères-sur-l'Adour|-0.32|43.76|1129|Cazeres-sur-l'Adour
-Férolles-Attilly|2.63|48.73|1129|Ferolles-Attilly
 Ginestas|2.87|43.27|1129
-Holtzwihr|7.42|48.11|1129
 Linards|1.53|45.70|1129
 Lopérec|-4.05|48.28|1129|Loperec
-Clary|3.40|50.08|1128
 Grésy-sur-Isère|6.25|45.60|1128|Gresy-sur-Isere
-Marcey-les-Grèves|-1.39|48.70|1128|Marcey-les-Greves
 Minihy-Tréguier|-3.23|48.78|1128|Minihy-Treguier
 Villiers-Saint-Georges|3.41|48.65|1128
 Yves|-1.05|46.02|1128
@@ -7741,14 +6619,11 @@ Saint-Vincent-sur-Graon|-1.39|46.52|1127
 Saubion|-1.35|43.67|1127
 Beaulieu-sur-Layon|-0.59|47.31|1126
 Capvern|0.32|43.10|1126
-Chevry|6.04|46.28|1126
 Coutouvre|4.21|46.07|1126
 La Celle-Saint-Avant|0.60|47.02|1126
 Bréauté|0.40|49.63|1125|Breaute
 Dun-le-Palestel|1.67|46.31|1125
 Marigny-Brizay|0.38|46.75|1125
-Ruffey-lès-Echirey|5.08|47.37|1125|Ruffey-les-Echirey
-Saint-Quentin-sur-le-Homme|-1.32|48.65|1125
 Broût-Vernet|3.27|46.19|1124|Brout-Vernet
 Collonges|5.91|46.14|1124
 Jaujac|4.26|44.64|1124
@@ -7767,13 +6642,11 @@ La Dominelais|-1.69|47.76|1123
 Mouleydier|0.60|44.86|1123
 Allanche|2.93|45.23|1122
 Charentay|4.68|46.09|1122
-Chassagny|4.73|45.61|1122
 Gironde-sur-Dropt|-0.08|44.58|1122
 La Jumellière|-0.73|47.28|1122|La Jumelliere
 Preuilly-sur-Claise|0.93|46.85|1122
 Saint-Just-de-Claix|5.28|45.08|1122
 Salagnon|5.36|45.67|1122
-Villeneuve-la-Comptal|1.92|43.29|1122
 Blamont|6.85|47.39|1121
 Montmartin-sur-Mer|-1.53|48.99|1121
 Raedersheim|7.28|47.89|1121
@@ -7781,22 +6654,14 @@ Sergines|3.26|48.34|1121
 Sisco|9.43|42.80|1121
 Épehy|3.13|50.00|1121|Epehy
 Bourgneuf|-1.02|46.17|1120
-Montauville|6.02|48.90|1120
 Tonquédec|-3.40|48.67|1120|Tonquedec
-Hauteville-lès-Dijon|4.99|47.37|1119|Hauteville-les-Dijon
 Langoat|-3.28|48.75|1119
-Niderviller|7.11|48.71|1119
 Portel-des-Corbières|2.92|43.05|1119|Portel-des-Corbieres
 Saint-Lattier|5.20|45.09|1119
 Vaiges|-0.48|48.04|1119
-Wingersheim|7.63|48.72|1119
-Bourguébus|-0.30|49.12|1118|Bourguebus
-Saint-Aubin-d'Arquenay|-0.29|49.26|1118
 Villandry|0.51|47.34|1118
 Avèze|3.60|43.97|1117|Aveze
 Cahagnes|-0.77|49.07|1117
-Fublaines|2.94|48.94|1117
-Gœulzin|3.10|50.32|1117|Goeulzin
 Nomeny|6.23|48.89|1117
 Pesmes|5.57|47.28|1117
 Seboncourt|3.48|49.95|1117
@@ -7810,19 +6675,14 @@ Cléden-Poher|-3.67|48.24|1115|Cleden-Poher
 Lasalle|3.85|44.05|1115
 Saint-Martin-de-Hinx|-1.27|43.58|1115
 Vicq-sur-Breuilh|1.38|45.65|1115
-Ansouis|5.46|43.74|1114
 Gespunsart|4.83|49.82|1114
 Saint-Piat|1.58|48.55|1114
 Sansac-de-Marmiesse|2.35|44.88|1114
 Uxem|2.48|51.02|1114
 Wimmenau|7.42|48.91|1114
 Chaleins|4.81|46.03|1113
-Esches|2.17|49.22|1113
 La Meilleraye-de-Bretagne|-1.40|47.56|1113
-Mauves|4.83|45.04|1113
-Nointot|0.48|49.60|1113
 Avrechy|2.43|49.45|1112
-Capdenac|2.07|44.58|1112
 Cublize|4.38|46.02|1112
 Joux-la-Ville|3.86|47.62|1112
 Molières|1.36|44.19|1112|Molieres
@@ -7833,10 +6693,8 @@ Vielmur-sur-Agout|2.10|43.62|1112
 Gardouch|1.68|43.39|1111
 Puyoô|-0.91|43.53|1111|Puyoo
 La Bastide-des-Jourdans|5.63|43.79|1110
-Ognes|3.19|49.61|1110
 Pinet|3.51|43.41|1110
 Theizé|4.62|45.94|1110|Theize
-Berrwiller|7.22|47.85|1109
 Chaource|4.14|48.06|1109
 Domgermain|5.83|48.64|1109
 Holving|6.97|49.01|1109
@@ -7845,23 +6703,17 @@ Metzeral|7.07|48.01|1109
 Saint-Joseph-de-Rivière|5.70|45.38|1109|Saint-Joseph-de-Riviere
 Chaumont-sur-Tharonne|1.91|47.61|1108
 Moussac|4.23|43.98|1108
-Radinghem-en-Weppes|2.91|50.62|1108
 Seugy|2.39|49.12|1108
 Solignac-sur-Loire|3.89|44.97|1108
-Arbus|-0.51|43.33|1107
-Clermont-Créans|-0.01|47.72|1107|Clermont-Creans
 Clerval|6.50|47.39|1107
 Cuffy|3.05|46.96|1107
 Fampoux|2.87|50.30|1107
 Igney|6.40|48.27|1107
 La Flamengrie|3.92|50.00|1107
-Saint-Sylvestre-Cappel|2.56|50.78|1107
 Aumont-Aubrac|3.28|44.72|1106
 Saint-Jean-de-Sixt|6.41|45.92|1106
-Toulon-sur-Allier|3.36|46.52|1106
 Vigny|1.93|49.08|1106
 Ville-sous-Anjou|4.85|45.37|1106
-Châtillon-sur-Cluses|6.58|46.09|1105|Chatillon-sur-Cluses
 Les Fourgs|6.40|46.83|1105
 Loivre|3.98|49.35|1105
 Montrem|0.59|45.13|1105
@@ -7870,8 +6722,6 @@ Noaillan|-0.37|44.48|1105
 Peyrilhac|1.13|45.95|1105
 Plouray|-3.39|48.15|1105
 Saint-Martin-des-Besaces|-0.84|49.01|1105
-Sauverny|6.12|46.32|1105
-Vaux-en-Bugey|5.35|45.93|1105
 Boiscommun|2.38|48.04|1104
 Lamarque|-0.72|45.10|1104
 Puichéric|2.62|43.22|1104|Puicheric
@@ -7883,12 +6733,10 @@ Creissan|3.01|43.37|1103
 Diges|3.40|47.73|1103
 Nuillé-sur-Vicoin|-0.78|47.99|1103|Nuille-sur-Vicoin
 Préchac|-0.35|44.40|1103|Prechac
-Russange|5.95|49.48|1103
 Ver-sur-Launette|2.68|49.10|1103
 Bray-en-Val|2.37|47.83|1102
 Moussy-le-Vieux|2.62|49.05|1102
 Verzenay|4.15|49.16|1102
-Alissas|4.63|44.71|1101
 Charenton-du-Cher|2.64|46.73|1101
 Le Monêtier-les-Bains|6.51|44.98|1101|Le Monetier-les-Bains
 Luceau|0.40|47.71|1101
@@ -7900,19 +6748,16 @@ Belle-Plagne|6.71|45.51|1100
 Berric|-2.52|47.63|1100
 Boofzheim|7.68|48.33|1100
 Fontaine-la-Guyon|1.31|48.47|1100
-Nevoy|2.58|47.72|1100
 Payzac|1.22|45.40|1100
 Savigné-sur-Lathan|0.32|47.44|1100|Savigne-sur-Lathan
 Villes-sur-Auzon|5.23|44.06|1100
 Galluis|1.79|48.80|1099
 La Fouillade|2.04|44.23|1099
 Leymen|7.49|47.50|1099
-Wardrecques|2.34|50.71|1099
 Ansauvillers|2.39|49.57|1098
 Boynes|2.36|48.12|1098
 Saint-Agnant-de-Versillat|1.51|46.28|1098
 Villefranche-d'Albigeois|2.33|43.90|1098
-Éterville|-0.43|49.14|1098|Eterville
 Beuzec-Cap-Sizun|-4.51|48.08|1097
 Gœrsdorf|7.77|48.95|1097
 Le Vivier-sur-Mer|-1.78|48.60|1097
@@ -7920,9 +6765,6 @@ Saint-Bris-le-Vineux|3.65|47.74|1097
 Touquin|3.01|48.73|1097
 Widensolen|7.48|48.06|1097
 Chassors|-0.21|45.70|1096
-Irmstett|7.48|48.59|1096
-Mézières-en-Drouais|1.42|48.72|1096|Mezieres-en-Drouais
-Neaufles-Saint-Martin|1.73|49.28|1096
 Vermand|3.15|49.88|1096
 Aydoilles|6.57|48.21|1095
 Bussière-Dunoise|1.76|46.26|1095|Bussiere-Dunoise
@@ -7946,15 +6788,12 @@ Le Luart|0.59|48.07|1093
 Saint-Hélen|-1.96|48.47|1093|Saint-Helen
 Surtainville|-1.81|49.46|1093
 Thilay|4.81|49.87|1093
-Artres|3.54|50.29|1092
 Chermignac|-0.67|45.69|1092
 Pont-Saint-Pierre|1.28|49.34|1092
 Valleraugue|3.64|44.08|1092
 La Salle-et-Chapelle-Aubry|-0.98|47.25|1091
 Laroquebrou|2.19|44.97|1091
 Mortrée|0.08|48.64|1091|Mortree
-Noizay|0.89|47.42|1091
-Ranchicourt|2.56|50.44|1091
 Trangé|0.11|48.03|1091|Trange
 Dessenheim|7.49|47.98|1090
 Francheleins|4.81|46.07|1090
@@ -7967,9 +6806,7 @@ Soumoulou|-0.19|43.27|1090
 Ancy-le-Franc|4.16|47.78|1089
 Ballots|-1.05|47.89|1089
 Berneval-le-Grand|1.19|49.95|1089
-Cézy|3.34|47.99|1089|Cezy
 Giroussens|1.78|43.76|1089
-Manneville-sur-Risle|0.55|49.35|1089
 Marcillac|-0.52|45.27|1089
 Mimbaste|-0.97|43.65|1089
 Nesles|1.66|50.63|1089
@@ -7985,15 +6822,11 @@ Saint-Perdon|-0.59|43.87|1087
 Vielle-Saint-Girons|-1.30|43.95|1087
 Azille|2.66|43.28|1086
 Cély|2.53|48.46|1086|Cely
-Kuntzig|6.24|49.35|1086
 Muron|-0.83|46.04|1086
 Saint-Genis-de-Saintonge|-0.57|45.48|1086
 Brion|-0.16|47.44|1085
-Criquebeuf-sur-Seine|1.10|49.31|1085
 Le Perréon|4.60|46.06|1085|Le Perreon
-Nesles-la-Montagne|3.43|49.02|1085
 Ponchon|2.20|49.35|1085
-Quincey|6.19|47.61|1085
 Sancey-le-Grand|6.58|47.29|1085
 Sarrewerden|7.08|48.92|1085
 Algolsheim|7.56|48.01|1084
@@ -8020,7 +6853,6 @@ Gouarec|-3.18|48.23|1081
 Jans|-1.61|47.62|1081
 Mazet-Saint-Voy|4.24|45.05|1081
 Rilly-la-Montagne|4.05|49.17|1081
-Saint-Eusèbe|4.46|46.71|1081|Saint-Eusebe
 Saint-Maurice-la-Clouère|0.41|46.38|1081|Saint-Maurice-la-Clouere
 Baguer-Pican|-1.70|48.55|1080
 Cauterets|-0.11|42.89|1080
@@ -8030,13 +6862,11 @@ Lucéram|7.36|43.88|1080|Luceram
 Meilhan|-0.71|43.86|1080
 Pietrosella|8.85|41.84|1080
 Tournes|4.64|49.80|1080
-Zimmersheim|7.39|47.72|1080
 Paillet|-0.36|44.69|1079
 Vimory|2.69|47.95|1079
 Castillon-du-Gard|4.55|43.97|1078
 La Chapelle-Achard|-1.65|46.59|1078
 Monterfil|-1.98|48.07|1078
-Omissy|3.31|49.88|1078
 Saint-Julien-en-Saint-Alban|4.70|44.75|1078
 Tercé|0.56|46.52|1078|Terce
 Villebois|5.43|45.85|1078
@@ -8050,13 +6880,9 @@ Innenheim|7.57|48.50|1076
 Meursac|-0.81|45.65|1076
 Pompignan|1.31|43.82|1076
 Romagny|-0.97|48.64|1076
-Roncherolles-sur-le-Vivier|1.18|49.47|1076
-Saint-Crépin-Ibouvillers|2.08|49.26|1076|Saint-Crepin-Ibouvillers
 Saint-Pouange|4.04|48.23|1076
 Solgne|6.29|48.97|1076
-Vert-en-Drouais|1.29|48.76|1076
 Wargnies-le-Grand|3.66|50.31|1076
-Capdenac-Gare|2.08|44.58|1075
 Chamarande|2.22|48.52|1075
 Champignelles|3.07|47.78|1075
 Laval-Pradel|4.07|44.21|1075
@@ -8073,13 +6899,10 @@ Sainte-Hélène-sur-Isère|6.32|45.61|1074|Sainte-Helene-sur-Isere
 Savigny-en-Sancerre|2.81|47.44|1074
 Thérouanne|2.26|50.64|1074|Therouanne
 Annot|6.67|43.97|1073
-Courcelles-lès-Montbéliard|6.78|47.50|1073|Courcelles-les-Montbeliard
 Lézan|4.05|44.01|1073|Lezan
-Touvre|0.26|45.66|1073
 Chemazé|-0.78|47.79|1072|Chemaze
 Foucarmont|1.57|49.85|1072
 Garidech|1.56|43.71|1072
-Hauterive|3.45|46.09|1072
 La Ferté-Imbault|1.95|47.38|1072|La Ferte-Imbault
 Mareuil-sur-Cher|1.33|47.29|1072
 Molac|-2.44|47.73|1072
@@ -8091,7 +6914,6 @@ Brasparts|-3.96|48.30|1071
 Cormicy|3.90|49.37|1071
 Ferrals-les-Corbières|2.73|43.15|1071|Ferrals-les-Corbieres
 Juvigny-sous-Andaine|-0.51|48.55|1071
-Saint-Fiacre-sur-Maine|-1.42|47.14|1071
 Vairé|-1.76|46.60|1071|Vaire
 Allègre|3.71|45.20|1070|Allegre
 Châtillon-en-Bazois|3.66|47.05|1070|Chatillon-en-Bazois
@@ -8099,57 +6921,43 @@ Frahier-et-Chatebier|6.75|47.67|1070
 Peyriac-Minervois|2.57|43.29|1070
 Saint-Mexant|1.66|45.29|1070
 Vinsobres|5.06|44.33|1070
-Bergholtz|7.25|47.92|1069
-Fontenay|0.18|49.56|1069
 La Meauffe|-1.11|49.18|1069
-Lavoux|0.53|46.60|1069
 Montrodat|3.33|44.55|1069
 Parçay-les-Pins|0.16|47.44|1069|Parcay-les-Pins
 Sablonceaux|-0.89|45.72|1069
-Saint-Nicolas-de-la-Taille|0.47|49.51|1069
 Verzy|4.16|49.15|1069
 Cerdon|2.36|47.64|1068
 Grainville-la-Teinturière|0.64|49.75|1068|Grainville-la-Teinturiere
 La Remaudière|-1.24|47.24|1068|La Remaudiere
 Larchamp|-1.00|48.36|1068
-Norroy-lès-Pont-à-Mousson|6.03|48.93|1068|Norroy-les-Pont-a-Mousson
 Saint-Clément-des-Levées|-0.18|47.33|1068|Saint-Clement-des-Levees
 Saint-Jean-de-Soudain|5.43|45.57|1068
 Saint-Lary-Soulan|0.32|42.82|1068
 Talmas|2.33|50.03|1068
 Trédarzec|-3.20|48.79|1068|Tredarzec
-Beuzeville-la-Grenier|0.43|49.59|1067
 Ginasservis|5.85|43.67|1067
-La Chapelle-Réanville|1.38|49.10|1067|La Chapelle-Reanville
 Mirandol-Bourgnounac|2.17|44.14|1067
 Requeil|0.16|47.78|1067
 Saint-Jean-sur-Veyle|4.92|46.26|1067
 Saint-Sorlin-en-Bugey|5.37|45.89|1067
-Viennay|-0.24|46.69|1067
 Bilieu|5.54|45.45|1066
 Nancray|6.18|47.25|1066
 Boussières|5.90|47.16|1065|Boussieres
 Jebsheim|7.48|48.12|1065
-Magny-Vernois|6.48|47.67|1065
-Saint-Alexandre|4.62|44.23|1065
 Irvillac|-4.21|48.37|1064
 Marsanne|4.88|44.64|1064
 Neuvy-Sautour|3.79|48.04|1064
 Ravenel|2.50|49.52|1064
-Toutainville|0.47|49.36|1064
 Chaumont-sur-Loire|1.19|47.48|1063
 Jegun|0.46|43.76|1063
 La Roche-Derrien|-3.26|48.75|1063
 Lantosque|7.31|43.97|1063
-Le Broc|7.17|43.81|1063
 Mazières-de-Touraine|0.43|47.38|1063|Mazieres-de-Touraine
 Saint-Christophe-Vallon|2.41|44.47|1063
 Durrenbach|7.77|48.90|1062
 La Boussac|-1.66|48.51|1062
 Martizay|1.04|46.81|1062
 Ménerbes|5.21|43.83|1062|Menerbes
-Pocé-les-Bois|-1.25|48.12|1062|Poce-les-Bois
-Saint-Baudelle|-0.64|48.28|1062
 Saint-Père-sur-Loire|2.37|47.77|1062|Saint-Pere-sur-Loire
 Vendegies-sur-Écaillon|3.51|50.26|1062|Vendegies-sur-Ecaillon
 Furdenheim|7.56|48.61|1061
@@ -8166,12 +6974,10 @@ Bouzy-la-Forêt|2.38|47.85|1059|Bouzy-la-Foret
 Louvie-Juzon|-0.42|43.09|1059
 Mallemoisson|6.13|44.05|1059
 Neuvic-Entier|1.61|45.72|1059
-Quillebeuf-sur-Seine|0.53|49.47|1059
 Saint-André-sur-Vieux-Jonc|5.15|46.16|1059|Saint-Andre-sur-Vieux-Jonc
 Saint-Aupre|5.67|45.40|1059
 Saint-Gengoux-le-National|4.66|46.61|1059
 Saint-Usuge|5.25|46.68|1059
-Thun-Saint-Amand|3.45|50.47|1059
 Dompierre-sur-Veyle|5.20|46.07|1058
 Estivareilles|2.62|46.43|1058
 Job|3.75|45.62|1058
@@ -8180,8 +6986,6 @@ Sault-Brénaz|5.40|45.86|1058|Sault-Brenaz
 Ayguemorte-les-Graves|-0.48|44.71|1057
 Camarès|2.88|43.82|1057|Camares
 Cruet|6.09|45.53|1057
-Malintrat|3.19|45.82|1057
-Thiverval-Grignon|1.92|48.85|1057
 Thueyts|4.22|44.68|1057
 Bouvesse-Quirieu|5.41|45.79|1056
 Chantelle|3.15|46.24|1056
@@ -8201,29 +7005,20 @@ Mouliets-et-Villemartin|-0.02|44.83|1054
 Payns|3.98|48.38|1054
 Saint-Pierre-en-Val|1.45|50.02|1054
 Fleury-la-Vallée|3.45|47.87|1053|Fleury-la-Vallee
-Gometz-la-Ville|2.13|48.67|1053
 Montségur-sur-Lauzon|4.85|44.36|1053|Montsegur-sur-Lauzon
 Asnières-sur-Nouère|0.05|45.71|1052|Asnieres-sur-Nouere
-Bignoux|0.47|46.60|1052
-Bonnefamille|5.12|45.60|1052
 Branne|-0.19|44.83|1052
 Lamure-sur-Azergues|4.49|46.06|1052
 Roulans|6.23|47.32|1052
 Wissant|1.66|50.89|1052
-Compertrix|4.35|48.94|1051
 Doulaincourt-Saucourt|5.20|48.32|1051
-Le Manoir|1.20|49.31|1051
-Saint-Cassien|5.55|45.36|1051
 Saint-Maurice-la-Souterraine|1.43|46.21|1051
-Saint-Senier-sous-Avranches|-1.33|48.68|1051
 Couterne|-0.42|48.51|1050
 Faverney|6.10|47.77|1050
 Hagenthal-le-Bas|7.48|47.52|1050
-Lozinghem|2.50|50.52|1050
 Lucenay-lès-Aix|3.48|46.70|1050|Lucenay-les-Aix
 Rumersheim-le-Haut|7.52|47.85|1050
 Villenouvelle|1.66|43.44|1050
-Armoy|6.52|46.35|1049
 Corpeau|4.75|46.93|1049
 Gondrin|0.24|43.88|1049
 Mont|-0.65|43.43|1049
@@ -8239,7 +7034,6 @@ Laurens|3.20|43.52|1048
 Pancé|-1.66|47.88|1048|Pance
 Seissan|0.59|43.49|1048
 Étreillers|3.16|49.83|1048|Etreillers
-Chierry|3.43|49.04|1047
 Estrées|3.07|50.30|1047|Estrees
 Ferrette|7.31|47.49|1047
 Lucq-de-Béarn|-0.66|43.29|1047|Lucq-de-Bearn
@@ -8250,21 +7044,15 @@ Thélus|2.80|50.35|1047|Thelus
 Archettes|6.54|48.12|1046
 Aubiet|0.78|43.65|1046
 Dom-le-Mesnil|4.80|49.69|1046
-Orschwihr|7.23|47.93|1046
 Plounévézel|-3.59|48.29|1046|Plounevezel
 Saché|0.54|47.25|1046|Sache
-Fouquereuil|2.60|50.52|1045
 Freigné|-1.12|47.55|1045|Freigne
-La Vaupalière|1.00|49.49|1045|La Vaupaliere
 Moncontour|-0.02|46.88|1045
-Nogentel|3.40|49.02|1045
 Bailly-Carrois|2.99|48.58|1044
 Brigueuil|0.86|45.95|1044
 Montricoux|1.62|44.08|1044
-Sammeron|3.08|48.95|1044
 Villebret|2.64|46.27|1044
 Virieu-le-Grand|5.65|45.85|1044
-Andé|1.24|49.23|1043|Ande
 Aubie|-0.41|45.02|1043
 Campsas|1.33|43.90|1043
 Caumont|0.90|49.37|1043
@@ -8274,7 +7062,6 @@ Gy|5.81|47.41|1043
 Hombleux|2.99|49.74|1043
 Nohic|1.44|43.89|1043
 Saint-Quentin-de-Baron|-0.29|44.82|1043
-Ancône|4.73|44.58|1042|Ancone
 Bélâbre|1.16|46.55|1042|Belabre
 Châtenay-sur-Seine|3.09|48.42|1042|Chatenay-sur-Seine
 Courcité|-0.25|48.31|1042|Courcite
@@ -8289,38 +7076,27 @@ Morée|1.23|47.90|1041|Moree
 Pleudaniel|-3.14|48.77|1041
 Plumaugat|-2.24|48.26|1041
 Pérignac|-0.47|45.62|1041|Perignac
-Tillé|2.11|49.46|1041|Tille
-Yport|0.32|49.74|1041
 Cluis|1.75|46.54|1040
 Heudreville-sur-Eure|1.19|49.14|1040
-Horgues|0.09|43.19|1040
 Mirepeix|-0.25|43.19|1040
 Mécleuves|6.27|49.04|1040|Mecleuves
 Orchamps|5.66|47.15|1040
 Paulhaguet|3.51|45.21|1040
-Saint-Menges|4.93|49.74|1040
 Wassigny|3.60|50.01|1040
 Youx|2.80|46.14|1040
-Champagnier|5.73|45.11|1039
 Charentilly|0.61|47.47|1039
-Cornier|6.30|46.09|1039
 Quiers-sur-Bézonde|2.44|48.00|1039|Quiers-sur-Bezonde
 Changis-sur-Marne|3.02|48.96|1038
-Quinssaines|2.51|46.33|1038
 Roz-sur-Couesnon|-1.59|48.59|1038
-Saint-Georges-sur-Allier|3.24|45.71|1038
 Sigolsheim|7.30|48.13|1038
-Taillecourt|6.85|47.50|1038
 Toutlemonde|-0.77|47.06|1038
 Hiersac|0.00|45.67|1037
 Montjoie-en-Couserans|1.16|43.00|1037
 Neuvéglise|2.98|44.93|1037|Neuveglise
 Saint-Projet|0.36|45.74|1037
-Saint-Simon|2.49|44.96|1037
 Andance|4.80|45.24|1036
 Arbonne-la-Forêt|2.57|48.41|1036|Arbonne-la-Foret
 Bouttencourt|1.63|49.94|1036
-Bretteville|-1.53|49.65|1036
 Courlon-sur-Yonne|3.17|48.34|1036
 Quevauvillers|2.08|49.82|1036
 Saint-Python|3.48|50.19|1036
@@ -8329,12 +7105,8 @@ Marquion|3.09|50.21|1035
 Mont-Saint-Éloi|2.69|50.35|1035|Mont-Saint-Eloi
 Radon|0.10|48.50|1035
 Sonnay|4.90|45.36|1035
-Authie|-0.43|49.21|1034
 Beaumont-la-Ronce|0.67|47.57|1034
-Cambronne-lès-Clermont|2.40|49.33|1034|Cambronne-les-Clermont
 Cangey|1.06|47.47|1034
-Coudun|2.81|49.46|1034
-Lanquetot|0.53|49.59|1034
 Mortagne-sur-Gironde|-0.79|45.48|1034
 Oulins|1.47|48.86|1034
 Razès|1.34|46.03|1034|Razes
@@ -8342,15 +7114,11 @@ Socx|2.42|50.94|1034
 Ajain|2.00|46.21|1033
 Blénod-lès-Toul|5.84|48.60|1033|Blenod-les-Toul
 Gouézec|-3.97|48.17|1033|Gouezec
-Neufmoutiers-en-Brie|2.83|48.77|1033
 Puissalicon|3.24|43.46|1033
 Raon-aux-Bois|6.52|48.06|1033
-Tenteling|6.94|49.13|1033
 Venasque|5.15|44.00|1033
-Villetelle|4.14|43.73|1033
 Cargèse|8.60|42.14|1032|Cargese
 Cassagnes-Bégonhès|2.53|44.17|1032|Cassagnes-Begonhes
-Choisey|5.46|47.06|1032
 Claville|1.02|49.05|1032
 Gelles|2.76|45.77|1032
 Loupiac|-0.30|44.62|1032
@@ -8369,7 +7137,6 @@ Hardinghen|1.82|50.80|1030
 Hirtzfelden|7.45|47.91|1030
 Plauzat|3.15|45.62|1030
 Thorigné|-0.25|46.29|1030|Thorigne
-Villargondran|6.38|45.26|1030
 Étalans|6.27|47.15|1030|Etalans
 Conquereuil|-1.75|47.62|1029
 Doue|3.16|48.87|1029
@@ -8381,12 +7148,9 @@ Saint-Aubin-des-Bois|1.36|48.47|1029
 Saint-Martin-en-Campagne|1.22|49.96|1029
 Wiesviller|7.16|49.08|1029
 Beauvoir-de-Marc|5.08|45.52|1028
-Garnay|1.34|48.70|1028
-Landéhen|-2.54|48.43|1028|Landehen
 Parigné-le-Pôlin|0.11|47.85|1028|Parigne-le-Polin
 Triaize|-1.20|46.39|1028
 Bellenaves|3.08|46.20|1027
-Fronsac|-0.27|44.92|1027
 Marçon|0.51|47.71|1027|Marcon
 Nercillac|-0.25|45.72|1027
 Roscanvel|-4.55|48.32|1027
@@ -8394,16 +7158,12 @@ Saint-Amans-Valtoret|2.49|43.48|1027
 Saint-Usage|5.26|47.11|1027
 Virieu|5.48|45.48|1027
 Étainhus|0.31|49.57|1027|Etainhus
-Crisolles|3.01|49.62|1026
 Herry|2.95|47.22|1026
 Igon|-0.23|43.16|1026
 Jausiers|6.73|44.42|1026
-Le Gâvre|-1.75|47.52|1026|Le Gavre
-Saint-Martin-Lalande|2.02|43.30|1026
 Chissay-en-Touraine|1.13|47.34|1025
 Clinchamps-sur-Orne|-0.40|49.08|1025
 Colombiès|2.34|44.34|1025|Colombies
-Favières|2.77|48.76|1025|Favieres
 Fontaine-le-Dun|0.85|49.81|1025
 La Roche-des-Arnauds|5.96|44.56|1025
 Pannecé|-1.24|47.49|1025|Pannece
@@ -8415,36 +7175,26 @@ Bliesbruck|7.18|49.12|1024
 Cerisy-la-Salle|-1.28|49.03|1024
 Culhat|3.34|45.86|1024
 Gillonnay|5.29|45.39|1024
-Kerbach|6.97|49.17|1024
-Chamant|2.61|49.22|1023
 Crouy-en-Thelle|2.32|49.21|1023
 Larmor-Baden|-2.90|47.59|1023
 Le Malzieu-Ville|3.33|44.86|1023
 Lusanger|-1.59|47.68|1023
-Mazières-en-Mauges|-0.82|47.05|1023|Mazieres-en-Mauges
-Moye|5.91|45.88|1022
 Arnac-la-Poste|1.37|46.27|1021
 Corlay|-3.06|48.32|1021
 Landres|5.80|49.32|1021
 Lanouaille|1.14|45.39|1021
-Laval-en-Belledonne|5.93|45.25|1021
 Linguizzetta|9.47|42.26|1021
-Pasly|3.30|49.40|1021
-Saint-Brice|-0.28|45.69|1021
 Beauchamps|1.52|50.01|1020
 Béthencourt-sur-Mer|1.50|50.08|1020|Bethencourt-sur-Mer
 Gauriaguet|-0.40|45.04|1020
 Le Breuil-sur-Couze|3.26|45.47|1020
-Montreuil-sous-Pérouse|-1.24|48.15|1020|Montreuil-sous-Perouse
 Nousty|-0.21|43.27|1020
 Ondes|1.31|43.78|1020
 Onesse-Laharie|-1.07|44.06|1020
 Pfetterhouse|7.17|47.50|1020
 Saint-Broladre|-1.66|48.59|1020
-Vieille-Toulouse|1.44|43.52|1020
 Auvillar|0.90|44.07|1019
 Cheverny|1.46|47.50|1019
-Lancrans|5.83|46.13|1019
 Miré|-0.49|47.76|1019|Mire
 Pont-d'Ouilly|-0.40|48.88|1019
 Saint-André-Treize-Voies|-1.41|46.93|1019|Saint-Andre-Treize-Voies
@@ -8453,7 +7203,6 @@ Thiers-sur-Thève|2.57|49.15|1019|Thiers-sur-Theve
 Unverre|1.09|48.20|1019
 Wavignies|2.36|49.55|1019
 Bourgogne|4.07|49.35|1018
-Bouville|0.90|49.56|1018
 Bégaar|-0.85|43.82|1018|Begaar
 Chalampé|7.54|47.82|1018|Chalampe
 Chanos-Curson|4.92|45.06|1018
@@ -8464,15 +7213,12 @@ Soulgé-sur-Ouette|-0.57|48.06|1018|Soulge-sur-Ouette
 Tennie|-0.08|48.11|1018
 Vendœuvres|1.35|46.80|1018|Vendoeuvres
 Husseren-Wesserling|6.99|47.88|1017
-Lautenbachzell|7.15|47.94|1017
-Avilly-Saint-Léonard|2.54|49.19|1016|Avilly-Saint-Leonard
 Beaumont-Monteux|4.92|45.02|1016
 Bosdarros|-0.36|43.21|1016
 Bournoncle-Saint-Pierre|3.32|45.34|1016
 Cuxac-Cabardès|2.28|43.37|1016|Cuxac-Cabardes
 La Vespière|0.41|49.02|1016|La Vespiere
 Labastide-Beauvoir|1.67|43.48|1016
-Moisselles|2.34|49.05|1016
 Montreux-Château|7.00|47.61|1016|Montreux-Chateau
 Pont-en-Royans|5.34|45.06|1016
 Sainte-Marie-de-Gosse|-0.23|43.55|1016
@@ -8481,19 +7227,16 @@ Fortschwihr|7.45|48.09|1015
 Pouilly-lès-Feurs|4.23|45.80|1015|Pouilly-les-Feurs
 Saint-Jean-sur-Couesnon|-1.37|48.29|1015
 Saint-Paul-Cap-de-Joux|1.98|43.65|1015
-Émerchicourt|3.25|50.31|1015|Emerchicourt
 Ayron|0.08|46.66|1014
 Betz|2.96|49.16|1014
 Blaison-Gohier|-0.38|47.40|1014
 Bugeat|1.93|45.60|1014
 Dingy-Saint-Clair|6.23|45.91|1014
 Matour|4.48|46.31|1014
-Petiville|0.59|49.46|1014
 Pierrefort|2.84|44.92|1014
 Pierrepont|5.71|49.42|1014
 Stotzheim|7.49|48.38|1014
 Boeil-Bezing|-0.27|43.22|1013
-Castelnau-de-Guers|3.44|43.44|1013
 Champagne-Mouton|0.41|45.99|1013
 Domme|1.21|44.80|1013
 Leyme|1.90|44.79|1013
@@ -8508,59 +7251,41 @@ Eschbach|7.74|48.87|1012
 Sargé-sur-Braye|0.85|47.92|1012|Sarge-sur-Braye
 Wolfgantzen|7.50|48.03|1012
 Étagnac|0.78|45.89|1012|Etagnac
-Groissiat|5.61|46.22|1011
 Leyment|5.29|45.92|1011
 Ligré|0.28|47.11|1011|Ligre
-Lovagny|6.03|45.90|1011
 Ravières|4.23|47.73|1011|Ravieres
 Tresbœuf|-1.55|47.88|1011|Tresboeuf
 Beaumetz-lès-Loges|2.66|50.24|1010|Beaumetz-les-Loges
 Grainville-sur-Odon|-0.53|49.14|1010
 Pouligny-Saint-Pierre|1.04|46.68|1010
-Sérigné|-0.84|46.50|1010|Serigne
-Arbouans|6.80|47.50|1009
 Châtillon-sur-Marne|3.76|49.10|1009|Chatillon-sur-Marne
-Saignon|5.43|43.86|1009
 Sail-sous-Couzan|3.97|45.73|1009
-Saint-Léger-sur-Roanne|4.00|46.04|1009|Saint-Leger-sur-Roanne
 Velaines|5.30|48.70|1009
 Beaumont-de-Pertuis|5.69|43.74|1008
 Chapdes-Beaufort|2.86|45.89|1008
 Lumio|8.83|42.58|1008
-Moulay|-0.63|48.27|1008
 Saint-Antoine-l'Abbaye|5.22|45.17|1008
 Salins|3.02|48.42|1008
-Tressin|3.19|50.62|1008
 Vaumoise|2.98|49.24|1008
 Villemolaque|2.84|42.59|1008
 Écoyeux|-0.51|45.82|1008|Ecoyeux
 Bussière-Poitevine|0.90|46.24|1007|Bussiere-Poitevine
 Chambon-sur-Voueize|2.42|46.19|1007
-Le Sappey-en-Chartreuse|5.77|45.26|1007
 Saint-Martin-de-Queyrières|6.58|44.82|1007|Saint-Martin-de-Queyrieres
 Savigny-Lévescault|0.48|46.54|1007|Savigny-Levescault
-Spéracèdes|6.86|43.65|1007|Speracedes
 Torcé|-1.27|48.06|1007|Torce
-Cordon|6.61|45.92|1006
 Wailly|2.07|50.52|1006
 Écrainville|0.32|49.65|1006|Ecrainville
 Aveize|4.48|45.68|1005
-Chargé|1.03|47.43|1005|Charge
 Finhan|1.22|43.91|1005
 La Pommeraie-sur-Sèvre|-0.78|46.84|1005|La Pommeraie-sur-Sevre
 Sailly-Flibeaucourt|1.77|50.18|1005
-Saint-Cyr-sous-Dourdan|2.03|48.57|1005
-Saint-Paul-en-Pareds|-0.99|46.82|1005
 Varennes-Saint-Sauveur|5.24|46.48|1005
-Anhiers|3.16|50.41|1004
 Chitenay|1.37|47.50|1004
-Cogny|4.62|45.99|1004
-Eulmont|6.23|48.75|1004
 Les Champs-Géraux|-1.97|48.42|1004|Les Champs-Geraux
 Les Loges-Marchis|-1.09|48.54|1004
 Saint-Christophe-sur-le-Nais|0.48|47.62|1004
 Saint-Ouen-des-Alleux|-1.43|48.33|1004
-Tilques|2.20|50.78|1004
 Le Brusquet|6.31|44.16|1003
 Le Poujol-sur-Orb|3.06|43.58|1003
 Morvillars|6.93|47.55|1003

@@ -21,7 +21,6 @@ Växjö|14.81|56.88|71282|Vaexjoe
 Södertälje|17.63|59.20|70777|Soedertaelje
 Halmstad|12.86|56.67|70480
 Eskilstuna|16.51|59.37|67359
-Solna|18.00|59.36|66909
 Karlskrona|15.59|56.16|66675
 Karlstad|13.50|59.38|61492
 Mölndal|12.01|57.66|59430|Moelndal
@@ -29,7 +28,6 @@ Täby|18.07|59.44|58123|Taby
 Sundsvall|17.31|62.39|57606
 Östersund|14.64|63.18|49806|OEstersund
 Trollhättan|12.29|58.28|48573|Trollhaettan
-Lidingö|18.13|59.37|42466|Lidingoe
 Borlänge|15.44|60.49|41955|Borlaenge
 Tumba|17.83|59.20|40832
 Kristianstad|14.15|56.03|39762
@@ -54,7 +52,6 @@ Karlskoga|14.52|59.33|27490
 Märsta|17.85|59.62|27034|Maersta
 Lerum|12.27|57.77|26913
 Alingsås|12.53|57.93|26329|Alingsas
-Nacka|18.16|59.31|25170
 Härnösand|17.94|62.63|25012|Haernoesand
 Sandviken|16.77|60.62|24724
 Kungälv|11.98|57.87|24101|Kungaelv
@@ -73,7 +70,6 @@ Huskvarna|14.30|57.79|21500
 Västervik|16.64|57.76|21178|Vaestervik
 Gustavsberg|18.39|59.33|20774
 Karlshamn|14.86|56.17|20112
-Limhamn|12.95|55.58|20000
 Norrtälje|18.70|59.76|19365|Norrtaelje
 Rinkeby|17.93|59.39|19349
 Hässleholm|13.77|56.16|19309|Haessleholm
@@ -138,7 +134,6 @@ Ulricehamn|13.41|57.79|10629
 Bjuv|12.92|56.08|10602
 Timrå|17.33|62.49|10495|Timra
 Gällivare|20.65|67.13|10362|Gaellivare
-Kista|17.94|59.40|10254
 Gislaved|13.54|57.30|10180
 Eksjö|14.97|57.67|10157|Eksjoe
 Kungsängen|17.75|59.48|10151|Kungsaengen
@@ -147,7 +142,6 @@ Vårby|17.88|59.27|10115|Varby
 Sätra|17.11|60.69|10000|Saetra
 Bjärred|13.02|55.72|9844|Bjaerred
 Åhus|14.28|55.92|9840|Ahus
-Sävja|17.70|59.82|9723|Saevja
 Lindesberg|15.23|59.59|9571
 Älmhult|14.14|56.55|9495|AElmhult
 Saltsjöbaden|18.30|59.28|9477|Saltsjoebaden
@@ -156,7 +150,6 @@ Kävlinge|13.11|55.79|9320|Kaevlinge
 Älta|18.18|59.27|9274|Alta
 Åstorp|12.94|56.14|9215|Astorp
 Säffle|12.93|59.13|9150|Saeffle
-Arlöv|13.07|55.63|9108|Arloev
 Sigtuna|17.72|59.62|9074
 Sölvesborg|14.58|56.05|8972|Soelvesborg
 Torshälla|16.47|59.42|8928|Torshaella
@@ -192,7 +185,6 @@ Söderköping|16.32|58.48|7418|Soederkoeping
 Sollefteå|17.27|63.17|7399|Solleftea
 Hedemora|15.99|60.28|7371
 Nykvarn|17.43|59.18|7327
-Bergshamra|18.03|59.38|7300
 Ljusdal|16.09|61.83|7259
 Degerfors|14.43|59.24|7190
 Strömstad|11.17|58.94|7176|Stroemstad
@@ -202,7 +194,6 @@ Skanör med Falsterbo|12.85|55.40|7077|Skanoer med Falsterbo
 Åtvidaberg|16.00|58.20|7014|Atvidaberg
 Åby|16.18|58.67|6917|Aby
 Tomelilla|13.95|55.54|6826
-Kållered|12.05|57.61|6784|Kallered
 Simrishamn|14.35|55.56|6779
 Ljungsbro|15.50|58.52|6763
 Haparanda|24.14|65.84|6679
@@ -260,7 +251,6 @@ Krokek|16.37|58.67|5053
 Grums|13.11|59.35|5040
 Götene|13.49|58.53|5027|Goetene
 Sunne|13.14|59.84|5026
-Enebyberg|18.05|59.43|5000
 Mönsterås|16.44|57.04|4998|Moensteras
 Vargön|12.39|58.36|4981|Vargon
 Älvsbyn|21.00|65.68|4976|AElvsbyn
@@ -271,9 +261,7 @@ Hagfors|13.67|60.02|4869
 Veberöd|13.48|55.63|4850|Veberoed
 Vaxholm|18.35|59.40|4849
 Emmaboda|15.54|56.63|4818
-Lindö|16.25|58.62|4763|Lindoe
 Älvängen|12.12|57.96|4759|AElvaengen
-Hjärup|13.14|55.67|4744|Hjaerup
 Östhammar|18.37|60.26|4726|OEsthammar
 Tyringe|13.60|56.16|4712
 Kallinge|15.29|56.25|4664
@@ -299,7 +287,6 @@ Borgholm|16.66|56.88|4344
 Sålanda|12.22|57.98|4240|Salanda
 Edsbyn|15.82|61.38|4179
 Oskarström|12.97|56.80|4172|Oskarstroem
-Arnö|17.02|58.73|4124|Arnoe
 Krylbo|16.22|60.13|4072
 Vara|12.95|58.26|4052
 Skärblacka|15.90|58.57|4023|Skaerblacka
@@ -331,11 +318,9 @@ Viskafors|12.85|57.63|3701
 Strömsund|15.56|63.85|3690|Stroemsund
 Ljungskile|11.92|58.22|3689
 Kungshamn|11.26|58.36|3657
-Skultorp|13.83|58.35|3644
 Karlsborg|14.50|58.54|3624
 Smedby|16.24|56.67|3607
 Dalsjöfors|13.08|57.72|3606|Dalsjoefors
-Bergnäset|22.11|65.58|3604|Bergnaeset
 Svenljunga|13.11|57.50|3592
 Stenhamra|17.69|59.33|3588
 Vilhelmina|16.66|64.62|3572
@@ -354,21 +339,15 @@ Skultuna|16.42|59.72|3378
 Kummelnäs|18.28|59.35|3360|Kummelnas
 Skänninge|15.09|58.39|3358|Skaenninge
 Svärtinge|16.03|58.66|3326|Svaertinge
-Hällbybrunn|16.42|59.39|3323|Haellbybrunn
-Hammar|14.22|56.02|3311
-Tallboda|15.68|58.43|3311
 Årjäng|12.13|59.39|3302|Arjaeng
 Ekeby|12.97|56.00|3292
 Nättraby|15.52|56.20|3284|Naettraby
 Boxholm|15.05|58.20|3269
-Resarö|18.33|59.43|3249|Resaroe
 Tranemo|13.35|57.48|3224
-Eriksberg|17.82|59.24|3200
 Björklinge|17.55|60.03|3186|Bjorklinge
 Södra Sunderbyn|21.94|65.66|3162|Soedra Sunderbyn
 Munka-Ljungby|12.97|56.25|3148
 Knislinge|14.08|56.18|3144
-Häljarp|12.92|55.85|3134|Haeljarp
 Bengtsfors|12.23|59.03|3125
 Laxå|14.62|58.99|3125|Laxa
 Tenhult|14.32|57.71|3112
@@ -380,7 +359,6 @@ Skelleftehamn|21.23|64.68|3069
 Kopparberg|14.99|59.88|3065
 Ed|11.93|58.91|2994
 Sandared|12.79|57.71|2993
-Hökåsen|16.58|59.67|2986|Hoekasen
 Särö|11.93|57.51|2982|Saro
 Sävar|20.55|63.90|2968|Saevar
 Genarp|13.40|55.60|2962
@@ -397,7 +375,6 @@ Stora Höga|11.83|58.02|2846|Stora Hoega
 Munkfors|13.54|59.84|2834
 Frillesås|12.17|57.32|2832|Frillesas
 Hovsta|15.22|59.35|2831
-Fyllinge|12.92|56.65|2830
 Irsta|16.70|59.60|2809
 Billesholm|13.00|56.05|2794
 Jokkmokk|19.82|66.61|2794
@@ -416,21 +393,16 @@ Odensjö|14.17|57.72|2646|Odensjoe
 Tvååker|12.40|57.04|2640|Tvaaker
 Jämjö|15.84|56.19|2629|Jaemjoe
 Sjömarken|12.83|57.72|2596|Sjomarken
-Johannedal|17.37|62.43|2592
-Eriksbo|12.04|57.77|2564
 Åseda|15.34|57.17|2557|Aseda
 Ödeshög|14.65|58.23|2554|OEdeshoeg
 Sveg|14.37|62.03|2543
 Bureå|21.20|64.62|2533|Burea
-Gånghester|13.02|57.70|2533|Ganghester
 Stockvik|17.37|62.34|2532
 Hörnefors|19.91|63.62|2514|Hoernefors
 Alunda|18.08|60.07|2506
 Ekängen|15.63|58.47|2485|Ekaengen
 Frövi|15.37|59.47|2480|Froevi
-Vårsta|17.80|59.17|2470|Varsta
 Strömma|18.53|59.28|2468|Stroemma
-Röbäck|20.19|63.81|2460|Roebaeck
 Ljunghusen|12.92|55.40|2444
 Kolsva|15.83|59.60|2440
 Herrestad|14.80|58.38|2412
@@ -455,17 +427,14 @@ Vintrosa|14.95|59.25|2285
 Kopparmora|18.58|59.33|2280
 Veddige|12.33|57.27|2260
 Rimforsa|15.69|58.14|2259
-Bergsviken|21.38|65.30|2251
 Storvik|20.73|65.15|2251
 Strömsnäsbruk|13.72|56.55|2246|Stroemsnaesbruk
 Henån|11.68|58.24|2243|Henan
-Pershagen|17.65|59.15|2235
 Sturefors|15.73|58.33|2228
 Storfors|14.27|59.53|2218
 Sjuntorp|12.22|58.20|2213
 Storuman|17.12|65.10|2188
 Delsbo|16.56|61.80|2185
-Skogstorp|16.48|59.32|2180
 Kvicksund|16.32|59.45|2179
 Obbola|20.32|63.70|2173
 Fjugesta|14.87|59.17|2160
@@ -487,11 +456,9 @@ Kolbäck|16.23|59.57|2034|Kolbaeck
 Pajala|23.37|67.21|2032
 Robertsfors|20.85|64.19|2030
 Örbyhus|17.70|60.22|2025|OErbyhus
-Stenkullen|12.32|57.79|2000
 Torsås|16.00|56.41|2000|Torsas
 Färgelanda|11.99|58.57|1986|Faergelanda
 Lönsboda|14.32|56.40|1986|Loensboda
-Träslövsläge|12.28|57.05|1985|Traslovslage
 Skattkärr|13.67|59.41|1979|Skattkaerr
 Jonstorp|12.67|56.23|1972
 Bjursås|15.45|60.74|1968|Bjursas
@@ -505,7 +472,6 @@ Krokom|14.45|63.33|1953
 Stigtomta|16.78|58.80|1949
 Ljusne|17.13|61.21|1946
 Svanesund|11.82|58.14|1946
-Stångby|13.20|55.75|1943|Stangby
 Klågerup|13.25|55.59|1940|Klagerup
 Mörarp|12.88|56.06|1935|Moerarp
 Högsby|16.03|57.17|1923|Hoegsby
@@ -524,7 +490,6 @@ Grycksbo|15.49|60.69|1870
 Älvdalen|14.04|61.23|1863|AElvdalen
 Dalarö|18.41|59.13|1849|Dalaroe
 Rosvik|21.70|65.43|1848
-Skrea|12.57|56.88|1846
 Bjästa|18.50|63.20|1845|Bjaesta
 Fjälkinge|14.28|56.04|1832|Fjaelkinge
 Mörbylånga|16.38|56.52|1824|Moerbylanga
@@ -536,7 +501,6 @@ Abborrberget|14.80|60.15|1814
 Järbo|16.60|60.72|1813|Jaerbo
 Vislanda|14.45|56.78|1813
 Sösdala|13.68|56.04|1808|Soesdala
-Hällabrottet|15.20|59.12|1806|Hallabrottet
 Bua|12.12|57.24|1792
 Bergeforsen|17.38|62.53|1787
 Vittsjö|13.66|56.34|1787|Vittsjoe
@@ -544,7 +508,6 @@ Byske|21.21|64.95|1785
 Stavsnäs|18.68|59.28|1784|Stavsnaes
 Tanumshede|11.33|58.72|1774
 Virserum|15.58|57.32|1769
-Rosersberg|17.88|59.58|1765
 Ingelstad|14.92|56.75|1762
 Lenhovda|15.28|57.00|1762
 Forsbacka|16.88|60.62|1754
@@ -555,7 +518,6 @@ Källby|13.31|58.51|1737|Kaellby
 Romme|15.50|60.43|1735
 Marielund|24.10|65.85|1726
 Ljungbyholm|16.17|56.63|1725
-Vibble|18.26|57.60|1709
 Bräkne-Hoby|15.12|56.23|1708|Braekne-Hoby
 Åsele|17.35|64.16|1706|Asele
 Söderfors|17.23|60.38|1704|Soederfors
@@ -575,7 +537,6 @@ Ersmark|20.32|63.88|1650
 Jursla|16.16|58.65|1647
 Gullbrandstorp|12.73|56.70|1642
 Långsele|17.07|63.18|1642|Langsele
-Rinkabyholm|16.27|56.65|1631
 Hälleforsnäs|16.50|59.15|1624|Haelleforsnaes
 Garphyttan|14.95|59.30|1613
 Jämshög|14.52|56.23|1612|Jaemshoeg
@@ -617,7 +578,6 @@ Backa|21.07|64.98|1516
 Kågeröd|13.09|56.00|1516|Kageroed
 Forsheda|13.83|57.16|1510
 Mariannelund|15.57|57.62|1503
-Nåntuna|17.68|59.82|1500|Nantuna
 Harplinge|12.73|56.74|1498
 Björkö|11.68|57.73|1495|Bjoerkoe
 Dorotea|16.41|64.26|1491
@@ -631,7 +591,6 @@ Glimåkra|14.13|56.30|1466|Glimakra
 Jörlanda|11.83|57.99|1465|Joerlanda
 Gemla|14.64|56.87|1462
 Vrigstad|14.47|57.35|1461
-Myggenäs|11.75|58.06|1460|Myggenaes
 Blentarp|13.60|55.58|1452
 Donsö|11.80|57.60|1446|Donsoe
 Djurö|18.71|59.33|1442|Djuroe
@@ -640,7 +599,6 @@ Landsbro|14.90|57.37|1438
 Limmared|13.36|57.54|1434
 Sibbhult|14.20|56.27|1431
 Veinge|13.07|56.55|1417
-Ödsmål|11.85|58.10|1414|OEdsmal
 Vattholma|17.73|60.02|1410
 Dals Långed|12.31|58.93|1407|Dals Langed
 Barkarö|16.51|59.55|1404|Barkaroe
@@ -652,7 +610,6 @@ Hanaskog|14.09|56.16|1385
 Rydsgård|13.59|55.47|1383|Rydsgard
 Odensbacken|15.53|59.17|1378
 Älmsta|18.80|59.97|1376|AElmsta
-Nolvik|11.83|57.77|1373
 Stöpen|13.87|58.48|1373|Stoepen
 Timmernabben|16.43|56.97|1357
 Målilla|15.81|57.39|1348|Malilla
@@ -667,14 +624,12 @@ Styrsö|11.79|57.62|1324|Styrsoe
 Gantofta|12.80|55.99|1322
 Åsbro|15.05|59.00|1321|Asbro
 Mjällby|14.68|56.05|1319|Mjaellby
-Västra Hagen|11.94|57.42|1319|Vaestra Hagen
 Näsum|14.50|56.18|1307|Naesum
 Täfteå|20.48|63.84|1305|Taeftea
 Örsundsbro|17.30|59.73|1302|OErsundsbro
 Smygehamn|13.37|55.34|1297
 Bergsjö|17.06|61.98|1292|Bergsjoe
 Smögen|11.22|58.36|1292|Smoegen
-Mörtnäs|18.44|59.32|1291|Mortnas
 Reftele|13.59|57.17|1289
 Kvänum|13.18|58.30|1278|Kvaenum
 Siljansnäs|14.85|60.78|1274|Siljansnaes
@@ -685,7 +640,6 @@ Skivarp|13.57|55.42|1258
 Hova|14.22|58.85|1254
 Köpingebro|13.93|55.46|1254|Koepingebro
 Löberöd|13.52|55.78|1251|Loeberoed
-Norra Åsum|14.15|55.98|1248|Norra Asum
 Torup|13.08|56.96|1245
 Björneborg|14.25|59.24|1237|Bjoerneborg
 Ankarsrum|16.33|57.70|1234
@@ -708,7 +662,6 @@ Karlholmsbruk|17.63|60.52|1193
 Vikarbyn|15.02|60.92|1193
 Stehag|13.40|55.90|1191
 Marieberg|18.50|60.23|1181
-Brunn|18.43|59.28|1180
 Sorsele|17.54|65.53|1175
 Saxtorpsskogen|12.94|55.83|1174
 Tärnsjö|16.93|60.15|1174|Taernsjoe
@@ -716,12 +669,9 @@ Tärnsjö|16.93|60.15|1174|Taernsjoe
 Axvall|13.57|58.38|1164
 Hököpinge|13.01|55.49|1164|Hoekoepinge
 Blidö|18.89|59.62|1161|Blidoe
-Sätofta|13.55|55.92|1160|Satofta
 Skegrie|13.08|55.41|1156
 Gusum|16.50|58.27|1149
-Lindholmen|18.10|59.58|1146
 Södra Vi|15.79|57.74|1134|Soedra Vi
-Hortlax|21.41|65.28|1128
 Horndal|16.42|60.30|1120
 Lit|14.85|63.32|1117
 Hammarstrand|16.35|63.11|1116
@@ -732,7 +682,6 @@ Påskallavik|16.45|57.17|1099|Paskallavik
 Hjärnarp|12.92|56.32|1095|Hjaernarp
 Svalsta|16.87|58.74|1095
 Gärsnäs|14.18|55.55|1094|Gaersnaes
-Enhagen-Ekbacken|16.53|59.57|1091
 Mölnbo|17.42|59.05|1089|Moelnbo
 Malmbäck|14.46|57.58|1087|Malmbaeck
 Länghem|13.23|57.60|1086|Laenghem
@@ -741,16 +690,12 @@ Glommen|12.35|56.93|1082
 Sköllersta|15.34|59.14|1079|Skoellersta
 Torekov|12.63|56.42|1078
 Hedesunda|17.00|60.40|1067
-Valje|14.54|56.06|1067
-Angered|12.10|57.79|1062
 Nyhammar|14.97|60.28|1052
-Skottsund|17.39|62.29|1052
 Töre|22.65|65.91|1051|Toere
 Billeberga|13.00|55.88|1050
 Grebo|15.87|58.30|1047
 Mölltorp|14.40|58.50|1047|Moelltorp
 Hammerdal|15.37|63.58|1043
-Tormestorp|13.75|56.11|1043
 Björboholm|12.33|57.87|1036|Bjoerboholm
 Ellös|11.47|58.18|1036|Elloes
 Överkalix|22.84|66.33|1036|OEverkalix
@@ -762,7 +707,6 @@ Dingtuna|16.39|59.57|1021
 Ekshärad|13.50|60.17|1020|Ekshaerad
 Stockaryd|14.59|57.32|1019
 Olstorp|16.63|58.82|1017
-Färlöv|14.08|56.07|1016|Faerloev
 Kristdala|16.20|57.40|1016
 Tjuvkil|11.73|57.90|1013
 Årsunda|16.73|60.52|1012|Arsunda

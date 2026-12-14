@@ -13,7 +13,6 @@ Bray|-6.10|53.20|33512
 Dún Laoghaire|-6.14|53.29|31239|Dun Laoghaire
 Ennis|-8.99|52.84|27923
 Carlow|-6.93|52.84|27351
-Douglas|-8.44|51.87|26883
 Tralee|-9.70|52.27|26079
 Portlaoise|-7.30|53.03|23494
 Athlone|-7.94|53.42|22869
@@ -32,7 +31,6 @@ Finglas|-6.30|53.39|19768
 Ballincollig|-8.58|51.88|18621
 Cluain Meala|-7.70|52.35|18369
 Carrigaline|-8.40|51.81|18239
-Rathfarnham|-6.28|53.30|17333
 Maynooth|-6.59|53.38|17259
 Malahide|-6.15|53.45|16550
 Blanchardstown|-6.38|53.39|16511
@@ -53,14 +51,11 @@ Wicklow|-6.05|52.98|12957
 Foxrock|-6.17|53.27|12870
 Ashbourne|-6.40|53.51|12679
 Midleton|-8.18|51.92|12496
-Dundrum|-6.26|53.29|12152
 Cavan|-7.36|53.99|11741
-Crumlin|-6.31|53.32|11294
 Palmerstown|-6.38|53.35|11130
 Longford|-7.80|53.73|10952
 Laytown|-6.24|53.68|10889
 Jobstown|-6.41|53.28|10825
-Donnybrook|-6.22|53.31|10645
 Ballina|-9.17|54.12|10556
 Trá Mhór|-7.15|52.16|10381|Tra Mhor
 Shannon|-8.86|52.70|10256
@@ -68,23 +63,17 @@ Skerries|-6.11|53.58|10043
 Cabinteely|-6.16|53.27|10038
 Nenagh|-8.20|52.86|9895
 Gorey|-6.29|52.67|9822
-Oldbawn|-6.37|53.28|9784
 Enniscorthy|-6.56|52.50|9709
 Athy|-6.98|52.99|9677
 Tuam|-8.85|53.52|9647
-Ballyboden|-6.32|53.28|9611
 Trim|-6.79|53.55|9563
 Portmarnock|-6.14|53.42|9285
 An Ros|-6.10|53.52|9231
 Balally|-6.24|53.28|9051
 Ratoath|-6.46|53.51|9043
-Sandymount|-6.22|53.33|8967
-Glanmire|-8.40|51.92|8924
-Blackrock|-6.18|53.30|8821
 Kildare|-6.91|53.16|8634
 Beaumont|-6.23|53.39|8609
 Ballyfermot|-6.35|53.34|8558
-Rathgar|-6.28|53.31|8394
 Castleknock|-6.36|53.37|8301
 Howth|-6.07|53.39|8277
 Baldoyle|-6.13|53.40|8043
@@ -94,7 +83,6 @@ Thurles|-7.80|52.68|7940
 Monaghan|-6.97|54.25|7894
 Portarlington|-7.19|53.16|7788
 Lusk|-6.16|53.53|7786
-Terenure|-6.29|53.31|7674
 Dungarvan|-7.63|52.09|7551
 Donabate|-6.15|53.49|7443
 Edenderry|-7.05|53.34|7359
@@ -103,8 +91,6 @@ Dunboyne|-6.47|53.42|7272
 Raheny|-6.18|53.39|7197
 Bandon|-8.74|51.75|6957
 Sallynoggin|-6.14|53.28|6916
-Firhouse|-6.34|53.28|6859
-Walkinstown|-6.34|53.33|6819
 Buncrana|-7.45|55.13|6785
 Nenagh Bridge|-8.20|52.88|6672
 Ballinasloe|-8.22|53.33|6662
@@ -132,9 +118,7 @@ Artane|-6.21|53.39|5328
 Chapelizod|-6.34|53.35|5296
 Sallins|-6.67|53.25|5283
 Kinsale|-8.53|51.71|5281
-Killester|-6.20|53.37|5099
 Carrigtwohill|-8.26|51.91|5080
-Dollymount|-6.18|53.36|5070
 Carrickmacross|-6.72|53.97|5032
 Oranmore|-8.92|53.27|4990
 Tipperary|-8.16|52.47|4979
@@ -146,11 +130,8 @@ Carrick-on-Shannon|-8.09|53.95|4743
 Tullow|-6.74|52.80|4673
 Clonakilty|-8.87|51.62|4592
 Bayside|-6.14|53.39|4511
-Drumcondra|-6.25|53.37|4465
-Moyross|-8.64|52.68|4448
 Athenry|-8.74|53.30|4445
 Cashel|-7.89|52.52|4422
-Cabra|-6.29|53.37|4389
 Monasterevin|-7.07|53.14|4246
 Kilcoole|-6.07|53.10|4239
 Duleek|-6.42|53.66|4219
@@ -158,13 +139,10 @@ Gweedore|-8.23|55.05|4200
 Dunshaughlin|-6.54|53.51|4035
 Charleville|-8.68|52.35|3919
 Mulhuddart|-6.40|53.40|3866
-Fairview|-6.24|53.37|3821
 Macroom|-8.97|51.91|3765
 Mitchelstown|-8.27|52.27|3740
 Kilcullen|-6.74|53.13|3710
 Claremorris|-9.00|53.72|3687
-Loughlinstown|-6.13|53.24|3665
-Glasnevin|-6.28|53.38|3633
 Castleblayney|-6.73|54.12|3607
 Cahir|-7.92|52.38|3593
 Courtown|-6.23|52.64|3591
@@ -176,7 +154,6 @@ Stamullin|-6.27|53.63|3361
 Kill|-6.59|53.25|3348
 Clara|-7.61|53.34|3242
 Enfield|-6.83|53.41|3239
-Saggart|-6.44|53.28|3133
 Gort|-8.82|53.07|2994
 Rathnew|-6.09|52.99|2964
 Annacotty|-8.53|52.67|2930
@@ -217,25 +194,21 @@ Castleconnell|-8.50|52.71|2107
 Edgeworthstown|-7.62|53.70|2072
 Dingle|-10.27|52.14|2050
 Abbeyfeale|-9.30|52.38|2023
-Balrothery|-6.19|53.59|2017
 Bearna|-9.15|53.25|1998
 Castlerea|-8.50|53.77|1992
 Tobercurry|-8.73|54.05|1986
 Bunclody|-6.65|52.66|1984
 Bundoran|-8.28|54.48|1963
 Templemore|-7.83|52.79|1939
-Enniskerry|-6.17|53.19|1889
 Clones|-7.23|54.18|1885
 Ballymahon|-7.77|53.57|1877
 Cootehill|-7.08|54.07|1853
-Castlebridge|-6.45|52.39|1840
 Ballaghaderreen|-8.58|53.90|1822
 Dunleer|-6.40|53.84|1822
 Ballivor|-6.96|53.53|1809
 Dunmore East|-7.00|52.15|1808
 Newport|-8.41|52.71|1806
 Cloyne|-8.12|51.86|1803
-Charlesland|-6.06|53.13|1800
 Newmarket on Fergus|-8.90|52.76|1773
 Abbeyleix|-7.34|52.91|1770
 Rathcormac|-8.28|52.08|1762
@@ -259,7 +232,6 @@ Derrybeg|-8.29|55.08|1553
 Rathkeale|-8.94|52.52|1550
 Ballymote|-8.52|54.08|1549
 Rosslare|-6.39|52.27|1547
-Tullyallen|-6.42|53.74|1547
 Fethard|-7.69|52.47|1545
 Convoy|-7.67|54.86|1526
 Castlecomer|-7.21|52.81|1502
@@ -274,13 +246,10 @@ Lanesborough|-7.98|53.67|1454
 Portumna|-8.22|53.09|1450
 Carlingford|-6.19|54.04|1445
 Aughrim|-6.33|52.85|1442
-Ashford|-6.11|53.01|1425
 Ferns|-6.50|52.59|1415
-Ardnacrusha|-8.61|52.71|1414
 Swinford|-8.94|53.94|1394
 Oldcastle|-7.16|53.77|1384
 Moroe|-8.40|52.65|1377
-Portraine|-6.11|53.50|1372
 Killucan|-7.14|53.51|1370
 Belturbet|-7.45|54.10|1369
 Slane|-6.54|53.71|1369
@@ -296,7 +265,6 @@ Oughterard|-9.33|53.42|1318
 Foxford|-9.12|53.98|1315
 Dromiskin|-6.40|53.93|1292
 Kilbeggan|-7.50|53.37|1288
-Kilpedder|-6.11|53.11|1287
 Castlemartyr|-8.05|51.91|1277
 Ramelton|-7.65|55.04|1266
 Claregalway|-8.95|53.34|1248
@@ -309,7 +277,6 @@ Castletown|-6.19|52.72|1195
 Moone|-6.82|52.98|1195
 Piltown|-7.34|52.35|1187
 Kentstown|-6.53|53.63|1179
-Athgarvan|-6.78|53.15|1176
 Mooncoin|-7.25|52.29|1175
 Ferbane|-7.83|53.27|1165
 Dungloe|-8.36|54.95|1164
@@ -318,10 +285,8 @@ Ballinroad|-6.41|52.52|1161
 Croom|-8.72|52.52|1159
 Raphoe|-7.60|54.87|1157
 Inishcrone|-9.09|54.22|1156
-Whitegate|-8.23|51.83|1154
 Askeaton|-8.98|52.60|1137
 Mullagh|-6.95|53.81|1137
-Killumney|-8.65|51.87|1132
 Adare|-8.80|52.56|1129
 Castlebellingham|-6.39|53.90|1126
 Ballyconnell|-7.58|54.12|1105
@@ -338,9 +303,6 @@ Urlingford|-7.58|52.72|1038
 Daingean|-7.29|53.30|1037
 Charlestown|-8.79|53.96|1033
 Kinlough|-8.28|54.45|1032
-Aghada|-8.21|51.84|1030
-Kilmacanoge|-6.13|53.17|1028
 Belmullet|-9.99|54.23|1019
 Toormakeady|-9.37|53.65|1007
-Johnstown|-6.62|53.24|1005
 ]==]

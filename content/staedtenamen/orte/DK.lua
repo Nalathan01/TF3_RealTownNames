@@ -3,7 +3,6 @@ København|12.57|55.68|1153615|Copenhagen
 Aarhus|10.21|56.16|285273|Arhus|Århus
 Odense|10.39|55.40|180863
 Aalborg|9.92|57.05|142937
-Frederiksberg|12.53|55.68|95029
 Esbjerg|8.45|55.47|71698
 Randers|10.04|56.46|62802
 Kolding|9.47|55.49|61638
@@ -30,7 +29,6 @@ Taastrup|12.30|55.65|35238
 Helsingør|12.61|56.04|35048|Helsingor
 Holstebro|8.62|56.36|32072
 Slagelse|11.35|55.40|31896
-Viby|10.15|56.12|31756
 Albertslund|12.36|55.66|30000
 Holbæk|11.71|55.72|29608|Holbaek
 Sønderborg|9.79|54.91|27766|Sonderborg
@@ -84,7 +82,6 @@ Nakskov|11.14|54.83|11969
 Brøndby Strand|12.42|55.62|11915|Brondby Strand
 Tranekær|10.84|55.00|11841|Tranekaer
 Espergærde|12.55|55.99|11524|Espergaerde
-Gjellerup|10.13|56.16|11406
 Struer|8.59|56.49|11317
 Fløng|12.19|55.66|11108|Flong
 Jyllinge|12.10|55.75|10920
@@ -92,7 +89,6 @@ Kongens Lyngby|12.50|55.77|10600
 Lystrup|10.47|56.50|10116
 Mørkhøj|12.47|55.73|10000|Morkhoj
 Skødstrup|10.30|56.26|10000|Skodstrup
-Tårnby|12.60|55.63|10000|Tarnby
 Ringkøbing|8.24|56.09|9894|Ringkobing
 Alholm|11.72|54.66|9848
 Grindsted|8.93|55.76|9750
@@ -152,7 +148,6 @@ Nibe|9.64|56.98|5703
 Tune|12.17|55.59|5681
 Nordborg|9.74|55.06|5661
 Stavnsholt|12.41|55.81|5658
-Neder Holluf|10.45|55.36|5612
 Munkebo|10.55|55.46|5538
 Ølstykke|12.16|55.80|5348|Olstykke
 Strib|9.77|55.54|5285
@@ -179,7 +174,6 @@ Langeskov|10.58|55.36|4458
 Lynge|12.28|55.84|4425
 Højby|10.44|55.33|4406|Hojby
 Høng|11.29|55.51|4355|Hong
-Svogerslev|12.01|55.63|4316
 Videbæk|8.63|56.09|4299|Videbaek
 Kirke Hvalsø|11.86|55.59|4294|Kirke Hvalso
 Gråsten|9.60|54.92|4291|Grasten
@@ -198,10 +192,8 @@ Assentoft|10.15|56.44|3985
 Løgstør|9.26|56.96|3929|Logstor
 Brædstrup|9.61|55.97|3917|Braedstrup
 Stege|12.28|54.99|3811
-Lind|8.98|56.11|3777
 Vildbjerg|8.77|56.20|3773
 Dronninglund|10.29|57.16|3769
-Seden|10.44|55.43|3743
 Svejbæk|9.63|56.13|3743|Svejbaek
 Ølgod|8.63|55.81|3714|Olgod
 Gistrup|9.99|56.99|3679
@@ -217,8 +209,6 @@ Hjortshøj|10.27|56.25|3579|Hjortshoj
 Sabro|10.03|56.21|3562
 Børkop|9.65|55.64|3561|Borkop
 Sunds|9.01|56.21|3525
-Stavtrup|10.12|56.13|3519
-Snejbjerg|8.90|56.13|3513
 Storvorde|10.10|57.00|3491
 Trige|10.15|56.25|3476
 Løgumkloster|8.96|55.06|3458|Logumkloster
@@ -226,7 +216,6 @@ Toftlund|9.07|55.19|3438
 Lejre|11.97|55.60|3429
 Auning|10.38|56.43|3383
 Søndersø|10.26|55.49|3360|Sonderso
-Thurø By|10.66|55.05|3350|Thuro By
 Farsø|9.34|56.77|3324|Farso
 Glamsbjerg|10.10|55.27|3308
 Fjerritslev|9.27|57.09|3300
@@ -235,7 +224,6 @@ Vissenbjerg|10.14|55.38|3265
 Årup|10.04|55.37|3254|Arup
 Sundby|11.85|54.77|3236
 Avlum|8.79|56.27|3232
-Vindinge|12.14|55.62|3219
 Skibby|11.96|55.75|3217
 Broager|9.67|54.89|3202
 Rønde|10.48|56.30|3191|Ronde
@@ -243,7 +231,6 @@ Søften|10.09|56.24|3169|Soften
 Augustenborg|9.87|54.95|3164
 Ejby|12.08|55.49|3131
 Nørre Åby|9.88|55.46|3129|Norre Aby
-Virklund|9.56|56.13|3113
 Vinderup|8.78|56.48|3103
 Vestbjerg|9.96|57.13|3091
 Framlev|10.01|56.16|3067
@@ -252,9 +239,6 @@ Frejlev|9.82|57.01|3056
 Asnæs|11.50|55.81|3048|Asnaes
 Holsted|8.92|55.51|3034
 Sindal|10.20|57.47|3032
-Hammerum|9.06|56.13|3025
-Blovstrød|12.39|55.87|3019|Blovstrod
-Snoghøj|9.72|55.52|3000|Snoghoj
 Bullerup|10.47|55.43|2982
 Christiansfeld|9.49|55.36|2977
 Skørping|9.89|56.84|2971|Skorping
@@ -274,7 +258,6 @@ Tinglev|9.26|54.94|2761
 Rønnede|12.02|55.26|2746|Ronnede
 Høruphav|9.90|54.91|2740|Horuphav
 Rødding|9.06|55.37|2739|Rodding
-Nordby|8.40|55.45|2736
 Ullerslev|10.65|55.36|2735
 Strøby Egede|12.25|55.41|2700|Stroby Egede
 Lunderskov|9.30|55.48|2687
@@ -302,27 +285,20 @@ Liseleje|11.97|56.01|2390
 Hals|10.31|57.00|2388
 Hørve|11.45|55.75|2382|Horve
 Tørring|9.48|55.85|2370|Torring
-Vindeby|10.61|55.04|2355
 Osted|11.96|55.56|2349
-Vipperød|11.74|55.67|2345|Vipperod
 Nørre Alslev|11.88|54.90|2324|Norre Alslev
 Sønder Bjert|9.57|55.45|2324|Sonder Bjert
 Fuglebjerg|11.55|55.31|2321
-Dybbøl|9.74|54.91|2272|Dybbol
 Glumsø|11.69|55.36|2269|Glumso
-Nyråd|11.96|55.01|2224|Nyrad
 Brejning|9.67|55.67|2220
 Stubbekøbing|12.04|54.89|2204|Stubbekobing
 Svebølle|11.29|55.65|2186|Svebolle
-Stige|10.41|55.44|2182
 Karup|9.17|56.31|2176
 Spentrup|10.04|56.54|2155
-Hatting|9.77|55.85|2132
 Åkirkeby|14.92|55.07|2109|Akirkeby
 Bording Kirkeby|9.24|56.17|2104
 Hanstholm|8.62|57.12|2104
 Lisbjerg|10.17|56.22|2102
-Starup|9.54|55.24|2091
 Låsby|9.81|56.15|2059|Lasby
 Forlev|11.26|55.37|2058
 Nødebo|12.35|55.98|2057|Nodebo
@@ -333,7 +309,6 @@ Ulfborg|8.32|56.27|1994
 Kås|9.67|57.20|1990|Kas
 Marstal|10.52|54.86|1989
 Vadum|9.86|57.12|1978
-Løjt Kirkeby|9.46|55.09|1975|Lojt Kirkeby
 Morud|10.19|55.45|1972
 Ulstrup|9.79|56.39|1963
 Ølsted|12.07|55.92|1946|Olsted
@@ -341,14 +316,11 @@ Rødby|11.39|54.69|1927|Rodby
 Skårup|10.69|55.09|1924|Skarup
 Ans|9.59|56.31|1912
 Stenlille|11.59|55.54|1905
-Neder Vindinge|11.88|55.03|1900
 Bredsten|9.38|55.70|1881
 Løgstrup|9.34|56.51|1881|Logstrup
 Mørkøv|11.50|55.65|1862|Morkov
 Allingåbro|10.32|56.46|1842|Allingabro
 Tårs|10.12|57.38|1825|Tars
-Ørslev|11.97|55.04|1801|Orslev
-Veksø|12.24|55.75|1786|Vekso
 Rødvig|12.38|55.26|1783|Rodvig
 Gørding|8.80|55.47|1782|Gording
 Søvang|12.62|55.57|1772|Sovang
@@ -380,7 +352,6 @@ Dronningmølle|12.39|56.09|1460|Dronningmolle
 Allinge|14.80|55.28|1446
 Rødbyhavn|11.36|54.66|1445|Rodbyhavn
 Nørre Broby|10.23|55.25|1442|Norre Broby
-Troense|10.64|55.03|1442
 Tistrup|8.61|55.72|1437
 Bredebro|8.83|55.05|1428
 Ålbæk|8.64|55.49|1419|Albaek
@@ -396,7 +367,6 @@ Væggerløse|11.93|54.71|1292|Vaeggerlose
 Vorbasse|9.08|55.63|1275
 Tylstrup|9.95|57.19|1258
 Nysted|11.73|54.67|1237
-Kvistgård|12.50|55.99|1235|Kvistgard
 Skodsborg|12.57|55.82|1229
 Vemb|8.34|56.34|1224
 Kirke-Esbønderup|12.35|56.05|1190|Kirke-Esbonderup
@@ -407,7 +377,6 @@ Egebæk|8.73|55.28|1129|Egebaek
 Idestrup|11.96|54.74|1106
 Knabstrup|11.55|55.66|1105
 Undløse|11.59|55.60|1105|Undlose
-Elling|10.48|57.48|1081
 Svaneke|15.14|55.14|1079
 Gredstedbro|8.74|55.40|1071
 Eskilstrup|11.89|54.86|1066

@@ -138,7 +138,6 @@ Kostopil|26.45|50.88|30838
 Яни Капу|33.79|45.96|30700|Yany Kapu
 Могилів-Подільський|27.80|48.44|30589|Mohyliv-Podilskyy
 Синельникове|35.53|48.32|30556|Synelnykove
-Masany|31.23|51.53|30000
 Алушта|34.41|44.68|29586|Alushta
 Токмак|35.71|47.26|29573|Tokmak
 Сарни|26.61|51.34|28865|Sarny
@@ -307,9 +306,7 @@ Berezne|26.75|51.00|13280
 Rozhyshche|25.27|50.92|13280
 Zhashkiv|30.10|49.25|13242
 Kaharlyk|30.82|49.86|13133
-Lymanka|30.68|46.39|13085
 Zolote|38.52|48.70|13007
-Khreshchatyi Yar|30.53|50.45|13000
 Tarashcha|30.50|49.56|12952
 Nosivka|31.58|50.94|12908
 Yavoriv|23.38|49.94|12785
@@ -449,7 +446,6 @@ Sloboda|32.16|49.37|9333
 Volodymyrets|26.14|51.42|9315
 Bezliudivka|36.28|49.87|9296
 Tysmenytsia|24.85|48.90|9287
-Mirnoye|34.06|44.98|9284
 Hirske|38.50|48.74|9274
 Rozsoshentsi|34.51|49.54|9272
 Irmino|38.59|48.60|9270
@@ -585,13 +581,11 @@ Vapnyarka|28.75|48.53|7316
 Babayi|36.19|49.90|7304
 Vuhlehirsk|38.27|48.31|7294
 Peremyshliany|24.56|49.67|7284
-Masandra|34.18|44.52|7280
 Dokuchayevske|36.45|49.89|7251
 Borova|30.10|50.18|7241
 Nyzhnia Apsha|23.83|48.00|7227
 Kelmentsi|26.83|48.47|7211
 Mala Danylivka|36.17|50.06|7211
-Kypuche|38.73|48.44|7203
 Yampil’|33.79|51.95|7200|Yampil'
 Chornobay|32.32|49.67|7162
 Seredyna-Buda|34.04|52.19|7161
@@ -632,7 +626,6 @@ Holmivskyi|38.08|48.40|6750
 Budy|36.02|49.89|6742
 Ladan|32.58|50.52|6719
 Petrovka|34.29|45.50|6714
-Novodruzhesk|38.35|48.96|6705
 Khorostkiv|25.92|49.21|6703
 Zboriv|25.14|49.66|6695
 Perechyn|22.48|48.73|6683
@@ -651,7 +644,6 @@ Dovhe|23.28|48.37|6541
 Hornostayivka|33.73|47.01|6541
 Shyryayeve|30.19|47.38|6537
 Rokytne|27.22|51.28|6521
-Pryvillia|38.30|49.01|6520
 Voronovytsya|28.69|49.11|6516
 Teofipol|26.42|49.84|6509
 Kopychyntsi|25.91|49.10|6502
@@ -805,7 +797,6 @@ Velyka Pysarivka|35.48|50.42|5235
 Mykulychyn|24.61|48.41|5221
 Khutir-Mykhaylivskyi|33.95|52.05|5220
 Komyshuvakha|35.52|47.71|5211
-Knyazhichi|30.78|50.46|5207
 Chemerivtsi|26.34|49.01|5200
 Lypova Dolyna|33.79|50.56|5199
 Davydiv|24.14|49.75|5193
@@ -862,7 +853,6 @@ Voskhod|34.39|45.51|4808
 Dmytrivka|28.99|45.97|4806
 Helmiaziv|31.84|49.82|4779
 Novyi Starodub|33.17|48.51|4777
-Uyutnoye|33.30|45.20|4745
 Boiany|26.13|48.27|4742
 Stanislav|32.15|46.57|4726
 Oleksandriyske|32.99|48.60|4718
@@ -875,7 +865,6 @@ Hradenytsi|30.00|46.60|4668
 Osypenko|36.82|46.91|4667
 Terpinnia|35.42|46.98|4656
 Blahodatne|24.25|50.66|4652
-Lypyny|25.41|50.76|4647
 Pavlysh|33.36|48.92|4632
 Moshny|31.74|49.53|4629
 Synevyr|23.62|48.49|4623
@@ -894,9 +883,7 @@ Brayiliv|28.16|49.11|4559
 Torchyn|25.00|50.77|4555
 Velykyi Rakovets|23.15|48.27|4545
 Rokosovo|23.18|48.21|4544
-Zasullia|33.03|49.99|4544
 Dobromyl|22.79|49.57|4537
-Krynychna|38.03|48.13|4530
 Pasichna|24.42|48.57|4530
 Velykyi Liubin|23.73|49.72|4528
 Olenivka|37.66|47.83|4513
@@ -932,13 +919,11 @@ Baherove|36.30|45.37|4315
 Svyatohirsk|37.57|49.04|4309
 Ternovo|23.74|48.08|4302
 Chmyrivka|38.94|49.29|4293
-Voykovo|36.44|45.38|4284
 Kacha|33.54|44.78|4282
 Lypnyazhka|31.08|48.45|4272
 Zolotarovo|23.50|48.18|4266
 Sursko-Lytovske|34.94|48.34|4264
 Drahovo|23.55|48.24|4262
-Kolchyno|22.76|48.47|4261
 Sarata|29.66|46.02|4257
 Brylivka|33.14|46.42|4252
 Murovane|22.94|49.52|4251
@@ -955,7 +940,6 @@ Holoby|25.01|51.09|4203
 Cherkaska Lozova|36.22|50.11|4186
 Obroshyne|23.87|49.78|4186
 Lyptsi|36.42|50.21|4182
-Hryshkivtsi|28.61|49.93|4175
 Mezhyrich|35.77|48.56|4174
 Skala-Podilska|26.20|48.85|4174
 Dnipryany|33.27|46.75|4172
@@ -967,7 +951,6 @@ Dovbysh|27.99|50.37|4147
 Sakharna Holovka|33.64|44.58|4146
 Yasky|30.08|46.51|4145
 Znamyanka|30.29|47.02|4134
-Tynne|26.18|50.60|4123
 Cherkaske|35.38|48.71|4116
 Melioratyvne|35.40|48.62|4116
 Berezanka|31.39|46.85|4114
@@ -988,7 +971,6 @@ Dolynske|29.93|47.53|4036
 Vysokopillya|33.53|47.49|4035
 Kulevcha|29.94|46.03|4032
 Kuty|25.18|48.26|4025
-Pidlypne|33.21|51.20|4015
 Banyliv-Pidhirnyi|25.48|48.08|4012
 Vyhoda|30.40|46.62|4010
 Lazeshchyna|24.42|48.27|4008
@@ -1011,12 +993,10 @@ Tyvriv|28.50|49.01|3953
 Hozhuly|34.45|49.61|3951
 Zarichchia|22.99|48.28|3939
 Rubanivka|34.17|47.00|3927
-Ralivka|23.23|49.50|3926
 Vynohradivka|28.58|45.68|3923
 Banyliv|25.35|48.37|3897
 Olhopil|29.49|48.18|3897
 Yerky|31.00|48.99|3893
-Perovo|34.06|44.93|3890
 Rozhniativ|24.16|48.94|3874
 Dniprovka|34.62|47.43|3873
 Shcherbynivka|37.79|48.39|3868
@@ -1042,7 +1022,6 @@ Vendychany|27.79|48.62|3768
 Bibrka|24.29|49.64|3761
 Ahrarne|34.06|45.02|3754
 Sobolivka|29.49|48.62|3752
-Kozatske|33.35|46.79|3746
 Lokachi|24.65|50.74|3746
 Lypetske|29.72|47.74|3740
 Solotvyn|24.42|48.71|3729
@@ -1051,7 +1030,6 @@ Mashivka|34.87|49.44|3721
 Matviivka|35.14|47.07|3716
 Melnytsya-Podilska|26.17|48.61|3716
 Komarno|23.70|49.63|3707
-Broska|28.79|45.37|3704
 Verenchanka|25.74|48.55|3701
 Kuchurhan|29.98|46.72|3700
 Bilyi Kolodiaz|37.11|50.20|3698
@@ -1100,21 +1078,18 @@ Osii|23.11|48.36|3555
 Verkhnie Synevydne|23.59|49.10|3555
 Natalyne|35.48|49.35|3552
 Preobrazhenka|35.80|47.58|3550
-Zahvizdia|24.66|48.92|3546
 Starovirivka|35.75|49.55|3543
 Zatyshshya|29.88|47.33|3538
 Slavske|23.45|48.85|3537
 Kalcheva|28.81|45.74|3536
 Kozyn|30.65|50.22|3536
 Sribne|32.92|50.66|3534
-Duliby|23.82|49.23|3533
 Kadubivtsi|25.77|48.58|3528
 Kryva|23.71|48.03|3524
 Rykove|34.75|46.33|3524
 Kinetspil|30.79|48.00|3518
 Tsybli|31.56|49.99|3512
 Donetskyi|38.68|48.70|3509
-Kryukivschina|30.37|50.37|3509
 Boroniava|23.39|48.16|3508
 Verbivka|36.83|49.49|3507
 Novobohdanivka|35.32|47.08|3506
@@ -1157,7 +1132,6 @@ Dilove|24.17|47.94|3400
 Pushcha-Vodytsya|30.36|50.54|3400
 Velyki Birky|25.75|49.52|3395
 Solonka|24.01|49.76|3391
-Rodnykivka|30.23|48.80|3385
 Obodivka|29.25|48.41|3378
 Vilkhivtsi|23.75|48.11|3374
 Staromlynivka|36.83|47.70|3373
@@ -1175,18 +1149,15 @@ Velykoploske|29.67|47.01|3344
 Tur'i Remety|22.59|48.72|3340
 Tur'ya Pasika|22.68|48.69|3340
 Machukhy|34.43|49.52|3337
-Strogonovka|34.18|44.95|3337
 Uglovoye|33.60|44.82|3334
 Maniava|24.37|48.65|3333
 Valyanivske|39.55|48.07|3333
-Bila|25.58|49.59|3324
 Vladislavovka|35.37|45.17|3324
 Malokaterynivka|35.26|47.66|3320
 Zachepylivka|35.24|49.20|3317
 Hvizd|24.55|48.68|3311
 Lymans’ke|28.41|45.43|3302|Lymans'ke
 Zhuravno|24.28|49.26|3302
-Starychi|23.56|49.98|3293
 Medenychi|23.75|49.43|3292
 Tavryiske|35.70|47.65|3291
 Dvorichna|37.68|49.85|3290
@@ -1204,7 +1175,6 @@ Ivanivtsi|27.03|48.49|3253
 Novi Bilokorovychi|28.05|51.12|3251
 Dobrianka|31.18|52.06|3250
 Tovste|25.73|48.85|3248
-Rykhtychi|23.56|49.39|3244
 Skorokhodove|35.07|49.77|3238
 Pischchana|29.73|48.13|3234
 Yamnytsia|24.71|48.99|3223
@@ -1214,7 +1184,6 @@ Vilkhivtsi-Lazy|23.69|48.13|3215
 Vyshnivets|25.74|49.90|3211
 Koropets|25.18|48.93|3206
 Kyrykivka|35.11|50.36|3202
-Suvorovskoye|33.37|45.25|3200
 Lopukhiv|23.97|48.37|3199
 Kryzhanivka|30.79|46.56|3195
 Bilorichenskyi|39.10|48.45|3194
@@ -1224,7 +1193,6 @@ Novoselovskoye|33.60|45.44|3179
 Malodolynske|30.63|46.36|3177
 Raihorodok|37.72|48.90|3166
 Shypyntsi|25.75|48.38|3160
-P'yatypill'ya|38.10|48.02|3158
 Bohdan|24.34|48.04|3155
 Holovne|24.08|51.34|3155
 Shalanky|22.88|48.23|3152
@@ -1250,7 +1218,6 @@ Kamyane|39.17|48.17|3116
 Kinski Rozdory|36.42|47.41|3113
 Pryshyb|35.32|47.26|3110
 Nove Misto|29.83|48.98|3109
-Pobednoye|34.45|45.70|3108
 Koshelovo|23.33|48.24|3101
 Rozvadiv|23.96|49.50|3098
 Sholokhove|33.99|47.69|3097
@@ -1259,7 +1226,6 @@ Krasna|24.70|48.57|3096
 Subottsi|32.52|48.65|3095
 Onok|23.00|48.22|3094
 Ternova|36.67|50.19|3091
-Uhryniv|24.69|48.96|3090
 Poshtove|33.96|44.84|3086
 Pidhaytsi|25.40|50.71|3085
 Dudarkiv|30.95|50.45|3081
@@ -1267,18 +1233,15 @@ Rzhavyntsi|26.08|48.51|3079
 Stetseva|25.57|48.53|3076
 Lysychovo|23.28|48.50|3068
 Tarasivka|23.81|48.21|3067
-Krasnotorka|37.53|48.69|3061
 Olyka|25.81|50.72|3060
 Bilousivka|27.34|48.54|3057
 Bereznyky|23.22|48.51|3055
 Kolodenka|26.32|50.59|3052
 Frunze|33.63|45.03|3051
 Stara Nekrasivka|28.92|45.34|3050
-Orikhove|33.63|45.13|3049
 Vilkhovets|30.89|49.04|3048
 Orlivka|28.44|45.32|3047
 Cherniatyn|25.45|48.66|3046
-Pervomayskyi|38.79|47.97|3045
 Hirka Polonka|25.27|50.68|3044
 Nyzhnye Selyshche|23.45|48.20|3044
 Kalynove|30.44|49.38|3042
@@ -1286,7 +1249,6 @@ Ulaniv|28.13|49.70|3038
 Malomykhaylivka|36.41|48.09|3036
 Voloka|25.94|48.20|3035
 Bobryk Pershyy|30.18|47.92|3034
-Petrykiv|25.58|49.53|3033
 Shalyhyne|34.13|51.57|3031
 Plavni|28.58|45.40|3029
 Shylivtsi|26.20|48.43|3028
@@ -1317,8 +1279,6 @@ Tymoshivka|35.11|47.18|2975
 Orlianske|35.10|47.33|2974
 Shpykiv|28.56|48.78|2974
 Kyslytsya|29.04|45.41|2973
-Mynai|22.28|48.59|2973
-Buhayivka|38.86|48.42|2972
 Horbova|26.17|48.20|2969
 Chornoliztsi|24.90|48.83|2965
 Lypetska Poliana|23.36|48.33|2965
@@ -1347,7 +1307,6 @@ Radcha|24.66|48.85|2927
 Lysets|24.61|48.87|2926
 Vepryk|34.18|50.37|2916
 Batiovo|22.40|48.36|2914
-Ishun’|33.82|45.92|2913|Ishun'
 Hladkivka|32.64|46.41|2912
 Mala Tokmachka|35.90|47.53|2912
 Bekhtery|32.29|46.25|2909
@@ -1357,11 +1316,9 @@ Serebriia|27.72|48.46|2906
 Chaplyne|36.23|48.13|2905
 Urzuf|37.10|46.91|2904
 Murafa|35.33|50.05|2903
-Molodizhne|30.62|46.31|2897
 Stanivtsi|26.07|48.08|2897
 Markova|24.43|48.68|2896
 Yurivka|38.98|48.50|2893
-Rozdil|24.06|49.46|2892
 Yurkivka|31.09|49.01|2887
 Berezovo|23.48|48.30|2885
 Pervomayskoye|35.16|45.06|2880
@@ -1370,14 +1327,12 @@ Sadovoye|34.65|45.31|2874
 Kyseliv|25.66|48.58|2873
 Myropillia|35.25|51.02|2873
 Nova Basan|31.51|50.57|2869
-Malokakhovka|33.45|46.78|2862
 Kholmske|29.23|45.76|2856
 Ternavka|26.22|48.12|2852
 Novyi Yarychiv|24.30|49.90|2841
 Stanislavchyk|28.11|48.97|2831
 Nyzy|34.78|50.78|2819
 Verkhnotoretske|37.87|48.22|2819
-Brytivka|30.28|46.17|2818
 Miluvatka|38.17|49.34|2818
 Nikolayevka|33.61|44.96|2817
 Berestya|26.55|51.53|2807
@@ -1397,7 +1352,6 @@ Nedoboyvtsi|26.37|48.43|2789
 Orativ|29.53|49.19|2786
 Velyka Dolyna|33.72|47.53|2784
 Holubyne|22.97|48.57|2781
-Blizhnye|35.33|45.06|2779
 Novoandreyevka|34.09|45.20|2778
 Krasna Zor'ka|34.04|45.13|2777
 Romodan|33.33|49.99|2771
@@ -1405,7 +1359,6 @@ Kryve Ozero Druhe|30.35|47.93|2766
 Laryne|37.93|47.89|2766
 Velyki Berehy|22.75|48.23|2766
 Chervone|28.87|49.96|2763
-Nyzhnii Verbizh|25.00|48.51|2751
 Polihon|32.13|46.98|2750
 Poliana|22.97|48.62|2747
 Chorna Tysa|24.33|48.31|2746
@@ -1447,7 +1400,6 @@ Pantayivka|32.90|48.68|2633
 Kliucharky|22.64|48.42|2632
 Medvyn|30.78|49.39|2628
 Vvedenka|36.50|49.82|2628
-Storozhnytsia|22.23|48.60|2623
 Voinyliv|24.49|49.13|2619
 Nahirne|28.45|45.43|2611
 Lukavtsi|25.41|48.20|2608
@@ -1489,7 +1441,6 @@ Hlavani|29.19|45.84|2510
 Pisky-Radkivski|37.61|49.27|2507
 Hoholeve|33.82|49.92|2503
 Stari Broskivtsi|25.75|48.24|2503
-Staryi Bilous|31.21|51.49|2502
 Potelych|23.55|50.21|2500
 Prykolotne|37.35|50.16|2499
 Tabaky|28.61|45.73|2498
@@ -1501,22 +1452,18 @@ Velyka Vyska|31.85|48.56|2491
 Nestervarka|28.86|48.69|2479
 Handrabury|29.87|47.72|2477
 Khomutets|33.72|50.06|2477
-Lesnovka|33.62|45.15|2476
 Demydivka|25.34|50.43|2474
 Azovs'ke|36.68|46.80|2473
-Uralo-Kavkaz|39.80|48.32|2472
 Nepolokivtsi|25.64|48.39|2471
 Panka|25.65|48.17|2469
 Yakushyntsi|28.36|49.26|2463
 Vovkovyntsi|27.66|49.21|2458
 Marynivka|30.89|47.78|2450
-Tereshky|34.61|49.55|2450
 Kytayhorod|34.45|48.90|2445
 Prydniprovske|34.46|47.62|2443
 Tomashhorod|27.07|51.37|2442
 Podvirne|26.62|48.30|2440
 Rudenkivka|34.40|49.33|2440
-Seleznivka|38.79|48.39|2438
 Bezruky|36.12|50.17|2436
 Chyshky|24.95|49.99|2426
 Orikhivka|28.90|45.81|2426
@@ -1538,14 +1485,12 @@ Seliatyn|25.20|47.87|2380
 Velyka Burimka|32.64|49.61|2380
 Nova Znamianka|33.41|49.15|2379
 Berehove|35.44|45.10|2377
-Podoly|37.68|49.69|2376
 Pyatikhatka|34.26|45.32|2375
 Novopetrivske|31.81|47.21|2369
 Yantarne|34.22|45.43|2368
 Dashava|24.02|49.26|2366
 Chornivka|26.01|48.42|2364
 Zolotyi Potik|25.34|48.91|2363
-Sharovechka|26.92|49.42|2359
 Kamyanyi Brid|27.84|50.42|2355
 Kobolchyn|27.37|48.50|2355
 Nyzhnia Duvanka|38.17|49.59|2353
@@ -1561,10 +1506,8 @@ Yelyzavetivka|34.65|48.62|2339
 Koson|22.46|48.25|2338
 Koziyivka|35.22|50.15|2338
 Voznesenske|32.16|49.76|2338
-Malekhiv|24.07|49.88|2336
 Slobidka|29.34|47.88|2336
 Bilolissya|29.70|45.89|2335
-Izobilne|34.35|44.70|2333
 Verkhnosadove|33.70|44.69|2331
 Drachyntsi|25.70|48.32|2324
 Zalom|23.32|48.25|2323
@@ -1574,7 +1517,6 @@ Hraniv|29.56|48.87|2312
 Podviryvka|26.79|48.32|2310
 Oleshyn|26.94|49.47|2309
 Ponornytsia|32.85|51.73|2309
-Nova Dmytrivka|32.01|49.69|2305
 Slovyanka|36.72|48.40|2304
 Novyi Korets|27.14|50.61|2303
 Kalinovka|35.75|45.32|2302
@@ -1585,7 +1527,6 @@ Malyi Mayak|34.36|44.61|2298
 Butenky|34.11|49.23|2292
 Perebykivtsi|26.14|48.59|2292
 Khotin|34.77|51.08|2290
-Odradokamyanka|33.30|46.79|2285
 Zarichovo|22.52|48.77|2283
 Liutizh|30.39|50.68|2282
 Sasovo|23.07|48.09|2281
@@ -1593,10 +1534,8 @@ Novoborysivka|29.99|47.10|2277
 Chomonyn|22.46|48.40|2265
 Yordaneshty|25.81|48.10|2263
 Klenovyi|39.46|48.12|2259
-Matroska|28.78|45.34|2259
 Skhidnytsia|23.35|49.22|2259
 Verkhni Vorota|23.14|48.75|2258
-Nikita|34.24|44.51|2257
 Dubky|34.02|44.94|2256
 Tinky|32.63|49.19|2255
 Novovasylivka|35.76|46.83|2253
@@ -1635,7 +1574,6 @@ Prypruttya|26.17|48.26|2206
 Skelky|35.12|47.44|2205
 Stayky|30.90|50.08|2203
 Uspenivka|29.86|46.19|2203
-Yasna Polyana|37.53|48.74|2200
 Styla|37.85|47.70|2199
 Metalist|39.28|48.62|2197
 Halytsynove|31.95|46.80|2196
@@ -1648,14 +1586,12 @@ Belz|24.01|50.38|2191
 Vysunsk|32.82|47.26|2191
 Komysh-Zorya|36.70|47.33|2188
 Babanka|30.44|48.71|2187
-Onokivtsi|22.34|48.66|2187
 Vozsiyatske|32.11|47.66|2185
 Slavhorod|35.52|48.10|2178
 Molochne|33.22|45.20|2174
 Trudovoye|34.20|44.99|2173
 Maksymilyanivka|37.39|47.98|2171
 Nelypivtsi|26.92|48.42|2171
-Muksha Kytaihorodska|26.62|48.67|2170
 Stavchany|25.68|48.51|2168
 Puzhaykovo|29.83|48.11|2163
 Mali Kopani|32.72|46.44|2159
@@ -1670,7 +1606,6 @@ Lymany|31.97|46.73|2154
 Serhiivka|33.75|50.40|2153
 Velyki Korovyntsi|28.30|49.98|2152
 Pidhorodna|30.89|48.11|2150
-Piylo|24.31|49.00|2150
 Ustyvytsia|33.80|49.86|2150
 Litky|30.75|50.71|2149
 Brodetske|28.62|49.76|2147
@@ -1716,7 +1651,6 @@ Ozhydiv|24.81|49.96|2088
 Komyshnya|33.68|50.19|2087
 Mezhvodnoye|32.85|45.59|2087
 Pohreby|30.64|50.55|2087
-Muzhiievo|22.70|48.18|2086
 Mityayevo|33.70|45.23|2085
 Doroshivka|31.46|47.48|2083
 Partizanskoye|34.08|44.83|2079
@@ -1740,7 +1674,6 @@ Maksymivka|33.17|49.18|2052
 Velyka Uholka|23.66|48.20|2052
 Nova Nekrasivka|28.70|45.36|2051
 Naholno-Tarasivka|39.48|48.00|2049
-Serdyte|38.39|48.04|2047
 Moloha|30.23|46.22|2046
 Moshoryne|32.72|48.62|2045
 Bouzke|31.21|47.60|2043
@@ -1750,7 +1683,6 @@ Staryy Vovchynets|25.93|48.00|2039
 Lyubokhyny|24.21|51.48|2036
 Veriatsia|23.16|48.17|2032
 Liuta|22.77|48.90|2031
-Yanoshi|22.63|48.25|2030
 Tokarivka|31.02|47.31|2029
 Inhulka|32.23|47.20|2025
 Novyi Bykiv|31.67|50.60|2024
@@ -1758,8 +1690,6 @@ Rashivka|33.89|50.23|2023
 Zarechnoye|34.26|44.85|2022
 Nova Ivanivka|29.08|45.92|2018
 Mayskoye|34.55|45.60|2016
-Dyida|22.57|48.22|2013
-Prybuzhany|31.33|47.53|2013
 Trykraty|31.41|47.72|2009
 Mostove|30.99|47.42|2008
 Petrashivka|26.10|48.10|2008
@@ -1769,7 +1699,6 @@ Stepantsi|31.30|49.70|2005
 Bochkivtsi|26.17|48.43|2004
 Bilche-Zolote|25.88|48.78|2002
 Barkasovo|22.49|48.36|2001
-Drotyntsi|22.99|48.11|2000
 Lutovynivka|33.90|49.24|2000
 Verblyany|23.42|50.05|2000
 Voronky|33.03|50.21|2000
@@ -1784,7 +1713,6 @@ Rozumivka|35.14|47.75|1989
 Yablunytsia|24.48|48.31|1986
 Luh|24.06|47.96|1985
 Sheshory|24.97|48.32|1984
-Opytne|38.02|48.56|1983
 Vol’noye|34.30|45.57|1982|Vol'noye
 Lanna|35.26|49.35|1981
 Hromivka|34.10|46.31|1980
@@ -1794,7 +1722,6 @@ Serne|22.45|48.36|1979
 Huty|35.34|50.13|1978
 Radisnyy Sad|31.99|46.90|1978
 Kornyn|29.54|50.10|1974
-Voinivka|33.06|48.71|1972
 Berezova Rudka|32.23|50.32|1971
 Maloianysol|37.33|47.38|1968
 Zherebkove|29.87|47.84|1967
@@ -1803,7 +1730,6 @@ Shyrokyi Luh|23.75|48.22|1964
 Velykomykhaylivka|36.47|47.97|1963
 Lykhivka|33.93|48.68|1960
 Zatoka|30.46|46.07|1959
-Checheleve|33.39|49.02|1958
 Spartak|37.77|48.08|1956
 Kuzemyn|34.65|50.14|1954
 Chervenovo|22.53|48.47|1951
@@ -1842,8 +1768,6 @@ Bykivka|27.98|50.29|1911
 Chermalyk|37.81|47.31|1908
 Turiatka|26.14|48.04|1908
 Druzhba|25.64|49.37|1906
-Izumrudne|34.41|45.74|1905
-Kliachanovo|22.67|48.47|1905
 Klyachanovo|22.50|48.48|1905
 Stepanhorod|26.18|51.63|1905
 Vorokomle|25.07|51.71|1902
@@ -1890,7 +1814,6 @@ Prolisky|30.78|50.39|1852
 Taborivka|31.38|47.61|1852
 Danylovo|23.46|48.15|1851
 Hrudky|24.94|51.68|1850
-Prymiske|34.34|47.61|1848
 Tokari|34.90|50.92|1848
 Batrad|22.41|48.32|1846
 Yurkivtsi|25.93|48.50|1846
@@ -1909,8 +1832,6 @@ Vetly|25.13|51.89|1826
 Velyka Palad|22.88|48.00|1824
 Borove|27.30|51.12|1822
 Krymskoye|33.80|45.19|1822
-Oleksiivka|36.29|49.40|1820
-Zrazkove|39.22|48.56|1820
 Desantne|29.54|45.57|1816
 Chervona Kamianka|33.45|48.65|1815
 Krymne|24.28|51.51|1815
@@ -1955,7 +1876,6 @@ Pryozerne|29.16|45.61|1778
 Symoniv|26.63|50.57|1776
 Serpneve|29.02|46.30|1774
 Aromatne|34.40|45.04|1772
-Velbivno|26.57|50.36|1771
 Chopovychi|28.95|50.83|1770
 Dorobratovo|22.90|48.35|1769
 Aeroflotskyi|34.00|45.02|1768
@@ -1999,14 +1919,12 @@ Slovechne|28.35|51.38|1725
 Vodyanske|37.11|48.41|1725
 Borshchi|29.49|47.87|1724
 Martynivka|35.29|49.52|1722
-Sychavka|31.10|46.64|1722
 Rozdory|35.71|48.33|1721
 Chuhynka|39.67|48.92|1720
 Kalchyk|37.60|47.31|1718
 Sonyachnyi|33.62|44.79|1718
 Badalovo|22.64|48.11|1714
 Khyzha|23.21|48.11|1714
-Zemlianky|37.91|48.13|1712
 Prydnipryanske|34.29|48.78|1711
 Vynohradar|30.34|46.68|1710
 Staryy Merchyk|35.76|49.98|1709
@@ -2022,7 +1940,6 @@ Klivodyn|25.75|48.48|1704
 Sary|33.93|50.31|1699
 Udachne|36.99|48.24|1699
 Ahaymany|34.24|46.67|1698
-Hlyns'k|23.90|50.06|1698
 Kuriachi Lozy|30.35|48.08|1698
 Nestoita|29.35|47.77|1698
 Novokrasne|31.36|48.02|1696
@@ -2049,7 +1966,6 @@ Krymske|38.79|48.75|1662
 Botanicheskoye|33.55|45.79|1661
 Sucheveny|25.84|48.06|1661
 Staryi Liubar|27.74|49.93|1658
-Vilcha|36.94|50.25|1658
 Korytniany|22.30|48.55|1656
 Hannivka|33.46|48.24|1655
 Hlynsk|32.90|48.95|1654
@@ -2075,7 +1991,6 @@ Repuzhyntsi|25.79|48.66|1636
 Holma|29.85|47.93|1635
 Berestechko|25.11|50.36|1634
 Starosillya|29.47|46.33|1634
-Tarakaniv|25.71|50.38|1634
 Nevetlenfolu|23.00|48.02|1632
 Roksolany|30.46|46.18|1630
 Lotskyne|32.39|47.21|1629
@@ -2083,7 +1998,6 @@ Zavetnoye|34.81|45.33|1628
 Stavne|22.70|48.99|1623
 Troiandove|30.86|46.89|1623
 Stari Kodaky|35.12|48.38|1619
-Syrotyne|38.51|48.92|1619
 Vasiutyntsi|32.46|49.45|1616
 Ardanovo|22.95|48.33|1615
 Botiieve|35.84|46.68|1615
@@ -2093,7 +2007,6 @@ Prymors’ke|29.61|45.52|1612|Prymors'ke
 Komarivtsi|25.58|48.20|1610
 Velyka Hlusha|25.05|51.82|1610
 Verkhni Petrivtsi|25.70|48.07|1610
-Baranyntsi|22.33|48.58|1609
 Novooleksandrivka|39.64|48.26|1609
 Palanka|30.10|48.73|1608
 Svetloye|34.66|45.63|1608
@@ -2101,7 +2014,6 @@ Khoroshe|38.85|48.62|1607
 Kirove|31.12|50.37|1605
 L’govskoye|34.96|45.10|1605|L'govskoye
 Pohorilivka|25.96|48.55|1605
-Demnya|23.95|49.57|1602
 Kotlyareve|32.22|46.89|1602
 Borivtsi|25.64|48.59|1601
 Velyka Andrusivka|32.95|49.06|1600
@@ -2116,7 +2028,6 @@ Vladychen|28.61|45.56|1587
 Trybukhivtsi|25.45|49.05|1586
 Zaaydarivka|39.10|49.56|1586
 Petrivka|34.98|49.74|1584
-Vita-Poshtova|30.38|50.32|1584
 Kozatska Sloboda|33.86|47.12|1583
 Semisotka|35.56|45.25|1583
 Nasypne|35.29|45.05|1581
@@ -2128,7 +2039,6 @@ Ruski Komarivtsi|22.44|48.52|1576
 Velyatyno|23.32|48.11|1576
 Kryva Balka|29.89|46.19|1574
 Radisne|30.34|47.00|1574
-Teplychne|39.23|48.58|1574
 Serbychany|27.29|48.50|1570
 Nova Sloboda|34.13|51.37|1568
 Polyanetske|30.12|48.07|1568
@@ -2147,7 +2057,6 @@ Okhotnikovo|33.59|45.24|1550
 Mala Hlusha|24.99|51.79|1547
 Stroyntsi|26.26|48.25|1547
 Ust-Chorna|23.93|48.32|1547
-Malen’koye|34.00|45.08|1546|Malen'koye
 Budzhak|29.24|46.30|1545
 Vitrianka|27.25|48.54|1542
 Vyshevychi|29.40|50.63|1538
@@ -2155,23 +2064,18 @@ Kamyanyy Mist|30.79|47.91|1535
 Shturmove|33.62|44.57|1535
 Doroshivtsi|25.89|48.59|1534
 Lebiazhe|36.90|49.80|1534
-Verkhnia Krynytsia|35.28|47.48|1534
 Baraboi|30.51|46.29|1533
 Chernelytsia|25.43|48.81|1533
-Stantsiyne|32.57|47.69|1532
 Buzke|32.00|47.43|1529
 Zhvanets|26.49|48.55|1529
 Dobrynivtsi|26.02|48.48|1528
 Zaliznyi Port|32.30|46.12|1528
 Menchykury|34.80|47.07|1527
 Sonyachna Dolyna|35.11|44.87|1526
-Novostepnoye|34.39|45.66|1523
 Valyava|25.84|48.43|1521
-Chertizh|23.24|48.19|1517
 Melnyky|32.24|49.55|1515
 Isayeve|30.50|47.48|1513
 Lisnyky|30.52|50.30|1513
-Krutyi Bereh|34.60|49.62|1510
 Krymka|34.19|45.70|1510
 Tatariv|24.58|48.34|1508
 Verkhnia Bilka|24.30|49.82|1508
@@ -2185,11 +2089,8 @@ Mala Uholka|23.66|48.18|1503
 Borzhava|22.72|48.16|1502
 Khoteshiv|24.80|51.72|1501
 Novoyelizavetivka|30.40|47.15|1501
-Berkovets|30.37|50.49|1500
 Nyzhnie Bolotne|23.10|48.27|1500
-Tekovo|23.10|48.12|1500
 Biloiarivka|38.60|47.80|1497
-Talove|39.67|48.31|1496
 Sebyne|31.86|47.20|1495
 Krupske|24.03|49.46|1494
 Lukovo|23.21|48.32|1493
@@ -2204,10 +2105,8 @@ Mykhalcha|25.85|48.25|1490
 Ruska Mokra|23.90|48.35|1490
 Partyzany|35.16|45.14|1487
 Samotoyivka|35.15|50.81|1487
-Kapytolivka|37.35|49.19|1485
 Velyka Rublivka|34.80|49.90|1485
 Bazaliya|26.47|49.71|1484
-Kuyalnyk|29.56|47.73|1482
 Mynkivtsi|27.11|48.85|1479
 Narkevychi|26.64|49.52|1477
 Zhuravli|33.64|45.25|1475
@@ -2220,7 +2119,6 @@ Furmanivka|29.23|45.64|1468
 Kolychivka|31.30|51.42|1468
 Kustolovo-Sukhodilka|34.73|49.38|1467
 Ivanopillya|37.76|48.47|1466
-Suskovo|22.91|48.54|1466
 Shebutyntsi|27.17|48.52|1463
 Kaplivka|26.51|48.45|1461
 Shchaslyvtseve|34.83|46.03|1461
@@ -2259,7 +2157,6 @@ Pavoloch|29.46|49.87|1437
 Shcherbanka|30.19|46.70|1436
 Lysyche|38.59|47.73|1434
 Golubinka|33.92|44.59|1433
-Ulashanivka|26.86|50.34|1433
 Avhustivka|30.65|46.64|1432
 Chonhar|34.55|46.03|1431
 Berezotocha|33.14|50.07|1430
@@ -2271,7 +2168,6 @@ Velyki Lazy|22.39|48.56|1426
 Bashtankiv|29.00|48.11|1425
 Novosyolovka|33.84|44.99|1425
 Smile|33.58|50.93|1424
-Kholodne|38.06|48.03|1423
 Zaliznytsia|25.57|51.70|1423
 Hreyhove|32.30|47.11|1422
 Sekretarka|30.53|48.05|1422
@@ -2294,11 +2190,8 @@ Lukovytsya|26.08|48.20|1412
 Zashkiv|23.99|49.95|1411
 Petrivsk|28.97|46.45|1410
 Bene|22.76|48.17|1409
-Hirne|38.20|48.06|1409
 Leliukhivka|34.30|49.35|1407
 Adamivka|34.21|48.32|1406
-Kireshi|23.34|48.18|1404
-Harkushyntsi|33.57|49.93|1402
 Lobanovo|34.24|45.78|1402
 Udy|36.06|50.39|1402
 Hremiach|33.28|52.34|1399
@@ -2309,7 +2202,6 @@ Veselynivka|31.27|50.24|1399
 Marazliyivka|30.05|46.10|1397
 Velyki Kanivtsi|32.35|49.60|1397
 Chetvertynivka|29.29|48.59|1394
-Novyi Bilous|31.19|51.54|1394
 Voronivka|31.41|47.66|1394
 Vesnyane|31.89|46.98|1393
 Kutkivtsi|26.37|49.13|1392
@@ -2321,7 +2213,6 @@ Ivankivtsi|25.67|48.45|1388
 Kyslychuvata|34.73|47.85|1385
 Zakupne|26.33|49.12|1384
 Dolynyany|26.43|48.41|1383
-Velbivka|34.03|50.35|1381
 Kosivka|33.03|48.81|1378
 Borynia|23.01|49.07|1377
 Yaroslavka|29.87|46.08|1376
@@ -2335,19 +2226,14 @@ Kruhloozerka|32.39|46.13|1368
 Vesela Tarasivka|39.08|48.51|1368
 Zhuravlyovka|34.00|45.18|1368
 Labushne|29.14|48.02|1365
-Vilkhovatyi|24.17|48.01|1365
 Sheliuhy|35.24|46.56|1362
-Tsentralne|30.69|51.48|1362
-Verkhnii Koropets|22.79|48.43|1362
 Voloske|35.14|48.31|1362
 Kormovoye|33.61|45.50|1360
 Zhuravlivka|28.72|48.64|1360
 Samchyky|27.39|49.76|1359
-Shybalyn|25.00|49.44|1359
 Turgenevka|33.83|44.70|1359
 Mozolevske|34.38|47.76|1358
 Shelkovichnoye|33.69|45.19|1357
-Suvorove|33.69|46.09|1357
 Melekyne|37.39|46.96|1356
 Synevyrska Poliana|23.69|48.58|1355
 Khodosivka|30.52|50.27|1354
@@ -2366,27 +2252,21 @@ Kniazhychi|30.14|50.33|1347
 Vovchyk|33.19|50.08|1346
 Krivaya Ruda|33.72|49.20|1345
 Kryva Ruda|32.98|49.51|1345
-Zvanivka|38.08|48.81|1345
-Natalivka|27.59|50.61|1344
 Nova Dofinivka|30.91|46.58|1344
 Torun|23.60|48.67|1344
 Sofiivka|31.07|48.08|1343
 Strymba|23.92|48.04|1340
 Vovchanski Khutori|37.03|50.30|1340
-Zdorivka|30.25|50.20|1340
 Medzhybizh|27.41|49.44|1339
-Yakhnyky|33.25|50.42|1339
 Myrivka|30.62|49.93|1335
 Troyitsko-Safonove|32.87|47.68|1335
 Hruzko-Zorianske|38.09|47.94|1333
 Muskatnoye|34.54|45.47|1333
 Stanislavka|29.25|47.73|1333
-Chortomlyk|34.14|47.62|1332
 Kybyntsi|33.46|49.96|1332
 Vasilyevka|34.72|45.14|1331
 Kruty|32.11|51.06|1330
 Nesvoya|26.58|48.34|1330
-Sovkhoznoye|33.77|45.96|1330
 Yakovlivka|38.15|48.71|1330
 Nadlak|31.13|48.73|1329
 Krynychanske|38.75|48.59|1328
@@ -2396,7 +2276,6 @@ Denhy|32.16|49.60|1326
 Koryst|27.00|50.60|1326
 Budenets|25.65|48.08|1325
 Rativtsi|22.27|48.52|1325
-Sukhanivka|37.55|48.82|1325
 Vovchynets|26.92|48.46|1325
 Vozdvyzhivka|36.08|47.75|1324
 Rozsishky|30.04|48.78|1323
@@ -2410,7 +2289,6 @@ Soltanivka|30.11|47.86|1319
 Lisne|29.35|46.47|1318
 Molnytsya|26.23|48.20|1318
 Nedra|31.51|50.36|1317
-Bendzary|29.68|47.93|1316
 Hirsivka|35.39|46.64|1313
 Kodaky|30.27|50.10|1313
 Malorichenske|34.56|44.76|1313
@@ -2432,7 +2310,6 @@ Kardashynka|32.62|46.55|1303
 Aleksandrovka|34.10|45.58|1301
 Holiatyn|23.43|48.64|1300
 Mala Byihan|22.58|48.27|1300
-Lavky|22.70|48.48|1299
 Dyadkovychi|26.05|50.61|1298
 Tavriia|33.03|46.33|1297
 Khlibodarivka|37.40|47.48|1296
@@ -2442,14 +2319,12 @@ Hrabove|29.04|48.02|1293
 Zhuravlykha|30.35|49.42|1293
 Smyrnove|36.54|47.22|1291
 Velyka Buda|26.10|48.15|1291
-Hirnytske|38.83|48.01|1290
 Dihtiari|32.77|50.58|1289
 Maiaky|37.62|48.95|1286
 Svitle|37.12|48.40|1286
 Pryvoroky|26.04|48.11|1284
 Luhanka|33.29|48.19|1283
 Stari Sanzhary|34.45|49.42|1283
-Samsonivka|39.62|48.37|1282
 Lyashchivka|32.68|49.54|1281
 Tysalovo|23.75|48.18|1281
 Malyy Kuchuriv|25.91|48.46|1280
@@ -2457,12 +2332,10 @@ Ozera|33.95|48.99|1280
 Berestove|38.25|48.76|1278
 Kontsovo|22.25|48.57|1278
 Velykokomarivka|29.65|47.09|1278
-Sukhyi Lyman|30.65|46.39|1277
 Batal’noye|35.62|45.19|1275|Batal'noye
 Mezenivka|35.31|50.63|1273
 Vatutine|35.97|49.78|1273
 Pomoriany|24.94|49.64|1272
-Utkivka|36.02|49.79|1272
 Medvedevka|34.56|45.88|1270
 Skorodystyk|32.31|49.54|1269
 Bronnytsia|27.89|48.40|1268
@@ -2475,16 +2348,12 @@ Olhivka|33.20|46.79|1266
 Roztoka|22.88|48.89|1264
 Hodynivka|26.13|48.18|1261
 Kropyvna|32.16|49.64|1261
-Vladimirovka|33.58|45.15|1261
 Baltazarivka|33.41|46.42|1260
 Pamiatne|32.22|46.37|1260
-Mala Kopania|23.09|48.17|1259
 Mirnovka|34.31|45.69|1259
 Vrubivskyi|39.11|48.44|1258
-Hodyliv|25.93|48.25|1255
 Dzendzelivka|30.25|48.96|1254
 Kutsevolivka|33.82|48.87|1252
-Chernopolye|34.64|45.04|1251
 Sokolyne|33.96|44.55|1251
 Izky|23.36|48.65|1250
 Zabrid|23.57|48.29|1250
@@ -2492,7 +2361,6 @@ Zabrod'|22.46|48.93|1250
 Verkhnii Bystryi|23.52|48.63|1249
 Vynohrad|30.55|49.24|1248
 Kopaihorod|27.80|48.85|1247
-Pochetnoye|33.77|45.99|1247
 Verbove|35.99|47.43|1246
 Zhadove|32.69|52.05|1246
 Loza|23.04|48.29|1245
@@ -2508,7 +2376,6 @@ Likarstvenne|33.82|44.94|1241
 Mardarivka|29.74|47.54|1241
 Rosishka|24.07|47.99|1240
 Sudiivka|34.42|49.50|1240
-Zolotarivka|38.19|48.00|1240
 Berlohy|24.25|48.96|1238
 Bahna|25.23|48.22|1237
 Krutky|32.22|49.56|1237
@@ -2521,7 +2388,6 @@ Slout|33.79|51.76|1231
 Sterche|26.04|48.03|1231
 Berizky|30.55|47.90|1230
 Vasyliv|25.84|48.61|1229
-Mariia|39.15|48.43|1228
 Dovhopillya|24.98|48.07|1227
 Novosofiivka|32.51|46.16|1227
 Stepanivka Persha|35.55|46.48|1227
@@ -2573,7 +2439,6 @@ Yahilnytsia|25.75|48.94|1200
 Yuzvyn|28.22|49.20|1200
 Zvenyhorod|24.25|49.74|1200
 Lavochne|23.34|48.81|1198
-Vesela Hora|39.26|48.71|1197
 Osivtsi|24.90|51.68|1196
 Veselyi Podil|33.26|49.60|1196
 Nyzhnii Bystryi|23.53|48.36|1195
@@ -2583,16 +2448,12 @@ Kolontayiv|34.96|49.98|1192
 Oktyabr’skoye|33.95|45.66|1192|Oktyabr'skoye
 Lepetykha|33.05|47.33|1190
 Zarudchi|25.53|51.77|1190
-Rovantsi|25.35|50.73|1188
 Mervychi|24.02|50.00|1187
-Vyshniv|24.03|51.20|1187
 Dumeny|26.50|48.22|1186
 Kumari|30.67|47.94|1186
 Lokhovo|22.68|48.51|1186
-Salhany|30.34|46.15|1186
 Dokuchayeve|32.63|47.83|1185
 Podishor|23.87|48.04|1183
-Liubomyrka|29.48|47.76|1181
 Stavrove|29.56|47.62|1181
 Tochylove|29.75|47.77|1181
 Chekhohrad|35.12|46.83|1180
@@ -2620,12 +2481,9 @@ Zalissia|24.95|51.55|1159
 Tsvitkove|31.53|49.15|1157
 Korobivka|31.96|49.62|1155
 Krakovets|23.16|49.96|1154
-Mala Kokhnivka|33.48|49.08|1154
 Novofastiv|29.45|49.58|1154
-Ozeryanivka|37.97|48.27|1154
 Bazaryanka|30.15|45.89|1153
 Toboly|25.34|51.60|1153
-Duba|24.16|48.85|1150
 Krasnokamyanka|35.08|44.92|1150
 Rashkiv|26.27|48.51|1150
 Sonyachnohirske|34.54|44.75|1150
@@ -2637,10 +2495,8 @@ Rakosh|23.38|48.04|1147
 Hnizdychne|25.65|49.81|1146
 Novokairy|33.60|47.01|1146
 Tomyna Balka|32.31|46.62|1145
-Banivka|36.38|46.75|1144
 Repynne|23.44|48.58|1144
 Vyshchyi Bulatets|32.90|50.03|1144
-Krasnoflotskoye|34.95|45.32|1143
 Bilohorivka|38.25|48.93|1142
 Kalynivske|32.98|47.12|1142
 Oleksiyvka|27.26|48.41|1142
@@ -2653,46 +2509,34 @@ Iskrivka|33.38|48.19|1137
 Korniyivka|31.46|50.42|1137
 Lisove|32.33|48.84|1137
 Tsvitne|32.50|48.96|1137
-Velykyi Trostianets|34.54|49.50|1137
 Arkhanhelska Sloboda|33.70|46.64|1136
 Uvarovka|34.79|45.45|1136
 Verchnia Rozhanka|23.52|48.78|1134
 Vyshnivchyk|25.37|49.23|1134
 Rudnytsya|28.93|48.26|1132
-Dubrivka|23.09|48.30|1131
 Lukanivka|30.47|47.91|1131
 Stepkivka|30.91|47.89|1130
-Sabivka|39.14|48.58|1129
 Berlyn|25.08|50.12|1128
-Izyumovka|35.14|45.04|1128
 Khmeliv|33.48|50.89|1128
-Nova Berezivka|36.10|49.89|1128
 Yuzhynets|25.66|48.54|1128
 Zelenyi Hai|32.24|46.94|1128
 Sukholuzhzhia|30.26|46.22|1127
 Verkhorechye|33.99|44.70|1126
 Bernove|26.64|48.50|1125
 Stal’noye|34.56|45.71|1125|Stal'noye
-Illinivka|37.66|48.49|1124
 Nyzhnii Studenyi|23.36|48.70|1124
 Shtormovoye|33.09|45.27|1124
 Velyki Budyshcha|34.58|49.86|1124
 Ostrovskoye|34.07|45.74|1123
-Nyzhnii Dubovets|23.90|48.16|1121
-Bobrivnyk|34.31|50.24|1120
 Sloboda-Komarivtsi|25.63|48.23|1120
 Sarazhinka|29.45|48.09|1119
 Chutivka|32.69|49.70|1118
-Ozheve|27.46|48.56|1118
-Sknyliv|23.95|49.80|1118
 Burylove|30.38|48.02|1117
 Kudashivka|34.04|48.27|1117
-Marto-Ivanivka|33.10|48.64|1117
 Kolosky|33.30|45.27|1116
 Nehrovo|22.91|48.37|1116
 Novopoltavka|32.50|47.55|1115
 Bilivtsi|26.48|48.35|1114
-Okonsk|25.55|51.25|1113
 Serebrianka|38.14|48.92|1111
 Solochyn|22.96|48.60|1111
 Brusenky|25.53|48.26|1110
@@ -2709,12 +2553,10 @@ Sudche|25.59|51.74|1105
 Pylypets|23.28|48.66|1104
 Sahaydak|33.98|49.73|1104
 Bubnivska Slobidka|31.71|49.70|1103
-Tytarenkove|39.20|48.43|1103
 Kopani|38.34|47.76|1102
 Zhdeniyevo|22.97|48.77|1102
 Pnikut|23.13|49.71|1101
 Kermenchyk|36.94|47.71|1100
-Kryvushi|33.35|49.09|1100
 Shehyni|22.97|49.80|1100
 Zarih|32.66|49.81|1100
 Kozyrka|31.88|46.81|1099
@@ -2737,7 +2579,6 @@ Bystrytsia|22.83|48.47|1086
 Havrylivka|34.71|47.07|1086
 Vorobyovo|33.25|45.33|1085
 Chereshenka|25.27|48.22|1084
-Dobropillia|37.05|48.42|1084
 Sokolova Balka|34.62|49.20|1084
 Bolhan|28.73|48.14|1082
 Samary-Orikhovi|24.68|51.85|1082
@@ -2757,7 +2598,6 @@ Pidhirtsi|24.98|49.95|1076
 Pryamobalka|29.30|45.89|1075
 Chornyi Potik|22.90|48.18|1074
 Hvozdavka Druha|30.09|47.89|1074
-Livadiya|34.14|44.47|1074
 Patskanovo|22.61|48.59|1074
 Patskanyovo|22.61|48.59|1074
 Stara Sil|22.97|49.49|1074
@@ -2771,7 +2611,6 @@ Krutenky|26.55|48.37|1070
 Novotavriyske|35.46|47.82|1069
 Novaky|32.92|50.07|1068
 Senkivka|31.09|50.44|1068
-Soymy|23.47|48.57|1068
 Trapivka|29.70|45.79|1068
 Aidar-Mykolaivka|38.97|48.97|1067
 Stara Kulna|29.31|47.69|1067
@@ -2779,7 +2618,6 @@ Tamaryne|33.00|47.02|1066
 Bairachky|38.60|48.39|1065
 Hladkivshchyna|31.74|49.77|1065
 Novoavramivka|33.42|49.79|1064
-Burlacha Balka|30.66|46.34|1063
 Sedniv|31.56|51.64|1063
 Zalesye|34.10|44.89|1063
 Skelivka|22.97|49.54|1062
@@ -2788,48 +2626,37 @@ Khoroshe Ozero|32.24|51.10|1061
 Krasnolissya|34.23|44.83|1061
 Liubiaz|25.47|51.84|1061
 Torkanivka|29.16|48.32|1061
-Hostyntseve|23.20|49.80|1060
 Ulianivka|32.95|46.21|1060
 Antalovtsi|22.52|48.63|1059
 Myloradove|34.75|49.82|1059
 Senokosnoye|33.52|45.73|1058
 Zhovnyne|32.68|49.38|1058
-Berezivske|35.96|50.01|1057
 Buzaky|24.82|51.64|1057
-Fruktove|35.20|46.73|1057
 Olenyne|25.31|51.54|1057
 Zubivka|33.70|50.02|1057
 Baybuzivka|29.90|48.11|1056
 Krasenivka|32.40|49.82|1055
-Khromove|37.95|48.60|1054
 Malyi Kobeliachok|34.22|49.34|1054
 Sekretarivka|30.28|46.66|1054
-Dolynivka|29.92|48.38|1053
-Novi Chobruchi|30.07|46.87|1052
 Pukiv|24.70|49.40|1052
 Chaykyne|34.09|45.08|1051
 Nekhaiky|31.95|50.00|1051
 Solontsi|32.67|46.58|1051
 Rozkvit|30.62|47.12|1050
-Mala Kardashynka|32.59|46.50|1049
 Krasnaya Polyana|32.94|45.48|1048
 Vinnytske|33.74|44.98|1048
 Lalovo|22.81|48.40|1047
 Ruchyi|33.66|45.79|1047
-Velyka Bakta|22.66|48.16|1047
 Matiiovo|22.91|48.13|1046
 Novovolodymyrivka|32.40|46.25|1046
 Nekrasovka|34.99|45.44|1044
 Voznesenka Persha|29.48|46.13|1044
 Rayske|37.46|48.57|1043
-Basivka|23.92|49.78|1042
 Viktoriia|32.28|50.24|1042
 Peremyl|25.16|50.39|1041
-Sobatyn|23.00|48.32|1041
 Hyriavi Iskivtsi|33.31|50.43|1040
 Topolyne|37.39|47.24|1040
 Novoheorhiivka|29.99|47.77|1037
-Zvirove|37.13|48.25|1037
 Levadki|34.04|44.87|1036
 Ahronomiya|31.31|47.77|1035
 Perekhrestove|29.80|47.44|1035
@@ -2850,17 +2677,14 @@ Ostapie|33.76|49.55|1029
 Kashtanove|34.06|44.83|1028
 Krupoderyntsi|32.50|49.92|1028
 Myrove|34.73|47.77|1028
-Novoestoniya|34.24|45.50|1027
 Pashkivtsi|26.48|48.39|1027
 Pokrovka|31.52|47.35|1027
 Zhuky|34.50|49.67|1027
 Kosyno|22.79|48.51|1026
 Nekrasove|34.29|45.43|1026
 Stavkove|30.64|47.18|1026
-Kulykivske|38.54|48.11|1025
 Fastivets|30.04|50.06|1024
 Stara Mykolayivka|25.77|50.22|1024
-Buran|39.62|48.30|1023
 Dovzhok|26.33|48.34|1023
 Luka|33.29|50.46|1023
 Zernovoye|34.48|45.32|1023
@@ -2883,15 +2707,12 @@ Novouspenivka|35.03|47.05|1014
 Orlovskoye|33.97|45.81|1014
 Krasna Kosa|30.10|46.33|1013
 Nyrkiv|25.60|48.81|1013
-Barmaky|26.30|50.64|1012
 Kosy|29.50|47.68|1012
 Bilovod|33.46|50.67|1011
 Chaykino|34.60|45.81|1011
 Motyzhyn|29.92|50.39|1011
-Zaperedillia|23.51|48.48|1011
 Staryi Uhryniv|24.37|48.95|1010
 Tsupivka|36.18|50.27|1010
-Novospaske|37.78|48.39|1009
 Prudovoye|33.78|44.90|1009
 Luhy|24.44|48.06|1008
 Sarabash|37.79|47.76|1008
@@ -2908,7 +2729,6 @@ Novosamarka|29.53|47.51|1005
 Sopachiv|25.89|51.42|1005
 Hrebenyky|29.81|46.89|1004
 Hrechane|34.51|48.74|1004
-Zhar|32.10|49.65|1004
 Zhdany|33.21|50.20|1004
 Dykhtynets|25.04|48.06|1003
 Velyki Prokhody|36.33|50.20|1003
@@ -2917,7 +2737,6 @@ Chernyakhivka|31.93|50.22|1002
 Krasnen’koye|30.33|48.13|1002|Krasnen'koye
 Novogrigoryevka|34.60|45.45|1002
 Novopidhorodnye|36.90|48.25|1002
-Solonytsia|33.04|49.97|1002
 Sukhyi Yelanets|31.99|47.37|1002
 Novi Borovychi|31.86|51.93|1001
 Starobohdanivka|35.49|47.12|1001

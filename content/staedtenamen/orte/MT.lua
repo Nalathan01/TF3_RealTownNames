@@ -35,7 +35,6 @@ Għaxaq|14.52|35.85|4860|Ghaxaq
 Balzan|14.45|35.90|4689
 Nadur|14.29|36.04|3933
 Pembroke|14.48|35.93|3842
-Imġarr|14.37|35.92|3802|Imgarr
 Dingli|14.38|35.86|3711
 Xagħra|14.26|36.05|3680|Xaghra
 Marsaxlokk|14.54|35.84|3660
@@ -48,20 +47,12 @@ Qrendi|14.46|35.83|3148
 Kalkara|14.53|35.89|3059
 Għajnsielem|14.29|36.03|2931|Ghajnsielem
 Mġarr|14.29|36.03|2868|Mgarr
-Hal Gharghur|14.45|35.92|2857
-Senglea|14.52|35.89|2720
-Imtarfa|14.40|35.89|2615
-Vittoriosa|14.52|35.89|2489
 Kirkop|14.49|35.84|2397
 Safi|14.48|35.83|2280
-Floriana|14.51|35.90|2032
-Ta’ Xbiex|14.49|35.90|2012|Ta' Xbiex
 Qala|14.31|36.04|1929
-Xgħajra|14.55|35.89|1830|Xghajra
 Żebbuġ|14.24|36.07|1770|Zebbug
 Munxar|14.23|36.03|1707
 Sannat|14.24|36.02|1681
 Kerċem|14.23|36.04|1627|Kercem
 Għarb|14.21|36.06|1298|Gharb
-Baħar iċ-Ċagħaq|14.45|35.94|1250|Bahar ic-Caghaq
 ]==]

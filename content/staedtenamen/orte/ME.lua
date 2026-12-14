@@ -29,7 +29,6 @@ Sutomore|19.05|42.14|1827
 Pešca|19.86|42.83|1805|Pesca
 Mojanovići|19.22|42.34|1800|Mojanovici
 Gusinje|19.83|42.56|1673
-Stari Bar|19.14|42.10|1514
 Plužine|18.84|43.15|1494|Pluzine
 Petrovac na Moru|18.94|42.21|1485
 Prčanj|18.74|42.46|1244|Prcanj

@@ -20,7 +20,7 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "4.3.0"
+local VERSION = "4.4.0"
 local GRACE_TICKS = 300
 local currentTick = 0
 local announced = false
@@ -758,12 +758,12 @@ local function startRegions(s, q)
 		end
 	end
 	local anchorKey = geo.anchorKey or q.key
-	say(string.format("Anker Stadt %s bei lon %.2f lat %.2f, Land %s (%s), %d Orte, Massstab Land %dx%d km", tostring(anchorKey), geo.lon, geo.lat, geo.cc, geo.source, #places.names, info.w, info.h))
+	say(string.format("Anker Stadt %s bei lon %.2f lat %.2f, Land %s (%s), %d Orte, Ausschnitt %d km", tostring(anchorKey), geo.lon, geo.lat, geo.cc, geo.source, #places.names, regionen.spanKm(info)))
 	local keep = {}
 	keep[q.key] = true
 	local opts = { anchorKey = anchorKey, anchorLon = geo.lon, anchorLat = geo.lat, fixed = s.fixed, keep = keep, country = geo.cc }
 	local plan, planInfo = regionen.plan(towns, extent, places, info, excluded, opts)
-	say("Plan: " .. tostring(#plan) .. " Namen aus " .. geo.cc .. ", ohne Name " .. tostring(planInfo.missing))
+	say("Plan: " .. tostring(#plan) .. " Namen aus " .. geo.cc .. ", ohne Name " .. tostring(planInfo.missing) .. ", Kartenausschnitt " .. tostring(planInfo.span) .. " km, groesster Suchradius " .. tostring(planInfo.maxRadius) .. " km")
 	s.regional = { plan = plan, nextIndex = 1 }
 	s.regionStarted = true
 	s.adapted = { token = q.token }

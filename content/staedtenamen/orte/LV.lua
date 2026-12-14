@@ -9,7 +9,6 @@ Rēzekne|27.34|56.51|26429|Rezekne
 Valmiera|25.43|57.54|22812
 Ogre|24.61|56.82|22767
 Jēkabpils|25.86|56.50|21014|Jekabpils
-Mārupe|24.05|56.91|19096|Marupe
 Salaspils|24.37|56.86|17826
 Tukums|23.16|56.97|16182
 Cēsis|25.27|57.31|15020|Cesis
@@ -46,7 +45,6 @@ Iecava|24.21|56.60|4000
 Grobiņa|21.17|56.54|3674|Grobina
 Baldone|24.40|56.74|3664
 Jaunmārupe|23.94|56.87|3419|Jaunmarupe
-Ozolnieki|23.78|56.69|3400
 Tērvete|23.39|56.48|3273|Tervete
 Kandava|22.77|57.04|3232
 Vangaži|24.54|57.09|3192|Vangazi
@@ -68,7 +66,6 @@ Drabeši|25.28|57.24|2323|Drabesi
 Ērgļi|25.64|56.90|2186|Ergli
 Jumprava|24.97|56.68|2177
 Auce|22.90|56.46|2154
-Vecrīga|24.10|56.95|2140|Vecriga
 Priekuļi|25.36|57.31|2136|Priekuli
 Tīreļi|23.59|56.84|2103|Tireli
 Vecumnieki|24.52|56.61|2103

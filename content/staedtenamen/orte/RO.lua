@@ -196,7 +196,6 @@ Năsăud|24.40|47.28|10380|Nasaud
 Valea Călugărească|26.15|44.97|10378|Valea Calugareasca
 Otopeni|26.07|44.55|10332
 Măcin|28.14|45.24|10295|Macin
-Bucov|26.08|44.97|10279
 Aleşd|22.40|47.06|10264|Alesd
 Cormaia|24.68|47.37|10254
 Victoria|24.70|45.73|10247
@@ -233,7 +232,6 @@ Eforie Sud|28.65|44.02|9498
 Marginea|25.82|47.82|9488
 Berca|26.68|45.28|9479
 Tăşnad|22.58|47.48|9466|Tasnad
-Şimian|22.71|44.61|9434|Simian
 Baraolt|25.60|46.08|9429
 Huedin|23.05|46.87|9395
 Măgurele|26.03|44.35|9375|Magurele
@@ -243,7 +241,6 @@ Siret|26.07|47.95|9246
 Bărcăneşti|26.05|44.88|9225|Barcanesti
 Brăneşti|25.42|45.03|9094|Branesti
 Preuteşti|26.42|47.45|9048|Preutesti
-Vadu Paşii|26.90|45.17|9034|Vadu Pasii
 Întorsura Buzăului|26.03|45.68|9026|Intorsura Buzaului
 Cobadin|28.22|44.08|8979
 Borleşti|26.48|46.77|8965|Borlesti
@@ -297,7 +294,6 @@ Chiajna|25.97|44.46|8105
 Nădlac|20.75|46.17|8067|Nadlac
 Cudalbi|27.70|45.78|8055
 Baciu|23.52|46.80|8046
-Mărgineni-Munteni|26.90|46.60|8033|Margineni-Munteni
 Odobeşti|27.06|45.76|8026|Odobesti
 Chirnogi|26.57|44.12|8022
 Şiria|21.63|46.27|8004|Siria
@@ -319,7 +315,6 @@ Văcăreşti|25.48|44.85|7812|Vacaresti
 Filipeştii de Târg|25.78|44.98|7794|Filipestii de Targ
 Adâncata|26.30|47.73|7779|Adancata
 Pogoanele|27.00|44.92|7777
-Sângeorgiu de Mureş|24.59|46.57|7776|Sangeorgiu de Mures
 Suraia|27.40|45.68|7770
 Tismana|22.97|45.05|7751
 Gilău|23.36|46.73|7745|Gilau
@@ -329,7 +324,6 @@ Răducăneni|27.93|46.95|7706|Raducaneni
 Brăhăşeştii de Sus|27.35|46.05|7692|Brahasestii de Sus
 Murgeni|28.02|46.20|7665
 Ţibăneşti|27.33|46.92|7662|Tibanesti
-Blejoi|26.02|45.00|7646
 Buziaş|21.60|45.65|7625|Buzias
 Scobinţi|26.91|47.40|7618|Scobinti
 Corneşti|25.87|44.78|7616|Cornesti
@@ -338,7 +332,6 @@ Band|24.38|46.58|7599
 Şomcuta Mare|23.47|47.52|7584|Somcuta Mare
 Fieni|25.42|45.13|7566
 Amara|27.32|44.62|7557
-Scheia|26.23|47.65|7533
 Floreşti|25.78|45.05|7507|Floresti
 Mihăileşti|25.91|44.33|7506|Mihailesti
 Tuluceşti|28.03|45.57|7503|Tulucesti
@@ -374,7 +367,6 @@ Mălini|26.08|47.47|7163|Malini
 Merei|26.68|45.13|7137
 Pâncota|21.70|46.33|7133|Pancota
 Făget|22.18|45.85|7125|Faget
-Cordun|26.87|46.95|7124
 Medieşu Aurit|23.15|47.78|7122|Mediesu Aurit
 Umbrăreşti|27.47|45.72|7116|Umbraresti
 Teiuş|23.68|46.20|7112|Teius
@@ -403,7 +395,6 @@ Slănic|25.93|45.25|6967|Slanic
 Coşereni|26.57|44.68|6957|Cosereni
 Vlăhiţa|25.53|46.34|6922|Vlahita
 Dragodana|25.35|44.73|6918
-Dancu|27.67|47.15|6903
 Izvoarele|25.27|45.03|6836
 Livada|23.13|47.87|6833
 Răcari|25.73|44.63|6828|Racari
@@ -498,7 +489,6 @@ Cefa|21.73|46.92|6206
 Fălciu|28.14|46.30|6178|Falciu
 Săcălaz|21.11|45.76|6176|Sacalaz
 Sebiş|22.12|46.37|6168|Sebis
-Sâncraiu de Mureş|24.53|46.55|6161|Sancraiu de Mures
 Voineşti|27.42|47.07|6161|Voinesti
 Nicoreşti|27.31|45.93|6147|Nicoresti
 Târnova|21.80|46.32|6146|Tarnova
@@ -540,7 +530,6 @@ Corcova|23.05|44.70|5946
 Lechinţa|24.35|47.02|5939|Lechinta
 Geoagiu|23.20|45.92|5919
 Cetate|23.05|44.10|5908
-Aninoasa|25.43|44.97|5907
 Adămuş|24.23|46.30|5905|Adamus
 Făcăeni|27.90|44.57|5893|Facaeni
 Pănet|24.47|46.56|5880|Panet
@@ -591,7 +580,6 @@ Băneşti|25.77|45.10|5636|Banesti
 Joseni|25.50|46.70|5635
 Păltinoasa|25.95|47.55|5635|Paltinoasa
 Mavrodin|25.25|44.03|5628
-Stolniceni-Prăjescu|26.75|47.20|5625|Stolniceni-Prajescu
 Tutova|27.55|46.12|5619
 Predeal|25.57|45.50|5615
 Corbeni|24.65|45.30|5613
@@ -642,7 +630,6 @@ Comişani|25.58|44.88|5401|Comisani
 Grumăzeşti|26.37|47.13|5385|Grumazesti
 Greci|28.23|45.18|5384
 Isaccea|28.47|45.27|5375
-Recea|23.52|47.63|5360
 Giarmata|21.31|45.84|5357
 Suharău|26.42|48.13|5356|Suharau
 Gura Şuţii|25.52|44.75|5355|Gura Sutii
@@ -677,7 +664,6 @@ Perieni|27.62|46.30|5258
 Poiana Câmpina|25.71|45.13|5254|Poiana Campina
 Ţicleni|23.40|44.88|5250|Ticleni
 Ghimeş-Făget|26.07|46.58|5248|Ghimes-Faget
-Lazuri|22.87|47.85|5237
 Bucu|27.49|44.61|5232
 Grădiştea|27.22|44.23|5232|Gradistea
 Trifeşti|27.52|47.45|5232|Trifesti
@@ -774,7 +760,6 @@ Hârtieşti|25.10|45.12|4913|Hartiesti
 Forăşti|26.47|47.35|4912|Forasti
 Costuleni|27.85|47.03|4911
 Tătăranu|27.32|45.52|4904|Tataranu
-Letea Veche|26.95|46.55|4893
 Ogrezeni|25.77|44.42|4893
 Hodac|24.94|46.78|4892
 Botoşana|25.95|47.68|4881|Botosana
@@ -782,11 +767,9 @@ Hoghiz|25.30|45.98|4876
 Mahmudia|29.08|45.08|4876
 Argetoaia|23.37|44.52|4862
 Poienile|27.18|46.93|4861
-Ghiroda|21.30|45.76|4857
 Dulceşti|26.77|46.97|4856|Dulcesti
 Tia Mare|24.63|43.87|4853
 Mitreni|26.60|44.17|4831
-Şelimbăr|24.20|45.77|4829|Selimbar
 Ciucsângeorgiu|25.95|46.32|4821|Ciucsangeorgiu
 Rusăneşti|24.60|43.93|4819|Rusanesti
 Galicea Mare|23.30|44.10|4812
@@ -842,7 +825,6 @@ Bunteşti|22.47|46.62|4676|Buntesti
 Goicea|23.62|43.92|4676
 Horgeşti|27.07|46.43|4665|Horgesti
 Traian|27.03|46.63|4662
-Limanu|28.53|43.80|4661
 Iara|23.52|46.55|4660
 Măgura|26.58|45.27|4657|Magura
 Călineşti-Oaş|23.30|47.90|4654|Calinesti-Oas
@@ -887,7 +869,6 @@ Cepleniţa|27.02|47.38|4533|Ceplenita
 Bivolari|27.43|47.53|4530
 Zătreni|23.85|44.77|4524|Zatreni
 Ciolpani|26.08|44.73|4523
-Ipoteşti|26.28|47.62|4521|Ipotesti
 Agapia|26.28|47.17|4517
 Foglaş|22.53|47.25|4517|Foglas
 Voila|24.84|45.82|4513
@@ -931,7 +912,6 @@ Rădăşeni|26.25|47.47|4404|Radaseni
 Bârca|23.62|43.97|4403|Barca
 Lipovăţ|27.70|46.57|4403|Lipovat
 Ţibucani|26.53|47.10|4403|Tibucani
-Cornu de Sus|25.70|45.17|4402
 Bocicoiu Mare|24.01|47.96|4400
 Mărunţei|24.47|44.20|4397|Maruntei
 Ulmu|27.32|44.95|4397
@@ -951,7 +931,6 @@ Uivar|20.91|45.66|4378
 Tăuteu|22.33|47.27|4377|Tauteu
 Iancu Jianu|24.03|44.50|4375
 Secuieni|27.10|46.65|4375
-Topliceni|27.00|45.42|4374
 Dorneşti|26.00|47.87|4371|Dornesti
 Salva|24.35|47.30|4368
 Glodeni|25.47|45.02|4367
@@ -967,10 +946,8 @@ Prundu Bârgăului|24.74|47.22|4345|Prundu Bargaului
 Sânmihaiu Român|21.09|45.70|4343|Sanmihaiu Roman
 Cojocna|23.83|46.75|4336
 Mehadia|22.37|44.90|4336
-Răchiţi|26.68|47.77|4333|Rachiti
 Florești|25.70|44.51|4332|Floresti
 Tiha Bârgăului|24.77|47.23|4332|Tiha Bargaului
-Curteşti|26.65|47.72|4331|Curtesti
 Dragomireşti-Vale|25.93|44.48|4330|Dragomiresti-Vale
 Baia de Fier|23.77|45.17|4328
 Mârzăneşti|25.47|43.93|4326|Marzanesti
@@ -1028,7 +1005,6 @@ Băiţa|22.90|46.03|4183|Baita
 Ştefăneştii de Jos|26.20|44.53|4183|Stefanestii de Jos
 Pufeşti|27.20|46.00|4179|Pufesti
 Mușătești|24.78|45.22|4176|Musatesti
-Bucovăţ|23.75|44.30|4175|Bucovat
 Vădeni|27.93|45.37|4173|Vadeni
 Giubega|23.41|44.13|4166
 Slobozia-Mândra|24.70|43.92|4159|Slobozia-Mandra
@@ -1073,7 +1049,6 @@ Jina|23.68|45.78|4013
 Motoşeni|27.38|46.33|4007|Motoseni
 Urecheni|26.52|47.17|4007
 Timişeşti|26.55|47.23|4004|Timisesti
-Brezniţa Ocol|22.62|44.67|4002|Breznita Ocol
 Ghioroc|21.58|46.15|3998
 Mărgineni|26.63|46.90|3995|Margineni
 Radomireşti|24.68|44.12|3995|Radomiresti
@@ -1106,7 +1081,6 @@ Iedera de Jos|25.63|45.03|3925
 Şelaru|25.30|44.48|3924|Selaru
 Valea Ursului|27.08|46.82|3916
 Rasova|27.93|44.25|3909
-Sântandrei|21.85|47.07|3902|Santandrei
 Butea|26.92|47.07|3893
 Oinacu|26.02|43.95|3892
 Gohor|27.40|46.07|3886
@@ -1134,10 +1108,8 @@ Iacobeni|25.32|47.43|3836
 Parincea|27.10|46.48|3836
 Gura Teghii|26.42|45.48|3835
 Ip|22.65|47.23|3833
-Bujoreni|24.36|45.14|3830
 Şieu-Măgheruş|24.38|47.08|3830|Sieu-Magherus
 Dițești|25.73|44.98|3829|Ditesti
-Muntenii de Jos|27.77|46.62|3826
 Bazna|24.28|46.20|3824
 Bechet|23.96|43.78|3824
 Munteni Buzău|26.98|44.63|3824|Munteni Buzau
@@ -1177,7 +1149,6 @@ Roşieşti|27.88|46.43|3769|Rosiesti
 Segarcea Vale|24.80|43.82|3768
 Măgura Ilvei|24.80|47.38|3767|Magura Ilvei
 Lupşa|23.20|46.37|3766|Lupsa
-Feleacu|23.62|46.72|3764
 Murighiol|29.17|45.03|3761
 Cerneşti|23.75|47.52|3760|Cernesti
 Glăvăneşti|27.38|46.25|3760|Glavanesti
@@ -1206,7 +1177,6 @@ Căteasca|25.08|44.77|3713|Cateasca
 Micula|22.95|47.90|3707
 Liebling|21.32|45.58|3705
 Manoleasa|27.07|47.98|3705
-Livezeni|24.63|46.55|3704
 Horodniceni|26.17|47.53|3699
 Plugari|27.10|47.48|3694
 Râciu|24.40|46.68|3694|Raciu
@@ -1272,7 +1242,6 @@ Schela|27.84|45.50|3548
 Cavadineşti|28.02|46.07|3547|Cavadinesti
 Gura Râului|23.98|45.73|3546|Gura Raului
 Produleşti|25.50|44.70|3546|Produlesti
-Nanov|25.30|44.00|3545
 Tulgheş|25.77|46.95|3543|Tulghes
 Muntele Mic|22.33|45.38|3541
 Costişa|26.65|46.75|3540|Costisa
@@ -1291,7 +1260,6 @@ Râu de Mori|22.85|45.48|3510|Rau de Mori
 Hălmagiu|22.58|46.27|3507|Halmagiu
 Tarcău|26.13|46.87|3504|Tarcau
 Troianul|25.00|44.00|3502
-Şoimuş|22.90|45.92|3502|Soimus
 Mâsca|21.67|46.30|3498|Masca
 Catalina|26.15|45.97|3497
 Peştera|28.13|44.18|3496|Pestera
@@ -1321,7 +1289,6 @@ Mociu|24.03|46.80|3454
 Măraşu|27.97|44.85|3453|Marasu
 Pungeşti|27.33|46.70|3453|Pungesti
 Vetrişoaia|28.21|46.43|3452|Vetrisoaia
-Goleşti|27.17|45.67|3446|Golesti
 Şinca Veche|25.17|45.77|3445|Sinca Veche
 Şuncuiuş|22.53|46.93|3444|Suncuius
 Gologanu|27.27|45.61|3439
@@ -1331,7 +1298,6 @@ Măerişte|22.80|47.32|3436|Maeriste
 Dorobanţu|26.95|44.22|3433|Dorobantu
 Predeşti|23.60|44.35|3433|Predesti
 Ilva Mică|24.67|47.32|3431|Ilva Mica
-Broscăuţi|26.45|47.95|3430|Broscauti
 Crângurile de Sus|25.24|44.77|3428|Crangurile de Sus
 Hulubeşti|25.23|44.83|3428|Hulubesti
 Dorolţ|22.82|47.85|3426|Dorolt
@@ -1346,10 +1312,8 @@ Ruseni|26.54|46.80|3415
 Clejani|25.70|44.32|3414
 Gropniţa|27.25|47.35|3414|Gropnita
 Crucea|28.23|44.53|3413
-Cornu de Jos|25.70|45.16|3410
 Tăcuta|27.68|46.92|3410|Tacuta
 Budila|25.80|45.67|3405
-Valea Crişului|25.77|45.92|3405|Valea Crisului
 Strejeşti|24.27|44.53|3404|Strejesti
 Jirlău|27.17|45.17|3397|Jirlau
 Sânsimion|25.88|46.25|3397|Sansimion
@@ -1396,7 +1360,6 @@ Punghina|22.93|44.28|3322
 Brâncoveni|24.30|44.32|3321|Brancoveni
 Ghirdoveni|25.67|44.94|3317
 Poiana Mărului|25.30|45.60|3315|Poiana Marului
-Podgoria|27.03|45.42|3312
 Pomezeu|22.28|46.78|3310
 Beriu|23.18|45.78|3309
 Pianu de Sus|23.48|45.90|3308
@@ -1404,7 +1367,6 @@ Deveselu|24.38|44.07|3302
 Păltiniş|26.65|48.22|3302|Paltinis
 Iaslovăț|25.98|47.76|3299|Iaslovat
 Pietroşiţa|25.43|45.18|3298|Pietrosita
-Căpățânești|26.80|45.18|3296|Capatanesti
 Gropeni|27.88|45.08|3296
 Folteşti|28.05|45.75|3294|Foltesti
 Abram|22.38|47.32|3291
@@ -1419,18 +1381,15 @@ Oniceni|27.15|46.82|3284
 Grojdibodu|24.27|43.75|3282
 Coţofăneşti|26.98|46.15|3279|Cotofanesti
 Stăuceni|26.75|47.72|3279|Stauceni
-Horia|26.92|46.91|3277
 Lunca Ilvei|24.98|47.37|3275
 Beliu|21.98|46.48|3274
 Prăjeni|27.02|47.52|3265|Prajeni
 Grajduri|27.54|46.97|3264
-Cerneți|22.71|44.63|3263|Cerneti
 Hidişelu de Sus|22.05|46.95|3262|Hidiselu de Sus
 Racoviţa|21.64|45.70|3260|Racovita
 Buda|26.90|45.50|3257
 Pietrari|24.13|45.10|3257
 Berteştii de Jos|27.75|44.83|3256|Bertestii de Jos
-Şura Mare|24.17|45.85|3253|Sura Mare
 Lugaşu de Jos|22.35|47.07|3252|Lugasu de Jos
 Vârfurile|22.52|46.32|3247|Varfurile
 Gherăseni|26.79|45.03|3243|Gheraseni
@@ -1452,7 +1411,6 @@ Redea|24.30|44.05|3217
 Valea Dragului|26.30|44.21|3214
 Vităneşti|25.42|44.00|3214|Vitanesti
 Crâmpoia|24.75|44.30|3212|Crampoia
-Dârlos|24.40|46.18|3212|Darlos
 Vârtoapele de Jos|25.20|44.18|3201|Vartoapele de Jos
 Pişcolt|22.30|47.58|3199|Piscolt
 Giurgiţa|23.63|44.02|3195|Giurgita
@@ -1476,12 +1434,10 @@ Stâlpu|26.72|45.08|3175|Stalpu
 Şugag|23.63|45.77|3175|Sugag
 Nuci|26.30|44.72|3174
 Cociuba Mare|22.00|46.73|3173
-Cotu Vameș|26.96|46.91|3168|Cotu Vames
 Liţa|24.82|43.80|3166|Lita
 Porumbacu de Jos|24.45|45.75|3166
 Urdari|23.30|44.80|3162
 Voitinel|25.76|47.88|3159
-Slobozia-Câmpineanca|27.13|45.70|3158|Slobozia-Campineanca
 Coarnele Caprei|27.10|47.38|3156
 Săpoca|26.75|45.25|3156|Sapoca
 Caraşova|21.87|45.20|3153|Carasova
@@ -1498,7 +1454,6 @@ Obreja|22.25|45.48|3136
 Săruleşti|26.65|44.42|3134|Sarulesti
 Hodod|23.03|47.40|3131
 Şoimari|26.20|45.18|3127|Soimari
-Brateiu|24.42|46.17|3126
 Gruia|22.70|44.27|3126
 Şendreni|27.93|45.41|3126|Sendreni
 Rieni|22.45|46.57|3125
@@ -1515,7 +1470,6 @@ Gura Caliţei|27.02|45.58|3111|Gura Calitei
 Pojorâta|25.45|47.52|3107|Pojorata
 Siminicea|26.40|47.70|3107
 Şieu|24.60|47.02|3103|Sieu
-Valea Mare-Podgoria|24.91|44.89|3102
 Ciocile|27.23|44.82|3101
 Negri|26.97|46.70|3101
 Grămeşti|26.15|47.92|3097|Gramesti
@@ -1525,7 +1479,6 @@ Dângeni|26.97|47.85|3094|Dangeni
 Sălăţig|23.13|47.37|3094|Salatig
 Daia|25.98|44.00|3090
 Răsuceni|25.66|44.09|3090|Rasuceni
-Valea Danului|24.65|45.18|3089
 Morteni|25.23|44.67|3088
 Apold|24.82|46.12|3086
 Dămuc|25.90|46.80|3084|Damuc
@@ -1563,7 +1516,6 @@ Darova Nouă|21.77|45.63|3028|Darova Noua
 Rebra|24.50|47.32|3028
 Bucoşniţa|22.27|45.30|3025|Bucosnita
 Belinţ|21.76|45.76|3023|Belint
-Valea Voievozilor|25.49|44.94|3023
 Unţeni|26.78|47.80|3022|Unteni
 Vrâncioaia|26.73|45.85|3018|Vrancioaia
 Meseşenii de Jos|22.98|47.15|3017|Mesesenii de Jos
@@ -1595,7 +1547,6 @@ Creaca|23.25|47.20|2987
 Răuseni|27.20|47.57|2987|Rauseni
 Mileanca|26.70|48.08|2985
 Roşiile|23.93|44.87|2985|Rosiile
-Feliceni|25.27|46.27|2984
 Lăzăreni|22.07|46.87|2982|Lazareni
 Rociu|25.03|44.67|2980
 Bonțida|23.81|46.92|2979|Bontida
@@ -1646,7 +1597,6 @@ Tomnatic|20.66|45.99|2927
 Luciu|27.08|44.97|2922
 Lupac|21.81|45.28|2922
 Hănțești|26.37|47.76|2920|Hantesti
-Aroneanu|27.60|47.20|2916
 Berești|27.88|46.10|2916|Beresti
 Bisoca|26.70|45.53|2915
 Axintele|26.78|44.60|2912
@@ -1662,11 +1612,7 @@ Găleşti|24.75|46.52|2894|Galesti
 Marca|22.57|47.22|2890
 Poian|26.15|46.07|2886
 Prigor|22.11|44.94|2880
-Râmnicelu|27.11|45.36|2880|Ramnicelu
-Victor Vlad Delamarina|21.89|45.64|2879
 Nicşeni|26.63|47.87|2878|Nicseni
-Brebu Megieșesc|25.77|45.17|2877|Brebu Megiesesc
-Budacu de Jos|24.52|47.08|2866
 Petrăchioaia|26.31|44.58|2866|Petrachioaia
 Brădeanu|26.85|44.93|2864|Bradeanu
 Băile Govora|24.18|45.08|2862|Baile Govora
@@ -1714,7 +1660,6 @@ Suplacu de Barcău|22.53|47.26|2791|Suplacu de Barcau
 Horoatu Crasnei|22.88|47.13|2789
 Miroşi|24.93|44.42|2789|Mirosi
 Nalbant|28.62|45.05|2789
-Cernele|23.74|44.33|2788
 Dăeşti|24.11|44.97|2787|Daesti
 Ghergheşti|27.52|46.50|2785|Gherghesti
 Pericei|22.88|47.23|2785
@@ -1761,7 +1706,6 @@ Mija|25.68|44.91|2719
 Gâlgău Almaşului|23.33|47.20|2718|Galgau Almasului
 Mihai Bravu|26.06|44.14|2718
 Trăisteni|25.73|45.34|2711|Traisteni
-Goranu|24.38|45.11|2710
 Tormac|21.49|45.52|2706
 Dealu Aluniș|23.87|44.98|2704|Dealu Alunis
 Ghimpați|25.78|44.20|2698|Ghimpati
@@ -1771,7 +1715,6 @@ Cătina|26.25|45.30|2695|Catina
 Călăţele|23.02|46.77|2689|Calatele
 Luminiș|26.45|46.81|2689|Luminis
 Drăgoteşti|23.17|44.80|2685|Dragotesti
-Ploieștiori|26.02|44.98|2685|Ploiestiori
 Gârcov|24.62|43.76|2684|Garcov
 Mozăceni|25.17|44.57|2684|Mozaceni
 Crețești|26.14|44.28|2683|Cretesti
@@ -1818,10 +1761,8 @@ Budureasa|22.50|46.67|2622
 Gălăuţaş|25.40|46.91|2618|Galautas
 Lunca Mureşului|23.90|46.43|2617|Lunca Muresului
 Scutelnici|26.92|44.85|2615
-Fizeşu Gherlii|23.98|47.02|2614|Fizesu Gherlii
 Armeniş|22.32|45.20|2613|Armenis
 Ceptura de Jos|26.33|45.02|2613
-Ciugud|23.62|46.05|2613
 Covăsinţ|21.60|46.20|2613|Covasint
 Belin|25.57|45.93|2612
 Nocrich|24.45|45.90|2612
@@ -1891,12 +1832,8 @@ Bălăşeşti|27.67|46.10|2534|Balasesti
 Mărişelu|24.52|47.02|2534|Mariselu
 Ardeoani|26.60|46.53|2532
 Prunişor|22.92|44.61|2531|Prunisor
-Ciulniţa|27.35|44.53|2529|Ciulnita
-Slătioara|24.32|44.40|2528|Slatioara
-Teliucu Inferior|22.88|45.72|2527
 Şofronea|21.30|46.27|2527|Sofronea
 Şieu-Odorhei|24.29|47.15|2526|Sieu-Odorhei
-Scurtești|26.90|45.14|2522|Scurtesti
 Drăgeşti|22.13|46.88|2521|Dragesti
 Boldu|27.23|45.33|2518
 Pietroșani|26.10|44.84|2516|Pietrosani
@@ -1915,7 +1852,6 @@ Costineşti|28.63|43.95|2500|Costinesti
 Răstoaca|27.29|45.66|2499|Rastoaca
 Câmpulung la Tisa|23.77|47.99|2498|Campulung la Tisa
 Căuaş|22.55|47.57|2497|Cauas
-Groşi|23.62|47.62|2493|Grosi
 Şpring|23.78|45.97|2492|Spring
 Bârza|24.14|46.57|2491|Barza
 Chiraftei|28.03|45.77|2491
@@ -1948,10 +1884,8 @@ Bârsău de Sus|23.22|47.60|2452|Barsau de Sus
 Săuleşti|23.48|44.80|2452|Saulesti
 Chiojdeni|26.87|45.55|2449
 Bistreț|23.50|43.90|2445|Bistret
-Sarasău|23.83|47.96|2444|Sarasau
 Dărăști-Vlașca|26.01|44.29|2442|Darasti-Vlasca
 Filipeni|27.18|46.53|2441
-Vinerea|23.35|45.89|2440
 Mihălăşeni|27.07|47.88|2438|Mihalaseni
 Cherechiu|22.13|47.38|2437
 Căpreni|23.62|44.75|2435|Capreni
@@ -1970,18 +1904,14 @@ Stroiești|26.13|47.62|2414|Stroiesti
 Corocăiești|26.48|47.63|2412|Corocaiesti
 Grindu|26.92|44.77|2412
 Frăsinet|25.38|44.18|2411|Frasinet
-Vlădeşti|24.30|45.12|2411|Vladesti
 Ogra|24.32|46.43|2403
 Gârbou|23.43|47.15|2402|Garbou
 Gârcina|26.35|46.98|2402|Garcina
 Voiteg|21.24|45.47|2402
 Măneciu-Ungureni|25.98|45.32|2401|Maneciu-Ungureni
 Ungureni|26.80|47.88|2397
-Teiș|25.40|44.96|2396|Teis
 Zau de Câmpie|24.13|46.61|2393|Zau de Campie
-Luna|23.92|46.51|2392
 Vutcani|27.97|46.47|2391
-Crişeni|23.05|47.23|2390|Criseni
 Siliștea|26.69|46.78|2389|Silistea
 Gostinu|26.12|44.00|2388
 Nufăru|28.92|45.15|2388|Nufaru
@@ -1993,7 +1923,6 @@ Niculești|25.94|44.68|2383|Niculesti
 Stancea|26.81|44.14|2383
 Fratoștița|23.57|44.59|2381|Fratostita
 Nămoloasa-Sat|27.58|45.54|2373|Namoloasa-Sat
-Turcineşti|23.30|45.09|2373|Turcinesti
 Vişineşti|25.55|45.10|2372|Visinesti
 Moraviţa|21.27|45.26|2368|Moravita
 Nadeş|24.73|46.32|2368|Nades
@@ -2016,7 +1945,6 @@ Ion Creangă|26.98|46.87|2339|Ion Creanga
 Văcăreni|28.20|45.32|2339|Vacareni
 Băbiciu|24.57|44.03|2337|Babiciu
 Gheboaia|25.75|44.80|2336
-Vadu Izei|23.93|47.89|2336
 Butimanu|25.90|44.68|2335
 Nistoreşti|26.73|45.83|2335|Nistoresti
 Valea Mărului|27.69|45.84|2335|Valea Marului
@@ -2033,7 +1961,6 @@ Husasău de Tinca|21.92|46.82|2324|Husasau de Tinca
 Belciugatele|26.43|44.48|2322
 Băişoara|23.47|46.58|2319|Baisoara
 Gura Foii|25.28|44.75|2319
-Satu Nou|28.23|44.27|2319
 Coroieşti|27.49|46.24|2318|Coroiesti
 Tiream|22.47|47.62|2317
 Poiana Stampei|25.13|47.32|2315
@@ -2066,7 +1993,6 @@ Icoana|24.72|44.42|2281
 Sudiţi|27.60|44.58|2281|Suditi
 Roeşti|24.08|44.92|2280|Roesti
 Maxut|26.89|47.44|2277
-Aiudul de Sus|23.69|46.32|2276
 Moacşa|25.97|45.87|2274|Moacsa
 Vitănești|24.70|44.53|2273|Vitanesti
 Andrăşeşti|27.13|44.57|2272|Andrasesti
@@ -2097,12 +2023,9 @@ Adamclisi|27.95|44.08|2247
 Văculeşti|26.42|47.88|2247|Vaculesti
 Mirşid|23.13|47.23|2246|Mirsid
 Gogoşari|25.70|43.87|2244|Gogosari
-Oarda|23.57|46.03|2241
 Șipotu|26.02|45.04|2241|Sipotu
 Adunaţi|25.62|45.13|2239|Adunati
-Seimeni|28.07|44.38|2239
 Seaca de Câmp|23.22|43.93|2238|Seaca de Camp
-Drăgăneşti de Vede|25.05|44.13|2237|Draganesti de Vede
 Ţânţăreni|23.48|44.60|2237|Tantareni
 Alimpeşti|23.80|45.08|2232|Alimpesti
 Muşeniţa|26.00|47.97|2232|Musenita
@@ -2111,7 +2034,6 @@ Cotmeana|24.62|44.97|2230
 Gârbești|27.30|46.98|2228|Garbesti
 Socol|21.37|44.86|2226
 Boşorod|23.08|45.68|2224|Bosorod
-Oreavu|27.02|45.37|2223
 Lipia|26.26|44.71|2222
 Moieciu de Jos|25.34|45.50|2222
 Muncelu de Sus|26.74|47.12|2221
@@ -2125,7 +2047,6 @@ Dragomirești-Deal|25.94|44.46|2208|Dragomiresti-Deal
 Beica de Jos|24.80|46.73|2207
 Sălătrucel|24.38|45.25|2206|Salatrucel
 Valea Rece|25.96|46.62|2205
-Liliești|25.89|45.03|2204|Liliesti
 Reci|25.93|45.85|2204
 Cărpinet|22.48|46.45|2203|Carpinet
 Scundu|24.20|44.83|2203
@@ -2161,10 +2082,8 @@ Albac|22.95|46.45|2168
 Negrilești|26.71|45.94|2166|Negrilesti
 Sabasa|25.82|47.20|2166
 Ghermănești|28.08|46.83|2163|Ghermanesti
-Topile|26.67|47.26|2162
 Suceveni|28.02|46.01|2160
 Peșteana Jiu|23.30|44.85|2157|Pesteana Jiu
-Câmpineanca|27.13|45.71|2155|Campineanca
 Vintileasca|26.71|45.61|2155
 Răzvani|26.88|44.42|2153|Razvani
 Mihoveni|26.18|47.68|2152
@@ -2172,7 +2091,6 @@ Craidorolţ|22.70|47.62|2151|Craidorolt
 Ferești|27.70|46.78|2151|Feresti
 Inotești|26.36|44.96|2148|Inotesti
 Baia de Aramă|22.81|45.00|2145|Baia de Arama
-Bărăbanț|23.58|46.10|2145|Barabant
 Ghioroiu|23.83|44.70|2144
 Sintești|26.12|44.30|2143|Sintesti
 Sărata|24.03|43.77|2139|Sarata
@@ -2199,7 +2117,6 @@ Găgeni|25.95|45.02|2114|Gageni
 Hoghilag|24.62|46.23|2110
 Mislea|25.82|45.10|2110
 Amărăşti|24.15|44.77|2109|Amarasti
-Viforâta|25.46|44.96|2109|Viforata
 Valea Cireșului|25.56|44.17|2108|Valea Ciresului
 Roșiori|26.53|44.61|2107|Rosiori
 Dodeni|26.09|46.93|2105
@@ -2209,7 +2126,6 @@ Adânca|25.61|44.92|2101|Adanca
 Răcăşdia|21.62|44.99|2101|Racasdia
 Vătava|24.77|46.97|2099|Vatava
 Cornea|22.32|45.03|2098
-Hărău|22.95|45.90|2098|Harau
 Nisiporești|26.74|47.08|2097|Nisiporesti
 Bătrâni|26.15|45.31|2095|Batrani
 Ipatele|27.42|46.92|2095
@@ -2224,7 +2140,6 @@ Tuşnad|25.90|46.20|2084|Tusnad
 Vărădia de Mureş|22.15|46.02|2082|Varadia de Mures
 Valea Lupului|27.50|47.18|2078
 Slobozia-Ciorăşti|27.20|45.62|2077|Slobozia-Ciorasti
-Cuzdrioara|23.92|47.17|2076
 Subcetate|25.45|46.85|2075
 Buchin|22.25|45.37|2073
 Pustiana|26.63|46.59|2070
@@ -2254,7 +2169,6 @@ Măldăreşti|24.00|45.12|2033|Maldaresti
 Zădăreni|21.22|46.13|2032|Zadareni
 Cetatea de Baltă|24.17|46.25|2031|Cetatea de Balta
 Homorâciu|26.02|45.27|2031|Homoraciu
-Nazna|24.50|46.54|2029
 Gostinari|26.23|44.19|2026
 Dolheștii-Mari|26.51|47.45|2024|Dolhestii-Mari
 Mitoc|27.03|48.10|2023
@@ -2291,11 +2205,9 @@ Maia|26.40|44.74|1991
 Valea Viilor|24.28|46.08|1991
 Voivozi|22.39|47.22|1991
 Toteşti|22.88|45.57|1990|Totesti
-Iscroni|23.34|45.38|1987
 Panticeu|23.57|47.03|1985
 Arsura|28.02|46.81|1984
 Bâldana|25.78|44.60|1984|Baldana
-Valea Râmnicului|27.04|45.36|1984|Valea Ramnicului
 Vulturești|25.08|45.07|1984|Vulturesti
 Pesac|20.84|46.00|1983
 Ungra|25.27|45.98|1983
@@ -2326,7 +2238,6 @@ Sânpetru German|21.05|46.11|1952|Sanpetru German
 Terpeziţa|23.51|44.29|1952|Terpezita
 Leleşti|23.20|45.10|1951|Lelesti
 Tarna Mare|23.19|48.09|1951
-Zizin|25.78|45.64|1950
 Samarineşti|23.05|44.75|1949|Samarinesti
 Tuta|26.69|46.26|1949
 Bălteni|24.53|44.45|1946|Balteni
@@ -2345,7 +2256,6 @@ Turdaş|23.12|45.85|1931|Turdas
 Voivodeni|24.63|46.70|1930
 Ghindeni|23.92|44.21|1929
 Lăpuşnicu Mare|21.94|44.91|1929|Lapusnicu Mare
-Colibași|24.91|44.94|1928|Colibasi
 Vrata|22.85|44.19|1928
 Buduslău|22.27|47.40|1926|Buduslau
 Padina Mică|22.99|44.43|1924|Padina Mica
@@ -2354,7 +2264,6 @@ Suatu|23.97|46.77|1923
 Ghiorac|21.68|46.71|1922
 Priseaca|24.45|44.52|1920
 Nepos|24.53|47.28|1919
-Bogata|24.12|46.46|1915
 Năruja|26.78|45.83|1914|Naruja
 Fundu Răcăciuni|26.89|46.36|1913|Fundu Racaciuni
 Romanu|27.73|45.28|1913
@@ -2404,7 +2313,6 @@ Băița|23.49|47.71|1870|Baita
 Guşoeni|24.12|44.73|1870|Gusoeni
 Pantelimon de Jos|28.39|44.57|1870
 Şoarş|24.93|45.93|1870|Soars
-Dârza|25.95|44.60|1869|Darza
 Fărău|24.02|46.33|1866|Farau
 Albota|24.85|44.78|1865
 Ciuperceni|24.95|43.77|1865
@@ -2417,7 +2325,6 @@ Retevoiești|24.84|45.14|1860|Retevoiesti
 Brătești|26.69|47.19|1859|Bratesti
 Negoiești|25.98|44.87|1858|Negoiesti
 Valea Lungă Alba Romania|24.05|46.13|1858|Valea Lunga Alba Romania
-Sănduleşti|23.72|46.58|1856|Sandulesti
 Camăr|22.62|47.30|1855|Camar
 Forotic|21.59|45.23|1855
 Negreni|22.76|46.95|1855
@@ -2438,13 +2345,11 @@ Băcioiu|27.16|46.31|1838|Bacioiu
 Surani|26.17|45.20|1838
 Dichiseni|27.53|44.23|1836
 Foieni|22.38|47.70|1836
-Stelnica|27.88|44.42|1834
 Săcelu|23.53|45.10|1834|Sacelu
 Cleanov|23.21|44.35|1833
 Bogheşti|27.40|46.17|1832|Boghesti
 Agighiol|28.88|45.03|1830
 Bâscenii de Jos|26.32|45.25|1830|Bascenii de Jos
-Chișoda|21.21|45.70|1829|Chisoda
 Râmniceni|27.45|45.51|1827|Ramniceni
 Dumeni|26.54|48.01|1826
 Hurezani|23.65|44.80|1826
@@ -2483,7 +2388,6 @@ Pușcași|27.65|46.62|1790|Puscasi
 Prapor|24.17|43.94|1789
 Chiojdeanca|26.27|45.17|1788
 Cogeasca|27.39|47.17|1788
-Cătămărești-Deal|26.60|47.77|1785|Catamaresti-Deal
 Golăiești|27.70|47.23|1783|Golaiesti
 Pristol|22.71|44.22|1774
 Bălăceanu|27.15|45.27|1773|Balaceanu
@@ -2495,21 +2399,18 @@ Peregu Mare|20.90|46.23|1770
 Gottlob|20.71|45.94|1769
 Largu|27.15|44.97|1769
 Potlogeni|24.63|43.88|1767
-Tiur|23.89|46.16|1765
 Cincu|24.80|45.92|1762
 Eftimie Murgu|22.09|44.90|1761
 Brezniţa-Motru|23.22|44.57|1760|Breznita-Motru
 Florica|26.77|44.91|1759
 Ciclova-Română|21.72|45.01|1758|Ciclova-Romana
 Sânmihaiu Almaşului|23.27|47.03|1758|Sanmihaiu Almasului
-Călina|24.25|44.70|1757|Calina
 Mănăştiur|22.07|45.82|1757|Manastiur
 Densuş|22.80|45.58|1756|Densus
 Fierbinți|25.29|44.51|1755|Fierbinti
 Rojiște|23.94|44.07|1755|Rojiste
 Bulgăruș|20.82|45.92|1754|Bulgarus
 Valea Vișeului|24.16|47.91|1754|Valea Viseului
-Voiceşti|24.28|44.60|1752|Voicesti
 Cornăţelu|25.67|44.75|1751|Cornatelu
 Hulubești|25.94|44.17|1751|Hulubesti
 Aita Mare|25.55|45.97|1750
@@ -2518,7 +2419,6 @@ Pâraie|26.07|47.46|1749|Paraie
 Bucium|23.22|46.23|1747
 Gârleni|26.80|46.67|1747|Garleni
 Sălciua de Sus|23.42|46.40|1747|Salciua de Sus
-Mofleni|23.76|44.30|1745
 Perișor|23.48|44.14|1743|Perisor
 Poplaca|24.05|45.72|1742
 Sârbeni|25.38|44.47|1740|Sarbeni
@@ -2553,7 +2453,6 @@ Păuleni-Ciuc|25.83|46.40|1711|Pauleni-Ciuc
 Sâmbăteni|21.53|46.14|1710|Sambateni
 Şeica Mică|24.13|46.05|1709|Seica Mica
 Vermeş|21.66|45.52|1705|Vermes
-Epureni|28.04|46.71|1703
 Mireșu Mare|26.38|45.14|1702|Miresu Mare
 Cernetu|25.46|43.91|1701
 Husnicioara|22.84|44.68|1699
@@ -2577,7 +2476,6 @@ Recea Cristur|23.53|47.07|1680
 Soloneț|26.03|47.69|1679|Solonet
 Valea Teilor|28.49|45.11|1679
 Nisipari|28.40|44.26|1678
-Copăcelu|24.31|45.07|1677|Copacelu
 Chichiş|25.80|45.78|1676|Chichis
 Băile Tuşnad|25.86|46.14|1675|Baile Tusnad
 Mărculești|27.52|44.57|1675|Marculesti
@@ -2592,7 +2490,6 @@ Dracea|25.05|43.85|1665
 Gâldău|27.67|44.31|1665|Galdau
 Runcu Salvei|24.33|47.34|1665
 Grădiștea|26.17|44.21|1664|Gradistea
-Săsar|23.50|47.64|1662|Sasar
 Săceni|25.07|44.23|1661|Saceni
 Roşia de Secaş|23.88|46.05|1660|Rosia de Secas
 Braneț|24.18|44.33|1658|Branet
@@ -2636,9 +2533,7 @@ Negrești|26.38|47.03|1624|Negresti
 Boian|24.23|46.20|1622
 Conțești|26.66|47.31|1622|Contesti
 Boboiești|26.04|47.25|1621|Boboiesti
-Topolița|26.38|47.17|1621|Topolita
 Vima Mică|23.72|47.40|1621|Vima Mica
-Dobrușa|24.21|44.63|1620|Dobrusa
 Gura Padinii|24.32|43.76|1620
 Rogoz|23.93|47.47|1620
 Slăveni|24.53|44.09|1620|Slaveni
@@ -2652,21 +2547,17 @@ Smulţi|27.75|45.93|1611|Smulti
 Sărățeni|25.01|46.56|1610|Sarateni
 Bacea|24.64|44.40|1609
 Lunga|26.21|46.02|1608
-Aţintiş|24.10|46.43|1606|Atintis
 Nou|24.28|45.83|1606
 Spiru Haret|27.74|44.87|1606
 Borosoaia|27.10|47.46|1604
 Drăgoiești|26.08|47.55|1603|Dragoiesti
 Dracșani|26.93|47.63|1601|Dracsani
 Beznea|22.62|46.96|1600
-Iapa|23.83|47.93|1600
 Alba|26.48|48.16|1599
 Pietrarii de Sus|24.09|45.12|1599
 Turnu Ruieni|22.34|45.39|1599
-Comanca|24.36|44.08|1598
 Gheboieni|25.31|44.99|1597
 Pădureni|25.80|44.35|1597|Padureni
-Racovița|24.98|44.97|1596|Racovita
 Nemțișor|26.27|47.24|1595|Nemtisor
 Potoceni|26.78|45.20|1594
 Hodoșa|25.45|46.87|1592|Hodosa
@@ -2685,13 +2576,11 @@ Monor|24.70|46.97|1581
 Raciu|25.44|44.82|1581
 Apa Asău|26.37|46.50|1579|Apa Asau
 Cuvin|21.59|46.17|1579
-Ribiţa|22.77|46.18|1579|Ribita
 Poienarii Apostoli|26.05|44.77|1577
 Loloiasca|26.29|44.97|1575
 Viișoara|28.19|44.08|1575|Viisoara
 Bogdăniţa|27.68|46.45|1573|Bogdanita
 Gherța Mare|23.21|47.97|1573|Gherta Mare
-Șisești|23.71|47.64|1573|Sisesti
 Dodești|27.89|46.35|1572|Dodesti
 Beregsău Mare|21.03|45.76|1571|Beregsau Mare
 Dealu Mare|25.45|45.16|1570
@@ -2738,21 +2627,16 @@ Răscruci|23.77|46.91|1522|Rascruci
 Neaua|24.83|46.48|1521
 Ipotești|24.40|44.33|1519|Ipotesti
 Pogonele|26.86|45.09|1518
-Petreu|22.30|47.34|1517
 Blăjeni|22.90|46.23|1516|Blajeni
 Cristolţ|23.43|47.20|1516|Cristolt
 Puieștii de Jos|27.22|45.40|1515|Puiestii de Jos
 Coșani|24.19|45.01|1514|Cosani
 Urzica|24.29|43.86|1514
 Bucșoaia|25.81|47.54|1513|Bucsoaia
-Gura Suhașului|24.30|45.09|1513|Gura Suhasului
 Mineri|28.72|45.16|1512
-Moțăieni|25.42|45.10|1512|Motaieni
 Nimigea de Jos|24.30|47.25|1512
 Oar|22.73|47.81|1512
 Valea Măcrișului|26.83|44.74|1512|Valea Macrisului
-Adjudu Vechi|27.19|46.13|1508
-Războieni-Cetate|23.87|46.41|1508|Razboieni-Cetate
 Zănoaga|24.10|44.16|1508|Zanoaga
 Vârtoapele de Sus|25.20|44.19|1507|Vartoapele de Sus
 Apoldu de Jos|23.85|45.87|1506
@@ -2761,8 +2645,6 @@ Holbav|25.39|45.66|1506
 Păușești|27.33|47.16|1506|Pausesti
 Secui|23.86|44.19|1506
 Merenii de Sus|25.62|44.23|1505
-Ciumbrud|23.76|46.31|1504
-Barați|26.87|46.58|1503|Barati
 Dobreţu|23.95|44.50|1502|Dobretu
 Urleasca|27.65|45.14|1502
 Argeșelu|24.87|44.93|1501|Argeselu
@@ -2778,7 +2660,6 @@ Găgești|27.06|45.86|1492|Gagesti
 Suhurlui|27.83|45.73|1490
 Bursuceni|26.48|47.65|1489
 Coțatcu|27.01|45.47|1489|Cotatcu
-Lancrăm|23.56|45.99|1487|Lancram
 Corni-Albești|27.87|46.52|1486|Corni-Albesti
 Dezna|22.25|46.40|1485
 Hăghiac|26.52|46.31|1485|Haghiac
@@ -2790,17 +2671,14 @@ Vărădia|21.55|45.08|1483|Varadia
 Girișu de Criș|21.76|47.06|1482|Girisu de Cris
 Vânătorii Mari|25.55|44.49|1482|Vanatorii Mari
 Rusca|22.34|45.15|1481
-Bobohalma|24.23|46.35|1480
 Gârnic|21.79|44.75|1480|Garnic
 Dragodănești|25.24|45.06|1479|Dragodanesti
-Posada|25.62|45.29|1478
 Suciu de Jos|23.98|47.45|1478
 Hăbeni|25.63|44.86|1477|Habeni
 Sălcuța|25.58|44.64|1476|Salcuta
 Bădeuți|25.98|47.80|1474|Badeuti
 Negostina|26.08|47.92|1474
 Crivești|26.78|47.32|1473|Crivesti
-Mamaia-Sat|28.63|44.31|1471
 Pleşcuţa|22.43|46.30|1471|Plescuta
 Brădeni|24.83|46.08|1470|Bradeni
 Minieri|25.76|44.98|1470
@@ -2820,19 +2698,15 @@ Racoviţeni|26.90|45.37|1462|Racoviteni
 Rădești|27.79|46.07|1460|Radesti
 Sudiți|26.87|45.27|1458|Suditi
 Măderat|21.71|46.29|1457|Maderat
-Valea Strâmbă|25.60|46.69|1457|Valea Stramba
-Lăpoș|26.46|46.39|1455|Lapos
 Cucuteni|26.93|47.28|1454
 Coșna|25.18|47.37|1453|Cosna
 Sântion|21.84|47.10|1453|Santion
-Valea lui Ion|26.62|46.70|1452
 Cotumba|26.19|46.50|1451
 Șurdești|23.77|47.60|1451|Surdesti
 Dâlga-Gară|27.05|44.43|1449|Dalga-Gara
 Chirpăr|24.60|45.90|1448|Chirpar
 Oeștii Pământeni|24.66|45.25|1448|Oestii Pamanteni
 Domaşnea|22.32|45.08|1446|Domasnea
-Cămin|22.48|47.73|1445|Camin
 Mironu|26.01|47.49|1445
 Mătești|26.76|45.21|1445|Matesti
 Cucuruzu|25.73|44.08|1443
@@ -2845,7 +2719,6 @@ Sadina|25.53|44.41|1437
 Sfinţeşti|25.10|44.18|1437|Sfintesti
 Dolhești|26.07|47.21|1435|Dolhesti
 Burca|26.95|45.91|1434
-Costești|26.68|47.80|1434|Costesti
 Săuca|22.48|47.47|1434|Sauca
 Budeni|26.66|47.41|1433
 Vulcana de Sus|25.36|45.10|1433
@@ -2854,13 +2727,10 @@ Beciu|24.67|44.00|1430
 Băcălești|24.82|44.06|1430|Bacalesti
 Osica de Jos|24.28|44.24|1430
 Valea Lungă Ogrea|25.59|45.06|1430|Valea Lunga Ogrea
-Dâmbu|25.89|45.05|1429|Dambu
 Garvăn|28.16|45.35|1429|Garvan
-Gheja|24.06|46.45|1429
 Colelia|27.01|44.76|1428
 Văratec|26.40|47.64|1428|Varatec
 Făgeţelu|24.53|44.78|1427|Fagetelu
-Săteni|25.42|44.97|1427|Sateni
 Bohotin|27.98|46.94|1425
 Boureni|26.98|47.26|1425
 Muntenii de Sus|27.78|46.69|1425
@@ -2871,7 +2741,6 @@ Ocna de Sus|25.15|46.53|1424
 Drajna Nouă|27.38|44.42|1422|Drajna Noua
 Cernu|26.58|46.47|1421
 Balta Verde|22.60|44.34|1420
-Micești|23.56|46.10|1420|Micesti
 Parța|21.14|45.63|1420|Parta
 Letca Veche|25.69|44.20|1417
 Bengești|23.60|45.07|1416|Bengesti
@@ -2905,7 +2774,6 @@ Pângărăcior|26.22|46.93|1394|Pangaracior
 Suhuleț|27.26|46.90|1394|Suhulet
 Furculești|25.14|43.87|1393|Furculesti
 Sprâncenata|24.63|44.08|1393|Sprancenata
-Tohanu Nou|25.39|45.55|1393
 Crişan|29.47|44.97|1392|Crisan
 Dobrotești|24.12|43.96|1392|Dobrotesti
 Balta|22.64|44.89|1391
@@ -2913,13 +2781,11 @@ Studinița|24.43|43.98|1391|Studinita
 Sâniob|22.13|47.26|1391|Saniob
 Brâncoveanca|24.69|43.94|1390|Brancoveanca
 Hodoşa|24.82|46.63|1390|Hodosa
-Tamași|26.01|44.58|1390|Tamasi
 Brabeți|24.01|43.96|1389|Brabeti
 Doanca|24.65|43.85|1388
 Hodora|27.02|47.34|1387
 Oarţa de Jos|23.13|47.46|1387|Oarta de Jos
 Trip|23.38|47.92|1387
-Zlătărei|24.26|44.63|1387|Zlatarei
 Bâcu|25.89|44.48|1386|Bacu
 Moscu|27.93|45.90|1384
 Poroina Mare|22.94|44.50|1384
@@ -2928,7 +2794,6 @@ Turcești|23.87|45.04|1383|Turcesti
 Tălmăcel|24.24|45.65|1381|Talmacel
 Coaș|23.59|47.54|1380|Coas
 Nedeia|23.78|43.85|1380
-Rădeşti|23.72|46.27|1379|Radesti
 Ciumești|22.34|47.66|1378|Ciumesti
 Jirov|23.09|44.67|1378
 Beliş|23.03|46.65|1377|Belis
@@ -2956,11 +2821,9 @@ Piteasca|26.33|44.49|1362
 Tătărăștii de Sus|25.12|44.41|1362|Tatarastii de Sus
 Bălțești|26.13|45.11|1361|Baltesti
 Dănceu|22.72|44.36|1360|Danceu
-Plevna|27.01|45.38|1360
 Deaj|24.40|46.35|1359
 Sulița|26.92|47.65|1357|Sulita
 Soporu de Câmpie|24.01|46.70|1356|Soporu de Campie
-Bâsca Rozilei|26.34|45.45|1352|Basca Rozilei
 Băniţa|23.27|45.45|1352|Banita
 Costâna|26.12|47.69|1351|Costana
 Obrejița|27.09|45.50|1351|Obrejita
@@ -2970,11 +2833,9 @@ Bancu|25.94|46.30|1347
 Spătărei|25.14|43.89|1346|Spatarei
 Jugur|25.08|45.19|1345
 Pietrosu|26.76|45.06|1345
-Uioara de Jos|23.84|46.37|1345
 Piscu Sadovei|23.94|43.88|1344
 Păulești|26.69|45.89|1344|Paulesti
 Meziad|22.43|46.74|1342
-Secăria|25.68|45.28|1341|Secaria
 Vălenii de Mureș|24.80|46.89|1341|Valenii de Mures
 Bratovoești|23.90|44.13|1340|Bratovoesti
 Valea Cânepii|27.80|45.08|1340|Valea Canepii
@@ -2983,7 +2844,6 @@ Lunca Leșului|24.78|47.31|1339|Lunca Lesului
 Șindrilari|26.88|45.79|1338|Sindrilari
 Ocolna|24.13|43.88|1336
 Bungetu|25.54|44.84|1335
-Moara Nica|26.22|47.60|1335
 Tântava|25.82|44.42|1334|Tantava
 Baru|23.16|45.47|1333
 Ciuruleasa|23.03|46.25|1333
@@ -2999,7 +2859,6 @@ Valea Arini|26.29|47.13|1326
 Cornești|24.21|46.29|1324|Cornesti
 Tătuleşti|24.63|44.63|1324|Tatulesti
 Lăpușel|23.48|47.62|1323|Lapusel
-Tisa|23.96|47.95|1322
 Gura Vulcanei|25.40|45.02|1320
 Hârtoape|26.72|47.32|1319|Hartoape
 Secu|23.30|44.47|1319
@@ -3010,14 +2869,11 @@ Dulcești|28.55|43.91|1315|Dulcesti
 Hemeiuș|26.85|46.63|1315|Hemeius
 Bobulești|27.23|47.75|1314|Bobulesti
 Jorăști|27.26|45.71|1314|Jorasti
-Bădeni|26.95|47.41|1313|Badeni
 Colţi|26.38|45.38|1313|Colti
 Filia|25.62|46.14|1312
-Pusta|22.72|47.25|1312
 Șimon|25.36|45.48|1312|Simon
 Poiana Blenchii|23.75|47.30|1311
 Curtea|22.30|45.82|1310
-Dolheștii Mici|26.55|47.44|1310|Dolhestii Mici
 Giera|20.99|45.41|1310
 Copăcele|22.10|45.50|1309|Copacele
 Cuzap|22.42|47.20|1309
@@ -3025,7 +2881,6 @@ Galbeni|26.95|46.46|1309
 Sânnicoară|23.73|46.79|1309|Sannicoara
 Ivănești|27.46|46.63|1308|Ivanesti
 Breb|23.90|47.75|1307
-Geamăna|24.89|44.82|1306|Geamana
 Pribești|27.80|46.91|1306|Pribesti
 Jichişu de Jos|23.80|47.12|1305|Jichisu de Jos
 Voetin|27.15|45.44|1305
@@ -3043,25 +2898,21 @@ Cocoreni|23.31|44.83|1298
 Coşeiu|22.98|47.32|1298|Coseiu
 Cosmeștii-Vale|27.29|45.87|1297|Cosmestii-Vale
 Drănic|23.85|44.06|1296|Dranic
-Păltineni|26.32|45.40|1296|Paltineni
 Arini|27.18|46.35|1295
 Crovu|25.54|44.59|1295
 Cuejdiu|26.29|46.99|1295
 Dobrița|23.17|45.14|1295|Dobrita
-Larga|26.53|46.35|1295
 Telcișor|24.45|47.46|1295|Telcisor
 Schiulești|25.95|45.28|1294|Schiulesti
 Zdrapți|22.87|46.16|1294|Zdrapti
 Comoșteni|23.86|43.87|1293|Comosteni
 Peștișu Mare|22.93|45.80|1293|Pestisu Mare
 Brebu|21.99|45.42|1292
-Conduratu|26.43|44.97|1290
 Ghizela|21.74|45.82|1290
 Robeasca|27.14|45.16|1290
 Cataloi|28.73|45.10|1289
 Vărăști|26.97|44.21|1289|Varasti
 Bogei|22.36|47.27|1288
-Ceardac|27.17|45.67|1288
 Dâmbovicioara|25.55|44.68|1286|Dambovicioara
 Chircești|27.85|46.85|1285|Chircesti
 Ocnița|24.49|46.86|1285|Ocnita
@@ -3076,24 +2927,19 @@ Brazi|22.84|45.49|1277
 Glod|25.45|45.24|1276
 Milcoiu|24.47|45.05|1276
 Poiana Vadului|22.88|46.40|1276
-Vadu Roșca|27.46|45.64|1276|Vadu Rosca
-Valea Arinilor|26.51|46.50|1276
 Valea Părului|26.78|45.36|1276|Valea Parului
 Păpăuți|26.13|45.78|1275|Papauti
 Bâsca Chiojdului|26.18|45.37|1273|Basca Chiojdului
 Libotin|23.97|47.51|1273
 Iedera de Sus|25.63|45.04|1272
-Peştişu Mic|22.88|45.80|1272|Pestisu Mic
 Săliștea|23.40|45.91|1272|Salistea
 Tritenii de Sus|24.00|46.61|1272
 Miceştii de Câmpie|24.32|46.87|1270|Micestii de Campie
 Odaia Turcului|25.45|44.70|1270
 Drăghinești|25.43|44.43|1269|Draghinesti
-Făgetu|26.02|45.14|1269|Fagetu
 Igriș|20.78|46.11|1269|Igris
 Poienarii Burchii|26.02|44.75|1269
 Rasa|27.15|44.21|1269
-Ocina de Sus|25.60|45.20|1268
 Bozioru|26.48|45.38|1267
 Izimșa|22.96|44.18|1267|Izimsa
 Tășad|22.13|46.94|1267|Tasad
@@ -3115,7 +2961,6 @@ Purani|25.44|43.98|1261
 Băjești|24.94|45.03|1260|Bajesti
 Brăiești|26.07|47.50|1259|Braiesti
 Valea Merilor|24.66|44.47|1259
-Zimnicele|25.41|43.66|1259
 Călacea|21.93|46.68|1258|Calacea
 Enisala|28.82|44.88|1258
 Livada de Bihor|21.81|47.01|1257
@@ -3125,16 +2970,13 @@ Uda-Paciurea|24.72|43.88|1253
 Deja|23.18|47.36|1252
 Sârbi|26.92|47.94|1252|Sarbi
 Anghelești|27.06|46.08|1249|Anghelesti
-Arcuș|25.78|45.90|1248|Arcus
 Blăjani|26.82|45.32|1248|Blajani
 Caporal Alexa|21.58|46.34|1248
 Guruieni|25.40|44.06|1248
 Moara Domnească|27.76|46.71|1247|Moara Domneasca
 Cracăul Negru|26.24|47.09|1246|Cracaul Negru
-Alunișu|26.06|44.34|1245|Alunisu
 Gemenea Brătulești|25.23|45.11|1245|Gemenea Bratulesti
 Gurbediu|21.86|46.79|1245
-Holt|26.97|46.58|1245
 Spinuş|22.20|47.20|1245|Spinus
 Cârniceni|27.51|47.34|1244|Carniceni
 Brăniștari|26.06|44.18|1243|Branistari
@@ -3150,7 +2992,6 @@ Gura Putnei|25.60|47.90|1236
 Drăgușeni|23.08|47.91|1234|Draguseni
 Nireș|23.98|47.11|1233|Nires
 Ciocârlia de Sus|28.33|44.12|1232|Ciocarlia de Sus
-Fetești|26.91|47.41|1232|Fetesti
 Găvănești|27.06|45.09|1232|Gavanesti
 Mărginenii de Sus|25.75|44.93|1232|Marginenii de Sus
 Peșteana de Jos|23.27|44.83|1231|Pesteana de Jos
@@ -3158,7 +2999,6 @@ Poieni|26.35|46.83|1231
 Bircii|24.60|44.52|1230
 Cuciulata|25.28|45.94|1230
 Boghicea|27.07|47.05|1229
-Dâmbău|24.23|46.32|1229|Dambau
 Răchita|22.11|45.84|1229|Rachita
 Blânzi|27.65|45.94|1228|Blanzi
 Smirna|27.35|44.72|1228
@@ -3170,24 +3010,19 @@ Teleormanu|25.46|43.96|1225
 Joldești|26.58|47.56|1224|Joldesti
 Ciofliceni|26.12|44.68|1223
 Coropceni|27.84|46.94|1223
-Trestiana|27.65|46.20|1223
 Ciuchici|21.61|44.94|1222
 Scheiu de Jos|25.20|44.93|1222
 Țelna|23.50|46.16|1222|Telna
-Pantazi|26.14|44.93|1221
 Buești|27.19|44.54|1220|Buesti
 Roșcani|26.55|47.53|1220|Roscani
 Sacoșu Mare|21.73|45.59|1220|Sacosu Mare
 Topana|24.52|44.82|1220
 Oroftiana|26.35|48.18|1219
-Rubla|27.08|45.35|1219
 Calomfirești|25.36|43.92|1218|Calomfiresti
 Lacu Sărat|27.89|45.22|1218|Lacu Sarat
 Sânnicolau Român|21.71|46.96|1218|Sannicolau Roman
-Vrănești|25.01|44.85|1218|Vranesti
 Vrani|21.49|45.04|1215
 Arghira|26.47|47.45|1214
-Buznea|27.02|47.20|1214
 Băduleasa|24.98|43.92|1214|Baduleasa
 Rovine|27.09|44.70|1214
 Căpeni|25.58|46.04|1213|Capeni
@@ -3207,24 +3042,18 @@ Letca Nouă|25.74|44.23|1205|Letca Noua
 Răcăuți|26.79|46.22|1204|Racauti
 Huta Certeze|23.49|47.93|1203
 Porumbenii Mari|25.14|46.28|1203
-Rudeni|25.97|44.47|1203
 Rânzești|28.09|46.22|1203|Ranzesti
-Căstău|23.21|45.81|1202|Castau
 Falcău|25.47|47.91|1202|Falcau
 Pleașov|24.75|43.85|1202|Pleasov
 Dâmbroca|26.96|45.12|1201|Dambroca
 Balşa|23.12|46.03|1200|Balsa
-Războieni|27.05|47.22|1200|Razboieni
 Marin|22.81|47.13|1199
 Moșnița Veche|21.33|45.74|1199|Mosnita Veche
-Rachieri|26.13|44.95|1199
 Pogonești|27.53|46.15|1198|Pogonesti
 Otetelișu|23.96|44.64|1197|Otetelisu
 Piscu Nou|23.18|43.92|1197
 Sânger|24.14|46.56|1197|Sanger
 Zagăr|24.62|46.35|1197|Zagar
-Aghireș|23.02|47.16|1196|Aghires
-Dorna-Arini|25.41|47.34|1194
 Bârlogu|25.08|44.63|1193|Barlogu
 Orodel|23.23|44.23|1193
 Ariniş|23.23|47.50|1192|Arinis
@@ -3240,21 +3069,16 @@ Bădeana|27.58|46.15|1188|Badeana
 Coconi|26.88|44.25|1188
 Făclia|28.11|44.28|1188|Faclia
 Balș|26.98|47.30|1187|Bals
-I. C. Brătianu|28.05|45.41|1187|I. C. Bratianu
 Lozna|23.47|47.32|1187
-Răcarii de Sus|23.56|44.54|1187|Racarii de Sus
 Ciorăști|27.45|46.11|1186|Ciorasti
 Covrigi|23.15|44.74|1184
 Drăghici|25.05|45.13|1184|Draghici
 Talea|25.56|45.23|1184
 Mânău|23.26|47.48|1179|Manau
-Drăgăneasa|25.68|45.10|1178|Draganeasa
 Gugești|27.90|46.76|1178|Gugesti
-Dobrotinet|24.35|44.48|1177
 Șiclău|21.37|46.49|1177|Siclau
 Voșlăbeni|25.63|46.65|1176|Voslabeni
 Zorlenţu Mare|21.96|45.45|1176|Zorlentu Mare
-Băile Borșa|24.71|47.68|1175|Baile Borsa
 Goruna|25.94|45.09|1172
 Balda|24.14|46.73|1171
 Merii Petchii|26.30|44.74|1171
@@ -3275,11 +3099,9 @@ Părhăuți|26.09|47.71|1163|Parhauti
 Răsmireşti|25.55|43.98|1163|Rasmiresti
 Zăuan|22.66|47.22|1163|Zauan
 Cepari|24.17|44.50|1162
-Valea Șoșii|26.55|46.46|1162|Valea Sosii
 Brădicești|27.90|46.85|1161|Bradicesti
 Dimăcheni|26.55|47.91|1161|Dimacheni
 Patru Frați|26.47|44.74|1161|Patru Frati
-Cociu|24.23|47.20|1160
 Cârja|28.11|46.15|1160|Carja
 Dârjiu|25.20|46.20|1160|Darjiu
 Goești|27.14|47.16|1160|Goesti
@@ -3308,18 +3130,15 @@ Stârciu|22.92|47.09|1149|Starciu
 Floroaia|26.02|45.69|1148
 Pietrișu|25.67|43.73|1148|Pietrisu
 Podeni|22.54|44.88|1148
-Chițorani|26.12|44.97|1146|Chitorani
 Ionășeni|26.99|47.73|1146|Ionaseni
 Limpeziș|26.70|44.95|1146|Limpezis
 Nistru|23.45|47.72|1146
 Prelipca|26.35|47.61|1146
 Turluianu|26.65|46.45|1145
 Nuntași|28.65|44.54|1144|Nuntasi
-Goruni|27.72|47.10|1142
 Nicolești|25.84|46.44|1142|Nicolesti
 Pianu de Jos|23.49|45.94|1142
 Drăgoeşti-Snagov|26.53|44.57|1141|Dragoesti-Snagov
-Pricaz|23.17|45.86|1141
 Dezmir|23.72|46.76|1140
 Murgeşti|26.88|45.40|1140|Murgesti
 Capu Piscului|24.98|45.18|1139
@@ -3338,7 +3157,6 @@ Lopadea Nouă|23.82|46.29|1132|Lopadea Noua
 Bâlvăneşti|22.68|44.80|1131|Balvanesti
 Chier|21.82|46.34|1130
 Cristeștii Ciceului|24.10|47.19|1130|Cristestii Ciceului
-Seciu|26.06|45.03|1130
 Sfârcea|23.55|44.49|1130|Sfarcea
 Valea Izvoarelor|24.38|46.44|1130
 Dioșod|23.02|47.29|1129|Diosod
@@ -3350,7 +3168,6 @@ Drăgăești Ungureni|25.31|44.95|1126|Dragaesti Ungureni
 Falaștoaca|26.18|44.19|1126|Falastoaca
 Potcoava Fălcoeni|24.62|44.49|1126|Potcoava Falcoeni
 Iazurile|28.94|45.02|1125
-Perișoru|27.50|45.11|1125|Perisoru
 Viile Tecii|24.48|46.93|1125
 Hărmăneștii Vechi|26.81|47.28|1124|Harmanestii Vechi
 Lucăceni|22.48|47.74|1124|Lucaceni
@@ -3368,7 +3185,6 @@ Bogza|27.20|45.51|1116
 Urziceanca|25.84|44.63|1116
 Baldovinești|27.91|45.32|1115|Baldovinesti
 Greblești|24.31|45.48|1115|Greblesti
-Albești-Muru|26.21|44.94|1114|Albesti-Muru
 Ghizdăvești|24.11|44.06|1114|Ghizdavesti
 Balintești|27.92|46.03|1113|Balintesti
 Iecea Mică|20.92|45.82|1113|Iecea Mica
@@ -3380,7 +3196,6 @@ Cornățel|24.95|44.58|1112|Cornatel
 Vârciorova|22.35|45.33|1112|Varciorova
 Șaeș|24.77|46.16|1112|Saes
 Călui|24.06|44.45|1111|Calui
-Filiaș|25.02|46.27|1111|Filias
 Cheț|22.34|47.42|1110|Chet
 Dobric|24.13|47.25|1110
 Sânpetru de Câmpie|24.26|46.72|1110|Sanpetru de Campie
@@ -3388,14 +3203,11 @@ Chițoc|27.67|46.60|1109|Chitoc
 Furtunești|26.40|45.46|1109|Furtunesti
 Gura Căluiu|24.04|44.46|1108|Gura Caluiu
 Hodoni|21.09|45.91|1108
-Lunca Prahovei|25.77|45.05|1108
-Ștefan Vodă|26.51|46.32|1108|Stefan Voda
 Cheșereu|22.11|47.43|1107|Chesereu
 Dalboșeț|21.96|44.86|1107|Dalboset
 Pocruia|22.92|45.04|1107
 Pojogeni|23.48|44.99|1107
 Ghinești|25.55|44.75|1106|Ghinesti
-Mândruloc|21.47|46.15|1106|Mandruloc
 Mățău|25.08|45.24|1105|Matau
 Sviniţa|22.11|44.50|1105|Svinita
 Sâncrai|25.32|46.37|1105|Sancrai
@@ -3421,7 +3233,6 @@ Cașoca|26.27|45.49|1095|Casoca
 Alțâna|24.47|45.93|1094|Altana
 Colacu|25.76|44.67|1094
 Emil Racoviță|27.68|46.87|1094|Emil Racovita
-Găzărie|26.52|46.49|1094|Gazarie
 Sebeșel|23.57|45.89|1094|Sebesel
 Izvoru Dulce|26.78|45.34|1093
 Decebal|22.76|47.77|1092
@@ -3434,16 +3245,12 @@ Căneşti|26.60|45.40|1090|Canesti
 Negrileasa|25.82|47.42|1090
 Petriș|24.62|47.10|1090|Petris
 Rădoiești-Deal|25.13|44.15|1090|Radoiesti-Deal
-Budăi|27.22|47.22|1089|Budai
 Sânmărghita|23.99|47.16|1088|Sanmarghita
 Toplița|24.73|45.09|1088|Toplita
-Gorganu|25.04|44.84|1087
 Poienile-Mogoş|23.28|46.28|1087|Poienile-Mogos
-Bobolia|25.74|45.09|1086
 Coada Izvorului|25.82|44.86|1086
 Rugășești|23.87|47.23|1086|Rugasesti
 Socetu|24.85|44.20|1086
-Sărăuad|22.63|47.48|1086|Sarauad
 Urși|24.09|44.99|1085|Ursi
 Cărpiniș|23.58|45.18|1084|Carpinis
 Priboiu|25.26|45.03|1083
@@ -3462,21 +3269,16 @@ Malcoci|28.89|45.14|1077
 Mareș|24.79|44.78|1077|Mares
 Dedulești|26.97|45.47|1076|Dedulesti
 Zăvoiu|25.40|44.66|1076|Zavoiu
-Mihăiești|26.22|47.52|1074|Mihaiesti
 Dubova|22.27|44.62|1073
-Golești|24.97|44.84|1073|Golesti
 Fizeș|21.60|45.36|1072|Fizes
-Stâncești|26.60|47.75|1072|Stancesti
 Vorţa|22.68|46.02|1071|Vorta
 Balaciu|26.88|44.63|1069
 Dudu|24.68|43.98|1069
-Văleni-Podgoria|24.99|44.86|1069|Valeni-Podgoria
 Cornuțel|22.10|45.43|1067|Cornutel
 Cidreag|22.96|47.99|1066
 Domănești|22.59|47.71|1066|Domanesti
 Hlăpești|26.60|47.04|1066|Hlapesti
 Vlăsceni|25.60|44.59|1066|Vlasceni
-Chintinici|26.49|46.83|1065
 Cișmele|27.93|45.52|1065|Cismele
 Ostrovu|25.90|45.20|1065
 Bolovăniș|26.05|46.62|1064|Bolovanis
@@ -3486,11 +3288,9 @@ Cubulcut|22.19|47.32|1062
 Filioara|26.28|47.16|1062
 Pătuleni|25.16|44.73|1062|Patuleni
 Vâlcelele de Sus|24.56|44.28|1062|Valcelele de Sus
-Făcăi|23.82|44.27|1061|Facai
 Gănești|27.99|46.09|1061|Ganesti
 Pietreni|28.07|44.10|1061
 Suseni Socetu|25.80|44.76|1061
-Negoești|26.50|44.23|1060|Negoesti
 Scheiu de Sus|25.19|44.96|1060
 Albiș|22.25|47.39|1059|Albis
 Argel|25.47|47.76|1059
@@ -3501,11 +3301,9 @@ Agriș|23.00|47.88|1058|Agris
 Bucșenești|24.66|45.30|1058|Bucsenesti
 Corbu Nou|27.59|45.41|1058
 Iadăra|23.40|47.48|1058|Iadara
-Mărgineni Slobozia|24.56|44.53|1058|Margineni Slobozia
 Greoni|21.62|45.09|1057
 Acriș|25.99|45.64|1056|Acris
 Bălnaca|22.57|46.94|1056|Balnaca
-Zagavia|26.90|47.42|1056
 Bușca|24.80|44.11|1055|Busca
 Ighiel|23.48|46.15|1055
 Bârzești|27.55|46.75|1054|Barzesti
@@ -3530,7 +3328,6 @@ Veseuș|24.14|46.27|1047|Veseus
 Glăvile|24.15|44.82|1046|Glavile
 Santa Mare|27.35|47.61|1046
 Dalnic|25.99|45.92|1045
-Dudașu|22.70|44.65|1045|Dudasu
 Râmești|24.10|44.57|1044|Ramesti
 Vaida-Cămăraș|23.95|46.83|1044|Vaida-Camaras
 Jidoștița|22.59|44.72|1043|Jidostita
@@ -3542,18 +3339,12 @@ Măru|22.45|45.48|1040|Maru
 Pădurea Neagră|22.41|47.17|1040|Padurea Neagra
 Băbeni-Oltețu|23.98|44.61|1039|Babeni-Oltetu
 Cetatea|25.93|43.95|1039
-Perșunari|26.45|45.06|1039|Persunari
 Vierșani|23.53|44.88|1039|Viersani
-Cehei|22.78|47.26|1038
-Dumitrești|24.32|44.68|1038|Dumitresti
 Mădăras|22.87|47.68|1038|Madaras
 Alămor|23.99|45.93|1037|Alamor
 Cergău Mare|23.92|46.10|1037|Cergau Mare
 Bădoși|23.89|44.15|1036|Badosi
-Ferestrău-Oituz|26.58|46.20|1036|Ferestrau-Oituz
-Popoveni|23.78|44.29|1036
 Moneasa|22.25|46.45|1035
-Mărtineşti|23.13|45.82|1035|Martinesti
 Podolenii de Sus|28.02|46.86|1035
 Comandău|26.28|45.76|1034|Comandau
 Hurjuieni|25.82|47.92|1034
@@ -3561,10 +3352,8 @@ Dejești|24.36|44.83|1033|Dejesti
 Măguri|23.10|46.63|1033|Maguri
 Mănăstirea|27.20|46.95|1033|Manastirea
 Orășa|26.74|46.42|1033|Orasa
-Tăureni|25.26|46.27|1033|Taureni
 Birda|21.34|45.43|1032
 Chereluș|21.71|46.47|1032|Cherelus
-Costeștii din Deal|25.49|44.68|1031|Costestii din Deal
 Lunca la Tisa|24.05|47.95|1030
 Orășeni-Deal|26.68|47.68|1030|Oraseni-Deal
 Preajba|23.85|44.27|1030
@@ -3600,7 +3389,6 @@ Vieru|25.81|43.89|1019
 Șilindru|22.05|47.44|1019|Silindru
 Bolătău|26.40|46.63|1018|Bolatau
 Nerău|20.56|45.97|1018|Nerau
-Prohozești|26.55|46.48|1018|Prohozesti
 Valea Bolvașnița|22.39|44.95|1018|Valea Bolvasnita
 Borcut|23.84|47.48|1017
 Dămăcușeni|23.91|47.46|1017|Damacuseni
@@ -3608,14 +3396,9 @@ Gepiu|21.79|46.93|1017
 Sauca|27.61|46.65|1017
 Mihălceni|27.30|45.44|1016|Mihalceni
 Poienile Izei|24.12|47.70|1016
-Vlăduleni|23.24|44.89|1016|Vladuleni
-Zidurile|25.55|44.58|1016
-Cipău|24.28|46.45|1015|Cipau
 Mănăilești|24.12|45.02|1015|Manailesti
-Poiana Copăceni|26.07|45.16|1015|Poiana Copaceni
 Bogdănești|27.73|46.45|1014|Bogdanesti
 Bălcești|23.63|45.11|1014|Balcesti
-Siminoc|28.35|44.17|1014
 Agrișu Mare|21.76|46.27|1013|Agrisu Mare
 Belin-Vale|25.61|45.93|1013
 Clocotici|21.83|45.24|1013
@@ -3626,7 +3409,6 @@ Treznea|23.12|47.10|1012
 Crăieşti|24.19|46.30|1011|Craiesti
 Alparea|22.05|47.03|1010
 Cucueți|24.95|44.18|1010|Cucueti
-Lăculețe|25.43|45.02|1010|Laculete
 Tabăra|27.41|47.57|1010|Tabara
 Valea Ierii|23.35|46.65|1010
 Bârgăuani|26.63|46.98|1009|Bargauani
@@ -3634,20 +3416,17 @@ Oanțu|26.20|46.91|1009|Oantu
 Sinești|24.67|44.47|1009|Sinesti
 Vintere|22.15|46.77|1009
 Bâscenii de Sus|26.27|45.27|1008|Bascenii de Sus
-Ciutelec|22.39|47.26|1008
 Grăjdana|26.63|45.21|1008|Grajdana
 Câmpani|22.52|46.51|1007|Campani
 Vizurești|25.81|44.64|1007|Vizuresti
 Vălenii Șomcutei|23.45|47.47|1007|Valenii Somcutei
 Ceamurlia de Sus|28.61|44.76|1006
 Rădulești|26.35|44.77|1006|Radulesti
-Lăcusteni|27.68|44.61|1005|Lacusteni
 Demacușa|25.50|47.70|1004|Demacusa
 Gărăgău|25.19|44.23|1004|Garagau
 Domnița|27.34|47.02|1002|Domnita
 Groși|22.48|47.05|1002|Grosi
 Ogretin|26.09|45.26|1002
 Chendrea|23.30|47.12|1001
-Oleșești|27.10|45.85|1001|Olesesti
 Tăut|21.84|46.72|1001|Taut
 ]==]

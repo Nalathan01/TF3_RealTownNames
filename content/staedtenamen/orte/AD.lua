@@ -9,9 +9,5 @@ Santa Coloma|1.50|42.49|3236
 Ordino|1.53|42.56|3066
 Pas de la Casa|1.73|42.54|2996
 Arinsal|1.48|42.57|1419
-Vila|1.57|42.53|1418
-Les Bons|1.59|42.54|1171
-Aixirivall|1.50|42.46|1041
-Anyós|1.53|42.53|1006|Anyos
 El Tarter|1.65|42.58|1003
 ]==]

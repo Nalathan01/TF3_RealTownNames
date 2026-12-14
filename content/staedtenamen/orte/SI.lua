@@ -68,13 +68,11 @@ Solkan|13.65|45.97|3227
 Brezovica pri Ljubljani|14.41|46.02|3221
 Metlika|15.31|45.65|3206
 Gornja Radgona|15.99|46.67|3159
-Šenčur|14.42|46.25|3152|Sencur
 Lendava|16.45|46.56|3129
 Železniki|14.17|46.22|3075|Zelezniki
 Bistrica pri Tržiču|14.29|46.35|2996|Bistrica pri Trzicu
 Portorož|13.59|45.51|2947|Portoroz
 Zreče|15.38|46.38|2935|Zrece
-Šoštanj|15.05|46.38|2880|Sostanj
 Lesce|14.16|46.36|2835
 Radlje ob Dravi|15.22|46.62|2811
 Rače|15.68|46.45|2693|Race
@@ -88,7 +86,6 @@ Senovo|15.48|46.02|2343
 Muta|15.17|46.61|2300
 Vojnik|15.30|46.29|2292
 Ig|14.53|45.96|2262
-Štore|15.31|46.22|2257|Store
 Jagodje|13.65|45.53|2225
 Škofljica|14.57|45.98|2209|Skofljica
 Ivančna Gorica|14.81|45.94|2205|Ivancna Gorica
@@ -102,7 +99,6 @@ Rakek|14.31|45.81|2152
 Pivka|14.20|45.68|2088
 Kromberk|13.67|45.96|2081
 Mozirje|14.96|46.34|2052
-Limbuš|15.58|46.55|2040|Limbus
 Šempeter v Savinjski Dolini|15.12|46.26|2021|Sempeter v Savinjski Dolini
 Slovenski Javornik|14.09|46.43|2002
 Semič|15.18|45.65|2000|Semic
@@ -110,7 +106,6 @@ Straža|15.08|45.78|1996|Straza
 Lovrenc na Pohorju|15.39|46.54|1977
 Notranje Gorice|14.40|45.99|1950
 Renče|13.67|45.89|1937|Rence
-Britof|14.39|46.26|1908
 Verd|14.31|45.96|1891
 Mislinja|15.20|46.44|1862
 Kisovec|14.96|46.14|1838
@@ -120,47 +115,32 @@ Bohinjska Bistrica|13.95|46.27|1767
 Šmarje pri Jelšah|15.52|46.23|1755|Smarje pri Jelsah
 Sveti Anton|13.83|45.53|1736
 Hrušica|14.02|46.45|1722|Hrusica
-Naklo|14.32|46.27|1716
 Cerklje na Gorenjskem|14.49|46.25|1710
 Prebold|15.09|46.24|1709
 Radizel|15.66|46.47|1698
 Spodnji Duplek|15.75|46.50|1689
-Radomlje|14.61|46.17|1674
-Kokrica|14.36|46.27|1646
 Odranci|16.28|46.59|1641
-Kamnica|15.61|46.57|1638
 Log pri Brezovici|14.37|46.02|1634
 Bovec|13.55|46.34|1631
 Cerkno|13.98|46.13|1596
 Vodice|14.49|46.19|1589
 Dekani|13.81|45.55|1586
-Mekinje|14.62|46.23|1582
 Vuzenica|15.16|46.60|1580
-Mlaka pri Kranju|14.35|46.28|1566
-Dob|14.63|46.15|1563
 Rakičan|16.20|46.65|1560|Rakican
 Rogatec|15.70|46.23|1558
-Preserje pri Radomljah|14.60|46.17|1531
-Pekre|15.60|46.55|1517
 Turnišče|16.31|46.63|1509|Turnisce
 Spodnja Idrija|14.03|46.03|1501
 Šmarje–Sap|14.61|45.98|1492|Smarje-Sap
 Bakovci|16.15|46.62|1491
-Dol pri Hrastniku|15.11|46.14|1491
-Zgornje Bitnje|14.34|46.22|1480
 Miren|13.61|45.90|1460
 Dragomer|14.38|46.02|1446
 Šmartno pri Litiji|14.84|46.04|1444|Smartno pri Litiji
-Šmarca|14.60|46.19|1441|Smarca
 Kranjska Gora|13.78|46.46|1439
 Šentjernej|15.33|45.84|1434|Sentjernej
-Spodnje Škofije|13.79|45.57|1402|Spodnje Skofije
 Mirna|15.06|45.95|1398
 Rogoza|15.68|46.50|1390
-Bresternica|15.57|46.57|1377
 Bistrica ob Dravi|15.55|46.55|1368
 Divača|13.97|45.68|1357|Divaca
-Razvanje|15.64|46.51|1357
 Oplotnica|15.45|46.39|1352
 Selnica ob Dravi|15.49|46.55|1348
 Hotinja Vas|15.67|46.47|1344
@@ -168,19 +148,12 @@ Pameče|15.08|46.53|1333|Pamece
 Horjul|14.30|46.02|1329
 Topolšica|15.02|46.40|1294|Topolsica
 Deskle|13.61|46.05|1279
-Černelavci|16.13|46.67|1272|Cernelavci
 Kanal|13.63|46.09|1269
 Prvačina|13.72|45.89|1268|Prvacina
 Dornava|15.95|46.44|1267
 Zgornje Pirniče|14.43|46.14|1267|Zgornje Pirnice
-Kidričevo|15.80|46.40|1253|Kidricevo
 Šmartno pri Slovenj Gradcu|15.11|46.49|1250|Smartno pri Slovenj Gradcu
-Moste|14.55|46.20|1234
-Trnovlje pri Celju|15.30|46.26|1234
-Hrvatini|13.76|45.58|1232
-Pobegi|13.80|45.54|1228
 Gotovlje|15.15|46.27|1216
-Seča|13.61|45.50|1210|Seca
 Zgornja Polskava|15.61|46.43|1208
 Gorenja Vas|14.15|46.11|1192
 Bilje|13.63|45.89|1191
@@ -190,21 +163,15 @@ Mojstrana|13.88|46.42|1175
 Poljčane|15.58|46.31|1153|Poljcane
 Pragersko|15.66|46.40|1150
 Šempas|13.74|45.93|1146|Sempas
-Krog|16.14|46.64|1132
-Prade|13.78|45.54|1129
 Kobarid|13.58|46.25|1121
 Lokavec|13.88|45.90|1119
 Buč|14.72|46.22|1118|Buc
-Rožna Dolina|13.67|45.94|1118|Rozna Dolina
 Ljubno ob Savinji|14.83|46.34|1104
 Lipovci|16.23|46.63|1097
 Ravne|15.06|46.41|1092
 Selnica ob Muri|15.70|46.68|1078
-Ljubečna|15.32|46.26|1071|Ljubecna
-Sveti Duh|14.33|46.18|1066
 Golnik|14.33|46.33|1063
 Žužemberk|14.93|45.83|1053|Zuzemberk
-Hrastje|14.40|46.22|1051
 Gornji Grad|14.81|46.30|1048
 Morje|15.62|46.44|1032
 Gančani|16.25|46.63|1027|Gancani
@@ -212,7 +179,6 @@ Kotlje|14.99|46.52|1026
 Legen|15.14|46.51|1026
 Fram|15.63|46.46|1024
 Leskovec pri Krškem|15.47|45.94|1021|Leskovec pri Krskem
-Zasip|14.11|46.39|1019
 Zabukovica|15.16|46.21|1009
 Šentvid pri Stični|14.84|45.95|1002|Sentvid pri Sticni
 ]==]

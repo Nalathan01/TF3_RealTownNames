@@ -52,8 +52,6 @@ Bačka Topola|19.63|45.82|16154|Backa Topola
 Nova Pazova|20.22|44.94|15488
 Aleksinac|21.71|43.54|14593
 Kovin|20.98|44.75|14250
-Sremska Kamenica|19.84|45.22|14205
-Petrovaradin|19.88|45.25|13917
 Surčin|20.28|44.79|12575|Surcin
 Ugrinovci|20.19|44.88|11859
 Kać|19.94|45.30|11067|Kac
@@ -90,7 +88,6 @@ Beška|20.07|45.13|6377|Beska
 Padina|20.73|45.12|6367
 Banatski Karlovac|21.02|45.05|6319
 Titel|20.29|45.21|6227
-Filmski Grad|20.44|44.76|6000
 Paraćin|21.41|43.86|6000|Paracin
 Sonta|19.10|45.59|5991
 Badovinci|19.37|44.79|5879
@@ -109,7 +106,6 @@ Bavanište|20.88|44.82|5082|Bavaniste
 Barič|20.26|44.65|5033|Baric
 Prigrevica|19.09|45.68|5026
 Čelarevo|19.52|45.27|5017|Celarevo
-Majur|19.66|44.77|5000
 Elemir|20.30|45.44|4998
 Prnjavor|19.39|44.70|4892
 Irig|19.84|45.05|4848
@@ -129,7 +125,6 @@ Perlez|20.38|45.21|4283
 Plandište|21.12|45.23|4122|Plandiste
 Uljma|21.15|45.04|4115
 Ostružnica|20.32|44.73|4060|Ostruznica
-Pocerski Pričinović|19.71|44.72|4018|Pocerski Pricinovic
 Novi Banovci|20.28|44.96|4007
 Boljevci|20.22|44.72|3990
 Feketić|19.70|45.66|3980|Feketic
@@ -139,7 +134,6 @@ Aradac|20.30|45.38|3825
 Alibunar|20.97|45.08|3803
 Krupanj|19.36|44.37|3779
 Vrdnik|19.79|45.12|3704
-Mačvanska Mitrovica|19.59|44.97|3661|Macvanska Mitrovica
 Rusko Selo|20.57|45.76|3657
 Klenje|19.44|44.81|3653
 Jaša Tomić|20.86|45.45|3625|Jasa Tomic
@@ -153,7 +147,6 @@ Osečina|19.60|44.37|3422|Osecina
 Ratkovo|19.34|45.46|3411
 Ostojićevo|20.17|45.89|3395|Ostojicevo
 Stari Banovci|20.28|44.98|3393
-Klenak|19.71|44.79|3388
 Banatsko Veliko Selo|20.61|45.82|3332
 Lugavčina|21.07|44.52|3300|Lugavcina
 Srpski Itebej|20.71|45.57|3281
@@ -182,7 +175,6 @@ Samoljica|21.74|42.38|2852
 Sefkerin|20.48|45.01|2836
 Platičevo|19.79|44.82|2812|Platicevo
 Stepojevac|20.30|44.51|2773
-Velika Moštanica|20.35|44.66|2751|Velika Mostanica
 Nova Crnja|20.61|45.67|2739
 Erdevik|19.41|45.12|2736
 Maglić|19.53|45.36|2733|Maglic
@@ -197,7 +189,6 @@ Crna Bara|19.39|44.87|2606
 Nakovo|20.57|45.88|2604
 Botoš|20.64|45.31|2569|Botos
 Ovča|20.53|44.88|2567|Ovca
-Gornji Breg|20.02|45.92|2536
 Glušci|19.55|44.89|2512|Glusci
 Krajišnik|20.73|45.45|2495|Krajisnik
 Bečmen|20.21|44.78|2494|Becmen
@@ -219,7 +210,6 @@ Bogojevo|19.13|45.53|2312
 Jarkovac|20.76|45.27|2291
 Sakule|20.49|45.15|2280
 Boka|20.83|45.36|2246
-Lipnički Šor|19.27|44.58|2240|Lipnicki Sor
 Pećinci|19.97|44.91|2232|Pecinci
 Knićanin|20.32|45.19|2226|Knicanin
 Ribari|19.42|44.71|2206
@@ -228,7 +218,6 @@ Lukićevo|20.50|45.34|2186|Lukicevo
 Orlovat|20.58|45.24|2159
 Tomaševac|20.62|45.27|2149|Tomasevac
 Sutjeska|20.70|45.38|2145
-Pavliš|21.24|45.11|2137|Pavlis
 Doroslovo|19.19|45.61|2131
 Čenej|19.80|45.37|2125|Cenej
 Gakovo|19.06|45.90|2122
@@ -247,18 +236,14 @@ Stepanovićevo|19.70|45.41|1999|Stepanovicevo
 Banatski Despotovac|20.66|45.37|1993
 Stajićevo|20.46|45.29|1993|Stajicevo
 Šašinci|19.74|44.97|1983|Sasinci
-Jelenča|19.73|44.73|1950|Jelenca
 Stari Žednik|19.63|45.95|1947|Stari Zednik
-Jevremovac|19.66|44.72|1940
 Ledinci|19.81|45.19|1912
 Nikolinci|21.07|45.05|1905
 Draginje|19.76|44.53|1888
 Kolut|18.93|45.89|1886
-Salaš Noćajski|19.59|44.95|1876|Salas Nocajski
 Radojevo|20.79|45.75|1872
 Vladimirci|19.79|44.61|1857
 Čortanovci|20.02|45.15|1853|Cortanovci
-Preljina|20.41|43.91|1840
 Duboka|21.76|44.52|1804
 Belotić|19.55|44.82|1801|Belotic
 Bački Breg|18.93|45.92|1770|Backi Breg
@@ -280,7 +265,6 @@ Sajan|20.28|45.84|1655
 Međa|20.81|45.54|1636|Mega
 Velika Greda|21.03|45.24|1585
 Velika Ivanča|20.58|44.43|1585|Velika Ivanca
-Sanad|20.11|45.98|1584
 Čestereg|20.53|45.56|1581|Cestereg
 Novi Itebej|20.70|45.56|1553
 Margita|21.18|45.22|1550
@@ -324,12 +308,10 @@ Uzveće|19.60|44.88|1263|Uzvece
 Jazovo|20.22|45.90|1261
 Sokolovo Brdo|19.81|43.14|1261
 Ševica|21.72|44.51|1249|Sevica
-Borča|20.45|44.87|1246|Borca
 Sinošević|19.64|44.62|1246|Sinosevic
 Joševa|19.41|44.59|1228|Joseva
 Petkovica|19.44|44.67|1227
 Mala Ivanča|20.62|44.59|1222|Mala Ivanca
-Tršić|19.26|44.50|1214|Trsic
 Konak|20.91|45.32|1211
 Rumska|19.59|44.57|1208
 Adorjan|20.04|46.00|1203
@@ -337,7 +319,6 @@ Kozjak|19.28|44.59|1201
 Rudnik|20.49|44.14|1201
 Lagja e Poshtme|21.73|42.39|1200
 Bogosavac|19.60|44.72|1191
-Ljukovo|20.03|45.03|1191
 Kuštilj|21.38|45.03|1189|Kustilj
 Laznica|21.81|44.24|1180
 Bukor|19.57|44.50|1167

@@ -5,7 +5,6 @@ Zenica|17.90|44.20|164423
 Tuzla|18.67|44.54|142486
 Mostar|17.81|43.34|104518
 Bihać|15.87|44.82|75641|Bihac
-Илиџа|18.31|43.83|71277|Ilidza|Ilidža
 Лукавац|18.53|44.54|44520|Lukavac
 Bugojno|17.45|44.06|41378
 Brčko|18.82|44.87|38968|Brcko
@@ -110,7 +109,6 @@ Janja|19.25|44.67|5544
 Ostrožac|15.94|44.91|5456|Ostrozac
 Jelah|17.96|44.65|5291
 Ćoralići|15.87|45.01|5223|Coralici
-Rodoč|17.80|43.31|5159|Rodoc
 Kotor Varoš|17.37|44.62|5068|Kotor Varos
 Mahala|18.26|44.01|5062
 Kačuni|17.94|44.06|5042|Kacuni
@@ -123,7 +121,6 @@ Maslovare|17.53|44.57|4899
 Dubrave Gornje|18.73|44.47|4821
 Knežica|16.68|45.11|4792|Knezica
 Pazarić|18.16|43.79|4787|Pazaric
-Solina|18.69|44.56|4780
 Busovača|17.88|44.10|4776|Busovaca
 Turbe|17.57|44.24|4767
 Kostajnica|16.54|45.22|4739
@@ -156,14 +153,11 @@ Radišići|17.54|43.22|4072|Radisici
 Podbrdo|17.01|44.44|4028
 Pajić Polje|17.53|43.98|4026|Pajic Polje
 Glamoč|16.85|44.05|4016|Glamoc
-Hotonj|18.38|43.89|4013
 Gornje Moštre|18.15|44.02|4009|Gornje Mostre
 Dobrinje|18.12|44.05|3987
 Gnojnica|18.45|44.62|3985
-Cim|17.78|43.35|3966
 Careva Ćuprija|18.43|44.27|3954|Careva Cuprija
 Bronzani Majdan|16.94|44.79|3945
-Lokvine|17.86|44.20|3928
 Oštra Luka|18.58|45.00|3923|Ostra Luka
 Ugljevik|18.99|44.69|3922
 Mramor|18.56|44.59|3918
@@ -185,9 +179,6 @@ Gornja Breza|18.25|44.04|3732
 Drvar|16.38|44.37|3730
 Marićka|16.86|44.87|3707|Maricka
 Karadaglije|18.02|44.57|3700
-Barice|18.48|44.54|3697
-Ilići|17.77|43.35|3688|Ilici
-Kobilja Glava|18.39|43.88|3666
 Šerići|18.56|44.47|3663|Serici
 Peći|16.78|44.63|3650|Peci
 Lopare|18.84|44.63|3614
@@ -205,7 +196,6 @@ Kočerin|17.49|43.39|3516|Kocerin
 Svojat|18.74|44.40|3516
 Donja Dubica|18.41|45.08|3489
 Bijela|17.95|43.61|3484
-Puračić|18.48|44.55|3461|Puracic
 Gacko|18.54|43.17|3417
 Koran|18.57|43.81|3395
 Olovo|18.58|44.13|3305
@@ -214,17 +204,13 @@ Gornja Tuzla|18.76|44.56|3017
 Srebrenica|19.30|44.11|2862
 Brka|18.72|44.83|2800
 Karakaj|19.12|44.41|2735
-Patkovača|19.23|44.73|2728|Patkovaca
-Starcevica|17.21|44.76|2300
 Simin Han|18.74|44.53|2278
 Međugorje|17.68|43.20|2265|Megugorje
 Petkovci|19.07|44.47|2212
 Obudovac|18.60|44.95|2171
-Devetak|18.46|44.55|2169
 Kalesija|18.91|44.44|2039
 Lise|17.53|43.74|2025
 Tasovčići|17.72|43.11|2007|Tasovcici
-Dobrnja|18.58|44.58|1966
 Rudo|19.37|43.62|1760
 Dvorovi|19.26|44.81|1710
 Zabrđe|18.99|44.71|1551|Zabrge
@@ -233,27 +219,17 @@ Velika Sočanica|17.92|44.88|1489|Velika Socanica
 Ćaklovici Gornji|18.76|44.52|1480|Caklovici Gornji
 Gornji Smrtići|17.74|44.99|1443|Gornji Smrtici
 Balatun|19.34|44.86|1400
-Mihatovići|18.57|44.54|1353|Mihatovici
-Mramor Novi|18.56|44.58|1344
-Šički Brod|18.59|44.52|1315|Sicki Brod
 Lipnica Gornja|18.62|44.60|1264
 Osinja|17.87|44.85|1264
 Krupa na Vrbasu|17.14|44.62|1257
 Podnovlje|18.12|44.95|1250
 Gorica|17.29|43.42|1179
 Koraće|17.93|45.07|1165|Korace
-Tetima|17.92|44.95|1164
 Donji Žabar|18.65|44.94|1157|Donji Zabar
 Donja Trnova|19.10|44.66|1154
-Popovi|19.29|44.77|1145
 Jezero|17.39|44.86|1144
-Lug|17.87|44.99|1139
 Kalinovik|18.45|43.50|1095
-Pasci Donji|18.65|44.50|1092
-Polje-Bijela|17.97|43.63|1078
-Grabovica Donja|18.71|44.55|1054
 Cerani|17.86|44.88|1043
 Tutnjevac|18.94|44.72|1042
-Lipnica|18.61|44.57|1029
 Obodnica Donja|18.64|44.61|1017
 ]==]

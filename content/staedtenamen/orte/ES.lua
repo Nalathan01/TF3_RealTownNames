@@ -18,7 +18,6 @@ Hospitalet de Llobregat|2.10|41.36|257038|L'Hospitalet de Llobregat
 La Coruña|-8.40|43.37|250438|A Coruna|A Coruña
 Elche|-0.70|38.26|234765
 Granada|-3.61|37.19|233532
-Ciudad Lineal|-3.65|40.45|228171
 Oviedo|-5.84|43.36|220027
 Terrassa|2.02|41.57|218535
 Badalona|2.25|41.45|217741
@@ -45,7 +44,6 @@ Salamanca|-5.66|40.97|144825
 Huelva|-6.94|37.27|144258
 Tarragona|1.25|41.12|141542
 Lleida|0.62|41.62|140797
-Chamartín|-3.68|40.46|140000|Chamartin
 Mataró|2.44|41.54|126988|Mataro
 León|-5.57|42.60|124772|Leon
 Dos Hermanas|-5.92|37.28|122943
@@ -145,7 +143,6 @@ Ibiza|1.43|38.91|49727
 Santurce|-3.03|43.33|46978|Santurtzi
 Figueres|2.96|42.27|46381
 Esplugues de Llobregat|2.09|41.38|46355
-Mislata|-0.42|39.48|46131
 Gavà|2.00|41.31|45994|Gava
 Aljarafe|-6.06|37.34|45890|Mairena del Aljarafe
 Portugalete|-3.02|43.32|45826
@@ -156,7 +153,6 @@ Llefià|2.22|41.44|43827|Llefia
 Colmenar Viejo|-3.77|40.66|43700
 Pinto|-3.70|40.24|43501
 San Feliú de Llobregat|2.05|41.38|42919|Sant Feliu de Llobregat
-Basauri|-2.89|43.24|42657
 Manacor|3.21|39.57|42631
 Lucena|-4.49|37.41|42248
 Tres Cantos|-3.71|40.60|41896
@@ -174,7 +170,6 @@ Sòria|-2.47|41.76|39112|Soria
 Igualada|1.62|41.58|38918
 Rentería|-1.90|43.31|38767|Errenteria
 Rincón de la Victoria|-4.28|36.72|38666|Rincon de la Victoria
-Burjassot|-0.41|39.51|38433
 Vilafranca del Penedès|1.70|41.35|38425|Vilafranca del Penedes
 Ripollet|2.16|41.50|38347
 Onteniente|-0.61|38.82|37735|Ontinyent
@@ -212,7 +207,6 @@ Almendralejo|-6.41|38.68|33468
 Moncada i Reixac|2.18|41.48|33453|Montcada i Reixac
 Aranda de Duero|-3.69|41.67|33187
 Cambrils|1.06|41.07|32422
-Sant Joan Despí|2.06|41.37|32030|Sant Joan Despi
 Castro-Urdiales|-3.22|43.38|31977
 Galapagar|-4.00|40.58|31820
 Santa Pola|-0.57|38.19|31760
@@ -234,7 +228,6 @@ Manises|-0.46|39.49|30508
 Camargo|-3.88|43.41|30263
 Puente-Genil|-4.77|37.39|30241
 Culleredo|-8.39|43.29|30221
-Xirivella|-0.43|39.47|30002
 Atamaría|-0.81|37.60|30000|Atamaria
 Arteixo|-8.51|43.30|29762
 Játiva|-0.52|38.99|29386|Xativa|Xàtiva
@@ -249,7 +242,6 @@ Maó|4.27|39.89|29125|Mao
 Crevillente|-0.81|38.25|28957
 Sueca|-0.31|39.20|28908
 Rota|-6.36|36.62|28848
-Camas|-6.03|37.40|28620
 Carmona|-5.65|37.47|28620
 Oliva|-0.12|38.92|28419
 San Pedro de Ribas|1.77|41.26|28353|Sant Pere de Ribes
@@ -286,7 +278,6 @@ Villanueva de la Serena|-5.80|38.98|25759
 Almonte|-6.52|37.26|25751
 Cangas do Morrazo|-8.78|42.26|25748
 Jumella|-1.32|38.48|25685|Jumilla
-Cuart de Poblet|-0.44|39.48|25499|Quart de Poblet
 Valls|1.25|41.29|25092
 Santa Perpetua de Moguda|2.18|41.53|25048|Santa Perpetua de Mogoda|Santa Perpètua de Mogoda
 Onda|-0.26|39.96|24850
@@ -296,7 +287,6 @@ Almansa|-1.10|38.87|24537
 Adra|-3.02|36.75|24373
 Calafell|1.57|41.20|24265
 Erandio|-2.97|43.30|24262
-Alboraya|-0.35|39.50|24222
 Cullera|-0.25|39.17|24121
 Ibi|-0.57|38.63|24113
 Molins de Rei|2.02|41.42|24067
@@ -305,7 +295,6 @@ Altea|-0.05|38.60|23780
 San Pedro del Pinatar|-0.79|37.84|23738
 Paiporta|-0.42|39.43|23519
 Los Barrios|-5.49|36.18|23513
-El Palmar|-1.16|37.94|23361
 Baza|-2.77|37.49|23359
 el Masnou|2.32|41.48|23340|El Masnou
 Calpe|0.04|38.64|23326|Calp
@@ -343,7 +332,6 @@ Navalcarnero|-4.01|40.29|21584
 Loja|-4.15|37.17|21574
 Medina del Campo|-4.91|41.31|21540
 Pilar de la Horadada|-0.79|37.87|21418
-Armilla|-3.63|37.14|21380
 Cabra|-4.44|37.47|21352
 Isla Cristina|-7.32|37.20|21324
 Cártama|-4.63|36.71|21313|Cartama
@@ -357,7 +345,6 @@ Baena|-4.32|37.62|20915
 Ayamonte|-7.41|37.21|20883
 Vila-seca|1.15|41.11|20866
 Alfafar|-0.38|39.42|20853
-Maracena|-3.63|37.21|20815
 San Juan de Aznalfarache|-6.04|37.36|20779
 Vilassar del Mar|2.39|41.51|20764|Vilassar de Mar
 Bétera|-0.46|39.59|20740|Betera
@@ -368,13 +355,10 @@ Mairena del Alcor|-5.75|37.37|20510
 Rojales|-0.73|38.09|20510
 Puebla de Vallbona|-0.55|39.60|20431|La Pobla de Vallbona
 Requena|-1.10|39.49|20227
-Hernani|-1.98|43.27|20222
 Algete|-3.50|40.60|20204
 Aspe|-0.77|38.35|20180
 Lalín|-8.11|42.66|20158|Lalin
-Barañáin|-1.68|42.81|20039|Baranain
 Calatayud|-1.64|41.35|20035
-Natahoyo|-5.68|43.54|20000
 Alhama de Murcia|-1.43|37.85|19860
 Alcúdia|3.12|39.85|19793|Alcudia
 Picassent|-0.46|39.36|19786
@@ -391,10 +375,8 @@ Manzanares|-3.37|39.00|19186
 Benavente|-5.68|42.00|19119
 El Goloso|-3.70|40.55|19036
 Puçol|-0.30|39.62|19018|Pucol
-Moaña|-8.74|42.28|19014|Moana
 Zubia|-3.58|37.12|18995
 Silla|-0.41|39.36|18979
-Burlata|-1.62|42.83|18934
 Boiro|-8.88|42.65|18883
 Bailén|-3.78|38.10|18785|Bailen
 Calella|2.65|41.61|18728
@@ -402,19 +384,16 @@ Guadix|-3.14|37.30|18718
 Bormujos|-6.07|37.37|18590
 Daimiel|-3.61|39.07|18527
 Malgrat de Mar|2.74|41.65|18472
-Sant Quirze del Vallès|2.08|41.53|18462|Sant Quirze del Valles
 Felanitx|3.15|39.47|18270
 San Martín de la Vega|-3.57|40.21|18256|San Martin de la Vega
 Archena|-1.30|38.12|18202
 Tavernes de la Valldigna|-0.27|39.07|18195
 Tarifa|-5.61|36.01|18169
 El Astillero|-3.82|43.40|18108
-Humanes de Madrid|-3.83|40.25|18098
 Benicàssim|0.07|40.05|18055|Benicassim
 L'Eliana|-0.53|39.57|18050
 Tolosa|-2.08|43.13|18044
 Nigrán|-8.81|42.14|18021|Nigran
-Son Rapinya|2.62|39.59|17993
 Aljaraque|-7.02|37.27|17960
 Callosa de Segura|-0.88|38.12|17924
 Cartaya|-7.15|37.28|17905
@@ -471,13 +450,9 @@ Montijo|-6.62|38.91|16236
 Seseña|-3.70|40.10|16231|Sesena
 Mungia|-2.85|43.35|16209
 La Roda|-2.16|39.21|16060
-El Grao|0.01|39.97|16026
 Canovelles|2.28|41.62|16023
-Pasaia|-1.93|43.33|15990
 Corvera de Asturias|-5.89|43.54|15955
-Barrio de Peral|-0.99|37.63|15937
 El Escorial|-4.13|40.58|15842
-Sant Just Desvern|2.07|41.38|15811
 Los Alcázares|-0.85|37.74|15674|Los Alcazares
 Tarancón|-3.01|40.01|15651|Tarancon
 Carlet|-0.52|39.23|15527
@@ -491,12 +466,10 @@ Piera|1.75|41.52|15362
 Tordera|2.72|41.70|15345
 Santomera|-1.05|38.06|15319
 Miguelturra|-3.89|38.96|15316
-Benetússer|-0.40|39.42|15313|Benetusser
 Arenys de Mar|2.55|41.58|15307
 La Carolina|-3.62|38.28|15306
 Torredembarra|1.40|41.15|15272
 Massamagrell|-0.33|39.57|15210
-Sant Agustí|2.60|39.55|15136|Sant Agusti
 Villanueva del Pardillo|-3.96|40.49|15087
 Berja|-2.95|36.85|15035
 Cehegín|-1.80|38.09|15022|Cehegin
@@ -504,15 +477,12 @@ Béjar|-5.76|40.39|15007|Bejar
 Campo de Criptana|-3.12|39.40|15006
 la Garriga|2.28|41.68|14991
 Puerto Lumbreras|-1.81|37.56|14981
-Huércal de Almería|-2.44|36.89|14937|Huercal de Almeria
 Guadarrama|-4.09|40.67|14800
 Azpeitia|-2.27|43.18|14786
-Sarriguren|-1.60|42.81|14779
 Punta Umbría|-6.97|37.18|14708|Punta Umbria
 Bergara|-2.42|43.12|14707
 Andoain|-2.03|43.22|14679
 Mos|-7.54|43.16|14650
-Santa Marta de Tormes|-5.63|40.95|14630
 Torre del Campo|-3.90|37.77|14627
 Teulada|0.10|38.73|14620
 Cangas del Narcea|-6.55|43.18|14589
@@ -535,7 +505,6 @@ Bollullos par del Condado|-6.54|37.34|14114
 Ciudad Rodrigo|-6.53|40.60|14080
 Vallirana|1.93|41.39|14066
 Sóller|2.72|39.77|14041|Soller
-Lugones|-5.81|43.40|14000
 Vera|-1.86|37.24|13985
 Llanera|-5.85|43.44|13948
 Canals|-0.58|38.96|13941
@@ -559,10 +528,8 @@ Nules|-0.16|39.85|13490
 Gines|-6.08|37.39|13471
 O Barco de Valdeorras|-6.99|42.42|13463
 Jaca|-0.55|42.57|13396
-San Antonio Abad|-1.00|37.62|13395
 Pilas|-6.30|37.30|13386
 Villafranca de los Barros|-6.34|38.56|13356
-Zizur Mayor|-1.69|42.79|13345
 Tomiño|-8.76|41.99|13315|Tomino
 San Agustín del Guadalix|-3.62|40.68|13273|San Agustin del Guadalix
 Godella|-0.42|39.53|13240
@@ -590,7 +557,6 @@ Espartinas|-6.13|37.38|12648
 Estepa|-4.88|37.29|12632
 Ordes|-8.41|43.08|12632
 Pola de Siero|-5.66|43.39|12615
-Puente Tocinos|-1.10|37.99|12529
 Villamartín|-5.64|36.86|12526|Villamartin
 Bullas|-1.67|38.05|12493
 Bolaños de Calatrava|-3.66|38.91|12490|Bolanos de Calatrava
@@ -612,7 +578,6 @@ Castelló d'Empúries|3.07|42.26|12111|Castello d'Empuries
 Baiona|-8.85|42.12|12091
 Astorga|-6.06|42.46|12078
 La Seu d'Urgell|1.46|42.36|12041
-Churriana de la Vega|-3.65|37.14|12001
 Castellbisbal|1.98|41.48|11977
 Olivenza|-7.10|38.68|11977
 L'Alcúdia|-0.51|39.20|11938|L'Alcudia
@@ -627,7 +592,6 @@ Santa Coloma de Farners|2.67|41.87|11739
 Arroyo de la Encomienda|-4.80|41.61|11716
 Andratx|2.42|39.58|11685
 Medina Sidonia|-5.93|36.46|11658
-Argentona|2.40|41.55|11633
 Ciudad Quesada|-0.72|38.06|11622
 Torroella de Montgrí|3.13|42.04|11598|Torroella de Montgri
 Moralzarzal|-3.97|40.68|11582
@@ -638,13 +602,11 @@ Los Corrales de Buelna|-4.07|43.26|11519
 Cocentaina|-0.44|38.74|11467
 Madridejos|-3.53|39.47|11404
 Tafalla|-1.67|42.53|11394
-Huétor Vega|-3.57|37.15|11324|Huetor Vega
 Laracha|-8.59|43.25|11302
 Villacarrillo|-3.08|38.12|11294
 Santa Cruz de Bezana|-3.90|43.44|11279
 Azkoitia|-2.31|43.18|11266
 Sonseca|-3.97|39.68|11265
-Beniaján|-1.07|37.97|11233|Beniajan
 Elgoibar|-2.41|43.22|11220
 Tarazona|-1.73|41.90|11211
 Villarrubia de los Ojos|-3.61|39.22|11191
@@ -655,7 +617,6 @@ Tineo|-6.41|43.34|11146
 Alcaudete|-4.08|37.59|11135
 Pallejà|2.00|41.42|11134|Palleja
 Pego|-0.12|38.84|11133
-Palos de la Frontera|-6.89|37.23|11112
 Guillena|-6.06|37.54|11109
 Pola de Lena|-5.83|43.16|11086
 La Bañeza|-5.90|42.30|11057|La Baneza
@@ -668,9 +629,7 @@ Mancha Real|-3.61|37.79|10972
 Fuensalida|-4.21|40.05|10967
 Beniel|-1.00|38.05|10933
 Consuegra|-3.61|39.46|10932
-Peligros|-3.63|37.23|10910
 Oñati|-2.41|43.03|10896|Onate
-Sant Andreu de Llavaneres|2.48|41.57|10877
 Alcalá del Río|-5.98|37.52|10869|Alcala del Rio
 Fuente Palmera|-5.10|37.70|10788
 Sant Joan de Vilatorrada|1.80|41.75|10779
@@ -694,13 +653,11 @@ Meliana|-0.33|39.53|10395
 la Bisbal d'Empordà|3.05|41.95|10385|la Bisbal d'Emporda
 Sabiñánigo|-0.37|42.52|10378|Sabinanigo
 Castell-Platja d'Aro|3.07|41.82|10376
-Atarrabia|-1.61|42.83|10341
 Miajadas|-5.91|39.15|10338
 Caudete|-0.99|38.71|10330
 Castalla|-0.67|38.60|10327
 Reinosa|-4.14|43.00|10307
 Amurrio|-3.00|43.05|10286
-Montgat|2.28|41.47|10270
 Jerez de los Caballeros|-6.77|38.32|10237
 La Roca del Vallès|2.33|41.58|10214|La Roca del Valles
 s'Arenal|2.75|39.50|10207
@@ -718,7 +675,6 @@ Mengibar|-3.81|37.97|9927
 Alcàsser|-0.44|39.37|9908|Alcasser
 Grado|-6.07|43.39|9839
 Zumarraga|-2.31|43.09|9834
-La Gangosa Vistasol|-2.62|36.81|9780
 Campos|3.02|39.43|9765
 Sangonera la Verde|-1.21|37.93|9648
 Foz|-7.25|43.57|9642
@@ -729,12 +685,10 @@ Salvatierra de Miño|-8.50|42.08|9566|Salvatierra de Mino
 Toro|-5.40|41.52|9556
 Ondarroa|-2.42|43.32|9546
 Buñol|-0.78|39.42|9517|Bunol
-Piedras Blancas|-5.98|43.56|9510
 Pulpí|-1.74|37.41|9502|Pulpi
 Fuente-Álamo de Murcia|-1.17|37.72|9500|Fuente-Alamo de Murcia
 A Pobra do Caramiñal|-8.94|42.60|9440|A Pobra do Caraminal
 Montoro|-4.38|38.02|9436
-Zierbena|-3.08|43.35|9418
 Alcanar|0.48|40.54|9402
 Fernán-Núñez|-4.73|37.67|9374|Fernan-Nunez
 El Álamo|-3.99|40.23|9353|El Alamo
@@ -745,7 +699,6 @@ Pola de Laviana|-5.56|43.25|9106
 Huétor-Tájar|-4.05|37.20|9105|Huetor-Tajar
 Tocina|-5.73|37.61|9067
 Padrón|-8.66|42.74|9039|Padron
-Tavernes Blanques|-0.37|39.50|9033
 Silleda|-8.25|42.70|9018
 Navia|-6.72|43.54|9006
 Villablino|-6.32|42.94|8919
@@ -756,7 +709,6 @@ Arenys de Munt|2.54|41.61|8838
 Oropesa del Mar|0.14|40.09|8830
 Sant Cristòfol de les Fonts|2.50|42.17|8791|Sant Cristofol de les Fonts
 Montmeló|2.24|41.55|8784|Montmelo
-Sedaví|-0.38|39.43|8778|Sedavi
 Olivares|-6.16|37.42|8759
 Zumaia|-2.25|43.29|8751
 Cervera|1.27|41.67|8724
@@ -771,12 +723,10 @@ Archidona|-4.39|37.10|8506
 Cassà de la Selva|2.88|41.89|8504|Cassa de la Selva
 Zalla|-3.13|43.23|8379
 Segorbe|-0.48|39.85|8371
-Ortuella|-3.06|43.31|8360
 Solsona|1.52|41.99|8343
 Burela de Cabo|-7.37|43.66|8338
 Tordesillas|-5.00|41.50|8277
 Azuaga|-5.68|38.27|8242
-Berriozar|-1.67|42.83|8199
 Binissalem|2.84|39.69|8143
 Los Santos de Maimona|-6.38|38.45|8126
 Sant Vicenç de Castellet|1.87|41.67|8096|Sant Vicenc de Castellet
@@ -790,7 +740,6 @@ Campillos|-4.86|37.05|8014
 Empuriabrava|3.12|42.25|8000
 Moraleja|-6.66|40.07|7995
 Muro del Alcoy|-0.44|38.78|7983
-Matadepera|2.03|41.60|7970
 Fortuna|-1.13|38.18|7943
 Malagón|-3.85|39.17|7923|Malagon
 Guardo|-4.85|42.79|7920
@@ -811,7 +760,6 @@ Bornos|-5.74|36.82|7750
 El Cuervo|-6.04|36.85|7745
 Santa Maria de Palautordera|2.45|41.69|7739
 Bargas|-4.02|39.94|7731
-Alguazas|-1.25|38.05|7725
 Castellet|1.63|41.26|7713
 Torres de la Alameda|-3.36|40.40|7712
 Cobeña|-3.50|40.57|7702|Cobena
@@ -865,7 +813,6 @@ Daganzo de Arriba|-3.45|40.54|7242
 Reocín|-4.09|43.34|7230|Reocin
 Trigueros|-6.83|37.39|7221
 Carboneras|-1.90|37.00|7199
-Cabanillas del Campo|-3.23|40.63|7194
 Candás|-5.77|43.59|7193|Candas
 Colindres|-3.45|43.40|7179
 Argés|-4.06|39.81|7178|Arges
@@ -874,18 +821,14 @@ Colmenarejo|-4.02|40.56|7173
 Cervelló|1.96|41.40|7151|Cervello
 Masquefa|1.81|41.50|7150
 Dolores|-0.77|38.14|7132
-Los Barreros|-1.00|37.63|7127
 Nuevo Baztán|-3.24|40.37|7126|Nuevo Baztan
 Sallent|1.90|41.83|7107
 Villanueva de Castellón|-0.51|39.08|7095|Villanueva de Castellon
 Hoyo de Manzanares|-3.91|40.62|7093
-Santa Coloma de Cervelló|2.01|41.37|7086|Santa Coloma de Cervello
 Paradas|-5.50|37.29|7084
 La Pobla de Farnals|-0.28|39.57|7080
-Tiana|2.27|41.48|7052
 Elorrio|-2.54|43.13|7041
 Palmanova|2.54|39.52|7040
-Zarandona|-1.11|38.01|7020
 Guareña|-6.10|38.86|7006|Guarena
 Iznalloz|-3.53|37.39|7005
 Puerto Serrano|-5.54|36.92|6996
@@ -940,7 +883,6 @@ Pedreguer|0.03|38.79|6547
 Arenas de San Pedro|-5.09|40.21|6539
 Tarazona de la Mancha|-1.92|39.25|6514
 Abanilla|-1.04|38.21|6510
-Redován|-0.91|38.12|6507|Redovan
 Bollullos de la Mitación|-6.14|37.34|6499|Bollullos de la Mitacion
 Membrilla|-3.34|38.97|6466
 Bergondo|-8.23|43.32|6446
@@ -955,7 +897,6 @@ Salas|-6.26|43.41|6350
 Aretxabaleta|-2.50|43.03|6319
 Tudela de Duero|-4.58|41.58|6302
 Cenes de la Vega|-3.54|37.16|6295
-Lorquí|-1.25|38.08|6293|Lorqui
 Artà|3.35|39.69|6287|Arta
 San Miguel de Salinas|-0.79|37.98|6281
 Moncofa|-0.15|39.81|6278
@@ -970,8 +911,6 @@ Herrera|-4.85|37.36|6230
 Súria|1.75|41.83|6230|Suria
 Los Yébenes|-3.87|39.58|6224|Los Yebenes
 Santo Domingo de la Calzada|-2.95|42.44|6223
-Lardero|-2.46|42.43|6214
-Polinyà|2.15|41.55|6176|Polinya
 Huelma|-3.46|37.65|6159
 Morata de Tajuña|-3.43|40.23|6159|Morata de Tajuna
 Albuñol|-3.21|36.79|6157|Albunol
@@ -979,15 +918,12 @@ Catral|-0.80|38.16|6147
 Valga|-8.64|42.70|6143
 Alagón|-1.12|41.77|6141|Alagon
 Valencia de Alcántara|-7.24|39.41|6129|Valencia de Alcantara
-Calamonte|-6.39|38.89|6117
 Zuera|-0.79|41.87|6098
 Macael|-2.30|37.33|6090
 Alhama de Granada|-3.99|37.01|6080
 San Adrián|-1.94|42.33|6076|San Adrian
-Berango|-3.00|43.37|6064
 Blanca|-1.37|38.18|6054
 Son Ferrer|2.50|39.50|6054
-Rocafort|-0.40|39.53|6049
 Foios|-0.35|39.53|6035
 Guitiriz|-7.90|43.18|6033
 O Rosal|-8.84|41.94|6029
@@ -997,8 +933,6 @@ Sant Vicenç de Montalt|2.51|41.58|6007|Sant Vicenc de Montalt
 Santa Maria del Camí|2.77|39.65|6007|Santa Maria del Cami
 Monforte del Cid|-0.73|38.38|6001
 Quesada|-3.07|37.84|5987
-Cistérniga|-4.69|41.61|5983|Cisterniga
-Torrelles de Llobregat|1.98|41.35|5945
 Santaella|-4.84|37.56|5933
 Castuera|-5.54|38.73|5921
 Venta de Baños|-4.49|41.92|5918|Venta de Banos
@@ -1008,7 +942,6 @@ Benigànim|-0.43|38.95|5899|Beniganim
 Lezo|-1.90|43.32|5867
 Prado del Rey|-5.56|36.79|5851
 Monachil|-3.54|37.13|5843
-La Canonja|1.18|41.12|5842
 Aznalcóllar|-6.27|37.52|5839|Aznalcollar
 Infantes|-3.01|38.74|5835
 Urnieta|-1.99|43.25|5827
@@ -1019,7 +952,6 @@ Teià|2.32|41.50|5805|Teia
 Gerena|-6.15|37.53|5803
 Ondara|0.02|38.83|5798
 Almazán|-2.53|41.49|5773|Almazan
-Bigastro|-0.90|38.06|5770
 Gelida|1.87|41.43|5750
 Parres|-5.15|43.35|5749
 Corral de Almaguer|-3.16|39.76|5743
@@ -1033,7 +965,6 @@ Castro de Rei|-7.40|43.21|5685
 Elexalde|-2.94|43.41|5683
 Oliva de la Frontera|-6.92|38.28|5682
 Algar|-0.87|37.65|5681
-Riudoms|1.05|41.13|5679
 Algodonales|-5.41|36.88|5672
 Chinchón|-3.42|40.14|5670|Chinchon
 Móra d'Ebre|0.63|41.08|5649|Mora d'Ebre
@@ -1050,9 +981,7 @@ Yuncos|-3.87|40.09|5615
 Motilla del Palancar|-1.88|39.57|5607
 Puebla de la Calzada|-6.63|38.89|5604
 Riañu|-5.72|43.33|5600|Rianu
-Constantí|1.21|41.15|5597|Constanti
 Cabeza del Buey|-5.22|38.72|5590
-Los Gabatos|-1.00|37.63|5581
 Taradell|2.29|41.87|5577
 Guadassuar|-0.48|39.19|5568
 Nueva-Carteya|-4.47|37.59|5561
@@ -1067,7 +996,6 @@ Medina de Pomar|-3.49|42.93|5524
 Mazaricos|-8.97|42.94|5523
 Campanario|-5.62|38.86|5522
 Anglès|2.64|41.96|5519|Angles
-Mugardos|-8.26|43.46|5514
 Ayora|-1.06|39.06|5508
 Moraleja de Enmedio|-3.86|40.26|5506
 Meaño|-8.78|42.45|5505|Meano
@@ -1079,7 +1007,6 @@ Villanueva del Ariscal|-6.14|37.40|5471
 Peñafiel|-4.11|41.60|5455|Penafiel
 Abegondo|-8.28|43.22|5454
 Fuente Obejuna|-5.42|38.27|5451
-Pereiro de Aguiar|-7.80|42.35|5443
 Villamuriel de Cerrato|-4.52|41.95|5437
 San Ildefonso|-4.01|40.90|5426
 Pozo Alcón|-2.93|37.70|5414|Pozo Alcon
@@ -1090,13 +1017,10 @@ Can Pastilla|2.72|39.54|5390
 Casariche|-4.76|37.29|5389
 Vielha|0.80|42.70|5385
 Talavera La Real|-6.77|38.88|5376
-Argamasilla de Calatrava|-4.08|38.73|5371
-Los Dolores|-1.00|37.64|5369
 Otura|-3.63|37.09|5362
 Agramunt|1.10|41.79|5351
 Ares|-8.24|43.43|5342
 Magaluf|2.54|39.51|5339
-Torrejón de la Calzada|-3.80|40.20|5339|Torrejon de la Calzada
 Olías del Rey|-3.99|39.94|5336|Olias del Rey
 Alcalá del Valle|-5.17|36.90|5323|Alcala del Valle
 El Altet|-0.54|38.27|5323
@@ -1106,7 +1030,6 @@ Benejúzar|-0.84|38.08|5295|Benejuzar
 Lloseta|2.87|39.72|5295
 Los Villares|-3.82|37.69|5289
 Renedo|-3.95|43.35|5283
-Dosrius|2.42|41.58|5281
 Gata de Gorgos|0.09|38.77|5281
 La Campana|-5.43|37.57|5281
 Peal de Becerro|-3.12|37.91|5277
@@ -1122,7 +1045,6 @@ Guijuelo|-5.67|40.56|5221
 Villanueva del Río y Minas|-5.71|37.66|5213|Villanueva del Rio y Minas
 Cala Millor|3.39|39.60|5197
 Capellades|1.69|41.53|5187
-La Poveda|-3.47|40.30|5183
 Carnota|-9.09|42.82|5171
 Miguel Esteban|-3.08|39.52|5170
 Mojacar|-1.85|37.14|5154
@@ -1139,7 +1061,6 @@ San Ginés de la Jara|-0.82|37.64|5081|San Gines de la Jara
 Cudillero|-6.15|43.56|5078
 Sant Pol de Mar|2.62|41.60|5076
 Añover de Tajo|-3.77|39.99|5075|Anover de Tajo
-Algarrobo|-4.04|36.77|5073
 Ribadumia|-8.75|42.52|5069
 Vedra|-8.48|42.78|5069
 Villanueva del Trabuco|-4.34|37.03|5067
@@ -1171,33 +1092,26 @@ Meis|-8.75|42.50|4976
 A Rúa|-7.10|42.40|4975|A Rua
 Fuente de Cantos|-6.30|38.25|4952
 Alfacar|-3.57|37.24|4949
-Barrio de la Concepción|-1.00|37.60|4947|Barrio de la Concepcion
 Vilches|-3.51|38.21|4929
 Benamejí|-4.54|37.27|4922|Benameji
 Fregenal de la Sierra|-6.65|38.17|4918
 Iznájar|-4.31|37.26|4913|Iznajar
 Cervo|-7.41|43.67|4908
-Derio|-2.88|43.31|4905
 Alhendín|-3.65|37.11|4899|Alhendin
 Villanueva de la Torre|-3.30|40.58|4892
 Mondoñedo|-7.40|43.40|4884|Mondonedo
-Almensilla|-6.11|37.31|4883
 Alba de Tormes|-5.51|40.83|4881
-Churra|-1.13|38.02|4875
 Llançà|3.15|42.36|4868|Llanca
 Piedrabuena|-4.18|39.04|4863
 Almadén|-4.83|38.78|4855|Almaden
-Pulianas|-3.61|37.22|4855
 Los Montesinos|-0.75|38.03|4844
 Sant Joan de Labritja|1.51|39.08|4838
 Gironella|1.88|42.03|4834
 Santa Cruz de Mudela|-3.47|38.64|4825
 Sigüenza|-2.64|41.07|4818|Siguenza
-Vilafant|2.94|42.25|4818
 Loeches|-3.41|40.38|4805
 A Ramallosa|-8.82|42.11|4788
 L'Alcúdia de Crespìns|-0.58|38.97|4786|L'Alcudia de Crespins
-Palomares del Río|-6.06|37.32|4782|Palomares del Rio
 Cariño|-7.87|43.74|4779|Carino
 Santisteban del Puerto|-3.21|38.25|4756
 Santa Cruz de la Zarza|-3.19|39.98|4755
@@ -1209,7 +1123,6 @@ Valverde de la Virgen|-5.68|42.57|4732
 Lodosa|-2.08|42.42|4721
 Castilblanco de los Arroyos|-5.99|37.68|4709
 Alaró|2.79|39.70|4707|Alaro
-Marchamalo|-3.20|40.67|4698
 Navalvillar de Pela|-5.47|39.09|4697
 La Aljorra|-1.07|37.69|4673
 Hornachuelos|-5.23|37.83|4667
@@ -1226,7 +1139,6 @@ Orio|-2.13|43.28|4586
 Portocolom|3.26|39.42|4586
 Touro|-8.31|42.87|4574
 Museros|-0.35|39.57|4555
-Villamayor|-5.70|41.00|4538
 Friol|-7.80|43.03|4522
 Vergel|0.01|38.85|4520
 Sollana|-0.38|39.28|4515
@@ -1271,7 +1183,6 @@ Zalamea de la Serena|-5.66|38.65|4273
 Moraña|-8.58|42.55|4272|Morana
 Bellpuig|1.01|41.63|4269
 Algaida|2.90|39.56|4258
-Astigarraga|-1.95|43.28|4254
 La Herradura|-3.74|36.73|4248
 Algarinejo|-4.16|37.33|4243
 La Roda de Andalucía|-4.78|37.20|4243|La Roda de Andalucia
@@ -1296,28 +1207,22 @@ Castejón|-1.69|42.17|4109|Castejon
 Soto del Barco|-6.07|43.53|4108
 Casarrubios del Monte|-4.04|40.19|4102
 Mollina|-4.66|37.13|4082
-Villares de la Reina|-5.65|41.01|4079
-Coma-ruga|1.53|41.18|4074
 Mercadal|4.09|39.99|4063
 Dumbría|-9.11|43.01|4062|Dumbria
 La Guardia de Jaén|-3.69|37.74|4061|La Guardia de Jaen
 Caniles|-2.72|37.44|4060
 Sariñena|-0.16|41.79|4056|Sarinena
 Arroyo de San Serván|-6.45|38.85|4048|Arroyo de San Servan
-Cabrera de Mar|2.40|41.52|4044
 Santillana|-4.11|43.39|4042
 Dalías|-2.87|36.82|4031|Dalias
 Casares|-5.29|36.45|4021
 Torrelaguna|-3.54|40.83|4012
 Autol|-2.01|42.22|4002
 Cájar|-3.57|37.13|4002|Cajar
-Sarrià de Ter|2.83|42.02|4001|Sarria de Ter
 Eskoriatza|-2.53|43.02|4000
 Mazagón|-6.83|37.14|4000|Mazagon
-Orkoien|-1.70|42.82|3996
 Villalonga|-0.21|38.89|3996
 els Pallaresos|1.27|41.17|3991
-Peguera|2.45|39.54|3988
 Lopera|-4.21|37.95|3986
 Munera|-2.48|39.04|3985
 Begur|3.22|41.95|3981
@@ -1331,7 +1236,6 @@ Sabiote|-3.31|38.07|3958
 Cuevas de San Marcos|-4.41|37.27|3955
 Fuente Vaqueros|-3.78|37.22|3955
 Villamalea|-1.58|39.37|3955
-La Ñora|-1.20|37.99|3949|La Nora
 Montemayor|-4.70|37.65|3946
 Viator|-2.43|36.89|3945
 Miengo|-4.00|43.43|3914
@@ -1340,13 +1244,10 @@ Hinojos|-6.38|37.29|3909
 Finestrat|-0.21|38.57|3908
 Cistierna|-5.13|42.80|3897
 Elche de la Sierra|-2.05|38.45|3894
-Bellreguard|-0.17|38.95|3893
 Alquerías|-1.03|38.01|3890|Alquerias
-Huarte|-1.59|42.83|3879
 Valverde de Leganés|-6.98|38.67|3876|Valverde de Leganes
 Sils|2.75|41.81|3869
 Colunga|-5.27|43.49|3868
-Alquerías del Niño Perdido|-0.13|39.89|3866|Alquerias del Nino Perdido
 Lousame|-8.85|42.76|3862
 El Tiemblo|-4.50|40.42|3837
 La Lantejuela|-5.22|37.35|3834
@@ -1360,16 +1261,13 @@ Salteras|-6.11|37.42|3814
 Gilena|-4.91|37.25|3811
 Espera|-5.81|36.87|3810
 Villanueva de Gállego|-0.82|41.77|3809|Villanueva de Gallego
-Villamediana de Iregua|-2.42|42.43|3807
 Hornachos|-6.07|38.55|3799
 Villafranca de Córdoba|-4.55|37.96|3799|Villafranca de Cordoba
 Espejo|-4.55|37.68|3796
 Tapia de Casariego|-6.94|43.57|3795
-Cartes|-4.07|43.33|3780
 Villamanrique de la Condesa|-6.31|37.24|3779
 Lanjarón|-3.48|36.92|3773|Lanjaron
 Náquera|-0.42|39.65|3770|Naquera
-Bescanó|2.74|41.97|3767|Bescano
 Horcajo de Santiago|-3.00|39.84|3764
 Azagra|-1.90|42.30|3756
 Villafranca del Bierzo|-6.81|42.61|3733
@@ -1387,7 +1285,6 @@ Peñaflor|-5.35|37.71|3688|Penaflor
 Bera|-1.69|43.28|3685
 Begonte|-7.69|43.15|3675
 Liencres|-3.93|43.46|3674
-Canet d'En Berenguer|-0.22|39.68|3669
 Toreno|-6.51|42.70|3661
 Rafal|-0.85|38.10|3659
 Villanueva de Alcardete|-3.01|39.67|3658
@@ -1395,7 +1292,6 @@ Artesa de Segre|1.05|41.89|3657
 El Pardo|-3.77|40.51|3656
 Aznalcázar|-6.25|37.30|3647|Aznalcazar
 Barcarrota|-6.85|38.51|3643
-Quart d'Onyar|2.84|41.94|3640
 Benitachell|0.14|38.73|3630
 Calanda|-0.23|40.94|3630
 Villar del Arzobispo|-0.82|39.73|3626
@@ -1408,12 +1304,10 @@ Sant Joan de les Abadesses|2.29|42.23|3593
 Biar|-0.76|38.63|3592
 Trazo|-8.53|43.02|3592
 Cariñena|-1.22|41.34|3591|Carinena
-Sariegos|-5.63|42.65|3589
 Villanueva del Fresno|-7.17|38.38|3582
 Yeste|-2.32|38.37|3580
 Zarza de Alange|-6.22|38.82|3580
 Cortes de la Frontera|-5.34|36.62|3579
-Boo|-3.95|43.43|3570
 Olmedo|-4.69|41.29|3570
 Alcorisa|-0.38|40.89|3562
 Belalcázar|-5.17|38.58|3562|Belalcazar
@@ -1436,10 +1330,8 @@ Cigales|-4.70|41.76|3482
 Carracedelo|-6.73|42.56|3481
 Seva|2.28|41.84|3472
 Benijofar|-0.74|38.08|3467
-Carbajosa de la Sagrada|-5.65|40.93|3467
 Elizondo|-1.52|43.15|3456
 Fuente el Fresno|-3.77|39.23|3454
-Pastoriza|-8.47|43.33|3449
 Albalat de la Ribera|-0.38|39.20|3444
 Albuixech|-0.32|39.55|3443
 Hostalric|2.63|41.75|3442
@@ -1475,7 +1367,6 @@ Vallada|-0.69|38.90|3339
 Alfarràs|0.58|41.82|3335|Alfarras
 Torrejoncillo|-6.47|39.90|3331
 Noblejas|-3.44|39.98|3322
-Murchante|-1.66|42.03|3320
 Sierra de Yeguas|-4.87|37.12|3311
 Calaf|1.51|41.73|3306
 Villaviciosa de Córdoba|-5.02|38.08|3298|Villaviciosa de Cordoba
@@ -1491,26 +1382,21 @@ Luque|-4.28|37.56|3253
 Altura|-0.52|39.85|3242
 Tabernas|-2.39|37.05|3241
 Robledo de Chavela|-4.24|40.50|3239
-Zamudio|-2.87|43.29|3236
 Balsareny|1.87|41.86|3233
 Maceda|-7.65|42.27|3232
 Terradillos|-5.54|40.84|3232
 Fuensanta de Martos|-3.91|37.65|3231
-Javalí Nuevo|-1.22|37.99|3230|Javali Nuevo
 Colmenar|-4.34|36.91|3227
 Cebreros|-4.46|40.46|3226
 Utrillas|-0.85|40.81|3219
 Castroverde|-7.32|43.03|3218
 Ágreda|-1.92|41.86|3214|Agreda
 Benalúa de Guadix|-3.16|37.35|3211|Benalua de Guadix
-Torrejón de Velasco|-3.78|40.19|3207|Torrejon de Velasco
-Selva|2.90|39.76|3205
 Puente Nuevo|-7.19|43.35|3199
 Sant Carles de Peralta|1.57|39.03|3195
 Abadín|-7.48|43.37|3193|Abadin
 Orellana la Vieja|-5.53|39.01|3193
 Cañete de las Torres|-4.32|37.87|3192|Canete de las Torres
-Landa|-2.96|43.38|3190
 Mesia|-8.27|43.10|3189
 Badolatosa|-4.67|37.31|3184
 Portas|-8.66|42.59|3177
@@ -1554,7 +1440,6 @@ Calatorao|-1.35|41.52|3047
 Pruna|-5.22|36.97|3047
 Monistrol de Montserrat|1.85|41.62|3027
 Santa Olalla|-4.43|40.02|3024
-Santa Susanna|2.72|41.63|3019
 Milagro|-1.77|42.24|3016
 Setenil de las Bodegas|-5.18|36.86|3016
 Castellar de la Frontera|-5.45|36.32|3013
@@ -1564,13 +1449,10 @@ Ibros|-3.50|38.02|3007
 Poblete|-3.98|38.94|3005
 Bárcena de Cicero|-3.51|43.42|3003|Barcena de Cicero
 Gádor|-2.49|36.95|3002|Gador
-Lada|-5.71|43.30|3000
-Navalquejigo|-4.05|40.61|3000
 Valdezorras|-5.93|37.43|3000
 Torralba de Calatrava|-3.75|39.02|2993
 Aroche|-6.96|37.94|2991
 Saldaña|-4.74|42.52|2989|Saldana
-Lo Pagán|-0.79|37.82|2986|Lo Pagan
 Sober|-7.59|42.46|2983
 San Bartolomé de la Torre|-7.11|37.45|2981|San Bartolome de la Torre
 Yeles|-3.80|40.12|2967
@@ -1590,11 +1472,8 @@ Navarrés|-0.69|39.10|2929|Navarres
 Gallur|-1.32|41.87|2925
 Pedro Abad|-4.46|37.97|2922
 Nambroca|-3.94|39.80|2920
-Cabrerizos|-5.61|40.98|2919
 Cuarte de Huerva|-0.93|41.59|2913
-Òdena|1.65|41.60|2910|Odena
 Port de Sóller|2.70|39.80|2909|Port de Soller
-Benamocarra|-4.16|36.79|2904
 El Perelló|-0.28|39.28|2903|El Perello
 Colònia de Sant Jordi|2.99|39.32|2900|Colonia de Sant Jordi
 Cadaqués|3.28|42.29|2894|Cadaques
@@ -1605,10 +1484,8 @@ Laxe|-9.01|43.22|2883
 Consell|2.81|39.67|2877
 Recas|-3.99|40.05|2877
 Torrejón del Rey|-3.33|40.64|2877|Torrejon del Rey
-Cobisa|-4.03|39.80|2868
 Lama|-8.43|42.40|2864
 Puebla de Sancho Pérez|-6.40|38.40|2861|Puebla de Sancho Perez
-Arce|-3.94|43.41|2859
 Carcabuey|-4.27|37.44|2857
 Vallgorguina|2.51|41.65|2854
 Villarrubia de Santiago|-3.37|39.99|2852
@@ -1625,7 +1502,6 @@ Villamayor de Gállego|-0.77|41.69|2800|Villamayor de Gallego
 Morella|-0.10|40.62|2797
 Martín de la Jara|-4.96|37.11|2783|Martin de la Jara
 Villafranca|-1.75|42.28|2780
-Alfara del Patriarca|-0.38|39.55|2779
 Brihuega|-2.87|40.76|2776
 Anna|-0.65|39.02|2775
 Salar|-4.07|37.15|2772
@@ -1633,16 +1509,13 @@ Villamayor de Santiago|-2.92|39.73|2766
 Formentera de Segura|-0.75|38.09|2765
 Láchar|-3.83|37.20|2765|Lachar
 Pozuelo de Calatrava|-3.83|38.58|2762
-Santa Oliva|1.55|41.25|2761
 Los Navalmorales|-4.64|39.73|2759
 Orgaz|-3.88|39.65|2757
 Avión|-8.25|42.38|2753|Avion
 Monterrubio de la Serena|-5.45|38.59|2752
-Palazuelos de Eresma|-4.06|40.93|2751
 Los Navalucillos|-4.64|39.67|2748
 Fuente-Álamo|-1.43|38.69|2746|Fuente-Alamo
 Turre|-1.89|37.15|2746
-Faura|-0.25|39.72|2743
 Lesaka|-1.70|43.25|2741
 Moraleda de Zafayona|-3.97|37.17|2730
 Llombai|-0.57|39.28|2720
@@ -1658,11 +1531,9 @@ Escalona|-4.40|40.17|2700
 Valdelacalzada|-6.70|38.89|2700
 Cervera de Pisuerga|-4.50|42.87|2699
 Marinaleda|-4.96|37.37|2698
-Santovenia de Pisuerga|-4.69|41.69|2691
 Jalón|-0.01|38.74|2683|Jalon
 Pozo-Cañada|-1.74|38.80|2681|Pozo-Canada
 Sorbas|-2.12|37.10|2679
-Torre de la Horadada|-0.76|37.87|2676
 Carrión de Calatrava|-3.82|39.02|2669|Carrion de Calatrava
 El Provencio|-2.57|39.38|2668
 Falset|0.82|41.15|2662
@@ -1690,7 +1561,6 @@ Chella|-0.66|39.04|2618
 Vélez de Benaudalla|-3.52|36.83|2618|Velez de Benaudalla
 Chilches|-0.19|39.78|2615
 Lillo|-3.31|39.72|2615
-Sant Joan les Fonts|2.51|42.21|2615
 Arboleas|-2.07|37.35|2614
 La Cabrera|-3.61|40.86|2613
 Torre del Bierzo|-6.37|42.61|2613
@@ -1708,15 +1578,11 @@ Montuïri|2.98|39.57|2594|Montuiri
 Linyola|0.92|41.70|2587
 Carrizo de la Ribera|-5.83|42.58|2581
 Puente la Reina|-1.81|42.67|2577
-Vinalesa|-0.37|39.53|2576
-Boecillo|-4.70|41.54|2575
 El Viso|-4.95|38.48|2568
-Genovés|-0.47|38.99|2567|Genoves
 Valverde del Fresno|-6.88|40.22|2563
 María de Huerva|-1.00|41.54|2562|Maria de Huerva
 Sant Jordi|2.78|39.56|2562
 Almedinilla|-4.09|37.44|2561
-Frigiliana|-3.89|36.79|2560
 Gualchos|-3.39|36.74|2559
 Puente Viesgo|-3.97|43.30|2558
 Aldeanueva de Ebro|-1.89|42.23|2550
@@ -1725,7 +1591,6 @@ Castril|-2.78|37.80|2547
 Ugíjar|-3.06|36.96|2546|Ugijar
 Las Mesas|-2.77|39.39|2544
 Cabezón|-4.65|41.73|2540|Cabezon
-Getaria|-2.20|43.30|2530
 Quatretonda|-0.40|38.95|2529
 Caparroso|-1.65|42.34|2528
 Huesa|-3.08|37.76|2527
@@ -1753,7 +1618,6 @@ L'Ampolla|0.71|40.81|2441
 Herrera de Pisuerga|-4.33|42.59|2440
 Monfero|-8.02|43.33|2440
 Encinas Reales|-4.49|37.27|2439
-San Cristóbal de Segovia|-4.08|40.95|2437|San Cristobal de Segovia
 Pedralba|-0.72|39.60|2436
 Camprodon|2.37|42.31|2435
 Valtierra|-1.63|42.20|2435
@@ -1771,14 +1635,11 @@ Echarri-Aranaz|-2.06|42.91|2417
 Fiñana|-2.84|37.17|2413|Finana
 Manzanilla|-6.43|37.39|2408
 Funes|-1.80|42.32|2406
-Castilleja de Guzmán|-6.06|37.41|2405|Castilleja de Guzman
 Buñuel|-1.45|41.98|2402|Bunuel
 Navacerrada|-4.02|40.73|2402
 La Garrovilla|-6.48|38.92|2401
 Rafelguaraf|-0.46|39.05|2398
-Zaratán|-4.78|41.66|2395|Zaratan
 Almudévar|-0.58|42.04|2394|Almudevar
-Los Belones|-0.78|37.62|2394
 Jabalquinto|-3.73|38.02|2390
 Monreal del Campo|-1.36|40.79|2383
 Santa Cruz del Retamar|-4.24|40.12|2383
@@ -1795,7 +1656,6 @@ Pals|3.15|41.97|2366
 Ponts|1.19|41.92|2361
 Sopuerta|-3.16|43.26|2361
 Belmonte|-2.70|39.56|2360
-La Lastrilla|-4.10|40.97|2359
 Tielmes|-3.31|40.25|2359
 Medellín|-5.96|38.96|2357|Medellin
 Paradela|-7.57|42.77|2356
@@ -1803,11 +1663,9 @@ Villatobas|-3.32|39.90|2356
 Amoeiro|-7.95|42.42|2354
 Cortes de Baza|-2.77|37.66|2354
 San Leonardo de Yagüe|-3.07|41.83|2354|San Leonardo de Yague
-Agullent|-0.55|38.82|2352
 Aldeanueva de la Vera|-5.70|40.13|2352
 Carrión de los Condes|-4.60|42.34|2350|Carrion de los Condes
 Ojén|-4.86|36.56|2347|Ojen
-Piles|-0.13|38.94|2347
 Valdilecha|-3.30|40.30|2347
 Navas del Rey|-4.25|40.39|2342
 Sant Josep de sa Talaia|1.29|38.92|2341
@@ -1827,7 +1685,6 @@ Bande|-7.97|42.03|2310
 Aiguafreda|2.25|41.77|2308
 Avellaneda|-3.16|43.23|2305|Urrestieta
 Castelló de Rugat|-0.37|38.88|2301|Castello de Rugat
-Cazalla|-1.67|37.65|2300
 Minglanilla|-1.60|39.53|2300
 Boborás|-8.14|42.43|2299|Boboras
 Boñar|-5.32|42.87|2299|Bonar
@@ -1861,30 +1718,23 @@ Guadalupe|-5.33|39.45|2252
 Alozaina|-4.86|36.73|2251
 Roa|-3.93|41.70|2251
 Aranga|-8.02|43.23|2246
-Daimús|-0.15|38.97|2242|Daimus
 Canillas de Aceituno|-4.08|36.87|2241
 Cabra del Santo Cristo|-3.29|37.70|2239
 Valencia del Ventoso|-6.47|38.27|2235
 Benasque|0.52|42.61|2231
-Polinyà de Xúquer|-0.37|39.20|2231|Polinya de Xuquer
 Navalcán|-5.08|40.07|2227|Navalcan
 Villafranca del Cid|-0.26|40.43|2227
 Dosbarrios|-3.48|39.88|2223
 Pola de Allande|-6.62|43.27|2223
-Los Hueros|-3.35|40.44|2220
 Siruela|-5.05|38.98|2218
 el Pont de Suert|0.74|42.41|2216
-Purullena|-3.19|37.32|2215
 Besalú|2.70|42.20|2213|Besalu
-Valdeolmos|-3.45|40.64|2207
 Logrosán|-5.49|39.34|2204|Logrosan
 Fitero|-1.86|42.06|2202
 Tembleque|-3.50|39.70|2202
 Cabezuela del Valle|-5.81|40.19|2200
 Portonovo|-8.83|42.39|2198
 Pelayos de la Presa|-4.33|40.36|2197
-Gurb|2.24|41.95|2196
-Vilablareix|2.77|41.96|2194
 Cadreita|-1.68|42.22|2191
 Pobra de Trives|-7.25|42.34|2191
 Segura de León|-6.52|38.12|2189|Segura de Leon
@@ -1897,7 +1747,6 @@ La Coronada|-5.67|38.92|2182
 El Carpio de Tajo|-4.45|39.89|2181
 Zafarraya|-4.14|36.98|2181
 Bagà|1.86|42.25|2178|Baga
-La Pobla de Claramunt|1.68|41.55|2177
 Castellar de Santiago|-3.28|38.54|2175
 Idiazabal|-2.23|43.01|2174
 Salvaleón|-6.79|38.51|2172|Salvaleon
@@ -1915,7 +1764,6 @@ Gerindote|-4.30|39.97|2157
 Comillas|-4.29|43.39|2156
 El Toboso|-3.00|39.51|2156
 Escacena del Campo|-6.39|37.41|2156
-Casarrubuelos|-3.83|40.17|2155
 Villarrasa|-6.61|37.39|2142
 La Gineta|-2.00|39.11|2137
 Piedralaves|-4.70|40.32|2135
@@ -1923,13 +1771,10 @@ Quijorna|-4.06|40.43|2127
 Villadecanes|-6.76|42.58|2124
 Navaconcejo|-5.83|40.18|2121
 La Codosera|-7.17|39.21|2119
-Gilet|-0.33|39.68|2118
 Maria de la Salut|3.07|39.66|2118
 Navaluenga|-4.71|40.41|2118
-Granja de Rocamora|-0.89|38.15|2117
 Orcera|-2.66|38.32|2116
 Sant Pere de Riudebitlles|1.70|41.45|2113
-Algorfa|-0.80|38.09|2111
 Barraco|-4.64|40.48|2111
 Nava del Rey|-5.08|41.33|2110
 Ezcaray|-3.01|42.33|2109
@@ -1971,7 +1816,6 @@ Cuevas del Campo|-2.93|37.61|2040
 La Font de la Figuera|-0.88|38.80|2038
 Cobeja|-3.86|40.02|2037
 Valderas|-5.44|42.08|2036
-Santa Eugènia de Berga|2.28|41.90|2035|Santa Eugenia de Berga
 Mayorga|-5.26|42.17|2034
 Castrelo de Miño|-8.11|42.28|2033|Castrelo de Mino
 Ribes de Freser|2.17|42.30|2033
@@ -1997,9 +1841,6 @@ Puebla de Obando|-6.63|39.18|2017
 Nogueira de Ramuín|-7.75|42.42|2011|Nogueira de Ramuin
 Guadahortuna|-3.40|37.56|2004
 Montizón|-3.10|38.34|2001|Montizon
-Cabecicos|-1.08|38.01|2000
-El Varadero|-3.52|36.73|2000
-La Torrecilla|-1.73|37.62|2000
 Sierra de Fuentes|-6.27|39.44|1996
 Maella|0.14|41.12|1995
 Barrax|-2.20|39.05|1993
@@ -2010,7 +1851,6 @@ Grañén|-0.37|41.94|1991|Granen
 Selaya|-3.81|43.21|1991
 Aldea del Fresno|-4.20|40.32|1989
 Chucena|-6.39|37.36|1988
-Benzú|-5.37|35.92|1987|Benzu
 San Román|-7.06|42.87|1987|San Roman
 Chelva|-1.00|39.75|1986
 El Bosque|-5.51|36.76|1984
@@ -2023,10 +1863,7 @@ Arquillos|-3.43|38.18|1979
 Arenas del Rey|-3.89|36.96|1978
 Oimbra|-7.47|41.89|1977
 Chozas de Abajo|-5.69|42.51|1976
-Soto de Viñuelas|-3.69|40.61|1976|Soto de Vinuelas
-Benisanó|-0.57|39.62|1974|Benisano
 Espinosa de los Monteros|-3.55|43.08|1970
-Ontígola|-3.57|40.00|1965|Ontigola
 Cilleros|-6.79|40.11|1964
 San Pedro de Muiños|-7.98|41.95|1962|San Pedro de Muinos
 Larraga|-1.85|42.56|1959
@@ -2037,7 +1874,6 @@ Bimenes|-5.55|43.32|1948
 Vioño|-3.97|43.36|1948|Viono
 San Juan de Moró|-0.14|40.06|1947|San Juan de Moro
 El Gastor|-5.32|36.85|1945
-Güevéjar|-3.60|37.26|1943|Guevejar
 Sant Joan de Mediona|1.61|41.48|1943
 El Vellón|-3.58|40.76|1942|El Vellon
 Fuentealbilla|-1.55|39.27|1942
@@ -2057,21 +1893,16 @@ Valdefresno|-5.49|42.59|1911
 Valldemossa|2.62|39.71|1910
 Almáchar|-4.22|36.81|1909|Almachar
 Socovos|-1.98|38.33|1909
-Benifairó de les Valls|-0.27|39.73|1907|Benifairo de les Valls
 Villadiego|-4.01|42.52|1907
 Arenas de Iguña|-4.05|43.18|1906|Arenas de Iguna
 Villamanta|-4.11|40.30|1901
 Aliseda|-6.69|39.42|1894
-Palmeira|-8.95|42.58|1894
 Bareyo|-3.60|43.47|1893
-Mundaka|-2.70|43.41|1893
 O Páramo|-7.30|42.95|1892|O Paramo
-Real de Gandía|-0.19|38.95|1892|Real de Gandia
 Higuera de Arjona|-3.99|37.97|1889
 Salvatierra de los Barros|-6.68|38.49|1889
 Oliva de Mérida|-6.12|38.79|1888|Oliva de Merida
 Ambía|-7.74|42.21|1885|Ambia
-Vallfogona de Balaguer|0.81|41.75|1884
 Seròs|0.42|41.47|1881|Seros
 Fuentesaúco|-5.50|41.23|1879|Fuentesauco
 Valdeganga|-1.68|39.14|1871
@@ -2082,10 +1913,8 @@ Samos|-7.33|42.73|1860
 Bélmez de la Moraleda|-3.38|37.72|1859|Belmez de la Moraleda
 Cuevas del Becerro|-5.04|36.88|1859
 Molledo|-4.04|43.15|1858
-Sobradelo|-8.78|42.58|1856
 Alfajarín|-0.70|41.61|1855|Alfajarin
 Almendricos|-1.77|37.47|1855
-Favara|-0.28|39.12|1855
 Horche|-3.06|40.56|1853
 Ledesma|-6.00|41.09|1853
 Artana|-0.26|39.89|1850
@@ -2094,7 +1923,6 @@ Mansilla de las Mulas|-5.42|42.50|1847
 Muros de Nalón|-6.10|43.54|1846|Muros de Nalon
 Rosal de la Frontera|-7.22|37.97|1846
 Moraira|0.13|38.69|1845
-Cobatillas|-1.08|38.06|1842
 les Borges del Camp|1.02|41.17|1842
 Villar del Olmo|-3.23|40.33|1835
 Chapinería|-4.21|40.38|1832|Chapineria
@@ -2103,13 +1931,11 @@ Castropodame|-6.47|42.58|1829
 Pozohondo|-1.91|38.72|1829
 Puente de Domingo Flórez|-6.82|42.41|1829|Puente de Domingo Florez
 Marines|-0.53|39.74|1828
-Fornells de la Selva|2.81|41.93|1823
 Cuevas de Vinromá|0.12|40.31|1822|Cuevas de Vinroma
 Chirivel|-2.27|37.60|1816
 Serradilla|-6.14|39.83|1816
 Camuñas|-3.46|39.43|1812|Camunas
 Buitrago del Lozoya|-3.63|40.99|1811
-Berriobeiti|-1.69|42.86|1810
 Cuadros|-5.64|42.71|1810
 Bellver de Cerdanya|1.78|42.37|1809
 Lerín|-1.97|42.48|1807|Lerin
@@ -2125,10 +1951,8 @@ Infiesto|-5.36|43.35|1789
 Gata|-6.60|40.24|1788
 Oliana|1.31|42.07|1787
 Cardeña|-4.32|38.27|1786|Cardena
-Combarro|-8.71|42.43|1786
 Campillo de Arenas|-3.64|37.56|1784
 Segura de la Sierra|-2.65|38.30|1782
-Beniparrell|-0.42|39.38|1780
 Montaberner|-0.50|38.89|1779
 Zorita|-5.70|39.29|1779
 Meira|-7.29|43.21|1775
@@ -2151,7 +1975,6 @@ Zarza de Granadilla|-6.05|40.24|1744
 Gurrea de Gállego|-0.76|42.02|1742|Gurrea de Gallego
 Guadamur|-4.15|39.81|1737
 El Rompido|-7.12|37.22|1729
-Son Sardina|2.66|39.62|1729
 Huerta de Valdecarábanos|-3.61|39.86|1728|Huerta de Valdecarabanos
 Bustarviejo|-3.71|40.86|1727
 Alp|1.89|42.37|1724
@@ -2164,14 +1987,11 @@ Olazagutía|-2.20|42.88|1713|Olazagutia
 Pedroche|-4.76|38.43|1711
 Villacarriedo|-3.81|43.23|1711
 Burguillos de Toledo|-3.99|39.80|1708
-Riola|-0.33|39.20|1706
-Penagos|-3.81|43.35|1704
 Campillo de Altobuey|-1.80|39.60|1702
 Huétor Santillán|-3.52|37.22|1701|Huetor Santillan
 Minaya|-2.32|39.27|1701
 Alberche del Caudillo|-4.93|39.91|1700
 Navalagamella|-4.12|40.47|1700
-Axpe-San Bartolome|-2.70|43.38|1699
 Baños de Río Tobía|-2.76|42.34|1698|Banos de Rio Tobia
 Alcaucín|-4.11|36.90|1697|Alcaucin
 Lezuza|-2.35|38.95|1696
@@ -2179,7 +1999,6 @@ Villanueva de Tapia|-4.33|37.18|1695
 Chilluévar|-3.03|38.00|1693|Chilluevar
 Ríotorto|-7.26|43.34|1693|Riotorto
 Villalba de los Barros|-6.51|38.61|1691
-Coirós|-8.17|43.25|1689|Coiros
 Montiel|-2.86|38.70|1688
 Lubrín|-2.07|37.22|1687|Lubrin
 Alaejos|-5.22|41.31|1685
@@ -2188,28 +2007,20 @@ Torreorgaz|-6.25|39.38|1683
 Valdestillas|-4.77|41.48|1683
 Taboadela|-7.83|42.24|1680
 La Torre de Esteban Hambrán|-4.22|40.17|1678|La Torre de Esteban Hambran
-Miramar|-0.14|38.95|1675
 Sacedón|-2.73|40.48|1674|Sacedon
 Fuentidueña de Tajo|-3.16|40.12|1673|Fuentiduena de Tajo
-Villaralbo|-5.68|41.49|1672
 Navia de Suarna|-7.00|42.97|1669
 Villanueva del Duque|-5.00|38.38|1669
-Almoines|-0.18|38.94|1668
 Magán|-3.93|39.96|1668|Magan
 Càlig|0.36|40.46|1663|Calig
 Benaoján|-5.25|36.72|1661|Benaojan
-Los Nietos|-0.78|37.65|1660
 Villafamés|-0.05|40.12|1660|Villafames
-Dílar|-3.60|37.07|1659|Dilar
 Casas de Don Pedro|-5.33|39.11|1658
 Congosto|-6.52|42.62|1656
 Nerpio|-2.30|38.15|1655
-Palma de Gandía|-0.22|38.93|1655|Palma de Gandia
 Honrubia|-2.28|39.61|1651
 Mendaro|-2.39|43.25|1650
 Pradoluengo|-3.20|42.32|1643
-Zaratamo|-2.87|43.22|1643
-San Cristóbal de Entreviñas|-5.63|42.05|1642|San Cristobal de Entrevinas
 Artajona|-1.77|42.59|1639
 Rábade|-7.62|43.12|1635|Rabade
 Alcolea de Calatrava|-4.12|38.99|1634
@@ -2243,7 +2054,6 @@ Zahara|-5.39|36.84|1571
 Albaladejo|-2.81|38.62|1570
 Melón|-8.21|42.26|1569|Melon
 Canjáyar|-2.74|37.01|1568|Canjayar
-La Granada|1.72|41.38|1566
 Onzonilla|-5.58|42.52|1566
 Llívia|1.98|42.46|1562|Llivia
 Palenciana|-4.58|37.25|1562
@@ -2276,7 +2086,6 @@ Les Cases d'Alcanar|0.53|40.55|1530
 Belchite|-0.75|41.31|1528
 Piornal|-5.85|40.12|1528
 Trabada|-7.20|43.44|1528
-Javalí Viejo|-1.20|37.99|1525|Javali Viejo
 Macotera|-5.29|40.83|1525
 Quismondo|-4.32|40.11|1525
 Añora|-4.90|38.42|1524|Anora
@@ -2288,8 +2097,6 @@ Playa Honda|-0.73|37.63|1515
 Puigpunyent|2.53|39.63|1513
 Pola de Somiedo|-6.26|43.09|1512
 Cádiar|-3.18|36.95|1511|Cadiar
-Sant Vicenç de Torelló|2.27|42.06|1509|Sant Vicenc de Torello
-Ataun|-2.18|43.01|1508
 Doneztebe-Santesteban|-1.67|43.13|1506
 Villamanrique|-3.00|38.55|1506
 Riópar|-2.45|38.50|1504|Riopar
@@ -2309,7 +2116,6 @@ Ricote|-1.37|38.15|1492
 Carabaña|-3.24|40.25|1491|Carabana
 Navas del Madroño|-6.65|39.62|1491|Navas del Madrono
 Aldeadávila de la Ribera|-6.62|41.22|1490|Aldeadavila de la Ribera
-Daya Nueva|-0.76|38.11|1490
 Limpias|-3.42|43.36|1487
 Potes|-4.62|43.15|1481
 Zarza la Mayor|-6.86|39.88|1481
@@ -2325,18 +2131,15 @@ Montalbán|-0.80|40.83|1472|Montalban
 Valle de la Serena|-5.80|38.71|1472
 Mora de Rubielos|-0.75|40.25|1468
 Térmens|0.77|41.72|1467|Termens
-Ullastrell|1.96|41.53|1467
 Lanaja|-0.33|41.77|1465
 Obejo|-4.80|38.13|1464
 Comares|-4.25|36.85|1463
 Adzaneta|-0.17|40.22|1462
 Istán|-4.95|36.58|1461|Istan
-Benirredrà|-0.20|38.96|1460|Benirredra
 Casavieja|-4.77|40.28|1459
 Alcaracejos|-4.97|38.38|1458
 Cazalegas|-4.68|40.01|1458
 Escalonilla|-4.35|39.93|1458
-Golmés|0.93|41.63|1456|Golmes
 Los Santos de la Humosa|-3.25|40.50|1454
 Algueña|-1.00|38.34|1453|Alguena
 La Fuente de San Esteban|-6.26|40.80|1453
@@ -2355,7 +2158,6 @@ Yerri|-1.94|42.70|1436
 Lumbier|-1.31|42.65|1435
 Navas de Oro|-4.44|41.20|1435
 Bordils|2.91|42.04|1434
-Beniarjó|-0.19|38.93|1432|Beniarjo
 La Parra|-6.62|38.52|1432
 Las Ventas de Retamosa|-4.11|40.16|1432
 Corbins|0.70|41.68|1431
@@ -2366,8 +2168,6 @@ Barx|-0.30|39.02|1423
 Salinas|-0.91|38.52|1422
 Alfarnate|-4.26|36.99|1420
 Santa Eugènia|2.84|39.62|1420|Santa Eugenia
-L'Alqueria de la Comtessa|-0.15|38.93|1418
-Vallmoll|1.25|41.24|1415
 Coripe|-5.44|36.97|1411
 Campotéjar|-3.62|37.48|1410|Campotejar
 la Pobla de Mafumet|1.22|41.18|1405
@@ -2380,8 +2180,6 @@ San Miguel de Meruelo|-3.59|43.46|1398
 Villaralto|-4.98|38.45|1398
 Alcalá del Júcar|-1.43|39.19|1397|Alcala del Jucar
 Olesa de Bonesvalls|1.85|41.35|1396
-Quartell|-0.26|39.74|1395
-Rafelcofer|-0.17|38.93|1395
 Fontanar|-3.17|40.72|1393
 Pulgar|-4.15|39.69|1393
 Los Martínez|-1.08|37.82|1392|Los Martinez
@@ -2396,19 +2194,15 @@ Somozas|-7.93|43.53|1382
 Belver de Cinca|0.18|41.69|1381
 Casatejada|-5.68|39.89|1381
 Alcàntera de Xúquer|-0.55|39.07|1380|Alcantera de Xuquer
-Argoños|-3.49|43.46|1380|Argonos
 Abrucena|-2.80|37.13|1379
 Peñalsordo|-5.11|38.82|1379|Penalsordo
 El Ronquillo|-6.18|37.73|1378
-Establiments|2.63|39.62|1377
-Gatika|-2.87|43.36|1376
 Rosalejo|-4.91|39.44|1376
 Camporrobles|-1.40|39.65|1372
 Valverde de Júcar|-2.22|39.72|1372|Valverde de Jucar
 Asteasu|-2.10|43.19|1371
 Jadraque|-2.92|40.92|1370
 Alfarp|-0.55|39.28|1369
-Galar|-1.70|42.76|1368
 Las Palas|-1.19|37.66|1368
 El Casar de Escalona|-4.53|40.05|1367
 Montemolín|-6.20|38.15|1367|Montemolin
@@ -2421,10 +2215,7 @@ Villanubla|-4.84|41.70|1365
 Mirandilla|-6.29|39.00|1363
 Sartaguda|-2.06|42.38|1361
 Sepúlveda|-3.74|41.30|1361|Sepulveda
-Golmayo|-2.52|41.77|1358
-Legorreta|-2.15|43.08|1357
 San Amaro|-8.07|42.37|1354
-Vilaxoán|-8.79|42.58|1354|Vilaxoan
 Trillo|-2.59|40.70|1353
 Entrimo|-8.12|41.93|1351
 Higueruela|-1.44|38.96|1351
@@ -2440,27 +2231,20 @@ Villagonzalo|-6.20|38.86|1344
 Palacios del Sil|-6.43|42.88|1343
 Laguna de Negrillos|-5.66|42.24|1340
 Beniarrés|-0.38|38.82|1339|Beniarres
-Casalarreina|-2.91|42.55|1336
 Galende|-6.66|42.10|1336
 Orce|-2.48|37.72|1336
 Algámitas|-5.15|37.02|1335|Algamitas
 Torre de Juan Abad|-3.06|38.58|1332
-Mazarambroz|-4.02|39.69|1331
 Rioja|-2.46|36.95|1331
 Moraleja del Vino|-5.66|41.46|1330
 Benassal|-0.14|40.38|1329
 Ourol|-7.61|42.87|1328
 Almendral|-6.82|38.61|1327
-Zarzalejo|-4.18|40.55|1327
 Oltza|-1.77|42.85|1326
 Mataporquera|-4.16|42.87|1323
 Casas de Juan Núñez|-1.56|39.10|1322|Casas de Juan Nunez
-Castellví de Rosanes|1.90|41.45|1321|Castellvi de Rosanes
 Carballeda de Avia|-8.16|42.32|1317
-Ribesalbes|-0.27|40.02|1316
-Ayegui|-2.04|42.66|1315
 Casas de Fernando Alonso|-2.32|39.35|1315
-Anglesola|1.08|41.66|1313
 Cheles|-7.28|38.51|1313
 San Lorenzo de la Parrilla|-2.36|39.85|1313
 Jerte|-5.75|40.22|1312
@@ -2469,7 +2253,6 @@ Santa María la Real de Nieva|-4.41|41.07|1310|Santa Maria la Real de Nieva
 Sasamón|-4.04|42.42|1309|Sasamon
 Bermillo de Sayago|-6.11|41.37|1308
 Sumacàrcer|-0.63|39.10|1308|Sumacarcer
-Miralcamp|0.88|41.61|1307
 Almaraz|-5.68|39.81|1306
 Cózar|-3.07|38.66|1305|Cozar
 Humanes|-3.15|40.83|1305
@@ -2479,11 +2262,9 @@ Valdetorres|-6.07|38.92|1301
 Montillana|-3.67|37.50|1300
 Alcalalí|-0.04|38.75|1299|Alcalali
 Cantimpalos|-4.16|41.07|1297
-Santa Elena de Jamuz|-5.89|42.26|1296
 Los Arcos|-2.19|42.57|1295
 Esgos|-7.70|42.33|1294
 El Pedernoso|-2.75|39.49|1289
-Llano del Beal|-0.84|37.62|1289
 Sástago|-0.35|41.32|1287|Sastago
 Folgoso de la Ribera|-6.32|42.65|1284
 Hazas de Cesto|-3.59|43.40|1284
@@ -2505,7 +2286,6 @@ Leciñena|-0.61|41.80|1267|Lecinena
 Corral de Calatrava|-4.08|38.86|1261
 Islantilla|-7.24|37.21|1261
 Peñas de San Pedro|-2.00|38.73|1259|Penas de San Pedro
-Urbanización Todosol|-1.54|37.43|1259|Urbanizacion Todosol
 San Martín de Elines|-3.87|42.83|1258|San Martin de Elines
 Corte de Peleas|-6.67|38.73|1255
 Alcolea de Cinca|0.12|41.72|1254
@@ -2525,12 +2305,10 @@ Fonollosa|1.67|41.76|1239
 Chiclana de Segura|-3.04|38.31|1238
 La Fuliola|1.02|41.71|1238
 Sinarcas|-1.23|39.73|1238
-S'Agaró|3.05|41.79|1237|S'Agaro
 Pinos Genil|-3.50|37.16|1236
 Fuencaliente|-4.03|39.19|1235
 Huéneja|-2.95|37.18|1235|Hueneja
 Albocàsser|0.03|40.35|1234|Albocasser
-Cruïlles|3.02|41.95|1234|Cruilles
 Guadalcázar|-4.94|37.76|1234|Guadalcazar
 Segura|-2.25|43.01|1234
 Siete Aguas|-0.92|39.47|1232
@@ -2555,7 +2333,6 @@ Letur|-2.10|38.37|1206
 Cenizate|-1.65|39.30|1204
 Grandas de Salime|-6.88|43.22|1203
 Arenas|-4.04|36.82|1200
-Valle de Santa Ana|-6.79|38.37|1200
 Zahara de los Atunes|-5.85|36.14|1200
 Belmonte de Tajo|-3.34|40.13|1199
 Torre de Miguel Sesmero|-6.80|38.62|1197
@@ -2574,7 +2351,6 @@ Burgohondo|-4.79|40.41|1180
 Estremera|-3.10|40.18|1180
 Iznatoraf|-3.03|38.16|1179
 Navalmanzano|-4.26|41.22|1179
-Gavarda|-0.55|39.08|1178
 Alhambra|-3.05|38.90|1177
 Fuensaldaña|-4.77|41.71|1177|Fuensaldana
 La Secuita|1.28|41.20|1177
@@ -2588,7 +2364,6 @@ Alía|-5.22|39.45|1169|Alia
 Arróniz|-2.09|42.59|1168|Arroniz
 Fresno El Viejo|-5.14|41.20|1168
 Castilblanco|-5.09|39.28|1167
-Moclinejo|-4.26|36.77|1167
 Baltar|-7.72|41.95|1166
 Verges|3.05|42.06|1166
 Villada|-4.97|42.25|1165
@@ -2613,7 +2388,6 @@ Ademuz|-1.29|40.06|1140
 Bogarra|-2.21|38.58|1140
 Manzaneda|-7.23|42.31|1139
 Villasabariego|-5.41|42.53|1139
-Macastre|-0.78|39.38|1137
 Figueruelas|-1.17|41.77|1135
 Torremocha|-6.17|39.35|1135
 Calaceite|0.19|41.02|1134
@@ -2624,27 +2398,19 @@ Fresnedillas|-4.17|40.49|1131
 Corullón|-6.82|42.58|1130|Corullon
 Villamanín|-5.66|42.94|1129|Villamanin
 Olocau|-0.53|39.70|1127
-Llers|2.91|42.30|1126
 Blancos|-7.75|42.00|1125
 Eljas|-6.85|40.22|1125
-Irura|-2.07|43.17|1125
 Villagordo del Júcar|-2.07|39.30|1125|Villagordo del Jucar
-Berriatua|-2.47|43.32|1123
 Valverde de Mérida|-6.22|38.91|1123|Valverde de Merida
-Vilanova de Bellpuig|0.96|41.61|1121
 Piñar|-3.44|37.44|1120|Pinar
 Ruesga|-4.53|42.86|1120
 Esparragosa de la Serena|-5.61|38.65|1118
 Brazatortas|-4.29|38.66|1115
 Castellserà|1.00|41.75|1114|Castellsera
-Rotglá y Corbera|-0.56|39.00|1114|Rotgla y Corbera
 Tous|-0.59|39.14|1114
-Guadacorte|-5.43|36.19|1113
-Alàs i Cerc|1.52|42.35|1112|Alas i Cerc
 Galera|-2.55|37.74|1112
 Higuera de la Serena|-5.74|38.65|1112
 Maguilla|-5.83|38.37|1112
-Villagonzalo-Pedernales|-3.74|42.30|1110
 Villafufre|-3.89|43.27|1109
 Torre-Cardela|-3.36|37.50|1107
 Castillo de Bayuela|-4.69|40.10|1103
@@ -2662,7 +2428,6 @@ Alcañices|-6.35|41.70|1089|Alcanices
 Valdevimbre|-5.62|42.42|1089
 Allo|-2.02|42.57|1088
 Petín|-7.13|42.38|1088|Petin
-Almoster|1.11|41.20|1086
 La Alberca|-6.11|40.49|1085
 Llamas de la Ribera|-5.83|42.64|1084
 Arenas de San Juan|-3.50|39.22|1083
@@ -2688,12 +2453,10 @@ Sarrión|-0.82|40.14|1062|Sarrion
 Tardienta|-0.54|41.98|1062
 Hospital de Órbigo|-5.89|42.46|1060|Hospital de Orbigo
 Cárcar|-1.98|42.39|1059|Carcar
-Llanera de Ranes|-0.58|39.00|1059
 Trespaderne|-3.39|42.80|1059
 Casas de Benítez|-2.13|39.37|1058|Casas de Benitez
 Hondón de los Frailes|-0.93|38.27|1058|Hondon de los Frailes
 Castronuño|-5.26|41.39|1057|Castronuno
-Verdú|1.14|41.61|1057|Verdu
 Vilajuïga|3.09|42.33|1057|Vilajuiga
 Cantalpino|-5.33|41.05|1055
 Priego|-2.31|40.45|1055
@@ -2701,7 +2464,6 @@ Trijueque|-2.99|40.77|1055
 Esparragosa de Lares|-5.27|38.98|1054
 Castañar de Ibor|-5.42|39.63|1053|Castanar de Ibor
 Bodonal de la Sierra|-6.56|38.15|1052
-Cabo de Palos|-0.69|37.63|1052
 Igualeja|-5.12|36.63|1052
 Calera de León|-6.33|38.10|1051|Calera de Leon
 Freila|-2.91|37.53|1051
@@ -2718,9 +2480,7 @@ Montemayor de Pililla|-4.46|41.51|1042
 Ayerbe|-0.69|42.27|1041
 Nonaspe|0.25|41.21|1041
 Olloniego|-5.82|43.30|1039
-Senyera|-0.50|39.07|1038
 Villadangos del Páramo|-5.77|42.52|1035|Villadangos del Paramo
-Zurita|-4.00|43.34|1032
 Terrinches|-2.84|38.61|1031
 Matapozuelos|-4.79|41.41|1030
 Vimbodí|1.05|41.40|1030|Vimbodi
@@ -2730,8 +2490,6 @@ Otívar|-3.68|36.82|1029|Otivar
 Cáseda|-1.37|42.52|1028|Caseda
 Villar de Olalla|-2.20|40.01|1028
 Boquiñeni|-1.25|41.85|1026|Boquineni
-Candelario|-5.74|40.37|1026
-Villatuerta|-1.99|42.66|1026
 Gor|-2.97|37.37|1025
 Aledo|-1.57|37.79|1022
 Illas|-5.97|43.50|1022
@@ -2741,30 +2499,23 @@ Ballobar|0.19|41.62|1021
 Becerril de Campos|-4.64|42.11|1021
 Benidoleig|-0.03|38.79|1021
 Solosancho|-4.90|40.55|1021
-Figaró|2.27|41.72|1020|Figaro
 Carcaboso|-6.21|40.05|1019
 Villaquejida|-5.60|42.15|1019
 Maluenda|-1.62|41.29|1018
 Quintana del Castillo|-6.05|42.66|1018
-Forua|-2.68|43.33|1017
 Santacara|-1.55|42.38|1017
-Búger|2.98|39.76|1016|Buger
 Santa Eufemia|-4.90|38.60|1015
-Masdenverge|0.53|40.72|1014
 Alcolea|-2.96|36.97|1012
 San José|-2.11|36.76|1012|San Jose
 Linares de Riofrío|-5.92|40.58|1011|Linares de Riofrio
 Villagarcía de la Torre|-6.08|38.30|1011|Villagarcia de la Torre
-Fortaleny|-0.30|39.18|1010
 Albarracín|-1.44|40.41|1009|Albarracin
 Toloriu|1.63|42.36|1009
 Lupión|-3.55|38.00|1008|Lupion
-Quer|-3.28|40.61|1008
 Ríofrío de Aliste|-6.18|41.82|1008|Riofrio de Aliste
 Viladrau|2.39|41.85|1005
 Calvarrasa de Abajo|-5.55|40.95|1003
 Ítrabo|-3.64|36.80|1002|Itrabo
 Costitx|2.95|39.66|1001
 Puerto Lápice|-3.48|39.32|1001|Puerto Lapice
-Polanco|-4.02|43.39|1000
 ]==]

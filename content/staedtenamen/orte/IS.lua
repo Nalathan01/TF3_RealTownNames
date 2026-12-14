@@ -6,10 +6,8 @@ Reykjanesbær|-22.56|64.00|19724|Reykjanesbaer
 Akureyri|-18.09|65.68|19219
 Keflavík|-22.56|64.00|15930|Keflavik
 Mosfellsbær|-21.70|64.17|13715|Mosfellsbaer
-Garðabær|-21.92|64.09|11421|Gardabaer
 Selfoss|-21.00|63.93|9000
 Akranes|-22.07|64.32|7411
-Seltjarnarnes|-21.99|64.15|4726
 Vestmannaeyjar|-20.27|63.44|4639
 Norðurþing|-17.34|66.04|3234|Nordurthing
 Grindavík|-22.44|63.84|2856|Grindavik
@@ -17,7 +15,6 @@ Grindavík|-22.44|63.84|2856|Grindavik
 Hveragerði|-21.19|64.00|2657|Hveragerdi
 Sauðárkrókur|-19.64|65.75|2614|Saudarkrokur
 Egilsstaðir|-14.39|65.27|2572|Egilsstadir
-Álftanes|-22.02|64.10|2484|Alftanes
 Þorlákshöfn|-21.38|63.86|2037|THorlakshoefn
 Borgarnes|-21.92|64.54|1875
 Höfn|-15.21|64.25|1690|Hoefn

@@ -21,13 +21,11 @@ Toruń|18.60|53.01|196935|Torun
 Kielce|20.63|50.87|192468
 Zabrze|18.79|50.32|192177
 Bytom|18.93|50.35|189186
-Praga Południe|21.09|52.24|179836|Praga Poludnie
 Bielsko-Biała|19.05|49.82|176515|Bielsko-Biala
 Olsztyn|20.49|53.78|169793
 Ursynów|21.05|52.15|149775|Ursynow
 Ruda Śląska|18.86|50.26|146189|Ruda Slaska
 Rybnik|18.54|50.10|142510
-Wola|20.96|52.23|140958
 Bielany|20.94|52.29|131910
 Tychy|18.97|50.14|130000
 Białołeka|20.97|52.32|129106|Bialoleka
@@ -46,14 +44,11 @@ Chorzów|18.97|50.31|113430|Chorzow
 Kalisz|18.09|51.76|108759
 Koszalin|16.17|54.19|107450
 Legnica|16.16|51.21|106033
-Śródmieście|21.02|52.23|99950|Srodmiescie
 Słupsk|17.03|54.46|98608|Slupsk
 Jaworzno|19.27|50.21|96541
 Jastrzębie-Zdrój|18.57|49.96|95813|Jastrzebie Zdroj|Jastrzębie Zdrój
-Praga Północ|21.03|52.25|93192|Praga Polnoc
 Grudziądz|18.75|53.48|92552|Grudziadz
 Nowy Sącz|20.70|49.62|84376|Nowy Sacz
-Ochota|20.99|52.22|82774
 Konin|18.25|52.22|81258
 Piotrków Trybunalski|19.70|51.41|80128|Piotrkow Trybunalski
 Inowrocław|18.26|52.80|77597|Inowroclaw
@@ -97,7 +92,6 @@ Pruszków|20.81|52.17|55371|Pruszkow
 Ostrołęka|21.58|53.09|53740|Ostroleka
 Starachowice|21.07|51.04|53739
 Zawiercie|19.42|50.49|53159
-Żoliborz|20.99|52.27|50934|Zoliborz
 Legionowo|20.93|52.40|50786
 Tarnobrzeg|21.68|50.57|50459
 Puławy|21.97|51.42|49759|Pulawy
@@ -159,12 +153,9 @@ Zgorzelec|15.01|51.15|33247
 Oława|17.29|50.95|33029|Olawa
 Iława|19.57|53.60|32557|Ilawa
 Żywiec|19.19|49.69|32132|Zywiec
-Karłowice-Różanka|17.04|51.14|31813|Karlowice-Rozanka
-Ołbin|17.05|51.12|31216|Olbin
 Łuków|22.38|51.93|30465|Lukow
 Śrem|17.02|52.09|30404|Srem
 Giżycko|21.76|54.04|29972|Gizycko
-Ujeścisko-Łostowice|18.60|54.32|29845|Ujescisko-Lostowice
 Łowicz|19.95|52.11|29809|Lowicz
 Augustów|22.98|53.84|29752|Augustow
 Psie Pole Zawidawie|17.11|51.15|29606
@@ -174,7 +165,6 @@ Bielawa|16.62|50.69|29232
 Krotoszyn|17.44|51.70|29231
 Bochnia|20.43|49.97|29184
 Swarzędz|17.09|52.41|29010|Swarzedz
-Grzegórzki|19.97|50.06|28960|Grzegorzki
 Czerwionka|18.68|50.15|28740|Czerwionka-Leszczyny
 Września|17.57|52.33|28703|Wrzesnia
 Gorlice|21.16|49.66|28609
@@ -199,10 +189,8 @@ Jarocin|17.50|51.97|25582
 Pszczyna|18.95|49.98|25288
 Sandomierz|21.75|50.68|25087
 Nowa Ruda|16.50|50.58|24753
-Gądów-Popowice Południowe|16.97|51.13|24508|Gadow-Popowice Poludniowe
 Białogard|15.99|54.01|24368|Bialogard
 Przymorze Wielkie|18.60|54.41|24368
-Osiedle Powstańców Śląskich|17.02|51.09|24329|Osiedle Powstancow Slaskich
 Kościan|16.65|52.09|24096|Koscian
 Jawor|16.19|51.05|23865
 Lubliniec|18.68|50.67|23784
@@ -216,7 +204,6 @@ Kościerzyna|17.98|54.12|23327|Koscierzyna
 Piastów|20.84|52.18|23290|Piastow
 Świebodzice|16.32|50.86|23228|Swiebodzice
 Marki|21.10|52.32|23177
-Nadodrze|17.03|51.13|23177
 Zambrów|22.24|52.99|22857|Zambrow
 Lubartów|22.61|51.46|22839|Lubartow
 Grajewo|22.46|53.65|22803
@@ -229,9 +216,7 @@ Hajnówka|23.58|52.74|22157|Hajnowka
 Łaziska Górne|18.84|50.15|21983|Laziska Gorne
 Mrągowo|21.31|53.86|21965|Mragowo
 Andrychów|19.34|49.85|21954|Andrychow
-Rembertów|21.16|52.26|21893|Rembertow
 Rydułtowy|18.42|50.06|21887|Rydultowy
-Gajowice|17.00|51.10|21781
 Środa Wielkopolska|17.28|52.23|21757|Sroda Wielkopolska
 Świebodzin|15.53|52.25|21757|Swiebodzin
 Kamienna Góra|16.03|50.78|21743|Kamienna Gora
@@ -240,13 +225,11 @@ Wieluń|18.57|51.22|21624|Wielun
 Polkowice|16.07|51.50|21565
 Rawicz|16.86|51.61|21380
 Gryfino|14.49|53.25|21270
-Krzyki-Partynice|17.00|51.06|21233
 Działdowo|20.17|53.24|21127|Dzialdowo
 Gostyń|17.01|51.88|20771|Gostyn
 Końskie|20.41|51.19|20756|Konskie
 Ozorków|19.29|51.96|20608|Ozorkow
 Chełmno|18.43|53.35|20576|Chelmno
-Przedmieście Oławskie|17.05|51.10|20316|Przedmiescie Olawskie
 Aleksandrów Łódzki|19.30|51.82|20292|Aleksandrow Lodzki
 Tomaszów Lubelski|23.42|50.45|20261|Tomaszow Lubelski
 Strzelce Opolskie|18.30|50.51|20241
@@ -259,20 +242,17 @@ Krasnystaw|23.17|50.98|19532
 Kęty|19.22|49.88|19249|Kety
 Wadowice|19.49|49.88|19238
 Pisz|21.81|53.63|19232
-Gaj|17.04|51.08|19136
 Sokółka|23.50|53.41|19079|Sokolka
 Pułtusk|21.08|52.70|19039|Pultusk
 Pyskowice|18.63|50.40|19018
 Gostynin|19.46|52.43|18976
 Sierpc|19.67|52.86|18866
 Trzebinia|19.47|50.16|18828
-Huby|17.04|51.09|18727
 Wieliczka|20.06|49.99|18677
 Międzyrzecz|15.58|52.44|18669|Miedzyrzecz
 Hrubieszów|23.89|50.81|18605|Hrubieszow
 Szamotuły|16.58|52.61|18588|Szamotuly
 Łask|19.13|51.59|18577|Lask
-Szczepin|17.01|51.12|18488
 Orzesze|18.78|50.16|18438
 Sulejówek|21.27|52.25|18414|Sulejowek
 Złotów|17.04|53.36|18395|Zlotow
@@ -333,7 +313,6 @@ Złotoryja|15.92|51.13|15564|Zlotoryja
 Siemiatycze|22.86|52.43|15421
 Chełmża|18.60|53.18|15403|Chelmza
 Jelcz Laskowice|17.32|51.02|15340
-Łomianki|20.89|52.33|15315|Lomianki
 Ropczyce|21.61|50.05|15279
 Nowy Tomyśl|16.13|52.32|15179|Nowy Tomysl
 Solec Kujawski|18.23|53.08|15125
@@ -346,7 +325,6 @@ Lubsko|14.97|51.78|14994
 Przymorze Małe|18.58|54.41|14912|Przymorze Male
 Władysławowo|18.40|54.79|14889|Wladyslawowo
 Grójec|20.87|51.86|14880|Grojec
-Nowy Dwór|16.96|51.11|14832|Nowy Dwor
 Lipno|19.18|52.84|14821
 Kępno|17.99|51.28|14813|Kepno
 Skoczów|18.79|49.80|14810|Skoczow
@@ -359,14 +337,11 @@ Wschowa|16.32|51.81|14458
 Ostrzeszów|17.93|51.43|14446|Ostrzeszow
 Barlinek|15.22|52.99|14385
 Chojnów|15.94|51.27|14209|Chojnow
-Orunia-Św. Wojciech-Lipce|18.64|54.31|14136|Orunia-Sw. Wojciech-Lipce
-Wilanów|21.09|52.16|14032|Wilanow
 Pszów|18.39|50.04|14028|Pszow
 Żnin|17.72|52.85|14008|Znin
 Szerszenie|22.96|52.40|14000
 Leżajsk|22.42|50.26|13958|Lezajsk
 Wąbrzeźno|18.95|53.28|13911|Wabrzezno
-Przedmieście Świdnickie|17.03|51.10|13870|Przedmiescie Swidnickie
 Grodzisk Wielkopolski|16.37|52.23|13826
 Dębno|14.70|52.74|13804|Debno
 Gołdap|22.30|54.31|13769|Goldap
@@ -379,15 +354,11 @@ Człuchów|17.36|53.67|13350|Czluchow
 Koluszki|19.82|51.74|13343
 Złocieniec|16.01|53.53|13337|Zlocieniec
 Darłowo|16.41|54.42|13324|Darlowo
-Plac Grunwaldzki|17.06|51.11|13187
-Grabiszyn-Grabiszynek|16.98|51.09|13170
 Włodawa|23.55|51.55|13142|Wlodawa
-Muchobór Wielki|16.94|51.10|13098|Muchobor Wielki
 Rabka-Zdrój|19.97|49.61|13071|Rabka-Zdroj
 Golub-Dobrzyń|19.05|53.11|12937|Golub-Dobrzyn
 Kłobuck|18.94|50.90|12934|Klobuck
 Pyrzyce|14.89|53.15|12893
-Zlote Lany|19.07|49.81|12865
 Maślice|16.93|51.16|12793|Maslice
 Szprotawa|15.54|51.57|12786
 Góra|16.53|51.67|12668|Gora
@@ -395,10 +366,8 @@ Lubaczów|23.12|50.16|12595|Lubaczow
 Węgrów|22.02|52.40|12512|Wegrow
 Brzeg Dolny|16.71|51.27|12511
 Mogilno|17.96|52.66|12465
-Zaspa-Rozstaje|18.61|54.40|12446
 Wolin|14.61|53.84|12438
 Strzelin|17.06|50.78|12394
-Zaspa-Młyniec|18.60|54.39|12376|Zaspa-Mlyniec
 Mosina|16.85|52.25|12318
 Brwinów|20.72|52.14|12315|Brwinow
 Aleksandrów Kujawski|18.69|52.88|12290|Aleksandrow Kujawski
@@ -412,7 +381,6 @@ Krosno Odrzańskie|15.10|52.05|12178|Krosno Odrzanskie
 Szydłowiec|20.86|51.23|12128|Szydlowiec
 Myślibórz|14.87|52.92|12092|Mysliborz
 Kozy|19.15|49.85|11920
-Borek|17.01|51.08|11883
 Węgorzewo|21.74|54.22|11864|Wegorzewo
 Janów Lubelski|22.41|50.71|11811|Janow Lubelski
 Pińczów|20.53|50.52|11806|Pinczow
@@ -488,7 +456,6 @@ Suchedniów|20.83|51.05|9184|Suchedniow
 Janikowo|18.11|52.75|9169
 Wolbrom|19.76|50.38|9146
 Puszczykowo|16.85|52.29|9143
-Tarnogaj|17.06|51.08|9108
 Chełmek|19.25|50.10|9059|Chelmek
 Kamień Pomorski|14.77|53.97|9036|Kamien Pomorski
 Żuromin|19.91|53.07|9019|Zuromin
@@ -496,10 +463,7 @@ Kamień Pomorski|14.77|53.97|9036|Kamien Pomorski
 Opalenica|16.41|52.31|8991
 Kostrzyn|17.23|52.40|8965
 Stary Sącz|20.63|49.56|8959|Stary Sacz
-Wojkowice|19.04|50.37|8927
 Środa Śląska|16.60|51.16|8912|Sroda Slaska
-Stare Miasto|17.04|51.11|8883
-Hałcnów|19.10|49.85|8867|Halcnow
 Radzymin|21.18|52.42|8818
 Opole Lubelskie|21.97|51.15|8780
 Strzyżów|21.79|49.87|8739|Strzyzow
@@ -509,9 +473,7 @@ Połczyn-Zdrój|16.10|53.76|8682|Polczyn-Zdroj
 Pobiedziska|17.29|52.48|8677
 Kalety|18.89|50.56|8670
 Grodków|17.38|50.70|8654|Grodkow
-Mierzyn|14.47|53.43|8494
 Prabuty|19.21|53.76|8488
-Nowy Port|18.67|54.40|8465
 Jastrowie|16.82|53.42|8452
 Oborniki Śląskie|16.91|51.30|8440|Oborniki Slaskie
 Zawadzkie|18.48|50.61|8439
@@ -535,11 +497,9 @@ Witkowo|17.77|52.44|7825
 Pniewy|16.26|52.51|7738
 Barcin|17.95|52.87|7682
 Olsztynek|20.28|53.58|7591
-Muchobór Mały|16.97|51.11|7586|Muchobor Maly
 Mszana Dolna|20.08|49.67|7500
 Tłuszcz|21.44|52.43|7482|Tluszcz
 Nasielsk|20.81|52.59|7445
-Kleczków|17.03|51.13|7418|Kleczkow
 Chojna|14.43|52.96|7398
 Białobrzegi|20.95|51.65|7328|Bialobrzegi
 Barczewo|20.69|53.83|7315
@@ -551,14 +511,12 @@ Zbąszyń|15.93|52.25|7185|Zbaszyn
 Tuszyn|19.53|51.61|7124
 Raszyn|20.92|52.16|7109
 Sędziszów Małopolski|21.70|50.07|7096|Sedziszow Malopolski
-Mikuszowice|19.05|49.78|7075
 Sierakowice|17.89|54.35|7068
 Bolszewo|18.18|54.62|7064
 Luzino|18.11|54.57|7056
 Szklarska Poręba|15.52|50.83|6970|Szklarska Poreba
 Polanica-Zdrój|16.51|50.40|6966|Polanica-Zdroj
 Bełżyce|22.28|51.17|6958|Belzyce
-Ołtaszyn|17.03|51.06|6948|Oltaszyn
 Skarszewy|18.44|54.07|6942
 Czaplinek|16.23|53.56|6933
 Łodygowice|19.14|49.73|6925|Lodygowice
@@ -590,7 +548,6 @@ Rzepin|14.83|52.35|6488
 Przemków|15.79|51.53|6487|Przemkow
 Łochów|21.68|52.53|6486|Lochow
 Lubawka|16.00|50.70|6404
-Księże|17.09|51.08|6379|Ksieze
 Sułkowice|19.80|49.84|6362|Sulkowice
 Sulejów|19.89|51.35|6332|Sulejow
 Goczałkowice Zdrój|18.97|49.94|6321|Goczalkowice Zdroj
@@ -598,7 +555,6 @@ Koniecpol|19.69|50.77|6318
 Niemodlin|17.62|50.64|6315
 Kietrz|18.00|50.08|6306
 Krzyż Wielkopolski|16.01|52.88|6300|Krzyz Wielkopolski
-Ksawerów|19.40|51.68|6269|Ksawerow
 Mszczonów|20.52|51.97|6267|Mszczonow
 Nowa Sarzyna|22.34|50.32|6255
 Działoszyn|18.87|51.12|6222|Dzialoszyn
@@ -651,7 +607,6 @@ Chełm Śląski|19.20|50.11|5646|Chelm Slaski
 Jedlicze|21.65|49.72|5629
 Stęszew|16.70|52.28|5596|Steszew
 Susz|19.34|53.72|5593
-Szczawno-Zdrój|16.26|50.80|5586|Szczawno-Zdroj
 Kuźniki|16.95|51.12|5569|Kuzniki
 Czaniec|19.25|49.85|5536
 Śmigiel|16.53|52.01|5531|Smigiel
@@ -670,7 +625,6 @@ Jeżowe|22.13|50.37|5358|Jezowe
 Bolków|16.10|50.92|5304|Bolkow
 Bychawa|22.53|51.02|5297
 Ornontowice|18.75|50.19|5291
-Gościcino|18.15|54.60|5278|Goscicino
 Stryszawa|19.52|49.71|5266
 Wyrzysk|17.27|53.15|5263
 Szczebrzeszyn|22.98|50.69|5255
@@ -682,18 +636,15 @@ Małkinia Górna|22.03|52.69|5199|Malkinia Gorna
 Jordanów|19.83|49.65|5194|Jordanow
 Oleszyce|23.03|50.17|5193
 Otmuchów|17.17|50.47|5181|Otmuchow
-Markłowice|18.52|50.02|5173|Marklowice
 Żołynia|22.31|50.16|5145|Zolynia
 Komorniki|16.81|52.34|5144
 Strzałkowo|17.82|52.31|5140|Strzalkowo
-Komorów|20.82|52.15|5136|Komorow
 Zagórz|22.27|49.51|5129|Zagorz
 Iłża|21.24|51.16|5121|Ilza
 Nowogród Bobrzański|15.24|51.80|5114|Nowogrod Bobrzanski
 Janowiec Wielkopolski|17.49|52.76|5110
 Mysłakowice|15.78|50.84|5100|Myslakowice
 Czempiń|16.76|52.14|5093|Czempin
-Strzyża|18.59|54.39|5086|Strzyza
 Zbąszynek|15.82|52.24|5073|Zbaszynek
 Bierutów|17.55|51.12|5065|Bierutow
 Jedlina-Zdrój|16.35|50.72|5062|Jedlina-Zdroj
@@ -725,7 +676,6 @@ Brusy|17.72|53.88|4728
 Ruciane-Nida|21.54|53.64|4722
 Kcynia|17.49|52.99|4716
 Kobiór|18.93|50.06|4702|Kobior
-Żurawica|22.79|49.82|4702|Zurawica
 Bulowice|19.29|49.88|4700
 Ożarów|21.67|50.89|4689|Ozarow
 Zabierzów|19.80|50.11|4689|Zabierzow
@@ -743,11 +693,9 @@ Brześć Kujawski|18.90|52.61|4522|Brzesc Kujawski
 Korsze|21.14|54.17|4521
 Dobrzeń Wielki|17.85|50.77|4500|Dobrzen Wielki
 Gdów|20.20|49.91|4500|Gdow
-Kobylnica|17.00|54.44|4500
 Zduny|17.38|51.65|4498
 Świeradów-Zdrój|15.34|50.91|4492|Swieradow-Zdroj
 Wożniki|19.06|50.59|4488|Wozniki
-Józefosław|21.05|52.10|4484|Jozefoslaw
 Mieroszów|16.19|50.67|4480|Mieroszow
 Krzepice|18.73|50.97|4479
 Rejowiec Fabryczny|23.25|51.11|4474
@@ -785,7 +733,6 @@ Chęciny|20.46|50.80|4252|Checiny
 Siepraw|19.96|49.91|4237
 Tarnowo Podgórne|16.66|52.47|4235|Tarnowo Podgorne
 Węgierska Górka|19.12|49.61|4233|Wegierska Gorka
-Aniołki|18.63|54.36|4223|Aniolki
 Kleczew|18.18|52.37|4217
 Kadzidło|21.46|53.23|4210|Kadzidlo
 Biały Dunajec|20.01|49.37|4200|Bialy Dunajec
@@ -808,14 +755,12 @@ Buczkowice|19.07|49.73|4102
 Jodłowa|21.28|49.87|4100|Jodlowa
 Lipnica Wielka|19.64|49.47|4100
 Markowa|22.33|50.03|4100
-Rybie|20.94|52.15|4100
 Jeleśnia|19.33|49.64|4098|Jelesnia
 Giedlarowa|22.41|50.23|4096
 Płoty|15.27|53.80|4093|Ploty
 Żelechów|21.90|51.81|4087|Zelechow
 Kowalewo Pomorskie|18.90|53.15|4081
 Krobia|16.98|51.77|4060
-Zacisze-Zalesie-Szczytniki|17.07|51.11|4059
 Gąbin|19.74|52.40|4056|Gabin
 Pszczółki|18.70|54.17|4053|Pszczolki
 Goleszów|18.74|49.74|4045|Goleszow
@@ -828,7 +773,6 @@ Celestynów|21.39|52.06|4007|Celestynow
 Baniocha|21.14|52.02|4000
 Cmolas|21.74|50.30|4000
 Osiek nad Notecią|17.29|53.12|4000|Osiek nad Notecia
-Płaza|19.46|50.10|4000|Plaza
 Przeciszów|19.38|50.01|3996|Przeciszow
 Wielopole Skrzyńskie|21.61|49.95|3982|Wielopole Skrzynskie
 Sokołów Małopolski|22.12|50.23|3975|Sokolow Malopolski
@@ -850,7 +794,6 @@ Hyżne|22.18|49.92|3900|Hyzne
 Kościelisko|19.89|49.29|3900|Koscielisko
 Niedrzwica Duża|22.39|51.11|3900|Niedrzwica Duza
 Spytkowice|19.51|50.00|3898
-Jankowice Rybnickie|18.55|50.04|3895
 Iłowa|15.20|51.50|3892|Ilowa
 Małogoszcz|20.26|50.81|3890|Malogoszcz
 Bystra|19.06|49.76|3887
@@ -864,22 +807,17 @@ Mikołajki|21.57|53.80|3851|Mikolajki
 Podkowa Leśna|20.73|52.12|3844|Podkowa Lesna
 Szczekociny|19.82|50.63|3841
 Okonek|16.85|53.54|3833
-Nakło|18.91|50.44|3824|Naklo
 Brańsk|22.84|52.74|3822|Bransk
-VII Dwór|18.57|54.39|3808|VII Dwor
 Opatówek|18.22|51.74|3800|Opatowek
 Polanka Wielka|19.33|49.99|3800
 Tarnów Opolski|18.08|50.58|3800|Tarnow Opolski
 Wola Żarczycka|22.25|50.29|3793|Wola Zarczycka
-Świerklaniec|18.94|50.44|3786|Swierklaniec
 Lubomia|18.31|50.04|3779
 Chybie|18.83|49.90|3775
 Andrespol|19.64|51.73|3773
 Przedbórz|19.87|51.09|3765|Przedborz
 Barwice|16.36|53.74|3756
 Kępice|16.89|54.24|3756|Kepice
-Jejkowice|18.47|50.11|3753
-Gierałtowice|18.73|50.22|3752|Gieraltowice
 Łeba|17.56|54.76|3744|Leba
 Prochowice|16.37|51.27|3743
 Ośno Lubuskie|14.88|52.45|3730|Osno Lubuskie
@@ -887,15 +825,12 @@ Roczyny|19.32|49.85|3728
 Besko|21.95|49.59|3700
 Czemierniki|22.64|51.67|3700
 Jugów|16.52|50.63|3700|Jugow
-Kiełczów|17.18|51.14|3700|Kielczow
-Krościenko Wyżne|21.83|49.68|3700|Kroscienko Wyzne
 Radgoszcz|21.11|50.21|3700
 Rytro|20.67|49.49|3700
 Pruchnik|22.52|49.91|3694
 Jedlnia-Letnisko|21.34|51.43|3692
 Byczyna|18.21|51.11|3665
 Jabłonowo Pomorskie|19.16|53.39|3658|Jablonowo Pomorskie
-Skrzyszów|21.06|49.99|3656|Skrzyszow
 Kargowa|15.86|52.07|3649
 Nowa Wieś|19.22|49.91|3648|Nowa Wies
 Skała|19.85|50.23|3635|Skala
@@ -913,9 +848,7 @@ Gołkowice|18.51|49.91|3582|Golkowice
 Skórcz|18.53|53.79|3564|Skorcz
 Mieszkowice|14.49|52.79|3562
 Miłosław|17.49|52.20|3560|Miloslaw
-Mszana|18.53|49.97|3559
 Górki Wielkie|18.83|49.78|3554|Gorki Wielkie
-Nowa Wola|20.97|52.09|3552
 Szczuczyn|22.29|53.56|3552
 Halinów|21.36|52.23|3551|Halinow
 Mnich|18.81|49.89|3541
@@ -948,7 +881,6 @@ Brzóza Królewska|22.33|50.24|3400|Brzoza Krolewska
 Radoszyce|20.26|51.07|3400
 Warta|18.62|51.71|3400
 Łososina Dolna|20.63|49.75|3400|Lososina Dolna
-Żernica|18.62|50.25|3400|Zernica
 Gozdnica|15.10|51.44|3398
 Tarnogród|22.74|50.36|3396|Tarnogrod
 Tyczyn|22.03|49.96|3393
@@ -962,7 +894,6 @@ Rzgów|19.49|51.66|3370|Rzgow
 Mrozy|21.80|52.17|3368
 Alwernia|19.54|50.06|3362
 Przecław|14.47|53.37|3362|Przeclaw
-Bełk|18.72|50.13|3353|Belk
 Nekla|17.41|52.36|3351
 Zakroczym|20.61|52.43|3347
 Lubraniec|18.83|52.54|3344
@@ -972,7 +903,6 @@ Gromnik|20.96|49.84|3325
 Rakoniewice|16.27|52.14|3322
 Piecki|21.34|53.76|3320
 Gorzkowice|19.60|51.22|3310
-Wyry|18.90|50.13|3304
 Moszczenica|21.09|49.74|3302
 Szczerców|19.11|51.33|3300|Szczercow
 Stryków|19.61|51.90|3297|Strykow
@@ -1016,7 +946,6 @@ Syrynia|18.35|50.02|3138
 Aleksandrów|22.89|50.47|3135|Aleksandrow
 Laskowa|20.45|49.76|3133
 Kobylin|17.23|51.72|3130
-Czyżowice|18.40|49.98|3128|Czyzowice
 Żabnica|19.16|49.58|3120|Zabnica
 Glinojeck|20.29|52.82|3117
 Baborów|17.99|50.16|3114|Baborow
@@ -1032,10 +961,7 @@ Malczyce|16.49|51.22|3100
 Stara Wieś|22.00|49.72|3100|Stara Wies
 Tokarnia|19.87|49.73|3100
 Zalesie Górne|21.04|52.03|3099|Zalesie Gorne
-Zabrzeg|18.94|49.92|3090
 Piszczac|23.38|51.98|3087
-Turza Śląska|18.44|49.97|3085|Turza Slaska
-Trzebownisko|22.04|50.08|3084
 Kunów|21.28|50.96|3078|Kunow
 Krasnobród|23.21|50.55|3075|Krasnobrod
 Kurzętnik|19.58|53.40|3065|Kurzetnik
@@ -1051,7 +977,6 @@ Grabownica Starzeńska|22.08|49.66|3000|Grabownica Starzenska
 Grębów|21.87|50.57|3000|Grebow
 Kozłowo|20.29|53.31|3000|Kozlowo
 Kołbiel|21.48|52.06|3000|Kolbiel
-Mysiadło|21.02|52.10|3000|Mysiadlo
 Osielec|19.78|49.68|3000
 Przygodzice|17.82|51.59|3000
 Smętowo Graniczne|18.69|53.75|3000|Smetowo Graniczne
@@ -1068,11 +993,7 @@ Sztutowo|19.18|54.33|2988
 Zubrzyca Górna|19.65|49.56|2987|Zubrzyca Gorna
 Margonin|17.09|52.97|2980
 Myszyniec|21.35|53.38|2980
-Kaniów|19.05|49.94|2978|Kaniow
 Zagórów|17.90|52.17|2974|Zagorow
-Osobowice-Rędzin|16.98|51.17|2966|Osobowice-Redzin
-Zagórze|19.40|50.09|2963|Zagorze
-Straszyn|18.58|54.27|2962
 Rogów|18.35|49.99|2961|Rogow
 Bojanowo|16.75|51.71|2960
 Polanów|16.69|54.12|2960|Polanow
@@ -1085,7 +1006,6 @@ Drobin|19.99|52.74|2938
 Zielonki|19.92|50.12|2936
 Daleszyce|20.81|50.80|2932
 Uniejów|18.79|51.97|2932|Uniejow
-Bobrowniki|18.99|50.38|2926
 Kamionka Wielka|20.82|49.57|2925
 Albigowa|22.22|50.01|2923
 Grojec|19.24|49.98|2923
@@ -1104,13 +1024,11 @@ Trawniki|23.00|51.14|2893
 Gaszowice|18.43|50.11|2861
 Lubasz|16.52|52.85|2861
 Kamieńsk|19.50|51.20|2850|Kamiensk
-Łęgowo|18.64|54.23|2850|Legowo
 Poniec|16.81|51.76|2849
 Dopiewo|16.68|52.36|2848
 Cegłów|21.74|52.15|2846|Ceglow
 Osięciny|18.72|52.63|2845|Osieciny
 Pieniężno|20.13|54.24|2845|Pieniezno
-Jankowice|18.99|50.00|2840
 Sonina|22.27|50.06|2836
 Sulmierzyce|17.53|51.61|2829
 Przechlewo|17.25|53.80|2826
@@ -1129,8 +1047,6 @@ Iłowo -Osada|20.29|53.17|2800|Ilowo -Osada
 Kasina Wielka|20.14|49.73|2800
 Komprachcice|17.83|50.64|2800
 Medyka|22.92|49.81|2800
-Pysznica|22.13|50.57|2800
-Radziszów|19.82|49.94|2800|Radziszow
 Tworków|18.24|50.01|2800|Tworkow
 Łambinowice|17.56|50.54|2800|Lambinowice
 Łętownia|19.87|49.70|2800|Letownia
@@ -1152,14 +1068,12 @@ Czernikowo|18.94|52.95|2752
 Nowy Wiśnicz|20.46|49.91|2751|Nowy Wisnicz
 Wola Filipowska|19.58|50.13|2751
 Dębe Wielkie|21.44|52.20|2750|Debe Wielkie
-Wąchock|21.01|51.07|2747|Wachock
 Kwilcz|16.09|52.56|2746
 Książ Wielkopolski|17.24|52.06|2736|Ksiaz Wielkopolski
 Wysoka|17.08|53.18|2728
 Bełżec|23.44|50.38|2723|Belzec
 Stoczek Łukowski|21.97|51.96|2718|Stoczek Lukowski
 Wręczyca Wielka|18.92|50.85|2718|Wreczyca Wielka
-Psary|19.12|50.38|2717
 Golczewo|14.98|53.82|2714
 Pogórska Wola|21.16|50.02|2707|Pogorska Wola
 Bukowina Tatrzańska|20.11|49.34|2700|Bukowina Tatrzanska
@@ -1168,11 +1082,9 @@ Kamień|22.14|50.34|2700|Kamien
 Krynki|23.77|53.26|2700
 Lubicz Dolny|18.75|53.03|2700
 Nawojowa|20.74|49.57|2700
-Skarżysko Kościelne|20.91|51.14|2700|Skarzysko Koscielne
 Tolkmicko|19.53|54.32|2700
 Tymbark|20.33|49.73|2700
 Iwkowa|20.59|49.82|2699
-Michałowice|20.88|52.17|2699|Michalowice
 Rzeszotary|19.97|49.95|2698
 Rydzyna|16.67|51.79|2696
 Miłakowo|20.07|54.01|2691|Milakowo
@@ -1185,24 +1097,20 @@ Piekoszów|20.46|50.88|2671|Piekoszow
 Białowieża|23.87|52.70|2670|Bialowieza
 Czyżew|22.31|52.80|2670|Czyzew
 Krzemienica|22.18|50.06|2664
-Chełmiec|20.66|49.63|2657|Chelmiec
 Cybinka|14.80|52.19|2655
 Janów Podlaski|23.21|52.19|2655|Janow Podlaski
 Annopol|21.86|50.89|2654
-Kowale|17.10|51.13|2653
 Kłecko|17.43|52.63|2648|Klecko
 Sławatycze|23.55|51.76|2647|Slawatycze
 Niechobrz|21.88|49.99|2644
 Rudnik|19.85|49.85|2641
 Czeremcha|23.35|52.52|2640
-Święciechowa|16.50|51.86|2640|Swieciechowa
 Gościno|15.65|54.05|2636|Goscino
 Długołęka|17.19|51.18|2620|Dlugoleka
 Różan|21.39|52.89|2619|Rozan
 Mirosławiec|16.09|53.34|2616|Miroslawiec
 Czerniejewo|17.49|52.43|2612
 Biała|17.66|50.39|2605|Biala
-Mogilany|19.89|49.94|2605
 Ryczów|19.55|49.98|2605|Ryczow
 Łukowa|22.94|50.37|2604|Lukowa
 Białośliwie|17.13|53.10|2600|Bialosliwie
@@ -1215,7 +1123,6 @@ Krupski Młyn|18.62|50.57|2598|Krupski Mlyn
 Wolbórz|19.83|51.50|2594|Wolborz
 Banino|18.41|54.39|2593
 Mszana Górna|20.10|49.66|2589|Mszana Gorna
-Koszyce Wielkie|20.95|49.98|2581
 Brody|19.70|49.87|2577
 Łęknica|14.74|51.54|2565|Leknica
 Przytkowice|19.69|49.92|2560
@@ -1223,8 +1130,6 @@ Rybno|19.93|53.38|2558
 Dziergowice|18.29|50.24|2556
 Zarzecze|22.20|50.53|2549
 Białka|19.67|49.69|2542|Bialka
-Prostki|22.43|53.70|2541
-Ludwikowice Kłodzkie|16.46|50.62|2540|Ludwikowice Klodzkie
 Pasym|20.79|53.65|2539
 Koszarawa|19.40|49.64|2538
 Lipnica Mała|19.63|49.52|2537|Lipnica Mala
@@ -1242,7 +1147,6 @@ Bolesław|19.48|50.30|2500|Boleslaw
 Bralin|17.90|51.29|2500
 Damasławek|17.50|52.84|2500|Damaslawek
 Dobre|18.58|52.68|2500
-Duczki|21.29|52.36|2500
 Gardeja|18.95|53.61|2500
 Karsin|17.92|53.91|2500
 Mieścisko|17.33|52.74|2500|Miescisko
@@ -1254,20 +1158,16 @@ Rokietnica|22.64|49.90|2500
 Rzezawa|20.52|49.99|2500
 Teresin|20.42|52.20|2500
 Trzebież|14.52|53.66|2500|Trzebiez
-Połomia|18.55|49.99|2497|Polomia
 Wilkołaz|22.35|51.01|2493|Wilkolaz
 Osiedle-Nowiny|20.54|50.82|2492
-Zaborze|19.24|50.02|2489
 Koziegłowy|19.16|50.60|2481|Kozieglowy
 Czarna|21.26|50.07|2474
-Komorowice Śląskie|19.03|49.85|2472|Komorowice Slaskie
 Świerzawa|15.90|51.01|2469|Swierzawa
 Niedźwiada|21.52|49.99|2466|Niedzwiada
 Torzym|15.08|52.31|2466
 Trzcińsko Zdrój|14.61|52.96|2466|Trzcinsko Zdroj
 Lipsk|23.40|53.73|2463
 Bisztynek|20.90|54.09|2462
-Książenice|18.60|50.16|2459|Ksiazenice
 Mogielnica|20.72|51.69|2453
 Niegowonice|19.42|50.39|2453
 Zabłudów|23.34|53.01|2452|Zabludow
@@ -1275,7 +1175,6 @@ Wydminy|22.03|53.98|2448
 Ołpiny|21.20|49.81|2447|Olpiny
 Pruchna|18.68|49.87|2446
 Radwanice|17.11|51.05|2446
-Kobylanka|21.22|49.67|2443
 Drawno|15.76|53.22|2423
 Herby|18.89|50.75|2421
 Stawiski|22.15|53.38|2417
@@ -1284,10 +1183,8 @@ Pielgrzymowice|18.65|49.91|2407
 Budzów|19.67|49.78|2400|Budzow
 Doruchów|18.08|51.42|2400|Doruchow
 Lubenia|21.93|49.93|2400
-Ludźmierz|19.98|49.47|2400|Ludzmierz
 Popielów|17.74|50.83|2400|Popielow
 Przytoczna|15.68|52.58|2400
-Trzcinica|21.42|49.74|2400
 Złotniki Kujawskie|18.15|52.90|2400|Zlotniki Kujawskie
 Podwilk|19.74|49.55|2396
 Ciężkowice|20.97|49.79|2395|Ciezkowice
@@ -1305,7 +1202,6 @@ Gnojnik|20.61|49.89|2344
 Żarki-Letnisko|19.28|50.62|2344|Zarki-Letnisko
 Kamień Krajeński|17.52|53.53|2342|Kamien Krajenski
 Łaszczów|23.73|50.53|2341|Laszczow
-Waksmund|20.08|49.48|2340
 Wiązów|17.20|50.81|2340|Wiazow
 Żelistrzewo|18.42|54.68|2340|Zelistrzewo
 Miłomłyn|19.84|53.76|2336|Milomlyn
@@ -1333,7 +1229,6 @@ Kaliska|18.22|53.91|2268
 Międzyrzecze Górne|18.94|49.84|2257|Miedzyrzecze Gorne
 Czchów|20.68|49.84|2256|Czchow
 Lubiana|17.87|54.11|2254
-Stanowice|18.67|50.13|2254
 Godziszów|22.50|50.75|2242|Godziszow
 Zalas|19.62|50.08|2240
 Pietrowice Wielkie|18.09|50.08|2239
@@ -1352,7 +1247,6 @@ Wysoka Głogowska|22.02|50.16|2213|Wysoka Glogowska
 Suchowola|23.11|53.58|2211
 Biały Bór|16.84|53.90|2209|Bialy Bor
 Kowale Oleckie|22.42|54.16|2209
-Końskowola|22.05|51.41|2208|Konskowola
 Nowa Wieś Wielka|18.09|52.97|2207|Nowa Wies Wielka
 Ostrów Lubelski|22.85|51.49|2206|Ostrow Lubelski
 Somonino|18.20|54.28|2206
@@ -1366,26 +1260,19 @@ Raniżów|21.97|50.26|2200|Ranizow
 Sobolew|21.66|51.74|2200
 Stanisławów|21.55|52.29|2200|Stanislawow
 Stężyca|17.96|54.21|2200|Stezyca
-Szaflary|20.03|49.43|2200
 Trzemeśnia|20.02|49.83|2200|Trzemesnia
 Zaniemyśl|17.16|52.16|2200|Zaniemysl
 Wysoka Strzyżowska|21.74|49.83|2199|Wysoka Strzyzowska
-Klecza Dolna|19.54|49.88|2188
-Nowa Wieś Lęborska|17.73|54.56|2188|Nowa Wies Leborska
-Tomice|19.48|49.90|2185
 Mielno|16.06|54.26|2184
 Sieniawa|22.61|50.18|2182
 Sawin|23.43|51.27|2181
-Bujaków|19.19|49.85|2176|Bujakow
 Hażlach|18.65|49.81|2175|Hazlach
 Łękawica|19.26|49.72|2169|Lekawica
 Lipinki|21.29|49.67|2157
 Gromadka|15.76|51.36|2150
 Krzanowice|18.12|50.02|2149
-Szczerbice|18.45|50.09|2142
 Trąbki|21.60|51.95|2141|Trabki
 Tyszowce|23.70|50.62|2137
-Witkowice|19.28|49.91|2136
 Stanisław Dolny|19.65|49.90|2135|Stanislaw Dolny
 Błaszki|18.43|51.65|2132|Blaszki
 Osieczna|16.68|51.90|2132
@@ -1398,7 +1285,6 @@ Rogowo|17.65|52.72|2127
 Dukla|21.68|49.56|2126
 Świątniki Górne|19.95|49.93|2125|Swiatniki Gorne
 Lachowice|19.47|49.72|2121
-Zagórnik|19.38|49.84|2119|Zagornik
 Rejowiec|23.28|51.09|2114
 Zalewo|19.61|53.85|2112
 Koczała|17.07|53.90|2111|Koczala
@@ -1406,8 +1292,6 @@ Pierściec|18.81|49.83|2111|Piersciec
 Stryszów|19.62|49.83|2101|Stryszow
 Adamów|22.26|51.74|2100|Adamow
 Bojano|18.38|54.47|2100
-Brzezinka|19.19|50.04|2100
-Czernica|18.40|50.08|2100
 Duszniki|16.41|52.45|2100
 Janowice Wielkie|15.92|50.88|2100
 Jasienica Rosielna|21.94|49.75|2100
@@ -1429,15 +1313,12 @@ Kosów Lacki|22.15|52.60|2090|Kosow Lacki
 Gorzyczki|18.40|49.95|2088
 Nowogród|21.88|53.23|2084|Nowogrod
 Rząska|19.85|50.10|2082|Rzaska
-Myślachowice|19.48|50.19|2081|Myslachowice
 Ustronie Morskie|15.76|54.22|2081
 Raszków|17.73|51.72|2079|Raszkow
 Straszydle|21.98|49.90|2077
-Gorzyce Wielkie|17.73|51.64|2076
 Drohiczyn|22.66|52.40|2075
 Lipusz|17.78|54.10|2069
 Stepnica|14.63|53.65|2067
-Wilcza|18.60|50.19|2063
 Garbów|22.33|51.36|2060|Garbow
 Trzebunia|19.85|49.79|2059
 Izdebnik|19.77|49.87|2054
@@ -1474,8 +1355,6 @@ Miłkowice|16.07|51.26|2000|Milkowice
 Nowe Miasto|20.63|52.66|2000
 Nurzec-Stacja|23.09|52.46|2000
 Odrzywół|20.56|51.52|2000|Odrzywol
-Otrębusy|20.76|52.13|2000|Otrebusy
-Przybyszówka|21.93|50.05|2000|Przybyszowka
 Ryczywół|16.83|52.81|2000|Ryczywol
 Sadki|17.45|53.16|2000
 Sanniki|19.87|52.33|2000
@@ -1483,13 +1362,11 @@ Strzegowo|20.29|52.89|2000
 Studzionka|18.77|49.96|2000
 Tylicz|21.02|49.40|2000
 Wierzchlas|18.67|51.20|2000
-Wilczyce|17.15|51.13|2000
 Wilków|15.93|51.09|2000|Wilkow
 Wohyń|22.79|51.76|2000|Wohyn
 Święta Katarzyna|17.11|51.03|2000|Swieta Katarzyna
 Świętajno|21.22|53.57|2000|Swietajno
 Pilica|19.66|50.47|1999
-Radocza|19.47|49.92|1997
 Sadlinki|18.87|53.67|1987
 Ostroróg|16.45|52.63|1984|Ostrorog
 Podłęże|20.17|50.01|1978|Podleze
@@ -1503,12 +1380,10 @@ Sokolniki|21.81|50.64|1965
 Kaszów|19.72|50.04|1956|Kaszow
 Meszna|19.06|49.75|1955
 Goniądz|22.74|53.49|1954|Goniadz
-Libertów|19.89|49.97|1952|Libertow
 Główczyce|17.37|54.62|1950|Glowczyce
 Sochocin|20.47|52.69|1945
 Kochanowice|18.75|50.71|1944
 Miechów Charsznica|19.95|50.40|1942|Miechow Charsznica
-Orzech|18.92|50.43|1942
 Subkowy|18.77|54.00|1941
 Gniewino|18.02|54.72|1940
 Korfantów|17.60|50.49|1940|Korfantow
@@ -1518,14 +1393,9 @@ Radzyń Chełmiński|18.94|53.39|1934|Radzyn Chelminski
 Izbica|23.15|50.89|1933
 Bieżuń|19.89|52.96|1931|Biezun
 Niedomice|20.90|50.11|1926
-Czarków|18.91|50.02|1924|Czarkow
 Lubniewice|15.25|52.52|1924
-Obora|16.14|51.42|1924
 Godów|18.48|49.92|1922|Godow
 Tuczno|16.15|53.19|1919
-Łapczyca|20.38|49.96|1918|Lapczyca
-Serby|16.11|51.69|1917
-Grzęska|22.45|50.08|1915|Grzeska
 Garcz|18.10|54.35|1908
 Jutrosin|17.17|51.65|1908
 Tykocin|22.77|53.21|1907
@@ -1538,15 +1408,11 @@ Brzyska|21.39|49.82|1900
 Gomunice|19.49|51.17|1900
 Kodeń|23.60|51.91|1900|Koden
 Krzczonów|19.92|49.74|1900|Krzczonow
-Krzyszkowice|19.92|49.88|1900
-Okocim|20.60|49.95|1900
 Wiśniowa|20.12|49.79|1900|Wisniowa
 Górno|22.14|50.28|1898|Gorno
-Gorliczyna|22.49|50.09|1897
 Brok|21.86|52.70|1896
 Kiszkowo|17.27|52.59|1893
 Dobieszowice|19.01|50.40|1891
-Świnna|19.25|49.66|1891|Swinna
 Pleśna|20.95|49.93|1890|Plesna
 Siemiechów|20.91|49.85|1890|Siemiechow
 Wleń|15.67|51.02|1888|Wlen
@@ -1557,12 +1423,8 @@ Wrząsowice|19.95|49.96|1865|Wrzasowice
 Iwonicz-Zdrój|21.79|49.56|1860|Iwonicz-Zdroj
 Wieszowa|18.76|50.38|1860
 Lisków|18.40|51.83|1858|Liskow
-Poręba Wielka|19.28|50.01|1858|Poreba Wielka
 Kwaczała|19.49|50.06|1857|Kwaczala
-Szpetal Górny|19.10|52.68|1856|Szpetal Gorny
 Zawichost|21.85|50.81|1853
-Pogórze|18.84|49.80|1851|Pogorze
-Skarbimierz Osiedle|17.42|50.85|1845
 Kończyce Wielkie|18.64|49.84|1844|Konczyce Wielkie
 Mordy|22.52|52.21|1843
 Zbuczyn|22.44|52.09|1836
@@ -1576,9 +1438,7 @@ Pszczew|15.78|52.48|1826
 Pecna|16.80|52.18|1825
 Przędzel|22.22|50.49|1823|Przedzel
 Jodłówka|22.47|49.89|1822|Jodlowka
-Rytwiany|21.21|50.53|1821
 Kluszkowce|20.30|49.45|1820
-Bolęcin|19.48|50.12|1819|Bolecin
 Młynary|19.72|54.19|1815|Mlynary
 Wielowieś|18.62|50.51|1811|Wielowies
 Łobodno|18.99|50.93|1810|Lobodno
@@ -1587,43 +1447,33 @@ Cieszków|17.36|51.63|1800|Cieszkow
 Gostycyn|17.81|53.49|1800
 Górki|22.04|49.64|1800|Gorki
 Jednorożec|21.05|53.14|1800|Jednorozec
-Jeżów Sudecki|15.74|50.94|1800|Jezow Sudecki
 Kamionka|22.46|51.47|1800
 Koźminek|18.34|51.80|1800|Kozminek
 Krośnice|17.36|51.48|1800|Krosnice
 Lipinki Łużyckie|15.00|51.64|1800|Lipinki Luzyckie
 Lubycza Królewska|23.52|50.34|1800|Lubycza Krolewska
-Luszowice|19.40|50.17|1800
 Ostrów|22.79|49.97|1800|Ostrow
 Ostrówek|21.37|52.39|1800|Ostrowek
-Pawłosiów|22.65|50.00|1800|Pawlosiow
-Piątnica|22.10|53.20|1800|Piatnica
 Reńska Wieś|18.13|50.32|1800|Renska Wies
 Rozdrażew|17.50|51.78|1800|Rozdrazew
-Rzekuń|21.62|53.05|1800|Rzekun
 Siedlisko|15.81|51.77|1800
 Siekierczyn|15.19|51.12|1800
 Sietesz|22.35|49.99|1800
 Stare Juchy|22.17|53.92|1800
-Urzejowice|22.46|50.01|1800
 Wińsko|16.61|51.47|1800|Winsko
 Wólka Niedźwiedzka|22.19|50.24|1800|Wolka Niedzwiedzka
 Przyborów|19.39|49.62|1793|Przyborow
-Sarnów|19.15|50.37|1791|Sarnow
 Skalmierzyce|17.96|51.70|1789
 Strzyżowice|19.08|50.39|1783|Strzyzowice
-Rotmanka|18.60|54.27|1782
 Przedecz|18.90|52.33|1780
 Pępowo|17.13|51.77|1780|Pepowo
 Binarowa|21.23|49.76|1763
-Koszyce|20.94|49.97|1763
 Dziemiany|17.77|54.01|1762
 Nowe Brzesko|20.38|50.13|1756
 Jeżewo|18.49|53.51|1753|Jezewo
 Michów|22.31|51.53|1746|Michow
 Kuźnica|23.65|53.51|1740|Kuznica
 Chróścina|17.37|50.62|1736|Chroscina
-Rączna|19.77|50.01|1736|Raczna
 Wielichowo|16.35|52.12|1736
 Panki|18.75|50.88|1733
 Rajgród|22.71|53.73|1732|Rajgrod
@@ -1640,21 +1490,17 @@ Janowice|19.09|49.88|1708
 Czernichów|19.68|49.99|1707|Czernichow
 Janków Przygodzki|17.79|51.60|1707|Jankow Przygodzki
 Kościelec|19.22|50.90|1706|Koscielec
-Cisownica|18.76|49.72|1705
 Stary Wiśnicz|20.49|49.93|1705|Stary Wisnicz
 Mstów|19.29|50.83|1704|Mstow
 Sieraków Śląski|18.58|50.80|1704|Sierakow Slaski
 Bukowsko|22.06|49.48|1700
 Chocz|17.87|51.98|1700
 Grodzisko Dolne|22.46|50.16|1700
-Jaroszowice|19.52|49.86|1700
 Jaroszowiec|19.60|50.34|1700
 Jedlińsk|21.12|51.51|1700|Jedlinsk
 Korzenna|20.84|49.69|1700
 Kramsk|18.42|52.26|1700
 Lisewo|18.69|53.30|1700
-Owczarnia|20.70|52.11|1700
-Podgórzyn|15.68|50.83|1700|Podgorzyn
 Przybiernów|14.79|53.76|1700|Przybiernow
 Strzeleczki|17.86|50.46|1700
 Szczepanów|16.61|51.20|1700|Szczepanow
@@ -1663,7 +1509,6 @@ Wapno|17.48|52.91|1700
 Wiązownica|22.71|50.08|1700|Wiazownica
 Zabierzów Bocheński|20.32|50.07|1700|Zabierzow Bochenski
 Łomazy|23.18|51.90|1700|Lomazy
-Łucka|22.64|51.44|1700|Lucka
 Łęki Górne|21.17|49.97|1700|Leki Gorne
 Kroczyce|19.57|50.56|1699
 Olza|18.34|49.95|1699
@@ -1676,7 +1521,6 @@ Zubrzyca Dolna|19.67|49.53|1690
 Łaziska|18.45|49.94|1689|Laziska
 Cewice|17.73|54.44|1687
 Ułęż|22.11|51.59|1677|Ulez
-Kuryłówka|22.47|50.30|1674|Kurylowka
 Przywidz|18.32|54.20|1673
 Baranów|22.14|51.56|1672|Baranow
 Mrzeżyno|15.29|54.14|1671|Mrzezyno
@@ -1715,8 +1559,6 @@ Malanów|18.39|51.95|1607|Malanow
 Rycerka Górna|19.02|49.44|1602|Rycerka Gorna
 Wola Dębińska|20.69|49.98|1602|Wola Debinska
 Bozkow|16.58|50.51|1600
-Brody-Parcele|20.75|52.48|1600
-Darłówko|16.38|54.44|1600|Darlowko
 Dydnia|22.17|49.69|1600
 Długomiłowice|18.15|50.28|1600|Dlugomilowice
 Gronowo Elbląskie|19.31|54.09|1600|Gronowo Elblaskie
@@ -1727,25 +1569,20 @@ Maków|20.05|51.95|1600|Makow
 Markuszów|22.26|51.37|1600|Markuszow
 Mokobody|22.11|52.27|1600
 Niedzica|20.30|49.41|1600
-Nowosielce|22.41|50.06|1600
-Osieczany|19.98|49.84|1600
 Przemęt|16.30|52.01|1600|Przemet
 Raciążek|18.81|52.86|1600|Raciazek
 Racławice Śląskie|17.78|50.31|1600|Raclawice Slaskie
-Rzozów|19.80|49.95|1600|Rzozow
 Rząśnik|21.37|52.71|1600|Rzasnik
 Secemin|19.84|50.77|1600
 Skawinki|19.71|49.82|1600
 Swiętajno|22.32|54.00|1600|Swietajno
 Wojsławice|23.55|50.92|1600|Wojslawice
 Łosiów|17.57|50.79|1600|Losiow
-Pokrówka|23.46|51.09|1594|Pokrowka
 Rzeczyca|20.29|51.60|1589
 Łączany|19.58|49.98|1589|Laczany
 Miedźna|19.05|49.98|1588|Miedzna
 Chrościna|17.82|50.67|1585|Chroscina
 Łęki Dukielskie|21.68|49.60|1585|Leki Dukielskie
-Babice|19.20|50.06|1582
 Chmielno|18.10|54.33|1580
 Brzozie|19.60|53.33|1578
 Murów|17.95|50.86|1577|Murow
@@ -1754,7 +1591,6 @@ Rzeczenica|17.11|53.76|1566
 Stawiszyn|18.11|51.92|1564
 Rogalinek|16.90|52.25|1563
 Niwiska|21.63|50.22|1560
-Radostowice|18.88|50.00|1559
 Wisznice|23.21|51.79|1559
 Czermin|21.33|50.34|1557
 Jastrzębia|20.88|49.80|1557|Jastrzebia
@@ -1767,7 +1603,6 @@ Stopnica|20.94|50.44|1545
 Ochla|15.47|51.88|1544
 Nowe Miasto nad Wartą|17.41|52.09|1543|Nowe Miasto nad Warta
 Zgłobień|21.85|50.01|1542|Zglobien
-Bestwinka|19.07|49.93|1541
 Wierzchowo|16.10|53.46|1541
 Gidle|19.47|50.96|1540
 Racławice|19.68|50.19|1540|Raclawice
@@ -1786,22 +1621,17 @@ Ulanów|22.26|50.49|1520|Ulanow
 Harbutowice|19.78|49.81|1519
 Bąków|18.71|49.89|1517|Bakow
 Bolechowice|19.79|50.15|1515
-Węgrzce Wielkie|20.11|50.01|1513|Wegrzce Wielkie
-Puńców|18.66|49.72|1508|Puncow
 Łopuszna|20.13|49.47|1508|Lopuszna
 Czarna Góra|20.13|49.38|1506|Czarna Gora
 Babiak|18.67|52.35|1500
 Banie Mazurskie|22.04|54.25|1500
 Białaczów|20.30|51.30|1500|Bialaczow
 Boćki|23.04|52.65|1500|Bocki
-Chmielowice|17.87|50.65|1500
 Chodel|22.13|51.11|1500
 Ciechów|16.57|51.13|1500|Ciechow
-Dmosin|19.76|51.92|1500
 Gaworzyce|15.88|51.63|1500
 Grudusk|20.62|53.06|1500
 Grębocice|16.17|51.60|1500|Grebocice
-Głuchów|22.27|50.08|1500|Gluchow
 Handzlówka|22.22|50.00|1500|Handzlowka
 Izabelin C|20.80|52.30|1500
 Jabłonna Lacka|22.44|52.48|1500|Jablonna Lacka
@@ -1815,7 +1645,6 @@ Mokrsko|18.49|51.18|1500
 Policzna|21.63|51.46|1500
 Rusiec|18.99|51.32|1500
 Sulęczyno|17.77|54.23|1500|Suleczyno
-Słupno|21.16|52.38|1500|Slupno
 Tarnawa Dolna|19.57|49.78|1500
 Tuplice|14.83|51.68|1500
 Wólka Pełkińska|22.62|50.10|1500|Wolka Pelkinska
@@ -1829,50 +1658,37 @@ Zębowice|18.34|50.76|1500|Zebowice
 Pawonków|18.58|50.69|1496|Pawonkow
 Ochojno|19.97|49.95|1492
 Dołhobyczów|24.04|50.59|1491|Dolhobyczow
-Rokiciny|19.92|49.57|1491
 Włosienica|19.32|50.02|1491|Wlosienica
 Cisek|18.20|50.28|1485
 Michałów|23.60|50.55|1485|Michalow
 Murzasichle|20.04|49.30|1485
-Tarnowiec|20.99|49.98|1485
 Gwoźnica Górna|22.00|49.83|1480|Gwoznica Gorna
 Mircze|23.90|50.65|1480
 Stara Kiszewa|18.17|53.99|1480
 Ciecierzyn|22.61|51.32|1479
 Niebocko|22.10|49.68|1479
-Sękowa|21.20|49.62|1477|Sekowa
 Rycerka Dolna|19.06|49.48|1475
 Szczaniec|15.68|52.27|1473
-Klikuszowa|19.98|49.52|1470
 Baligród|22.29|49.33|1468|Baligrod
-Dziekanów Leśny|20.85|52.35|1466|Dziekanow Lesny
 Suchań|15.33|53.28|1465|Suchan
 Stawiguda|20.40|53.66|1464
 Fajsławice|22.96|51.10|1457|Fajslawice
 Kamienica Polska|19.12|50.67|1456
 Gałków Mały|19.71|51.73|1455|Galkow Maly
 Skołyszyn|21.34|49.75|1455|Skolyszyn
-Krzeczów|20.49|49.99|1454|Krzeczow
 Wólka Tanewska|22.26|50.50|1453|Wolka Tanewska
 Borowa|21.35|50.39|1451
 Sokoły|22.70|52.99|1450|Sokoly
 Stare Bogaczowice|16.19|50.85|1450
-Trablice|21.13|51.35|1447
-Rajsko|19.19|50.01|1440
 Truskaw|20.78|52.30|1440
 Konstantynów|23.09|52.21|1437|Konstantynow
-Słupia pod Kępnem|18.04|51.24|1436|Slupia pod Kepnem
-Olszówka|20.03|49.61|1435|Olszowka
 Czaszyn|22.22|49.45|1433
 Lututów|18.43|51.37|1432|Lututow
-Paszowice|16.15|51.01|1429
 Polska Cerekiew|18.13|50.23|1429
-Żerniki Wrocławskie|17.06|51.03|1427|Zerniki Wroclawskie
 Baranów Sandomierski|21.54|50.50|1426|Baranow Sandomierski
 Wielka Wieś|20.97|51.07|1425|Wielka Wies
 Daszewice|16.96|52.30|1422
 Nowa Słupia|21.09|50.86|1422|Nowa Slupia
-Wiskitki|20.39|52.09|1420
 Rozogi|21.36|53.49|1418
 Mikołajki Pomorskie|19.17|53.85|1416|Mikolajki Pomorskie
 Potęgowo|17.49|54.48|1416|Potegowo
@@ -1887,13 +1703,11 @@ Trąbki Wielkie|18.54|54.17|1407|Trabki Wielkie
 Nowy Żmigród|21.52|49.60|1406|Nowy Zmigrod
 Sączów|19.03|50.44|1406|Saczow
 Linia|17.93|54.45|1405
-Mirocin|22.56|50.04|1405
 Sułów|17.17|51.50|1405|Sulow
 Gozdowo|19.69|52.72|1403
 Łapsze Niżne|20.24|49.40|1403|Lapsze Nizne
 Latowicz|21.81|52.03|1401
 Maszkienice|20.69|49.99|1401
-Adamowizna|20.62|52.08|1400
 Dzikowiec|21.84|50.27|1400
 Dąbrowa Chełmińska|18.31|53.18|1400|Dabrowa Chelminska
 Dąbrówno|20.04|53.43|1400|Dabrowno
@@ -1913,7 +1727,6 @@ Miedzna|22.09|52.47|1400
 Narew|23.52|52.91|1400
 Niedźwiedź|20.08|49.62|1400|Niedzwiedz
 Odrzechowa|21.98|49.54|1400
-Pogorzyce|19.42|50.10|1400
 Pokój|17.84|50.90|1400|Pokoj
 Poraż|22.23|49.49|1400|Poraz
 Pątnów|18.62|51.14|1400|Patnow
@@ -1927,20 +1740,15 @@ Srokowo|21.52|54.21|1400
 Stubno|22.96|49.90|1400
 Trzebiel|14.82|51.63|1400
 Uherce Mineralne|22.40|49.46|1400
-Wola Rębkowska|21.56|51.90|1400|Wola Rebkowska
 Zakrzówek|22.38|50.95|1400|Zakrzowek
-Żyraków|21.40|50.09|1400|Zyrakow
 Żyrzyn|22.09|51.50|1400|Zyrzyn
 Zapolice|18.88|51.54|1394
 Jaraczewo|17.30|51.97|1392
-Kiełpin|20.86|52.36|1381|Kielpin
 Dźwierzuty|20.96|53.70|1380|Dzwierzuty
 Lubsza|17.52|50.92|1375
-Orle|18.17|54.64|1373
 Szlichtyngowa|16.24|51.71|1372
 Bierawa|18.24|50.28|1370
 Złota|20.69|49.88|1368|Zlota
-Kokotów|20.08|50.01|1367|Kokotow
 Tuchomie|17.34|54.12|1365
 Borowno|19.27|50.93|1364
 Mała Wieś|20.10|52.46|1361|Mala Wies
@@ -1954,7 +1762,6 @@ Grzmiąca|16.44|53.84|1348|Grzmiaca
 Grzybowo|15.49|54.16|1347
 Potok Górny|22.56|50.38|1341|Potok Gorny
 Krynica Morska|19.44|54.38|1339
-Nidek|19.32|49.90|1339
 Szarów|20.27|50.00|1337|Szarow
 Kępie Żaleszańskie|21.88|50.64|1334|Kepie Zaleszanskie
 Sól|19.04|49.49|1334|Sol
@@ -1968,7 +1775,6 @@ Dzików Stary|22.93|50.25|1320|Dzikow Stary
 Pozezdrze|21.86|54.14|1320
 Kuków|19.48|49.73|1319|Kukow
 Starokrzepice|18.65|50.95|1319
-Michałów-Reginów|20.97|52.42|1318|Michalow-Reginow
 Rudna Wielka|21.95|50.09|1318
 Boleszkowice|14.57|52.72|1316
 Kołaczyce|21.43|49.81|1316|Kolaczyce
@@ -1976,7 +1782,6 @@ Zabłocie|18.78|49.90|1316|Zablocie
 Skierbieszów|23.36|50.85|1315|Skierbieszow
 Choczewo|17.89|54.74|1310
 Smęgorzów|21.00|50.23|1305|Smegorzow
-Ostroszowice|16.64|50.65|1303
 Legnickie Pole|16.24|51.14|1301
 Bledzew|15.41|52.52|1300
 Bodzanów|20.03|52.50|1300|Bodzanow
@@ -1999,7 +1804,6 @@ Rokiciny-Kolonia|19.78|51.66|1300
 Rutki-Kossaki|22.44|53.09|1300
 Rychtal|17.85|51.15|1300
 Sośnie|17.63|51.47|1300|Sosnie
-Stanisławice|20.35|49.99|1300|Stanislawice
 Starowa Góra|19.48|51.69|1300|Starowa Gora
 Susiec|23.20|50.42|1300
 Sypniewo|16.61|53.47|1300
@@ -2011,7 +1815,6 @@ Wizna|22.38|53.20|1300
 Wola Jachowa|20.86|50.85|1300
 Wymiarki|15.08|51.51|1300
 Zwierzyń|15.57|52.83|1300|Zwierzyn
-Łajski|20.95|52.43|1300|Lajski
 Łubowo|16.39|53.59|1300|Lubowo
 Dalachów|18.58|51.08|1295|Dalachow
 Jastrząb|19.18|50.67|1295|Jastrzab
@@ -2020,22 +1823,13 @@ Skalbmierz|20.40|50.32|1291
 Młodzieszyn|20.20|52.30|1287|Mlodzieszyn
 Przodkowo|18.29|54.38|1286
 Pilchowo|14.48|53.50|1284
-Lisewo Malborskie|18.83|54.10|1280
-Zamarski|18.67|49.78|1279
 Łopuszno|20.25|50.95|1279|Lopuszno
 Głuszyca Górna|16.38|50.67|1278|Gluszyca Gorna
-Ostrowsko|20.10|49.48|1274
 Bobowo|18.56|53.88|1271
-Gronowo Górne|19.46|54.14|1270|Gronowo Gorne
-Łąka Prudnicka|17.53|50.31|1270|Laka Prudnicka
-Borzęta|19.98|49.86|1269|Borzeta
-Stare Babice|20.83|52.26|1268
-Zahutyń|22.23|49.53|1267|Zahutyn
 Modlnica|19.86|50.13|1265
 Ulhówek|23.80|50.45|1262|Ulhowek
 Cerkwica|15.11|54.01|1261
 Przeworno|17.17|50.69|1259
-Czapury|16.91|52.32|1256
 Żabia Wola|20.69|52.03|1256|Zabia Wola
 Porąbka Uszewska|20.69|49.94|1255|Porabka Uszewska
 Stara Kamienica|15.57|50.92|1253
@@ -2045,16 +1839,10 @@ Brojce|15.36|53.96|1248
 Włodowice|19.45|50.56|1248|Wlodowice
 Borucin|18.16|50.01|1247
 Domecko|17.86|50.62|1247
-Żurawiczki|22.50|50.01|1247|Zurawiczki
-Czarnochowice|20.07|50.00|1245
 Kamyk|19.03|50.90|1245
-Dębów|22.44|50.04|1244|Debow
 Pantalowice|22.44|49.95|1242
 Damnica|17.27|54.50|1240
-Malec|19.25|49.92|1239
 Gąsocin|20.71|52.74|1238|Gasocin
-Ponikiew|19.47|49.83|1237
-Zbytków|18.73|49.92|1236|Zbytkow
 Kołczygłowy|17.23|54.24|1233|Kolczyglowy
 Starcza|19.04|50.66|1232
 Brzączowice|20.04|49.87|1230|Brzaczowice
@@ -2069,8 +1857,6 @@ Dobroń|19.25|51.64|1210|Dobron
 Orchowo|18.02|52.51|1210
 Puńsk|23.18|54.25|1210|Punsk
 Adamówka|22.70|50.26|1205|Adamowka
-Elizówka|22.58|51.30|1204|Elizowka
-Wierzbna|22.60|50.03|1201
 Babica|21.87|49.93|1200
 Balice|19.79|50.09|1200
 Bojadła|15.81|51.95|1200|Bojadla
@@ -2079,7 +1865,6 @@ Brenno|16.21|51.92|1200
 Brzóza Stadnicka|22.28|50.20|1200|Brzoza Stadnicka
 Bytnica|15.17|52.15|1200
 Chrząstowice|18.07|50.67|1200|Chrzastowice
-Cielmice|19.02|50.09|1200
 Ciepłowody|16.91|50.67|1200|Cieplowody
 Cyców|23.14|51.30|1200|Cycow
 Czerwińsk Nad Wisłą|20.31|52.40|1200|Czerwinsk Nad Wisla
@@ -2089,63 +1874,46 @@ Dys|22.59|51.32|1200
 Galewice|18.26|51.34|1200
 Gródek|18.36|53.50|1200|Grodek
 Jadów|21.63|52.48|1200|Jadow
-Kolonia Opacz|20.90|52.18|1200
 Kup|17.88|50.81|1200
-Lewin Kłodzki|16.29|50.41|1200|Lewin Klodzki
 Lipce Reymontowskie|19.94|51.90|1200
 Lniano|18.21|53.53|1200
-Mirków|17.17|51.16|1200|Mirkow
-Nowe Lipiny|21.27|52.36|1200
 Nowe Warpno|14.29|53.72|1200
 Nowosielce-Gniewosz|22.07|49.57|1200
 Orońsko|20.99|51.31|1200|Oronsko
 Ostrowy|19.17|52.30|1200
-Otyń|15.71|51.85|1200|Otyn
 Pamiątkowo|16.68|52.55|1200|Pamiatkowo
-Pawlikowice|20.05|49.95|1200
-Piekary|19.80|50.02|1200
 Pławno|19.46|50.98|1200|Plawno
 Radowo Małe|15.45|53.67|1200|Radowo Male
 Rogóźno|22.37|50.07|1200|Rogozno
 Sadowne|21.85|52.64|1200
 Siedlec|16.00|52.14|1200
 Skorogoszcz|17.68|50.76|1200
-Sosnówka|15.72|50.82|1200|Sosnowka
 Stronie|19.67|49.83|1200
 Szlachta|18.11|53.77|1200
 Szreńsk|20.12|53.01|1200|Szrensk
-Wawrów|15.30|52.75|1200|Wawrow
 Wijewo|16.19|51.92|1200
 Wilczyn|18.16|52.49|1200
 Cynków|19.12|50.56|1198|Cynkow
 Wilczogóra|18.17|52.47|1198|Wilczogora
 Lubomino|20.24|54.07|1194
 Sarnaki|22.89|52.32|1194
-Bojszowy Nowe|19.05|50.05|1192
 Korbielów|19.35|49.57|1191|Korbielow
-Gruszów Wielki|21.03|50.19|1189|Gruszow Wielki
 Radzanowo|19.89|52.57|1186
 Wola Zabierzowska|20.33|50.07|1177
 Stanisławów Pierwszy|21.05|52.37|1176|Stanislawow Pierwszy
 Dziadowa Kłoda|17.71|51.24|1174|Dziadowa Kloda
 Raków|21.05|50.67|1174|Rakow
 Uście Gorlickie|21.14|49.52|1172|Uscie Gorlickie
-Zalesie|22.53|50.01|1171
 Sucha|20.95|51.62|1170
 Rusocice|19.61|50.00|1164
 Miasteczko Krajeńskie|17.00|53.10|1163|Miasteczko Krajenskie
-Dziećmorowice|16.35|50.77|1162|Dziecmorowice
 Stary Targ|19.17|53.92|1162
-Witanowice|19.53|49.92|1162
-Bażanowice|18.70|49.74|1161|Bazanowice
 Grabowo Kościerskie|18.15|54.17|1159|Grabowo Koscierskie
 Sanka|19.65|50.07|1159
 Tłuchowo|19.47|52.75|1159|Tluchowo
-Przecieszyn|19.17|49.98|1157
 Tereszpol|22.88|50.58|1157
 Księżomierz|21.99|50.91|1153|Ksiezomierz
 Bierzwnik|15.66|53.04|1152
-Rudziczka|18.76|50.04|1152
 Siedleczka|22.38|49.96|1152
 Brzeźnio|18.62|51.49|1150|Brzeznio
 Dubiecko|22.39|49.83|1150
@@ -2153,15 +1921,12 @@ Manasterz|22.35|49.94|1149
 Modlniczka|19.86|50.12|1149
 Księżpol|22.74|50.42|1145|Ksiezpol
 Śmiłowo|16.92|53.14|1145|Smilowo
-Sieradza|20.93|50.13|1143
 Purda|20.71|53.71|1140
 Gniazdów|19.11|50.60|1137|Gniazdow
 Pacanów|21.04|50.40|1137|Pacanow
 Łąg|18.07|53.83|1135|Lag
 Zakrzów|19.65|49.83|1133|Zakrzow
 Witonia|19.30|52.15|1130
-Bieniewice|20.56|52.18|1129
-Żabieniec|21.05|52.06|1126|Zabieniec
 Jedwabno|20.73|53.53|1125
 Krasocin|20.12|50.89|1123
 Jawornik Polski|22.29|49.89|1122
@@ -2170,20 +1935,16 @@ Horodło|24.04|50.89|1119|Horodlo
 Jodłówka-Wałki|21.13|50.05|1119|Jodlowka-Walki
 Olszanica|15.80|51.21|1118
 Słupiec|21.19|50.33|1118|Slupiec
-Wola Sernicka|22.68|51.45|1118
 Moszczanka|17.49|50.30|1116
 Piskorowice|22.53|50.24|1116
 Jagiełła|22.57|50.09|1114|Jagiella
 Miłoradz|18.92|54.01|1114|Miloradz
-Gnieżdżewo|18.38|54.75|1113|Gniezdzewo
 Czarna Dąbrówka|17.56|54.36|1112|Czarna Dabrowka
-Granica|20.80|52.13|1110
 Rymań|15.53|53.94|1110|Ryman
 Brańszczyk|21.59|52.63|1109|Branszczyk
 Jasieniec|20.94|51.82|1109
 Guzów|20.34|52.12|1108|Guzow
 Olszana|20.52|49.57|1107
-Nowe Grocholice|20.91|52.16|1106
 Milanów|22.89|51.70|1105|Milanow
 Lipie|18.80|51.01|1103
 Broniszewice|17.82|51.97|1102
@@ -2214,18 +1975,14 @@ Parysów|21.68|51.98|1100|Parysow
 Pawłów|21.12|50.96|1100|Pawlow
 Przedmieście Dubieckie|22.37|49.84|1100|Przedmiescie Dubieckie
 Przytoczno|22.27|51.62|1100
-Ratowice|17.27|51.03|1100
-Rozwadza|18.10|50.43|1100
 Rąbino|15.94|53.87|1100|Rabino
 Siemkowice|18.90|51.20|1100
 Skrzydlna|20.19|49.75|1100
-Stoszowice|16.74|50.60|1100
 Strachocina|22.09|49.61|1100
 Strzelce Wielkie|19.15|51.14|1100
 Szumowo|22.08|52.92|1100
 Wadowice Górne|21.30|50.26|1100|Wadowice Gorne
 Walichnowy|18.38|51.30|1100
-Winów|17.91|50.64|1100|Winow
 Wodzisław|20.19|50.52|1100|Wodzislaw
 Wojcieszków|22.32|51.77|1100|Wojcieszkow
 Węglówka|20.09|49.73|1100|Weglowka
@@ -2243,17 +2000,13 @@ Bełsznica|18.36|49.98|1095|Belsznica
 Rokitno Szlacheckie|19.43|50.43|1094
 Bębło|19.79|50.18|1092|Beblo
 Biskupice Radłowskie|20.86|50.12|1091|Biskupice Radlowskie
-Januszkowice|18.14|50.39|1091
 Zdziechowice Drugie|22.11|50.78|1091
 Czerwonka|20.90|53.92|1090
-Sieniawa Żarska|15.06|51.64|1090|Sieniawa Zarska
 Chlewiska|20.77|51.24|1089
 Łęki|21.66|49.81|1088|Leki
 Sosnowice|19.72|49.94|1087
 Słotowa|21.29|49.95|1087|Slotowa
-Lasek|19.98|49.51|1086
 Pobierowo|14.93|54.06|1084
-Kielanówka|21.93|50.03|1081|Kielanowka
 Wielgie|19.26|52.74|1081
 Lelkowo|20.22|54.32|1080
 Świekatowo|18.10|53.42|1077|Swiekatowo
@@ -2262,9 +2015,7 @@ Ruda-Huta|23.59|51.24|1076
 Górażdże|18.01|50.53|1073|Gorazdze
 Bierdzany|18.16|50.82|1072
 Gietrzwałd|20.24|53.75|1070|Gietrzwald
-Kortowo|20.46|53.76|1070
 Chyżne|19.67|49.43|1069|Chyzne
-Chłapowo|18.37|54.80|1069|Chlapowo
 Jastrzębia Góra|18.31|54.83|1068|Jastrzebia Gora
 Raszczyce|18.30|50.12|1068
 Pakosław|17.06|51.61|1061|Pakoslaw
@@ -2283,13 +2034,11 @@ Wierzbno|17.18|50.94|1047
 Dziewin|20.45|50.08|1044
 Komarów-Osada|23.48|50.63|1044|Komarow-Osada
 Dubienka|23.89|51.05|1042
-Raszowa|18.18|50.40|1041
 Wąwolnica|22.15|51.29|1041|Wawolnica
 Działoszyce|20.35|50.37|1040|Dzialoszyce
 Turze Pole|22.00|49.66|1040
 Laliki|19.01|49.53|1039
 Turobin|22.74|50.82|1036
-Krzyżowice|18.67|49.99|1035|Krzyzowice
 Giebułtów|19.88|50.15|1032|Giebultow
 Nowy Korczyn|20.81|50.30|1032
 Józefów nad Wisłą|21.83|51.04|1029|Jozefow nad Wisla
@@ -2301,15 +2050,12 @@ Kowala|21.07|51.33|1023
 Krzeczowice|22.46|49.99|1023
 Rudna Mała|21.96|50.10|1023|Rudna Mala
 Kozłów|20.02|50.48|1021|Kozlow
-Frydek|19.07|50.00|1019
 Parchowo|17.67|54.21|1019
 Hańsk|23.40|51.41|1017|Hansk
 Ostaszewo|18.95|54.21|1017
 Stanisław Górny|19.63|49.91|1017|Stanislaw Gorny
-Uciechów|16.68|50.75|1017|Uciechow
 Pierzchnica|20.75|50.70|1016
 Sieroszewice|17.97|51.63|1014
-Sulbiny Górne|21.63|51.87|1014|Sulbiny Gorne
 Bęczarka|19.87|49.88|1013|Beczarka
 Lecka|22.01|49.88|1013
 Bronów|18.92|49.88|1012|Bronow
@@ -2335,6 +2081,5 @@ Siennica Różana|23.32|51.00|1000|Siennica Rozana
 Strawczyn|20.42|50.94|1000
 Tarnawatka|23.40|50.53|1000
 Wilga|21.38|51.85|1000
-Zaleszany|21.89|50.65|1000
 Łapanów|20.29|49.87|1000|Lapanow
 ]==]

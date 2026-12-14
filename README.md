@@ -5,8 +5,8 @@ Transport Fever 3 script mod. When the headquarters town of your map has a Europ
 ## How it works
 
 1. The country is detected from the name of the headquarters town. If that name is unknown, the country in which most other towns of the map exist is used.
-2. The map is laid over the country like a miniature, anchored at the headquarters town.
-3. Each other town gets the most populous unused place (from the six nearest) at its position.
+2. The map is laid over the surroundings of the headquarters town like a miniature, about 120 km across (less in small countries), anchored at the headquarters town.
+3. Each other town gets the most populous unused place close to its position. The search radius grows from 12 km until a free place is found, so the names stay in the region. Districts of large cities are not used.
 
 50 European countries, places with at least 1,000 inhabitants. No other mod is required.
 
