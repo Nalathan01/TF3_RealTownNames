@@ -331,58 +331,66 @@ local function gatherTowns()
 	return towns
 end
 
-local function buildQuestion(s, town, key, newName)
-	if not loadModules() then
-		return
-	end
-	local cache = loadPools()
-	local found = regionen.candidates(newName, cache.raws)
-	local options = {}
-	local origin = "name"
-	if #found == 0 then
-		origin = "ort"
-		local towns = gatherTowns()
-		local extent = mapExtent(towns)
-		local project = regionen.projector(extent)
-		for _, t in ipairs(towns) do
-			if t.key == key then
-				local lon, lat = project(t.x, t.y)
-				found = { regionen.landAt(lon, lat) }
+local function capitalKey()
+	local ok, key = pcall(function()
+		local pl = api.engine.getComponent(api.engine.util.getPlayer(), ct().PLAYER)
+		if pl ~= nil and pl.headquarters ~= nil and pl.headquarters >= 0 then
+			local town = api.engine.system.streetConnectorSystem.getConstructionClosestTown(pl.headquarters)
+			if town ~= nil and town >= 0 and api.engine.getComponent(town, ct().TOWN) ~= nil then
+				return tostring(town), town
 			end
 		end
-	end
-	if #found == 1 then
-		options[1] = { land = found[1], mode = "karte", label = regionen.LAND_NAMES[found[1]] }
-		options[2] = { land = found[1], mode = "nur", label = "Nur " .. regionen.LAND_NAMES[found[1]] }
-		options[3] = { land = found[1], mode = "karte", big = true, label = "Nur Kreisstädte" }
-	else
-		for i, land in ipairs(found) do
-			if i <= 4 then
-				options[#options + 1] = { land = land, mode = "karte", label = regionen.LAND_NAMES[land] }
+		return nil
+	end)
+	if ok then return key end
+	return nil
+end
+
+local function capitalEntity()
+	local ok, town = pcall(function()
+		local pl = api.engine.getComponent(api.engine.util.getPlayer(), ct().PLAYER)
+		if pl ~= nil and pl.headquarters ~= nil and pl.headquarters >= 0 then
+			local t = api.engine.system.streetConnectorSystem.getConstructionClosestTown(pl.headquarters)
+			if t ~= nil and t >= 0 and api.engine.getComponent(t, ct().TOWN) ~= nil then
+				return t
 			end
 		end
+		return nil
+	end)
+	if ok then return town end
+	return nil
+end
+
+local function offerCapital(s)
+	local town = capitalEntity()
+	if town == nil then
+		return false
 	end
-	if #options == 0 then
-		say("Keine Region fuer " .. newName .. " ableitbar, keine Frage")
-		return
+	local key = tostring(town)
+	local name = nameOf(town)
+	if name == nil then
+		return false
 	end
-	local labels = {}
-	for _, o in ipairs(options) do
-		labels[#labels + 1] = o.mode .. ":" .. o.land
+	local token = key .. ":" .. name
+	if s.adapted ~= nil and s.adapted.token == token then
+		if s.question ~= nil then
+			s.question = nil
+			return true
+		end
+		return false
 	end
-	say("Frage fuer Stadt " .. key .. " (" .. newName .. "), Herkunft " .. origin .. ", Optionen " .. table.concat(labels, ", "))
-	s.question = { key = key, id = town, name = newName, options = options }
+	if s.question ~= nil and s.question.token == token then
+		return false
+	end
+	s.question = { key = key, id = town, name = name, token = token, dismissed = (s.dismissedToken == token) }
+	say("Hauptstadt " .. key .. " heisst " .. name .. ", Knopf angeboten (" .. (s.question.dismissed and "geschlossen" or "offen") .. ")")
+	return true
 end
 
 local function onUserRename(s, town, key, oldName, newName)
 	say("Spieler benennt Stadt " .. key .. " um: " .. tostring(oldName) .. " -> " .. newName)
 	s.fixed[key] = true
 	renameFollowers(town, oldName, newName)
-	if s.declined or s.regionStarted then
-		say("Keine neue Frage (declined " .. tostring(s.declined == true) .. ", gestartet " .. tostring(s.regionStarted == true) .. ")")
-		return
-	end
-	buildQuestion(s, town, key, newName)
 end
 
 local function detectRenames(s)
@@ -408,22 +416,7 @@ local function detectRenames(s)
 	return dirty
 end
 
-local function capitalKey()
-	local ok, key = pcall(function()
-		local pl = api.engine.getComponent(api.engine.util.getPlayer(), ct().PLAYER)
-		if pl ~= nil and pl.headquarters ~= nil and pl.headquarters >= 0 then
-			local town = api.engine.system.streetConnectorSystem.getConstructionClosestTown(pl.headquarters)
-			if town ~= nil and town >= 0 and api.engine.getComponent(town, ct().TOWN) ~= nil then
-				return tostring(town)
-			end
-		end
-		return nil
-	end)
-	if ok then return key end
-	return nil
-end
-
-local function startRegions(s, q, option)
+local function startRegions(s, q)
 	if not loadModules() then
 		error("Regionsmodule nicht ladbar")
 	end
@@ -447,35 +440,39 @@ local function startRegions(s, q, option)
 		end
 	end
 
-	local lon, lat, geoSource = regionen.anchorGeo(q.name, option.land)
-	say(string.format("Anker Stadt %s (%s) liegt bei lon %.2f lat %.2f (%s), Modus %s, Region %s", q.key, q.name, lon, lat, geoSource, option.mode, option.land))
-
-	local capKey = capitalKey()
-	local anchorKey = capKey or q.key
-	say("Anker Hauptstadt " .. tostring(capKey) .. ", Frage kam von Stadt " .. q.key .. ", genommen " .. anchorKey)
-	if anchorKey ~= q.key then
-		s.fixed[q.key] = true
-	end
-	local pools = cache.pools
-	local opts = { anchorKey = anchorKey, anchorLon = lon, anchorLat = lat, fixed = s.fixed }
-	if option.big then
-		pools = {}
-		for _, land in ipairs(regionen.LANDS) do
-			local merged = {}
-			local inBig = {}
-			local bigList = regionen.shuffled(cache.big[land] or {}, 11)
-			for _, n in ipairs(bigList) do merged[#merged + 1] = n inBig[n] = true end
-			local fill = {}
-			for _, n in ipairs(cache.pools[land] or {}) do if not inBig[n] then fill[#fill + 1] = n end end
-			for _, n in ipairs(regionen.shuffled(fill, 12)) do merged[#merged + 1] = n end
-			pools[land] = merged
+	local land = nil
+	local found = regionen.candidates(q.name, cache.raws)
+	if #found > 0 then
+		land = found[1]
+		say("Region aus Namen " .. q.name .. ": " .. table.concat(found, ",") .. ", genommen " .. land)
+	else
+		local extentFor = mapExtent(towns)
+		local project = regionen.projector(extentFor)
+		for _, t in ipairs(towns) do
+			if t.key == q.key then
+				local lon0, lat0 = project(t.x, t.y)
+				land = regionen.landAt(lon0, lat0)
+			end
 		end
-		opts.ordered = true
-		say("Modus Kreisstaedte: je Land zuerst die Staedteliste, danach Auffuellen aus der Namensliste")
+		say("Region aus Lage der Hauptstadt: " .. tostring(land))
 	end
-	if option.mode == "nur" then
-		opts.single = option.land
+	if land == nil then
+		error("keine Region fuer " .. q.name)
 	end
+	local lon, lat, geoSource = regionen.anchorGeo(q.name, land)
+	say(string.format("Anker Hauptstadt %s (%s) liegt bei lon %.2f lat %.2f (%s), Region %s", q.key, q.name, lon, lat, geoSource, land))
+
+	local pools = {}
+	for _, l in ipairs(regionen.LANDS) do
+		local merged = {}
+		local inBig = {}
+		for _, n in ipairs(regionen.shuffled(cache.big[l] or {}, 11)) do merged[#merged + 1] = n inBig[n] = true end
+		local fill = {}
+		for _, n in ipairs(cache.pools[l] or {}) do if not inBig[n] then fill[#fill + 1] = n end end
+		for _, n in ipairs(regionen.shuffled(fill, 12)) do merged[#merged + 1] = n end
+		pools[l] = merged
+	end
+	local opts = { anchorKey = q.key, anchorLon = lon, anchorLat = lat, fixed = s.fixed, ordered = true, single = land }
 	local plan, info = regionen.plan(towns, extent, pools, excluded, 1926, opts)
 	local perLand = {}
 	for _, land in ipairs(regionen.LANDS) do
@@ -484,6 +481,7 @@ local function startRegions(s, q, option)
 	say("Plan: " .. tostring(#plan) .. " Namen, je Land " .. table.concat(perLand, " ") .. ", Reserve " .. tostring(info.shortages))
 	s.regional = { plan = plan, nextIndex = 1 }
 	s.regionStarted = true
+	s.adapted = { token = q.token }
 end
 
 local function processAnswer(s)
@@ -497,14 +495,16 @@ local function processAnswer(s)
 		say("Antwort ohne offene Frage ignoriert")
 		return true
 	end
-	s.question = nil
-	if choice < 1 or q.options[choice] == nil then
-		s.declined = true
-		say("Antwort Nein, keine weitere Frage")
+	if choice < 1 then
+		s.dismissedToken = q.token
+		q.dismissed = true
+		s.question = q
+		say("Fenster geschlossen, nicht erneut fragen fuer " .. tostring(q.token))
 		return true
 	end
-	say("Antwort Ja: Option " .. tostring(choice) .. " " .. q.options[choice].mode .. ":" .. q.options[choice].land)
-	local ok, err = pcall(startRegions, s, q, q.options[choice])
+	s.question = nil
+	say("Antwort Ja: Staedtenamen an Hauptstadt " .. q.name .. " anpassen")
+	local ok, err = pcall(startRegions, s, q)
 	if not ok then
 		say("Fehler Regionsplan: " .. tostring(err))
 	end
@@ -647,6 +647,12 @@ local function scan(state)
 			changed = true
 		end
 		if processAnswer(s) then
+			changed = true
+		end
+		local okO, resO = pcall(offerCapital, s)
+		if not okO then
+			say("Fehler Hauptstadt: " .. tostring(resO))
+		elseif resO then
 			changed = true
 		end
 		local okH, resH = pcall(syncHeadquarters, s)

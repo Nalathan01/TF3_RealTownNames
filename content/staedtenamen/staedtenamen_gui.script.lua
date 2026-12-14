@@ -28,7 +28,7 @@ local function readQuestion()
 		if ok and type(result) == "table" then
 			if result.question ~= nil and not shownLogged then
 				shownLogged = true
-				guiLog("Frage im Fenster gelesen, " .. tostring(#(result.question.options or {})) .. " Optionen")
+				guiLog("Frage im Fenster gelesen")
 			end
 			return { question = result.question }
 		end
@@ -51,36 +51,21 @@ local function answer(choice)
 	closeWindow()
 end
 
+local answered = false
+
 QuestionWindow = react.RegisterWrapperRecipe("NalathanStaedtenamenWindow", builtin.Window, function(_params)
 	local status = engine_react_util.useStepState(readQuestion)
 	local q = status:old().question
 
 	local rows = {}
-	if q ~= nil and q.options ~= nil then
-		rows[#rows + 1] = builtin.TextView{
-			meta = { class = "font-scale-body" },
-			text = string.format(_("STAEDTE_FRAGE"), tostring(q.name)),
-		}
-		local buttons = {}
-		for index, option in ipairs(q.options) do
-			buttons[#buttons + 1] = builtin.Button{
-				meta = { class = "primary" },
-				content = builtin.TextView{ meta = { class = "font-scale-body" }, text = tostring(option.label) },
-				onClick = function()
-					answer(index)
-				end,
-			}
-		end
-		buttons[#buttons + 1] = builtin.Button{
-			meta = { class = "secondary" },
-			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_NEIN") },
+	if q ~= nil then
+		rows[#rows + 1] = builtin.Button{
+			meta = { class = "primary" },
+			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_KNOPF") },
 			onClick = function()
-				answer(0)
+				answered = true
+				answer(1)
 			end,
-		}
-		rows[#rows + 1] = builtin.BoxLayout{
-			orientation = builtin.type.Orientation.Horizontal,
-			children = buttons,
 		}
 	end
 
@@ -92,7 +77,13 @@ QuestionWindow = react.RegisterWrapperRecipe("NalathanStaedtenamenWindow", built
 		initialY = 0.2,
 		alwaysOnTop = true,
 		id = "nalathanStaedtenamenWindow",
-		onClose = closeWindow,
+		onClose = function()
+			if not answered then
+				answered = true
+				pcall(sendAnswer, 0)
+			end
+			closeWindow()
+		end,
 		content = builtin.BoxLayout{
 			orientation = builtin.type.Orientation.Vertical,
 			children = rows,
@@ -103,6 +94,7 @@ end)
 local function openWindow()
 	local windowApi = game_react_globals.getDefaultWindowApi()
 	if windowApi then
+		answered = false
 		windowApi.removeAllWindows(QuestionWindow)
 		windowApi.addSingletonWindow(QuestionWindow, {})
 	end
@@ -113,11 +105,13 @@ local StaedtenamenPlugin = react.RegisterPluginRecipe(main_mod_button_area.MainM
 	local q = status:old().question
 
 	local children = {}
-	if q ~= nil and q.options ~= nil then
-		local token = tostring(q.key) .. ":" .. tostring(q.name)
+	if q ~= nil then
+		local token = tostring(q.token)
 		if shownFor ~= token then
 			shownFor = token
-			pcall(openWindow)
+			if not q.dismissed then
+				pcall(openWindow)
+			end
 		end
 		children[#children + 1] = builtin.Button{
 			meta = { tooltip = _("STAEDTE_TITEL") },
