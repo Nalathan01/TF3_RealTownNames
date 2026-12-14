@@ -7,6 +7,8 @@ function data()
 
 	a("Window#nalathanStaedtenamenWindow", {
 		minSize = { 460, -1 },
+		anchorPoint = { 0.5, 0.5 },
+		gravity = { 0.5, 0.5 },
 	})
 
 	a("Window#nalathanStaedtenamenWindow Window::Content", {
