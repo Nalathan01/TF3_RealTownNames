@@ -20,9 +20,8 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "4.2.0"
+local VERSION = "4.3.0"
 local GRACE_TICKS = 300
-local WATCH_EVERY = 5
 local currentTick = 0
 local announced = false
 local firstScanDone = false
@@ -124,6 +123,8 @@ local function rename(entity, name, retried)
 		shared.set[tostring(entity)] = expected
 		shared.setTick = shared.setTick or {}
 		shared.setTick[tostring(entity)] = currentTick
+		shared.watch = shared.watch or {}
+		shared.watch[tostring(entity)] = expected
 	end
 	pending[#pending + 1] = { entity = entity, name = name, expected = expected, checks = 0, retried = retried }
 	say("Umbenennen gesendet " .. tostring(entity) .. " -> " .. name)
@@ -539,6 +540,8 @@ local function detectRenames(s)
 	return dirty
 end
 
+local waitLogged = {}
+
 local function followedAlias(s, prev, now)
 	for old, new in pairs(s.alias or {}) do
 		if replaceName(prev, old, new) == now then
@@ -694,14 +697,29 @@ local function watchNames(s)
 			if now ~= nil and prev ~= now then
 				local mine = sameName(now, s.set[key])
 				local recent = s.setTick[key] ~= nil and currentTick - s.setTick[key] >= 0 and currentTick - s.setTick[key] < GRACE_TICKS
-				if prev ~= nil and not mine and not recent and not followedAlias(s, prev, now) then
+				if mine then
+					s.watch[key] = now
+					dirty = true
+				elseif prev == nil then
+					s.watch[key] = now
+					dirty = true
+				elseif recent then
+					if not waitLogged[key] then
+						waitLogged[key] = true
+						say("Namensaenderung " .. key .. ": " .. prev .. " -> " .. now .. ", kurz nach eigener Umbenennung, wird spaeter geprueft")
+					end
+				elseif followedAlias(s, prev, now) then
+					say("Namensaenderung " .. key .. ": " .. prev .. " -> " .. now .. ", folgt einer Stadtumbenennung")
+					s.watch[key] = now
+					dirty = true
+				else
 					s.manual[key] = true
 					say("Spieler benennt " .. key .. " selbst um: " .. prev .. " -> " .. now .. ", Name bleibt geschuetzt")
 					local okP, errP = pcall(prefixRename, s, key, prev, now)
 					if not okP then say("Fehler Namensteil: " .. tostring(errP)) end
+					s.watch[key] = now
+					dirty = true
 				end
-				s.watch[key] = now
-				dirty = true
 			end
 		end
 	end
@@ -949,7 +967,6 @@ local function translateName(name, alias, current)
 	return nil
 end
 
-local scanCount = 0
 local lineMiss = {}
 local lineMissSig = nil
 
@@ -1052,14 +1069,11 @@ local function scan(state)
 		elseif resD then
 			changed = true
 		end
-		scanCount = scanCount + 1
-		if scanCount % WATCH_EVERY == 1 or s.answer ~= nil then
-			local okW, resW = pcall(watchNames, s)
-			if not okW then
-				say("Fehler Namensschutz: " .. tostring(resW))
-			elseif resW then
-				changed = true
-			end
+		local okW, resW = pcall(watchNames, s)
+		if not okW then
+			say("Fehler Namensschutz: " .. tostring(resW))
+		elseif resW then
+			changed = true
 		end
 		if processAnswer(s) then
 			changed = true
