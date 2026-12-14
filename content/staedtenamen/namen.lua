@@ -20,7 +20,7 @@ end
 local function raw(cc)
 	local ok, s = pcall(require, BASE .. cc .. ".lua")
 	if ok and type(s) == "string" then
-		return "\n" .. s
+		return "\n" .. string.gsub(s, "\r", "")
 	end
 	return nil
 end
