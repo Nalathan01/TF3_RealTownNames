@@ -58,6 +58,7 @@ local pending = {}
 local SUFFIX = " Station"
 local retryCount = 0
 local lastExpected = {}
+local shared = nil
 
 local function rename(entity, name, retried)
 	api.cmd.sendCommand(api.cmd.makeEntitySetNameCmd(entity, name))
@@ -66,6 +67,10 @@ local function rename(entity, name, retried)
 		expected = name .. SUFFIX
 	end
 	lastExpected[entity] = expected
+	if shared ~= nil then
+		shared.set = shared.set or {}
+		shared.set[tostring(entity)] = expected
+	end
 	pending[#pending + 1] = { entity = entity, name = name, expected = expected, checks = 0, retried = retried }
 	say("Umbenennen gesendet " .. tostring(entity) .. " -> " .. name)
 end
@@ -395,20 +400,23 @@ end
 
 local function detectRenames(s)
 	local dirty = false
+	s.known = s.known or {}
+	s.set = s.set or {}
 	for _, town in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
 		local key = tostring(town)
 		local now = nameOf(town)
 		if now ~= nil then
-			local prev = knownNames[key]
+			local prev = s.known[key]
 			if prev == nil then
-				knownNames[key] = now
+				s.known[key] = now
+				dirty = true
 			elseif prev ~= now then
-				knownNames[key] = now
-				if lastExpected[town] == now then
+				s.known[key] = now
+				dirty = true
+				if s.set[key] == now or lastExpected[town] == now then
 					say("Stadt " .. key .. ": eigene Umbenennung bestaetigt " .. now)
 				else
 					onUserRename(s, town, key, prev, now)
-					dirty = true
 				end
 			end
 		end
@@ -592,8 +600,9 @@ local function scan(state)
 		announced = true
 		say("version " .. VERSION .. " running")
 	end
-	verifyPending()
 	local s = state:get() or {}
+	shared = s
+	verifyPending()
 	s.towns = s.towns or {}
 	s.handled = s.handled or {}
 	s.fixed = s.fixed or {}
