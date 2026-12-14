@@ -18,7 +18,7 @@ function M.countries()
 end
 
 local function raw(cc)
-	local ok, s = pcall(require, BASE .. cc .. ".lua")
+	local ok, s = pcall(require, BASE .. string.lower(cc) .. ".lua")
 	if ok and type(s) == "string" then
 		return "\n" .. string.gsub(s, "\r", "")
 	end
