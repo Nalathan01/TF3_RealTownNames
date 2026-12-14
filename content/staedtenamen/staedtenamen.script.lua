@@ -60,6 +60,14 @@ local retryCount = 0
 local lastExpected = {}
 local shared = nil
 
+local function addAlias(old, new)
+	if shared == nil or old == nil or new == nil or old == new or string.len(old) < 3 then
+		return
+	end
+	shared.alias = shared.alias or {}
+	shared.alias[old] = new
+end
+
 local function rename(entity, name, retried)
 	api.cmd.sendCommand(api.cmd.makeEntitySetNameCmd(entity, name))
 	local expected = name
@@ -395,6 +403,7 @@ end
 local function onUserRename(s, town, key, oldName, newName)
 	say("Spieler benennt Stadt " .. key .. " um: " .. tostring(oldName) .. " -> " .. newName)
 	s.fixed[key] = true
+	addAlias(oldName, newName)
 	renameFollowers(town, oldName, newName)
 end
 
@@ -540,6 +549,7 @@ local function applyRegions(s)
 				say("Region " .. entry.key .. ": heisst schon " .. entry.name)
 			else
 				say(string.format("Region %s %s lon %.2f lat %.2f: %s -> %s", entry.land, entry.key, entry.lon, entry.lat, tostring(current), entry.name))
+				addAlias(current, entry.name)
 				rename(town, entry.name)
 				renameFollowers(town, current, entry.name)
 			end
@@ -589,6 +599,125 @@ local function syncHeadquarters(s)
 					s.hqDone[key] = true
 					changed = true
 				end
+			end
+		end
+	end
+	return changed
+end
+
+local function editDistance(a, b)
+	local la, lb = #a, #b
+	if math.abs(la - lb) > 2 then return 3 end
+	local prev = {}
+	for j = 0, lb do prev[j] = j end
+	for i = 1, la do
+		local cur = { [0] = i }
+		for j = 1, lb do
+			local cost = (string.byte(a, i) == string.byte(b, j)) and 0 or 1
+			cur[j] = math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost)
+		end
+		prev = cur
+	end
+	return prev[lb]
+end
+
+local function loadAliases(s)
+	s.alias = s.alias or {}
+	if not s.aliasSeeded then
+		local ok, seed = pcall(require, "nalathan_staedtenamen::/staedtenamen/alias_seed.lua")
+		if ok and type(seed) == "table" then
+			for old, new in pairs(seed) do
+				if s.alias[old] == nil then s.alias[old] = new end
+			end
+		end
+		s.aliasSeeded = true
+	end
+	return s.alias
+end
+
+local function translateSegment(segment, alias, current)
+	local words = {}
+	for w in string.gmatch(segment, "%S+") do words[#words + 1] = w end
+	for n = math.min(3, #words), 1, -1 do
+		for i = 1, #words - n + 1 do
+			local cand = table.concat(words, " ", i, i + n - 1)
+			if not current[cand] then
+				local target = alias[cand]
+				if target == nil and string.len(cand) >= 6 then
+					local best, bestD, unique = nil, 3, true
+					for old, new in pairs(alias) do
+						local d = editDistance(cand, old)
+						if d <= 2 and d < bestD then best, bestD, unique = new, d, true
+						elseif d <= 2 and d == bestD and new ~= best then unique = false end
+					end
+					if unique then target = best end
+				end
+				if target ~= nil and target ~= cand then
+					local out = {}
+					for k = 1, i - 1 do out[#out + 1] = words[k] end
+					out[#out + 1] = target
+					for k = i + n, #words do out[#out + 1] = words[k] end
+					return table.concat(out, " ")
+				end
+			end
+		end
+	end
+	return nil
+end
+
+local function translateName(name, alias, current)
+	local seps = { " <-> ", " - " }
+	local parts, seplist = { name }, {}
+	for _, sep in ipairs(seps) do
+		local nextParts, nextSeps = {}, {}
+		for idx, part in ipairs(parts) do
+			local start = 1
+			while true do
+				local from, to = string.find(part, sep, start, true)
+				if from == nil then break end
+				nextParts[#nextParts + 1] = string.sub(part, start, from - 1)
+				nextSeps[#nextSeps + 1] = sep
+				start = to + 1
+			end
+			nextParts[#nextParts + 1] = string.sub(part, start)
+			nextSeps[#nextSeps + 1] = (idx < #parts) and (seplist[idx] or "") or ""
+		end
+		parts, seplist = nextParts, nextSeps
+	end
+	local changed = false
+	local out = {}
+	for i, part in ipairs(parts) do
+		local t = translateSegment(part, alias, current)
+		if t ~= nil then changed = true part = t end
+		out[#out + 1] = part
+		if i < #parts then out[#out + 1] = seplist[i] or " - " end
+	end
+	if changed then return table.concat(out) end
+	return nil
+end
+
+local function syncLines(s)
+	local alias = loadAliases(s)
+	if next(alias) == nil then return false end
+	local okLn, lines = pcall(api.engine.system.lineSystem.getLines)
+	if not okLn or lines == nil then return false end
+	local current = {}
+	for _, t in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
+		local n = nameOf(t)
+		if n ~= nil then current[n] = true end
+	end
+	s.lineDone = s.lineDone or {}
+	local changed = false
+	for _, line in ipairs(lines) do
+		local name = nameOf(line)
+		if name ~= nil then
+			local new = translateName(name, alias, current)
+			local key = tostring(line)
+			if new ~= nil and new ~= name and s.lineDone[key] ~= new then
+				say("Linie " .. key .. ": " .. name .. " -> " .. new)
+				rename(line, new)
+				s.lineDone[key] = new
+				changed = true
 			end
 		end
 	end
@@ -662,6 +791,12 @@ local function scan(state)
 		if not okO then
 			say("Fehler Hauptstadt: " .. tostring(resO))
 		elseif resO then
+			changed = true
+		end
+		local okL, resL = pcall(syncLines, s)
+		if not okL then
+			say("Fehler Linien: " .. tostring(resL))
+		elseif resL then
 			changed = true
 		end
 		local okH, resH = pcall(syncHeadquarters, s)
