@@ -169,8 +169,6 @@ local function renameFollowers(town, oldName, newName)
 		local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
 		if comp ~= nil and string.find(string.lower(tostring(comp.fileName)), "landmarks/hq/", 1, true) ~= nil then
 			local okT, closest = pcall(api.engine.system.streetConnectorSystem.getConstructionClosestTown, con)
-			local conName = nameOf(con)
-			say("Hauptquartier " .. tostring(con) .. " naechste Stadt " .. tostring(okT and closest or nil) .. " Name " .. tostring(conName))
 			if okT and closest == town then add(con) end
 		end
 	end
@@ -508,27 +506,44 @@ local function applyRegions(s)
 	return true
 end
 
+local hqSeen = {}
+local HQ_SUFFIX = " Hauptquartier"
+
 local function syncHeadquarters(s)
 	s.hqDone = s.hqDone or {}
 	local changed = false
-	local names = {}
-	for _, t in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
-		local n = nameOf(t)
-		if n ~= nil then names[n] = true end
-	end
 	for _, con in ipairs(api.engine.getEntitiesWithComponent(ct().CONSTRUCTION)) do
 		local key = tostring(con)
-		local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
-		if comp ~= nil and not s.hqDone[key] and string.find(string.lower(tostring(comp.fileName)), "landmarks/hq/", 1, true) ~= nil then
-			local okT, town = pcall(api.engine.system.streetConnectorSystem.getConstructionClosestTown, con)
-			local hqName = nameOf(con)
-			local townName = okT and town ~= nil and town ~= -1 and nameOf(town) or nil
-			say("Hauptquartier " .. key .. " Name " .. tostring(hqName) .. " naechste Stadt " .. tostring(townName))
-			if townName ~= nil and hqName ~= nil and hqName ~= townName and string.find(hqName, townName, 1, true) == nil and not names[hqName] and string.find(hqName, " ", 1, true) == nil then
-				rename(con, townName)
+		if not hqSeen[key] then
+			local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
+			if comp ~= nil and string.find(string.lower(tostring(comp.fileName)), "landmarks/hq/", 1, true) ~= nil then
+				local okT, town = pcall(api.engine.system.streetConnectorSystem.getConstructionClosestTown, con)
+				local hqName = nameOf(con)
+				local townName = okT and town ~= nil and town ~= -1 and nameOf(town) or nil
+				local decision
+				if hqName == nil or townName == nil then
+					decision = "nicht lesbar"
+				else
+					local first = nil
+					if string.sub(hqName, -string.len(HQ_SUFFIX)) == HQ_SUFFIX then
+						first = string.sub(hqName, 1, string.len(hqName) - string.len(HQ_SUFFIX))
+					end
+					if first == nil then
+						decision = "uebersprungen, Name endet nicht auf" .. HQ_SUFFIX
+					elseif first == townName then
+						decision = "uebersprungen, Name stimmt schon"
+					else
+						decision = "umbenannt, " .. first .. " ist nicht der aktuelle Stadtname"
+						rename(con, townName .. HQ_SUFFIX)
+					end
+				end
+				say("Hauptquartier " .. key .. " Name " .. tostring(hqName) .. " naechste Stadt " .. tostring(townName) .. ": " .. decision)
+				hqSeen[key] = true
+				if not s.hqDone[key] then
+					s.hqDone[key] = true
+					changed = true
+				end
 			end
-			s.hqDone[key] = true
-			changed = true
 		end
 	end
 	return changed
