@@ -113,13 +113,6 @@ local StaedtenamenPlugin = react.RegisterPluginRecipe(main_mod_button_area.MainM
 				pcall(openWindow)
 			end
 		end
-		children[#children + 1] = builtin.Button{
-			meta = { tooltip = _("STAEDTE_TITEL") },
-			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_TITEL") },
-			onClick = function()
-				pcall(openWindow)
-			end,
-		}
 	else
 		shownFor = nil
 	end
