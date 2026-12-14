@@ -89,7 +89,7 @@ local function checkOne(p)
 		say("ueberholt " .. tostring(p.entity) .. ": " .. p.expected .. " wurde danach erneut umbenannt, ist " .. tostring(now))
 		return
 	end
-	say("geprueft " .. tostring(p.entity) .. ": soll " .. p.expected .. ", ist " .. tostring(now) .. " -> " .. tostring(now == p.expected) .. ", Wiederholung " .. tostring(p.retried == true) .. ", Wiederholungen gesamt " .. tostring(retryCount))
+	if now ~= p.expected then say("geprueft " .. tostring(p.entity) .. ": soll " .. p.expected .. ", ist " .. tostring(now) .. " -> false, Wiederholung " .. tostring(p.retried == true) .. ", Wiederholungen gesamt " .. tostring(retryCount)) end
 	if now ~= p.expected and not p.retried then
 		local okSt, stem = pcall(api.engine.util.getEntityNameStem, p.entity)
 		say("Stamm " .. tostring(p.entity) .. ": " .. tostring(okSt and stem or nil))
@@ -141,37 +141,49 @@ local function replaceName(text, old, new)
 	end
 end
 
-local function renameFollowers(town, oldName, newName)
-	if oldName == nil or string.len(oldName) < 3 or oldName == newName then
-		return
+local function renameBulk(changes)
+	local valid = {}
+	for _, c in ipairs(changes) do
+		if c.old ~= nil and string.len(c.old) >= 3 and c.old ~= c.new then
+			valid[#valid + 1] = c
+		end
+	end
+	if #valid == 0 then
+		return 0
 	end
 	local targets = {}
-	local function add(entity)
+	local function add(entity, idx)
 		if entity ~= nil then
-			targets[entity] = true
+			targets[entity] = targets[entity] or {}
+			targets[entity][idx] = true
 		end
+	end
+	local byTown = {}
+	for i, c in ipairs(valid) do
+		byTown[c.town] = byTown[c.town] or {}
+		byTown[c.town][#byTown[c.town] + 1] = i
 	end
 
 	local okSt, stationMap = pcall(api.engine.system.stationSystem.getTown2StationsMap)
-	if okSt and stationMap ~= nil and stationMap[town] ~= nil then
-		for _, station in ipairs(stationMap[town]) do
-			add(station)
+	for i, c in ipairs(valid) do
+		if okSt and stationMap ~= nil and stationMap[c.town] ~= nil then
+			for _, station in ipairs(stationMap[c.town]) do
+				add(station, i)
+			end
 		end
-	end
-
-	local okCo, constructions = pcall(api.engine.system.streetConnectorSystem.getTownClosestConstructions, town)
-	if okCo and constructions ~= nil then
-		for _, con in ipairs(constructions) do
-			local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
-			if comp ~= nil then
-				local conName = nameOf(con)
-				if conName ~= nil and string.find(conName, oldName, 1, true) ~= nil then
-					say("Bauwerk im Umfeld " .. tostring(con) .. " " .. tostring(comp.fileName) .. " heisst " .. conName)
-					add(con)
-				end
-				for _, list in ipairs({ comp.industries or {}, comp.depots or {}, comp.stations or {} }) do
-					for _, entity in ipairs(list) do
-						add(entity)
+		local okCo, constructions = pcall(api.engine.system.streetConnectorSystem.getTownClosestConstructions, c.town)
+		if okCo and constructions ~= nil then
+			for _, con in ipairs(constructions) do
+				local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
+				if comp ~= nil then
+					local conName = nameOf(con)
+					if conName ~= nil and string.find(conName, c.old, 1, true) ~= nil then
+						add(con, i)
+					end
+					for _, list in ipairs({ comp.industries or {}, comp.depots or {}, comp.stations or {} }) do
+						for _, entity in ipairs(list) do
+							add(entity, i)
+						end
 					end
 				end
 			end
@@ -182,29 +194,50 @@ local function renameFollowers(town, oldName, newName)
 		local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
 		if comp ~= nil and string.find(string.lower(tostring(comp.fileName)), "landmarks/hq/", 1, true) ~= nil then
 			local okT, closest = pcall(api.engine.system.streetConnectorSystem.getConstructionClosestTown, con)
-			if okT and closest == town then add(con) end
+			if okT and byTown[closest] ~= nil then
+				for _, i in ipairs(byTown[closest]) do add(con, i) end
+			end
 		end
 	end
 
 	local okLn, lines = pcall(api.engine.system.lineSystem.getLines)
 	if okLn and lines ~= nil then
 		for _, line in ipairs(lines) do
-			add(line)
+			for i = 1, #valid do add(line, i) end
 		end
 	else
 		say("Linien nicht lesbar: " .. tostring(lines))
 	end
 
-	for entity in pairs(targets) do
+	local sent = 0
+	local ordered = {}
+	for entity in pairs(targets) do ordered[#ordered + 1] = entity end
+	table.sort(ordered, function(a, b) return a < b end)
+	for _, entity in ipairs(ordered) do
 		local current = nameOf(entity)
 		if current ~= nil then
-			local changed = replaceName(current, oldName, newName)
-			if changed ~= nil and changed ~= current then
-				say("Umfeld " .. tostring(entity) .. ": " .. current .. " -> " .. changed)
-				rename(entity, changed)
+			local name = current
+			local idxs = {}
+			for i in pairs(targets[entity]) do idxs[#idxs + 1] = i end
+			table.sort(idxs)
+			for _, i in ipairs(idxs) do
+				local changed = replaceName(name, valid[i].old, valid[i].new)
+				if changed ~= nil then
+					name = changed
+				end
+			end
+			if name ~= current then
+				rename(entity, name)
+				sent = sent + 1
 			end
 		end
 	end
+	say("Folgenamen gebuendelt: " .. tostring(#valid) .. " Staedte, " .. tostring(sent) .. " Umbenennungen")
+	return sent
+end
+
+local function renameFollowers(town, oldName, newName)
+	renameBulk({ { town = town, old = oldName, new = newName } })
 end
 
 local function findOtherTown(town, name)
@@ -533,8 +566,8 @@ local function applyRegions(s)
 	if r == nil or r.failed or r.plan == nil or r.nextIndex > #r.plan then
 		return false
 	end
-	local last = math.min(r.nextIndex + REGION_BATCH - 1, #r.plan)
-	for i = r.nextIndex, last do
+	local changes = {}
+	for i = r.nextIndex, #r.plan do
 		local entry = r.plan[i]
 		local town = entry.id
 		if api.engine.getComponent(town, ct().TOWN) == nil then
@@ -551,14 +584,14 @@ local function applyRegions(s)
 				say(string.format("Region %s %s lon %.2f lat %.2f: %s -> %s", entry.land, entry.key, entry.lon, entry.lat, tostring(current), entry.name))
 				addAlias(current, entry.name)
 				rename(town, entry.name)
-				renameFollowers(town, current, entry.name)
+				changes[#changes + 1] = { town = town, old = current, new = entry.name }
 			end
 		end
 	end
-	r.nextIndex = last + 1
-	if r.nextIndex > #r.plan then
-		say("Regionsnamen fertig: " .. tostring(#r.plan) .. " Staedte")
-	end
+	r.nextIndex = #r.plan + 1
+	local ok, err = pcall(renameBulk, changes)
+	if not ok then say("Fehler Folgenamen: " .. tostring(err)) end
+	say("Regionsnamen fertig: " .. tostring(#r.plan) .. " Staedte")
 	return true
 end
 
@@ -696,22 +729,35 @@ local function translateName(name, alias, current)
 	return nil
 end
 
+local lineMiss = {}
+local lineMissSig = nil
+
 local function syncLines(s)
 	local alias = loadAliases(s)
 	if next(alias) == nil then return false end
 	local okLn, lines = pcall(api.engine.system.lineSystem.getLines)
 	if not okLn or lines == nil then return false end
+	local aliasCount = 0
+	for _ in pairs(alias) do aliasCount = aliasCount + 1 end
 	local current = {}
+	local townNames = {}
 	for _, t in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
 		local n = nameOf(t)
-		if n ~= nil then current[n] = true end
+		if n ~= nil then current[n] = true townNames[#townNames + 1] = n end
+	end
+	table.sort(townNames)
+	local sig = tostring(aliasCount) .. "|" .. table.concat(townNames, ",")
+	if lineMissSig ~= sig then
+		lineMissSig = sig
+		lineMiss = {}
 	end
 	s.lineDone = s.lineDone or {}
 	local changed = false
 	for _, line in ipairs(lines) do
 		local name = nameOf(line)
-		if name ~= nil then
+		if name ~= nil and not lineMiss[name] then
 			local new = translateName(name, alias, current)
+			if new == nil or new == name then lineMiss[name] = true end
 			local key = tostring(line)
 			if new ~= nil and new ~= name and s.lineDone[key] ~= new then
 				say("Linie " .. key .. ": " .. name .. " -> " .. new)
