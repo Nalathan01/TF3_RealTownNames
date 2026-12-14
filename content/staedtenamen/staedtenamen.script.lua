@@ -286,8 +286,16 @@ local function mapExtent(towns)
 	}
 	local okT, terrain = pcall(api.engine.getComponent, api.engine.util.getWorld(), ct().TERRAIN)
 	if okT and terrain ~= nil and terrain.size ~= nil and terrain.baseResolution ~= nil then
-		local w = terrain.size.x * terrain.baseResolution.x
-		local h = terrain.size.y * terrain.baseResolution.y
+		local w0 = terrain.size.x * terrain.baseResolution.x
+		local h0 = terrain.size.y * terrain.baseResolution.y
+		local w, h = w0, h0
+		for _, scale in ipairs({ 1, 64 }) do
+			w, h = w0 * scale, h0 * scale
+			if minX >= -w / 2 and maxX <= w / 2 and minY >= -h / 2 and maxY <= h / 2 then
+				say("Terrain Faktor " .. tostring(scale) .. " passt zu den Staedten")
+				break
+			end
+		end
 		say("Terrain size " .. tostring(terrain.size.x) .. "x" .. tostring(terrain.size.y) .. " res " .. tostring(terrain.baseResolution.x) .. "/" .. tostring(terrain.baseResolution.y) .. " -> " .. tostring(w) .. "x" .. tostring(h))
 		if w > 0 and h > 0 and minX >= -w / 2 and maxX <= w / 2 and minY >= -h / 2 and maxY <= h / 2 then
 			return { cx = 0, cy = 0, w = w, h = h }, "terrain"
@@ -402,6 +410,9 @@ local function detectRenames(s)
 end
 
 local function startRegions(s, q, option)
+	if not loadModules() then
+		error("Regionsmodule nicht ladbar")
+	end
 	local towns = gatherTowns()
 	if #towns == 0 then
 		say("Keine Staedte mit Position, Regionsnamen abgebrochen")
@@ -497,6 +508,32 @@ local function applyRegions(s)
 	return true
 end
 
+local function syncHeadquarters(s)
+	s.hqDone = s.hqDone or {}
+	local changed = false
+	local names = {}
+	for _, t in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
+		local n = nameOf(t)
+		if n ~= nil then names[n] = true end
+	end
+	for _, con in ipairs(api.engine.getEntitiesWithComponent(ct().CONSTRUCTION)) do
+		local key = tostring(con)
+		local comp = api.engine.getComponent(con, ct().CONSTRUCTION)
+		if comp ~= nil and not s.hqDone[key] and string.find(string.lower(tostring(comp.fileName)), "landmarks/hq/", 1, true) ~= nil then
+			local okT, town = pcall(api.engine.system.streetConnectorSystem.getConstructionClosestTown, con)
+			local hqName = nameOf(con)
+			local townName = okT and town ~= nil and town ~= -1 and nameOf(town) or nil
+			say("Hauptquartier " .. key .. " Name " .. tostring(hqName) .. " naechste Stadt " .. tostring(townName))
+			if townName ~= nil and hqName ~= nil and hqName ~= townName and string.find(hqName, townName, 1, true) == nil and not names[hqName] and string.find(hqName, " ", 1, true) == nil then
+				rename(con, townName)
+			end
+			s.hqDone[key] = true
+			changed = true
+		end
+	end
+	return changed
+end
+
 local function scan(state)
 	if not announced then
 		announced = true
@@ -557,6 +594,12 @@ local function scan(state)
 			changed = true
 		end
 		if processAnswer(s) then
+			changed = true
+		end
+		local okH, resH = pcall(syncHeadquarters, s)
+		if not okH then
+			say("Fehler Hauptquartier: " .. tostring(resH))
+		elseif resH then
 			changed = true
 		end
 		local okA, resA = pcall(applyRegions, s)
