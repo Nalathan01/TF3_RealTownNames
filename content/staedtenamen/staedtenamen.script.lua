@@ -20,7 +20,9 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "3.0.0"
+local VERSION = "3.1.0"
+local GRACE_TICKS = 300
+local currentTick = 0
 local announced = false
 local firstScanDone = false
 
@@ -68,7 +70,26 @@ local function addAlias(old, new)
 	shared.alias[old] = new
 end
 
+local function isProtected(entity)
+	if shared == nil then
+		return false
+	end
+	local key = tostring(entity)
+	return (shared.manual ~= nil and shared.manual[key] == true) or (shared.fixed ~= nil and shared.fixed[key] == true)
+end
+
+local function sameName(a, b)
+	if a == nil or b == nil then
+		return false
+	end
+	return a == b or a .. SUFFIX == b or b .. SUFFIX == a
+end
+
 local function rename(entity, name, retried)
+	if isProtected(entity) then
+		say("geschuetzt " .. tostring(entity) .. ": Spielername " .. tostring(nameOf(entity)) .. " bleibt, " .. name .. " nicht gesendet")
+		return false
+	end
 	api.cmd.sendCommand(api.cmd.makeEntitySetNameCmd(entity, name))
 	local expected = name
 	if retried then
@@ -78,15 +99,21 @@ local function rename(entity, name, retried)
 	if shared ~= nil then
 		shared.set = shared.set or {}
 		shared.set[tostring(entity)] = expected
+		shared.setTick = shared.setTick or {}
+		shared.setTick[tostring(entity)] = currentTick
 	end
 	pending[#pending + 1] = { entity = entity, name = name, expected = expected, checks = 0, retried = retried }
 	say("Umbenennen gesendet " .. tostring(entity) .. " -> " .. name)
+	return true
 end
 
 local function checkOne(p)
 	local now = nameOf(p.entity)
-	if lastExpected[p.entity] ~= p.expected then
+	if lastExpected[p.entity] ~= p.expected or (shared ~= nil and shared.set ~= nil and shared.set[tostring(p.entity)] ~= p.expected) then
 		say("ueberholt " .. tostring(p.entity) .. ": " .. p.expected .. " wurde danach erneut umbenannt, ist " .. tostring(now))
+		return
+	end
+	if sameName(now, p.expected) then
 		return
 	end
 	if now ~= p.expected then say("geprueft " .. tostring(p.entity) .. ": soll " .. p.expected .. ", ist " .. tostring(now) .. " -> false, Wiederholung " .. tostring(p.retried == true) .. ", Wiederholungen gesamt " .. tostring(retryCount)) end
@@ -103,6 +130,7 @@ local function checkOne(p)
 end
 
 local function verifyPending()
+	local before = retryCount
 	local keep = {}
 	for _, p in ipairs(pending) do
 		p.checks = p.checks + 1
@@ -113,6 +141,7 @@ local function verifyPending()
 		end
 	end
 	pending = keep
+	return retryCount ~= before
 end
 
 local function isBoundary(ch)
@@ -214,7 +243,10 @@ local function renameBulk(changes)
 	for entity in pairs(targets) do ordered[#ordered + 1] = entity end
 	table.sort(ordered, function(a, b) return a < b end)
 	for _, entity in ipairs(ordered) do
-		local current = nameOf(entity)
+		local current = nil
+		if not isProtected(entity) then
+			current = nameOf(entity)
+		end
 		if current ~= nil then
 			local name = current
 			local idxs = {}
@@ -228,12 +260,15 @@ local function renameBulk(changes)
 			end
 			if name ~= current then
 				local cut = string.len(SUFFIX)
+				local ok
 				if string.len(current) > cut and string.sub(current, -cut) == SUFFIX and string.len(name) > cut and string.sub(name, -cut) == SUFFIX then
-					rename(entity, string.sub(name, 1, string.len(name) - cut), true)
+					ok = rename(entity, string.sub(name, 1, string.len(name) - cut), true)
 				else
-					rename(entity, name)
+					ok = rename(entity, name)
 				end
-				sent = sent + 1
+				if ok then
+					sent = sent + 1
+				end
 			end
 		end
 	end
@@ -264,6 +299,10 @@ local function apply(s, construction, rule)
 	local oldName = nameOf(town)
 	say("Bauwerk " .. tostring(construction) .. " (" .. rule.match .. ") naechste Stadt " .. townKey .. " heisst " .. tostring(oldName) .. ", Wunsch " .. rule.name)
 
+	if s.fixed[townKey] then
+		say("Stadt " .. townKey .. " vom Spieler benannt, Bauwerk-Regel uebersprungen")
+		return true
+	end
 	if s.towns[townKey] ~= nil and s.towns[townKey] ~= rule.name then
 		say("Stadt schon mit " .. s.towns[townKey] .. " belegt, uebersprungen")
 		return true
@@ -274,7 +313,7 @@ local function apply(s, construction, rule)
 	end
 
 	local other = findOtherTown(town, rule.name)
-	if other ~= nil and s.towns[tostring(other)] ~= nil then
+	if other ~= nil and (s.towns[tostring(other)] ~= nil or s.fixed[tostring(other)]) then
 		say("Name " .. rule.name .. " gehoert schon einer verwalteten Stadt, uebersprungen")
 		return true
 	end
@@ -423,7 +462,7 @@ local function offerCapital(s)
 		return false
 	end
 	local token = key .. ":" .. name
-	if s.adapted ~= nil and s.adapted.token == token then
+	if s.adapted ~= nil or s.neverAsk then
 		if s.question ~= nil then
 			s.question = nil
 			return true
@@ -433,8 +472,8 @@ local function offerCapital(s)
 	if s.question ~= nil and s.question.token == token then
 		return false
 	end
-	s.question = { key = key, id = town, name = name, token = token, dismissed = (s.dismissedToken == token) }
-	say("Hauptstadt " .. key .. " heisst " .. name .. ", Knopf angeboten (" .. (s.question.dismissed and "geschlossen" or "offen") .. ")")
+	s.question = { key = key, id = town, name = name, token = token }
+	say("Hauptstadt " .. key .. " heisst " .. name .. ", Hinweis angeboten")
 	return true
 end
 
@@ -465,6 +504,56 @@ local function detectRenames(s)
 				else
 					onUserRename(s, town, key, prev, now)
 				end
+			end
+		end
+	end
+	return dirty
+end
+
+local function followedAlias(s, prev, now)
+	for old, new in pairs(s.alias or {}) do
+		if replaceName(prev, old, new) == now then
+			return true
+		end
+	end
+	return false
+end
+
+local function watchNames(s)
+	s.watch = s.watch or {}
+	s.manual = s.manual or {}
+	s.set = s.set or {}
+	s.setTick = s.setTick or {}
+	s.known = s.known or {}
+	local keys = {}
+	local okSt, stationMap = pcall(api.engine.system.stationSystem.getTown2StationsMap)
+	if okSt and stationMap ~= nil then
+		for _, list in pairs(stationMap) do
+			for _, station in ipairs(list) do keys[tostring(station)] = station end
+		end
+	end
+	local okLn, lines = pcall(api.engine.system.lineSystem.getLines)
+	if okLn and lines ~= nil then
+		for _, line in ipairs(lines) do keys[tostring(line)] = line end
+	end
+	for key in pairs(s.hqDone or {}) do keys[key] = tonumber(key) end
+	for key in pairs(s.set) do
+		if s.known[key] == nil then keys[key] = tonumber(key) end
+	end
+	local dirty = false
+	for key, entity in pairs(keys) do
+		if entity ~= nil and not s.manual[key] then
+			local now = nameOf(entity)
+			local prev = s.watch[key]
+			if now ~= nil and prev ~= now then
+				local mine = sameName(now, s.set[key])
+				local recent = s.setTick[key] ~= nil and currentTick - s.setTick[key] >= 0 and currentTick - s.setTick[key] < GRACE_TICKS
+				if prev ~= nil and not mine and not recent and not followedAlias(s, prev, now) then
+					s.manual[key] = true
+					say("Spieler benennt " .. key .. " selbst um: " .. prev .. " -> " .. now .. ", Name bleibt geschuetzt")
+				end
+				s.watch[key] = now
+				dirty = true
 			end
 		end
 	end
@@ -550,11 +639,14 @@ local function processAnswer(s)
 		say("Antwort ohne offene Frage ignoriert")
 		return true
 	end
-	if choice < 1 then
-		s.dismissedToken = q.token
-		q.dismissed = true
-		s.question = q
-		say("Fenster geschlossen, nicht erneut fragen fuer " .. tostring(q.token))
+	if choice == 3 then
+		s.neverAsk = true
+		s.question = nil
+		say("Nicht mehr anzeigen fuer diesen Spielstand")
+		return true
+	end
+	if choice ~= 1 then
+		say("Spaeter: Hinweis erst nach dem naechsten Laden wieder")
 		return true
 	end
 	s.question = nil
@@ -760,7 +852,7 @@ local function syncLines(s)
 	local changed = false
 	for _, line in ipairs(lines) do
 		local name = nameOf(line)
-		if name ~= nil and not lineMiss[name] then
+		if name ~= nil and not lineMiss[name] and not (s.manual ~= nil and s.manual[tostring(line)]) then
 			local new = translateName(name, alias, current)
 			if new == nil or new == name then lineMiss[name] = true end
 			local key = tostring(line)
@@ -782,11 +874,12 @@ local function scan(state)
 	end
 	local s = state:get() or {}
 	shared = s
-	verifyPending()
+	local retried = verifyPending()
 	s.towns = s.towns or {}
 	s.handled = s.handled or {}
 	s.fixed = s.fixed or {}
-	local changed = false
+	s.manual = s.manual or {}
+	local changed = retried
 	local count = 0
 
 	for _, entity in ipairs(api.engine.getEntitiesWithComponent(ct().CONSTRUCTION)) do
@@ -833,6 +926,12 @@ local function scan(state)
 		if not okD then
 			say("Fehler Namenserkennung: " .. tostring(resD))
 		elseif resD then
+			changed = true
+		end
+		local okW, resW = pcall(watchNames, s)
+		if not okW then
+			say("Fehler Namensschutz: " .. tostring(resW))
+		elseif resW then
 			changed = true
 		end
 		if processAnswer(s) then
@@ -883,6 +982,7 @@ local function update(_userParams, state, _dt)
 		return
 	end
 	lastTick = time.tickCount
+	currentTick = time.tickCount
 	local ok, err = pcall(scan, state)
 	if not ok then
 		say("Fehler im Scan: " .. tostring(err))

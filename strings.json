@@ -1,10 +1,93 @@
 {
-    "en": {
-        "STAEDTE_TITEL": "Town names",
-        "STAEDTE_KNOPF": "Match town names to capital"
-    },
     "de": {
         "STAEDTE_TITEL": "Städtenamen",
-        "STAEDTE_KNOPF": "Städtenamen an Hauptstadt anpassen"
+        "STAEDTE_TEXT": "Die Städte dieser Karte können echte Namen aus der Gegend deiner Hauptquartier-Stadt bekommen. Stationen, Betriebe und Linien ziehen mit. Selbst vergebene Namen bleiben.",
+        "STAEDTE_KNOPF": "Anpassen",
+        "STAEDTE_SPAETER": "Später",
+        "STAEDTE_NIE": "Nicht mehr anzeigen"
+    },
+    "en": {
+        "STAEDTE_TITEL": "Town names",
+        "STAEDTE_TEXT": "The towns on this map can get real names from the region around your headquarters town. Stations, industries and lines follow along. Names you set yourself are kept.",
+        "STAEDTE_KNOPF": "Adapt",
+        "STAEDTE_SPAETER": "Later",
+        "STAEDTE_NIE": "Don't show again"
+    },
+    "fr": {
+        "STAEDTE_TITEL": "Noms des villes",
+        "STAEDTE_TEXT": "Les villes de cette carte peuvent recevoir de vrais noms de la région de la ville de votre siège. Les gares, industries et lignes suivent. Les noms que vous avez choisis sont conservés.",
+        "STAEDTE_KNOPF": "Adapter",
+        "STAEDTE_SPAETER": "Plus tard",
+        "STAEDTE_NIE": "Ne plus afficher"
+    },
+    "es": {
+        "STAEDTE_TITEL": "Nombres de ciudades",
+        "STAEDTE_TEXT": "Las ciudades de este mapa pueden recibir nombres reales de la región de la ciudad de tu sede. Las estaciones, industrias y líneas se actualizan también. Los nombres que pongas tú se mantienen.",
+        "STAEDTE_KNOPF": "Adaptar",
+        "STAEDTE_SPAETER": "Más tarde",
+        "STAEDTE_NIE": "No volver a mostrar"
+    },
+    "it": {
+        "STAEDTE_TITEL": "Nomi delle città",
+        "STAEDTE_TEXT": "Le città di questa mappa possono ricevere nomi reali della regione della città della tua sede. Stazioni, industrie e linee si adeguano. I nomi scelti da te restano.",
+        "STAEDTE_KNOPF": "Adatta",
+        "STAEDTE_SPAETER": "Più tardi",
+        "STAEDTE_NIE": "Non mostrare più"
+    },
+    "nl": {
+        "STAEDTE_TITEL": "Plaatsnamen",
+        "STAEDTE_TEXT": "De steden op deze kaart kunnen echte namen krijgen uit de regio rond de stad van je hoofdkantoor. Stations, bedrijven en lijnen volgen mee. Namen die je zelf geeft blijven behouden.",
+        "STAEDTE_KNOPF": "Aanpassen",
+        "STAEDTE_SPAETER": "Later",
+        "STAEDTE_NIE": "Niet meer tonen"
+    },
+    "pl": {
+        "STAEDTE_TITEL": "Nazwy miast",
+        "STAEDTE_TEXT": "Miasta na tej mapie mogą otrzymać prawdziwe nazwy z regionu wokół miasta Twojej siedziby. Stacje, zakłady i linie dostosują się. Nazwy nadane przez Ciebie zostaną zachowane.",
+        "STAEDTE_KNOPF": "Dostosuj",
+        "STAEDTE_SPAETER": "Później",
+        "STAEDTE_NIE": "Nie pokazuj ponownie"
+    },
+    "pt_BR": {
+        "STAEDTE_TITEL": "Nomes das cidades",
+        "STAEDTE_TEXT": "As cidades deste mapa podem receber nomes reais da região da cidade da sua sede. Estações, indústrias e linhas acompanham. Os nomes que você definir são mantidos.",
+        "STAEDTE_KNOPF": "Adaptar",
+        "STAEDTE_SPAETER": "Mais tarde",
+        "STAEDTE_NIE": "Não mostrar novamente"
+    },
+    "ru": {
+        "STAEDTE_TITEL": "Названия городов",
+        "STAEDTE_TEXT": "Города на этой карте могут получить настоящие названия из региона вокруг города вашей штаб-квартиры. Станции, предприятия и линии переименуются вместе с ними. Названия, заданные вами, сохраняются.",
+        "STAEDTE_KNOPF": "Применить",
+        "STAEDTE_SPAETER": "Позже",
+        "STAEDTE_NIE": "Больше не показывать"
+    },
+    "ja": {
+        "STAEDTE_TITEL": "都市名",
+        "STAEDTE_TEXT": "このマップの都市に、本社がある都市の周辺地域の実在の名前を付けられます。駅、産業、路線も合わせて変わります。自分で付けた名前はそのまま残ります。",
+        "STAEDTE_KNOPF": "適用",
+        "STAEDTE_SPAETER": "後で",
+        "STAEDTE_NIE": "今後表示しない"
+    },
+    "ko": {
+        "STAEDTE_TITEL": "도시 이름",
+        "STAEDTE_TEXT": "이 맵의 도시에 본사가 있는 도시 주변 지역의 실제 이름을 붙일 수 있습니다. 역, 산업, 노선도 함께 바뀝니다. 직접 지은 이름은 그대로 유지됩니다.",
+        "STAEDTE_KNOPF": "적용",
+        "STAEDTE_SPAETER": "나중에",
+        "STAEDTE_NIE": "다시 표시 안 함"
+    },
+    "zh_CN": {
+        "STAEDTE_TITEL": "城市名称",
+        "STAEDTE_TEXT": "本地图上的城市可以使用总部所在城市周边地区的真实名称。车站、产业和线路会随之更新。你自己设置的名称会保留。",
+        "STAEDTE_KNOPF": "应用",
+        "STAEDTE_SPAETER": "稍后",
+        "STAEDTE_NIE": "不再显示"
+    },
+    "zh_TW": {
+        "STAEDTE_TITEL": "城市名稱",
+        "STAEDTE_TEXT": "本地圖上的城市可以使用總部所在城市周邊地區的真實名稱。車站、產業和路線會隨之更新。你自己設定的名稱會保留。",
+        "STAEDTE_KNOPF": "套用",
+        "STAEDTE_SPAETER": "稍後",
+        "STAEDTE_NIE": "不再顯示"
     }
 }

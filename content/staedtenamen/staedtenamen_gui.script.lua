@@ -6,8 +6,8 @@ local main_mod_button_area = ug_require "::/gui/main/main_mod_button_area.tl"
 
 local SCRIPT_NAMES = { "nalathan_staedtenamen::/staedtenamen/staedtenamen.gs", "::/staedtenamen/staedtenamen.gs" }
 
-local shownFor = nil
 local shownLogged = false
+local neverChecked = false
 
 local function guiLog(text)
 	pcall(function() log.warning("[Staedtenamen] " .. text) end)
@@ -53,19 +53,47 @@ end
 
 local answered = false
 
+local function laterChoice()
+	if neverChecked then
+		return 3
+	end
+	return 2
+end
+
 QuestionWindow = react.RegisterWrapperRecipe("NalathanStaedtenamenWindow", builtin.Window, function(_params)
 	local status = engine_react_util.useStepState(readQuestion)
 	local q = status:old().question
 
-	local rows = {}
+	local rows = {
+		builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_TEXT") },
+	}
 	if q ~= nil then
-		rows[#rows + 1] = builtin.Button{
-			meta = { class = "primary" },
-			content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_KNOPF") },
-			onClick = function()
-				answered = true
-				answer(1)
+		rows[#rows + 1] = builtin.CheckBox{
+			initialValue = neverChecked and 1 or 0,
+			label = _("STAEDTE_NIE"),
+			onValueChange = function(v)
+				neverChecked = (v == 1)
 			end,
+		}
+		rows[#rows + 1] = builtin.BoxLayout{
+			orientation = builtin.type.Orientation.Horizontal,
+			children = {
+				builtin.Button{
+					meta = { class = "primary" },
+					content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_KNOPF") },
+					onClick = function()
+						answered = true
+						answer(1)
+					end,
+				},
+				builtin.Button{
+					content = builtin.TextView{ meta = { class = "font-scale-body" }, text = _("STAEDTE_SPAETER") },
+					onClick = function()
+						answered = true
+						answer(laterChoice())
+					end,
+				},
+			},
 		}
 	end
 
@@ -74,13 +102,13 @@ QuestionWindow = react.RegisterWrapperRecipe("NalathanStaedtenamenWindow", built
 		closable = true,
 		movable = true,
 		initialX = 0.5,
-		initialY = 0.2,
+		initialY = 0.45,
 		alwaysOnTop = true,
 		id = "nalathanStaedtenamenWindow",
 		onClose = function()
 			if not answered then
 				answered = true
-				pcall(sendAnswer, 0)
+				pcall(sendAnswer, laterChoice())
 			end
 			closeWindow()
 		end,
@@ -95,6 +123,7 @@ local function openWindow()
 	local windowApi = game_react_globals.getDefaultWindowApi()
 	if windowApi then
 		answered = false
+		neverChecked = false
 		windowApi.removeAllWindows(QuestionWindow)
 		windowApi.addSingletonWindow(QuestionWindow, {})
 	end
@@ -103,23 +132,24 @@ end
 local function stepQuestion(old)
 	local result = readQuestion()
 	if old == nil then return result end
+	result.shown = old.shown
 	local q = result.question
 	if q ~= nil then
 		local token = tostring(q.token)
-		if shownFor ~= token then
-			if q.dismissed then
-				shownFor = token
+		if result.shown ~= token then
+			local ok, err = pcall(openWindow)
+			if ok then
+				result.shown = token
+				guiLog("Hinweis geoeffnet")
 			else
-				local ok, err = pcall(openWindow)
-				if ok then
-					shownFor = token
-				else
-					guiLog("Fenster oeffnen fehlgeschlagen: " .. tostring(err))
-				end
+				guiLog("Fenster oeffnen fehlgeschlagen: " .. tostring(err))
 			end
 		end
 	else
-		shownFor = nil
+		if old.question ~= nil then
+			pcall(closeWindow)
+		end
+		result.shown = nil
 	end
 	return result
 end
