@@ -1,6 +1,6 @@
-# European Town Names (nalathan_staedtenamen)
+# Real Town Names (nalathan_staedtenamen)
 
-Transport Fever 3 script mod. When the headquarters town of your map has a European name, a notice offers to rename the other towns after the same region. Stations, industries, depots, the headquarters and lines follow along. Names you set yourself are never overwritten.
+Transport Fever 3 script mod. When the headquarters town of your map has a real name, a notice offers to rename the other towns after the same region. Stations, industries, depots, the headquarters and lines follow along. Names you set yourself are never overwritten.
 
 ## How it works
 
@@ -15,3 +15,11 @@ Transport Fever 3 script mod. When the headquarters town of your map has a Europ
 Place names, coordinates and population figures come from GeoNames (https://www.geonames.org), licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). The files in `content/staedtenamen/orte/` are an extract of that data (names in the main language of each country, built from the GeoNames dump `cities1000` and the per-country alternate names).
 
 The code of this mod is not part of the GeoNames data.
+
+## Coming later
+
+The mod will be extended to the whole world.
+
+## Feedback and contributions
+
+Bug reports, ideas and contributions are welcome through GitHub Issues.
