@@ -20,8 +20,9 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "4.1.0"
+local VERSION = "4.2.0"
 local GRACE_TICKS = 300
+local WATCH_EVERY = 5
 local currentTick = 0
 local announced = false
 local firstScanDone = false
@@ -47,7 +48,25 @@ local function findRule(fileName)
 	return nil
 end
 
+local function exists(entity)
+	if type(entity) ~= "number" or entity < 0 then
+		return false
+	end
+	local ok, res = pcall(api.engine.entityExists, entity)
+	if not ok then
+		return true
+	end
+	return res == true
+end
+
+local function validName(name)
+	return type(name) == "string" and string.len(name) >= 1 and string.len(name) <= 120 and string.find(name, "[%c]") == nil
+end
+
 local function nameOf(entity)
+	if not exists(entity) then
+		return nil
+	end
 	local ok, name = pcall(api.engine.util.getEntityName, entity)
 	if ok then
 		return name
@@ -86,6 +105,10 @@ local function sameName(a, b)
 end
 
 local function rename(entity, name, retried)
+	if not exists(entity) or not validName(name) then
+		say("Umbenennen uebersprungen " .. tostring(entity) .. ": Entity fehlt oder Name ungueltig (" .. tostring(name) .. ")")
+		return false
+	end
 	if isProtected(entity) then
 		say("geschuetzt " .. tostring(entity) .. ": Spielername " .. tostring(nameOf(entity)) .. " bleibt, " .. name .. " nicht gesendet")
 		return false
@@ -926,6 +949,7 @@ local function translateName(name, alias, current)
 	return nil
 end
 
+local scanCount = 0
 local lineMiss = {}
 local lineMissSig = nil
 
@@ -1028,11 +1052,14 @@ local function scan(state)
 		elseif resD then
 			changed = true
 		end
-		local okW, resW = pcall(watchNames, s)
-		if not okW then
-			say("Fehler Namensschutz: " .. tostring(resW))
-		elseif resW then
-			changed = true
+		scanCount = scanCount + 1
+		if scanCount % WATCH_EVERY == 1 or s.answer ~= nil then
+			local okW, resW = pcall(watchNames, s)
+			if not okW then
+				say("Fehler Namensschutz: " .. tostring(resW))
+			elseif resW then
+				changed = true
+			end
 		end
 		if processAnswer(s) then
 			changed = true
