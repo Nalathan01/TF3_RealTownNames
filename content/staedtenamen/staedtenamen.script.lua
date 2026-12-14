@@ -20,7 +20,7 @@ local tries = {}
 local errors = {}
 local lastTick = nil
 
-local VERSION = "3.1.0"
+local VERSION = "4.0.0"
 local GRACE_TICKS = 300
 local currentTick = 0
 local announced = false
@@ -393,21 +393,6 @@ local function mapExtent(towns)
 	return fromTowns, "staedte"
 end
 
-local poolCache = nil
-
-local function loadPools()
-	if poolCache == nil then
-		local pools, sources, raws, big = namen.load(say)
-		local counts = {}
-		for _, land in ipairs(regionen.LANDS) do
-			counts[#counts + 1] = land .. "=" .. tostring(#pools[land]) .. "/" .. tostring(sources[land])
-		end
-		say("Namenslisten: " .. table.concat(counts, " "))
-		poolCache = { pools = pools, raws = raws, big = big }
-	end
-	return poolCache
-end
-
 local function gatherTowns()
 	local towns = {}
 	for _, town in ipairs(api.engine.getEntitiesWithComponent(ct().TOWN)) do
@@ -472,8 +457,29 @@ local function offerCapital(s)
 	if s.question ~= nil and s.question.token == token then
 		return false
 	end
-	s.question = { key = key, id = town, name = name, token = token }
-	say("Hauptstadt " .. key .. " heisst " .. name .. ", Hinweis angeboten")
+	if s.noGeo == token then
+		return false
+	end
+	if not loadModules() then
+		return false
+	end
+	local others = {}
+	for _, t in ipairs(gatherTowns()) do
+		if t.key ~= key then
+			local n = nameOf(t.id)
+			if n ~= nil then
+				others[#others + 1] = { key = t.key, name = n }
+			end
+		end
+	end
+	local geo = namen.detect(name, others)
+	if geo == nil then
+		s.noGeo = token
+		say("Hauptstadt " .. key .. " heisst " .. name .. ", kein europaeisches Land erkannt, kein Hinweis")
+		return true
+	end
+	s.question = { key = key, id = town, name = name, token = token, geo = geo }
+	say("Hauptstadt " .. key .. " heisst " .. name .. ", Land " .. geo.cc .. " erkannt (" .. geo.source .. "), Hinweis angeboten")
 	return true
 end
 
@@ -572,7 +578,15 @@ local function startRegions(s, q)
 	local extent, extentSource = mapExtent(towns)
 	say("Karte " .. extentSource .. " Mitte " .. string.format("%.0f/%.0f", extent.cx, extent.cy) .. " Groesse " .. string.format("%.0f x %.0f", extent.w, extent.h) .. ", " .. tostring(#towns) .. " Staedte")
 
-	local cache = loadPools()
+	local geo = q.geo
+	if geo == nil then
+		error("kein Land fuer " .. q.name)
+	end
+	local info = namen.countries()[geo.cc]
+	local places = namen.places(geo.cc)
+	if info == nil or places == nil then
+		error("Ortsliste " .. tostring(geo.cc) .. " nicht lesbar")
+	end
 	local excluded = {}
 	for _, rule in ipairs(RULES) do
 		excluded[rule.name] = true
@@ -583,46 +597,13 @@ local function startRegions(s, q)
 			excluded[current] = true
 		end
 	end
-
-	local land = nil
-	local found = regionen.candidates(q.name, cache.raws)
-	if #found > 0 then
-		land = found[1]
-		say("Region aus Namen " .. q.name .. ": " .. table.concat(found, ",") .. ", genommen " .. land)
-	else
-		local extentFor = mapExtent(towns)
-		local project = regionen.projector(extentFor)
-		for _, t in ipairs(towns) do
-			if t.key == q.key then
-				local lon0, lat0 = project(t.x, t.y)
-				land = regionen.landAt(lon0, lat0)
-			end
-		end
-		say("Region aus Lage der Hauptstadt: " .. tostring(land))
-	end
-	if land == nil then
-		error("keine Region fuer " .. q.name)
-	end
-	local lon, lat, geoSource = regionen.anchorGeo(q.name, land)
-	say(string.format("Anker Hauptstadt %s (%s) liegt bei lon %.2f lat %.2f (%s), Region %s", q.key, q.name, lon, lat, geoSource, land))
-
-	local pools = {}
-	for _, l in ipairs(regionen.LANDS) do
-		local merged = {}
-		local inBig = {}
-		for _, n in ipairs(regionen.shuffled(cache.big[l] or {}, 11)) do merged[#merged + 1] = n inBig[n] = true end
-		local fill = {}
-		for _, n in ipairs(cache.pools[l] or {}) do if not inBig[n] then fill[#fill + 1] = n end end
-		for _, n in ipairs(regionen.shuffled(fill, 12)) do merged[#merged + 1] = n end
-		pools[l] = merged
-	end
-	local opts = { anchorKey = q.key, anchorLon = lon, anchorLat = lat, fixed = s.fixed, ordered = true, single = land }
-	local plan, info = regionen.plan(towns, extent, pools, excluded, 1926, opts)
-	local perLand = {}
-	for _, land in ipairs(regionen.LANDS) do
-		perLand[#perLand + 1] = land .. "=" .. tostring(info.perLand[land] or 0)
-	end
-	say("Plan: " .. tostring(#plan) .. " Namen, je Land " .. table.concat(perLand, " ") .. ", Reserve " .. tostring(info.shortages))
+	local anchorKey = geo.anchorKey or q.key
+	say(string.format("Anker Stadt %s bei lon %.2f lat %.2f, Land %s (%s), %d Orte, Massstab Land %dx%d km", tostring(anchorKey), geo.lon, geo.lat, geo.cc, geo.source, #places.names, info.w, info.h))
+	local keep = {}
+	keep[q.key] = true
+	local opts = { anchorKey = anchorKey, anchorLon = geo.lon, anchorLat = geo.lat, fixed = s.fixed, keep = keep, country = geo.cc }
+	local plan, planInfo = regionen.plan(towns, extent, places, info, excluded, opts)
+	say("Plan: " .. tostring(#plan) .. " Namen aus " .. geo.cc .. ", ohne Name " .. tostring(planInfo.missing))
 	s.regional = { plan = plan, nextIndex = 1 }
 	s.regionStarted = true
 	s.adapted = { token = q.token }
