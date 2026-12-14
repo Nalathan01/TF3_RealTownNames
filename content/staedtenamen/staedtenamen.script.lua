@@ -227,7 +227,12 @@ local function renameBulk(changes)
 				end
 			end
 			if name ~= current then
-				rename(entity, name)
+				local cut = string.len(SUFFIX)
+				if string.len(current) > cut and string.sub(current, -cut) == SUFFIX and string.len(name) > cut and string.sub(name, -cut) == SUFFIX then
+					rename(entity, string.sub(name, 1, string.len(name) - cut), true)
+				else
+					rename(entity, name)
+				end
 				sent = sent + 1
 			end
 		end
